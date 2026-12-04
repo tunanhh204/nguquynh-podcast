@@ -1,0 +1,35 @@
+1.1   vd1       tl    0.00-   6.38  gain -0.6 dB  audio 6.375s video 6.375s
+1.1   vd2       tl    6.38-  15.54  gain +1.8 dB  audio 9.167s video 9.167s
+1.2   vd3       tl   15.54-  22.12  gain -0.1 dB  audio 6.583s video 6.583s
+1.2   vd4       tl   22.12-  31.58  gain +0.5 dB  audio 9.458s video 9.458s
+1.3   line_003  tl   31.58-  46.08  gain +1.1 dB  audio 14.500s video 14.500s
+1.4   line_004  tl   46.08-  53.96  gain +0.3 dB  audio 7.875s video 7.875s
+1.5   vd8       tl   53.96-  63.79  gain +1.7 dB  audio 9.833s video 9.833s
+1.6   line_006  tl   63.79-  72.75  gain +0.8 dB  audio 8.958s video 8.958s
+1.7   vd10      tl   72.75-  82.38  gain -0.3 dB  audio 9.625s video 9.625s
+1.8   vd11      tl   82.38-  88.50  gain -0.5 dB  audio 6.125s video 6.125s
+2.1   line_009  tl   88.50-  97.42  gain -4.2 dB  audio 8.917s video 8.917s
+2.2   line_010  tl   97.42- 101.46  gain -1.2 dB  audio 4.042s video 4.042s
+2.3   vd13      tl  101.46- 105.96  gain +0.1 dB  audio 4.500s video 4.500s
+2.3   vd14      tl  105.96- 115.79  gain -1.3 dB  audio 9.833s video 9.833s
+2.5   vd15      tl  115.79- 125.79  gain -2.6 dB  audio 10.000s video 10.000s
+2.6   line_013  tl  125.79- 132.25  gain +0.5 dB  audio 6.458s video 6.458s
+2.7   vd17      tl  132.25- 141.17  gain +1.0 dB  audio 8.917s video 8.917s
+2.8   vd19      tl  141.17- 146.29  gain +1.2 dB  audio 5.125s video 5.125s
+2.9   line_016  tl  146.29- 155.33  gain +0.6 dB  audio 9.042s video 9.042s
+2.10  line_017  tl  155.33- 163.67  gain -1.9 dB  audio 8.333s video 8.333s
+3.2   line_018  tl  163.67- 169.38  gain -2.8 dB  audio 5.708s video 5.708s
+3.2   line_019  tl  169.38- 175.08  gain -2.3 dB  audio 5.708s video 5.708s
+3.3   line_020  tl  175.08- 180.38  gain -2.4 dB  audio 5.292s video 5.292s
+3.4   line_021  tl  180.38- 193.58  gain -3.9 dB  audio 13.208s video 13.208s
+3.7   line_022  tl  193.58- 204.62  gain +0.5 dB  audio 11.042s video 11.042s
+3.8   line_023  tl  204.62- 215.00  gain +2.0 dB  audio 10.375s video 10.375s
+4.1   line_024  tl  215.00- 222.08  gain -0.2 dB  audio 7.083s video 7.083s
+4.2   line_025  tl  222.08- 227.96  gain +0.1 dB  audio 5.875s video 5.875s
+4.5   line_026  tl  227.96- 240.50  gain +0.5 dB  audio 12.542s video 12.542s
+4.6   line_027  tl  240.50- 245.92  gain +1.8 dB  audio 5.417s video 5.417s
+5.1   line_028  tl  245.92- 251.83  gain -1.1 dB  audio 5.917s video 5.917s
+5.2   line_029  tl  251.83- 263.71  gain +1.3 dB  audio 11.875s video 11.875s
+5.3   line_030  tl  263.71- 269.71  gain +2.0 dB  audio 6.000s video 6.000s
+TOTAL 269.708 s  -> /home/user/nguquynh_tap1/OUTPUT/FINAL/NGU_QUYNH_FOODS_PODCAST_FINAL.mp4
+EXIT 0

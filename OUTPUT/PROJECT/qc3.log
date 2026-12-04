@@ -1,0 +1,62 @@
+{
+ "tech": {
+  "duration": 269.708333,
+  "size_mb": 216.5,
+  "vcodec": "h264",
+  "profile": "High",
+  "w": 1920,
+  "h": 1080,
+  "fps": "24/1",
+  "pix": "yuv420p",
+  "frames": 6473,
+  "acodec": "aac",
+  "ar": "48000",
+  "ch": 2,
+  "abitrate": "196722",
+  "decode_errors": "none",
+  "faststart": true,
+  "expected_duration": 269.7083,
+  "dur_diff": 0.0
+ },
+ "black": [],
+ "freeze": [],
+ "letterbox": [],
+ "loudness": {
+  "I": -16.0,
+  "LRA": 2.4,
+  "TP": -1.7
+ },
+ "long_silences": [],
+ "clipped_samples": 0
+}
+SYNC (ms): all within 1 frame
+1.1 1.0 []
+1.2 1.0 []
+1.3 1.0 []
+1.4 1.0 []
+1.5 1.0 []
+1.6 1.0 []
+1.7 1.0 []
+1.8 1.0 []
+2.1 1.0 []
+2.2 1.0 []
+2.3 0.981 [{'type': 'replace', 'docx': 'nghiên', 'heard': 'nhiên'}]
+2.5 1.0 []
+2.6 0.98 [{'type': 'delete', 'docx': 'ấy', 'heard': ''}]
+2.7 1.0 []
+2.8 1.0 []
+2.9 1.0 []
+2.10 1.0 []
+3.2 1.0 []
+3.3 1.0 []
+3.4 1.0 []
+3.7 1.0 []
+3.8 1.0 []
+4.1 1.0 []
+4.2 1.0 []
+4.5 0.978 [{'type': 'replace', 'docx': 'ấy', 'heard': 'đấy'}]
+4.6 1.0 []
+5.1 1.0 []
+5.2 1.0 []
+5.3 1.0 []
+EXIT 0

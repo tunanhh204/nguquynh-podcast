@@ -1,0 +1,12 @@
+# file trung gian, dựng lại được bằng PROJECT/build_edit.py và qc.py
+OUTPUT/ASSETS/processed/segments/
+OUTPUT/REPORT/qc_data/final16k.wav
+work/compare/
+work/lip/
+work/analysis/**/*.wav
+work/analysis/**/*.mp4
+output/
+__pycache__/
+
+# video cuối >100MB: lưu dạng chia phần trong OUTPUT/FINAL/parts/
+OUTPUT/FINAL/NGU_QUYNH_FOODS_PODCAST_FINAL.mp4

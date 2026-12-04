@@ -1,0 +1,62 @@
+{
+ "tech": {
+  "duration": 269.708333,
+  "size_mb": 216.5,
+  "vcodec": "h264",
+  "profile": "High",
+  "w": 1920,
+  "h": 1080,
+  "fps": "24/1",
+  "pix": "yuv420p",
+  "frames": 6473,
+  "acodec": "aac",
+  "ar": "48000",
+  "ch": 2,
+  "abitrate": "196814",
+  "decode_errors": "none",
+  "faststart": true,
+  "expected_duration": 269.7083,
+  "dur_diff": 0.0
+ },
+ "black": [],
+ "freeze": [],
+ "letterbox": [],
+ "loudness": {
+  "I": -16.0,
+  "LRA": 2.4,
+  "TP": -1.4
+ },
+ "long_silences": [],
+ "clipped_samples": 0
+}
+SYNC (ms): [('1.1', 'vd1', -99.0)]
+1.1 0.992 [{'type': 'insert', 'docx': '', 'heard': 'lan'}]
+1.2 1.0 []
+1.3 0.991 [{'type': 'insert', 'docx': '', 'heard': 'đúng'}]
+1.4 0.986 [{'type': 'insert', 'docx': '', 'heard': 'một'}]
+1.5 0.989 [{'type': 'insert', 'docx': '', 'heard': 'đúng'}]
+1.6 0.984 [{'type': 'insert', 'docx': '', 'heard': 'thế'}]
+1.7 0.986 [{'type': 'insert', 'docx': '', 'heard': 'hàng'}]
+1.8 0.981 [{'type': 'insert', 'docx': '', 'heard': 'theo'}]
+2.1 0.915 [{'type': 'replace', 'docx': 'loài', 'heard': 'loại'}, {'type': 'replace', 'docx': 'loài', 'heard': 'loại'}, {'type': 'insert', 'docx': '', 'heard': 'vậy'}]
+2.2 0.968 [{'type': 'insert', 'docx': '', 'heard': 'có'}]
+2.3 0.972 [{'type': 'replace', 'docx': 'nghiên', 'heard': 'nhiên'}, {'type': 'insert', 'docx': '', 'heard': 'khi'}]
+2.5 0.987 [{'type': 'insert', 'docx': '', 'heard': 'thế'}]
+2.6 0.96 [{'type': 'delete', 'docx': 'ấy', 'heard': ''}, {'type': 'insert', 'docx': '', 'heard': 'có'}]
+2.7 1.0 []
+2.8 0.974 [{'type': 'insert', 'docx': '', 'heard': 'chính'}]
+2.9 0.985 [{'type': 'insert', 'docx': '', 'heard': 'như'}]
+2.10 0.983 [{'type': 'insert', 'docx': '', 'heard': 'theo'}]
+3.2 1.0 []
+3.3 0.974 [{'type': 'insert', 'docx': '', 'heard': 'không'}]
+3.4 0.99 [{'type': 'insert', 'docx': '', 'heard': 'nghe'}]
+3.7 0.989 [{'type': 'insert', 'docx': '', 'heard': 'chính'}]
+3.8 0.988 [{'type': 'insert', 'docx': '', 'heard': 'ý'}]
+4.1 0.982 [{'type': 'insert', 'docx': '', 'heard': 'đúng'}]
+4.2 1.0 []
+4.5 0.967 [{'type': 'replace', 'docx': 'ấy', 'heard': 'đấy'}, {'type': 'insert', 'docx': '', 'heard': 'đó'}]
+4.6 0.895 [{'type': 'delete', 'docx': 'với ngư quỳnh foods', 'heard': ''}]
+5.1 0.0 [{'type': 'delete', 'docx': 'hãy cùng ngư quỳnh foods đón chờ chương tiếp theo để khám phá bí quyết làm nên nguyên liệu truyền thống này nhé', 'heard': ''}]
+5.2 0.0 [{'type': 'replace', 'docx': 'nếu yêu thích những câu chuyện về ẩm thực truyền thống và muốn tìm hiểu thêm về những hương vị thân thuộc của quê hương đừng quên đăng ký kênh nhấn thích và chia sẻ tập podcast này đến những người bạn yêu quý nhé', 'heard': 'cảm'}]
+5.3 0.974 [{'type': 'delete', 'docx': 'cảm', 'heard': ''}]
+EXIT 0
