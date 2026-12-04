@@ -1,0 +1,74 @@
+[
+ {
+  "name": "ĐÍCH 4.5 \"ngọt ?ấy\"",
+  "clip": "line_026",
+  "closure": [
+   6.712,
+   6.773
+  ],
+  "closure_ms": 60,
+  "voiced_frac": 0.0,
+  "lowband_frac": 0.17,
+  "burst_rise_db": 30.1
+ },
+ {
+  "name": "chuẩn \"thật đấy\" (4.5)",
+  "clip": "line_026",
+  "closure": [
+   1.178,
+   1.248
+  ],
+  "closure_ms": 70,
+  "voiced_frac": 0.67,
+  "lowband_frac": 0.9,
+  "burst_rise_db": 28.6
+ },
+ {
+  "name": "chuẩn \"nhất đấy\" (1.4)",
+  "clip": "line_004",
+  "closure": [
+   2.563,
+   2.618
+  ],
+  "closure_ms": 55,
+  "voiced_frac": 0.82,
+  "lowband_frac": 0.82,
+  "burst_rise_db": 27.0
+ },
+ {
+  "name": "chuẩn \"nhất đấy\" (vd7)",
+  "clip": "vd7",
+  "closure": [
+   1.988,
+   2.058
+  ],
+  "closure_ms": 70,
+  "voiced_frac": 0.27,
+  "lowband_frac": 0.88,
+  "burst_rise_db": 23.9
+ },
+ {
+  "name": "chuẩn \"liệu ấy\" (1.2)",
+  "clip": "line_002",
+  "closure": [
+   7.648,
+   7.653
+  ],
+  "closure_ms": 5,
+  "voiced_frac": 1.0,
+  "lowband_frac": 0.48,
+  "burst_rise_db": 7.1
+ },
+ {
+  "name": "chuẩn \"liệu ấy\" (vd4)",
+  "clip": "vd4",
+  "closure": [
+   4.232,
+   4.232
+  ],
+  "closure_ms": 0,
+  "voiced_frac": 0.0,
+  "lowband_frac": NaN,
+  "burst_rise_db": NaN
+ }
+]

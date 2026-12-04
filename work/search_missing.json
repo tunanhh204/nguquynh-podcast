@@ -1,0 +1,53 @@
+{
+ "2.4": [
+  "line_001/ASR1: khớp đoạn 0.10, từ khóa ['thú vị']",
+  "line_001/ASR2: khớp đoạn 0.10, từ khóa ['thú vị']",
+  "line_008/ASR1: khớp đoạn 0.34, từ khóa ['như thế nào']",
+  "line_008/ASR2: khớp đoạn 0.34, từ khóa ['như thế nào']",
+  "line_023/ASR1: khớp đoạn 0.11, từ khóa ['thú vị']",
+  "line_023/ASR2: khớp đoạn 0.11, từ khóa ['thú vị']",
+  "line_025/ASR1: khớp đoạn 0.15, từ khóa ['thời gian']",
+  "line_025/ASR2: khớp đoạn 0.15, từ khóa ['thời gian']",
+  "vd11/ASR1: khớp đoạn 0.35, từ khóa ['như thế nào']",
+  "vd11/ASR2: khớp đoạn 0.34, từ khóa ['như thế nào']",
+  "vd2/ASR1: khớp đoạn 0.10, từ khóa ['thú vị']",
+  "vd2/ASR2: khớp đoạn 0.10, từ khóa ['thú vị']"
+ ],
+ "2.11": [
+  "line_009/ASR1: khớp đoạn 0.19, từ khóa ['hoang dại']",
+  "line_009/ASR2: khớp đoạn 0.19, từ khóa ['hoang dại']",
+  "line_014/ASR1: khớp đoạn 0.19, từ khóa ['hoang dại']",
+  "line_014/ASR2: khớp đoạn 0.19, từ khóa ['hoang dại']",
+  "line_021/ASR1: khớp đoạn 0.13, từ khóa ['hoang dại']",
+  "line_021/ASR2: khớp đoạn 0.13, từ khóa ['hoang dại']",
+  "line_022/ASR1: khớp đoạn 0.29, từ khóa ['hoang dại']",
+  "line_022/ASR2: khớp đoạn 0.29, từ khóa ['hoang dại']",
+  "vd17/ASR1: khớp đoạn 0.19, từ khóa ['hoang dại']",
+  "vd17/ASR2: khớp đoạn 0.19, từ khóa ['hoang dại']"
+ ],
+ "3.1": [
+  "line_019/ASR1: khớp đoạn 0.38, từ khóa []",
+  "line_019/ASR2: khớp đoạn 0.38, từ khóa []"
+ ],
+ "3.5": [
+  "line_022/ASR1: khớp đoạn 0.12, từ khóa ['thích nghi']",
+  "line_022/ASR2: khớp đoạn 0.12, từ khóa ['thích nghi']"
+ ],
+ "3.6": [
+  "line_012/ASR1: khớp đoạn 0.13, từ khóa ['sinh trưởng']",
+  "line_012/ASR2: khớp đoạn 0.16, từ khóa ['sinh trưởng']",
+  "line_016/ASR1: khớp đoạn 0.39, từ khóa ['tích lũy đường']",
+  "line_016/ASR2: khớp đoạn 0.39, từ khóa ['tích lũy đường']",
+  "line_021/ASR1: khớp đoạn 0.26, từ khóa ['đa dạng']",
+  "line_021/ASR2: khớp đoạn 0.26, từ khóa ['đa dạng']",
+  "vd15/ASR1: khớp đoạn 0.16, từ khóa ['sinh trưởng']",
+  "vd15/ASR2: khớp đoạn 0.16, từ khóa ['sinh trưởng']"
+ ],
+ "4.3": [
+  "line_005/ASR1: khớp đoạn 0.38, từ khóa ['nhắc đến']",
+  "line_005/ASR2: khớp đoạn 0.38, từ khóa ['nhắc đến']",
+  "vd8/ASR1: khớp đoạn 0.38, từ khóa ['nhắc đến']",
+  "vd8/ASR2: khớp đoạn 0.38, từ khóa ['nhắc đến']"
+ ],
+ "4.4": []
+}

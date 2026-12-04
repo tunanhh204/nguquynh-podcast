@@ -1,0 +1,335 @@
+{
+ "text": "Có một nghiên cứu rất đáng chú ý được công bố trên tạp chí Cell năm 2025. Nghiên cứu này phân tích dữ liệu di chuyển của 390 mẫu mía và đưa ra bằng chứng cho thấy mía cây mía đã được thuần hóa tại khu vực New Guinea vào khoảng 8.000 năm trước.",
+ "words": [
+  {
+   "word": "Có",
+   "start": 0.0,
+   "end": 0.18,
+   "p": 0.997
+  },
+  {
+   "word": "một",
+   "start": 0.18,
+   "end": 0.3,
+   "p": 1.0
+  },
+  {
+   "word": "nghiên",
+   "start": 0.3,
+   "end": 0.56,
+   "p": 1.0
+  },
+  {
+   "word": "cứu",
+   "start": 0.56,
+   "end": 0.8,
+   "p": 1.0
+  },
+  {
+   "word": "rất",
+   "start": 0.8,
+   "end": 0.9,
+   "p": 1.0
+  },
+  {
+   "word": "đáng",
+   "start": 0.9,
+   "end": 1.18,
+   "p": 1.0
+  },
+  {
+   "word": "chú",
+   "start": 1.18,
+   "end": 1.36,
+   "p": 1.0
+  },
+  {
+   "word": "ý",
+   "start": 1.36,
+   "end": 1.48,
+   "p": 1.0
+  },
+  {
+   "word": "được",
+   "start": 1.48,
+   "end": 1.68,
+   "p": 1.0
+  },
+  {
+   "word": "công",
+   "start": 1.68,
+   "end": 1.84,
+   "p": 1.0
+  },
+  {
+   "word": "bố",
+   "start": 1.84,
+   "end": 2.12,
+   "p": 1.0
+  },
+  {
+   "word": "trên",
+   "start": 2.12,
+   "end": 2.24,
+   "p": 1.0
+  },
+  {
+   "word": "tạp",
+   "start": 2.24,
+   "end": 2.56,
+   "p": 1.0
+  },
+  {
+   "word": "chí",
+   "start": 2.56,
+   "end": 2.68,
+   "p": 0.999
+  },
+  {
+   "word": "Cell",
+   "start": 2.68,
+   "end": 2.9,
+   "p": 0.885
+  },
+  {
+   "word": "năm",
+   "start": 2.9,
+   "end": 3.14,
+   "p": 1.0
+  },
+  {
+   "word": "2025.",
+   "start": 3.14,
+   "end": 3.58,
+   "p": 1.0
+  },
+  {
+   "word": "Nghiên",
+   "start": 4.42,
+   "end": 4.82,
+   "p": 0.97
+  },
+  {
+   "word": "cứu",
+   "start": 4.82,
+   "end": 5.0,
+   "p": 1.0
+  },
+  {
+   "word": "này",
+   "start": 5.0,
+   "end": 5.1,
+   "p": 1.0
+  },
+  {
+   "word": "phân",
+   "start": 5.1,
+   "end": 5.38,
+   "p": 1.0
+  },
+  {
+   "word": "tích",
+   "start": 5.38,
+   "end": 5.54,
+   "p": 1.0
+  },
+  {
+   "word": "dữ",
+   "start": 5.54,
+   "end": 5.72,
+   "p": 1.0
+  },
+  {
+   "word": "liệu",
+   "start": 5.72,
+   "end": 5.9,
+   "p": 1.0
+  },
+  {
+   "word": "di",
+   "start": 5.9,
+   "end": 6.0,
+   "p": 1.0
+  },
+  {
+   "word": "chuyển",
+   "start": 6.0,
+   "end": 6.28,
+   "p": 0.912
+  },
+  {
+   "word": "của",
+   "start": 6.28,
+   "end": 6.42,
+   "p": 1.0
+  },
+  {
+   "word": "390",
+   "start": 6.42,
+   "end": 6.96,
+   "p": 0.999
+  },
+  {
+   "word": "mẫu",
+   "start": 6.96,
+   "end": 7.32,
+   "p": 0.999
+  },
+  {
+   "word": "mía",
+   "start": 7.32,
+   "end": 7.52,
+   "p": 0.998
+  },
+  {
+   "word": "và",
+   "start": 7.52,
+   "end": 7.72,
+   "p": 1.0
+  },
+  {
+   "word": "đưa",
+   "start": 7.72,
+   "end": 7.96,
+   "p": 1.0
+  },
+  {
+   "word": "ra",
+   "start": 7.96,
+   "end": 8.1,
+   "p": 1.0
+  },
+  {
+   "word": "bằng",
+   "start": 8.1,
+   "end": 8.32,
+   "p": 0.997
+  },
+  {
+   "word": "chứng",
+   "start": 8.32,
+   "end": 8.56,
+   "p": 1.0
+  },
+  {
+   "word": "cho",
+   "start": 8.56,
+   "end": 8.74,
+   "p": 1.0
+  },
+  {
+   "word": "thấy",
+   "start": 8.74,
+   "end": 8.94,
+   "p": 1.0
+  },
+  {
+   "word": "mía",
+   "start": 8.94,
+   "end": 9.18,
+   "p": 1.0
+  },
+  {
+   "word": "cây",
+   "start": 9.18,
+   "end": 9.44,
+   "p": 0.993
+  },
+  {
+   "word": "mía",
+   "start": 9.44,
+   "end": 9.66,
+   "p": 1.0
+  },
+  {
+   "word": "đã",
+   "start": 9.66,
+   "end": 9.8,
+   "p": 1.0
+  },
+  {
+   "word": "được",
+   "start": 9.8,
+   "end": 9.96,
+   "p": 1.0
+  },
+  {
+   "word": "thuần",
+   "start": 9.96,
+   "end": 10.18,
+   "p": 0.999
+  },
+  {
+   "word": "hóa",
+   "start": 10.18,
+   "end": 10.48,
+   "p": 1.0
+  },
+  {
+   "word": "tại",
+   "start": 10.48,
+   "end": 10.6,
+   "p": 1.0
+  },
+  {
+   "word": "khu",
+   "start": 10.6,
+   "end": 10.86,
+   "p": 1.0
+  },
+  {
+   "word": "vực",
+   "start": 10.86,
+   "end": 11.02,
+   "p": 1.0
+  },
+  {
+   "word": "New",
+   "start": 11.02,
+   "end": 11.18,
+   "p": 1.0
+  },
+  {
+   "word": "Guinea",
+   "start": 11.18,
+   "end": 11.46,
+   "p": 0.999
+  },
+  {
+   "word": "vào",
+   "start": 11.46,
+   "end": 11.84,
+   "p": 0.996
+  },
+  {
+   "word": "khoảng",
+   "start": 11.84,
+   "end": 12.16,
+   "p": 1.0
+  },
+  {
+   "word": "8",
+   "start": 12.16,
+   "end": 12.46,
+   "p": 1.0
+  },
+  {
+   "word": ".000",
+   "start": 12.46,
+   "end": 12.76,
+   "p": 0.955
+  },
+  {
+   "word": "năm",
+   "start": 12.76,
+   "end": 12.9,
+   "p": 1.0
+  },
+  {
+   "word": "trước.",
+   "start": 12.9,
+   "end": 13.08,
+   "p": 1.0
+  }
+ ]
+}

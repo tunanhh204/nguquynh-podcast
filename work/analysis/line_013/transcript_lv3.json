@@ -1,0 +1,149 @@
+{
+ "text": "Thế thì làm sao con người thời đó lại nhận ra trong thân cây có vị ngọt để lựa chọn và trồng trọt nhỉ?",
+ "words": [
+  {
+   "word": "Thế",
+   "start": 0.0,
+   "end": 0.74,
+   "p": 0.99
+  },
+  {
+   "word": "thì",
+   "start": 0.74,
+   "end": 0.84,
+   "p": 1.0
+  },
+  {
+   "word": "làm",
+   "start": 0.84,
+   "end": 1.16,
+   "p": 1.0
+  },
+  {
+   "word": "sao",
+   "start": 1.16,
+   "end": 1.42,
+   "p": 1.0
+  },
+  {
+   "word": "con",
+   "start": 1.42,
+   "end": 1.58,
+   "p": 1.0
+  },
+  {
+   "word": "người",
+   "start": 1.58,
+   "end": 1.82,
+   "p": 1.0
+  },
+  {
+   "word": "thời",
+   "start": 1.82,
+   "end": 2.0,
+   "p": 0.999
+  },
+  {
+   "word": "đó",
+   "start": 2.0,
+   "end": 2.24,
+   "p": 1.0
+  },
+  {
+   "word": "lại",
+   "start": 2.24,
+   "end": 2.44,
+   "p": 0.998
+  },
+  {
+   "word": "nhận",
+   "start": 2.44,
+   "end": 2.76,
+   "p": 1.0
+  },
+  {
+   "word": "ra",
+   "start": 2.76,
+   "end": 3.0,
+   "p": 1.0
+  },
+  {
+   "word": "trong",
+   "start": 3.0,
+   "end": 3.26,
+   "p": 0.999
+  },
+  {
+   "word": "thân",
+   "start": 3.26,
+   "end": 3.56,
+   "p": 1.0
+  },
+  {
+   "word": "cây",
+   "start": 3.56,
+   "end": 3.86,
+   "p": 1.0
+  },
+  {
+   "word": "có",
+   "start": 3.86,
+   "end": 4.08,
+   "p": 0.934
+  },
+  {
+   "word": "vị",
+   "start": 4.08,
+   "end": 4.6,
+   "p": 1.0
+  },
+  {
+   "word": "ngọt",
+   "start": 4.6,
+   "end": 5.02,
+   "p": 1.0
+  },
+  {
+   "word": "để",
+   "start": 5.02,
+   "end": 5.18,
+   "p": 1.0
+  },
+  {
+   "word": "lựa",
+   "start": 5.18,
+   "end": 5.5,
+   "p": 1.0
+  },
+  {
+   "word": "chọn",
+   "start": 5.5,
+   "end": 5.76,
+   "p": 1.0
+  },
+  {
+   "word": "và",
+   "start": 5.76,
+   "end": 5.9,
+   "p": 0.997
+  },
+  {
+   "word": "trồng",
+   "start": 5.9,
+   "end": 6.12,
+   "p": 0.991
+  },
+  {
+   "word": "trọt",
+   "start": 6.12,
+   "end": 6.48,
+   "p": 0.987
+  },
+  {
+   "word": "nhỉ?",
+   "start": 6.48,
+   "end": 6.62,
+   "p": 0.893
+  }
+ ]
+}

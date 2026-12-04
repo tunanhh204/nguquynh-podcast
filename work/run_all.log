@@ -1,0 +1,46 @@
+probed line_013.mp4
+probed line_014.mp4
+probed line_015.mp4
+probed line_012.mp4
+probed line_011.mp4
+probed line_016.mp4
+probed line_017.mp4
+probed line_020.mp4
+probed line_018.mp4
+probed line_019.mp4
+probed line_022.mp4
+probed line_024.mp4
+probed line_023.mp4
+probed line_021.mp4
+probed line_027.mp4
+probed line_026.mp4
+probed line_028.mp4
+probed line_025.mp4
+probed line_030.mp4
+probed vd1.mp4
+probed vd2.mp4
+probed line_029.mp4
+probed vd3.mp4
+probed vd4.mp4
+probed vd5.mp4
+probed vd6.mp4
+probed vd7.mp4
+probed vd8.mp4
+probed vd9.mp4
+probed vd10.mp4
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Traceback (most recent call last):
+  File "/home/user/nguquynh_tap1/work/scripts/transcribe_match.py", line 44, in <module>
+    segs, info = model.transcribe(wav, language='vi', word_timestamps=True, vad_filter=False, beam_size=5,
+                 ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                                  initial_prompt='Ngư Quỳnh Foods, Bách, Lan, cây mía, mật mía, Saccharum robustum, New Guinea, Cell.')
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/faster_whisper/transcribe.py", line 876, in transcribe
+    audio = decode_audio(audio, sampling_rate=sampling_rate)
+  File "/usr/local/lib/python3.13/site-packages/faster_whisper/audio.py", line 46, in decode_audio
+    with av.open(input_file, mode="r", metadata_errors="ignore") as container:
+         ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "av/container/core.py", line 479, in av.container.core.open
+    def open(
+TypeError: open() got an unexpected keyword argument 'metadata_errors'
+ALLDONE

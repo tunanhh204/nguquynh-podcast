@@ -1,0 +1,227 @@
+{
+ "text": "Có lẽ mọi chuyện bắt đầu từ những trải nghiệm rất giản dị. Giữa những bụi mía hoang dại, con người có thể đã phát hiện một số cây có phần ruột ngọt hơn những cây khác.",
+ "words": [
+  {
+   "word": "Có",
+   "start": 0.98,
+   "end": 1.38,
+   "p": 0.941
+  },
+  {
+   "word": "lẽ",
+   "start": 1.38,
+   "end": 1.54,
+   "p": 0.998
+  },
+  {
+   "word": "mọi",
+   "start": 1.54,
+   "end": 1.68,
+   "p": 0.993
+  },
+  {
+   "word": "chuyện",
+   "start": 1.68,
+   "end": 1.86,
+   "p": 0.998
+  },
+  {
+   "word": "bắt",
+   "start": 1.86,
+   "end": 2.04,
+   "p": 0.989
+  },
+  {
+   "word": "đầu",
+   "start": 2.04,
+   "end": 2.18,
+   "p": 1.0
+  },
+  {
+   "word": "từ",
+   "start": 2.18,
+   "end": 2.36,
+   "p": 0.986
+  },
+  {
+   "word": "những",
+   "start": 2.36,
+   "end": 2.58,
+   "p": 0.995
+  },
+  {
+   "word": "trải",
+   "start": 2.58,
+   "end": 2.76,
+   "p": 0.986
+  },
+  {
+   "word": "nghiệm",
+   "start": 2.76,
+   "end": 2.96,
+   "p": 0.999
+  },
+  {
+   "word": "rất",
+   "start": 2.96,
+   "end": 3.2,
+   "p": 0.981
+  },
+  {
+   "word": "giản",
+   "start": 3.2,
+   "end": 3.4,
+   "p": 0.916
+  },
+  {
+   "word": "dị.",
+   "start": 3.4,
+   "end": 4.14,
+   "p": 0.981
+  },
+  {
+   "word": "Giữa",
+   "start": 4.36,
+   "end": 4.56,
+   "p": 0.826
+  },
+  {
+   "word": "những",
+   "start": 4.56,
+   "end": 4.76,
+   "p": 0.994
+  },
+  {
+   "word": "bụi",
+   "start": 4.76,
+   "end": 5.0,
+   "p": 0.985
+  },
+  {
+   "word": "mía",
+   "start": 5.0,
+   "end": 5.14,
+   "p": 0.961
+  },
+  {
+   "word": "hoang",
+   "start": 5.14,
+   "end": 5.48,
+   "p": 0.987
+  },
+  {
+   "word": "dại,",
+   "start": 5.48,
+   "end": 5.86,
+   "p": 0.902
+  },
+  {
+   "word": "con",
+   "start": 6.16,
+   "end": 6.22,
+   "p": 0.995
+  },
+  {
+   "word": "người",
+   "start": 6.22,
+   "end": 6.38,
+   "p": 0.997
+  },
+  {
+   "word": "có",
+   "start": 6.38,
+   "end": 6.56,
+   "p": 0.995
+  },
+  {
+   "word": "thể",
+   "start": 6.56,
+   "end": 6.74,
+   "p": 1.0
+  },
+  {
+   "word": "đã",
+   "start": 6.74,
+   "end": 6.98,
+   "p": 0.998
+  },
+  {
+   "word": "phát",
+   "start": 6.98,
+   "end": 7.12,
+   "p": 0.997
+  },
+  {
+   "word": "hiện",
+   "start": 7.12,
+   "end": 7.36,
+   "p": 0.996
+  },
+  {
+   "word": "một",
+   "start": 7.36,
+   "end": 7.54,
+   "p": 0.952
+  },
+  {
+   "word": "số",
+   "start": 7.54,
+   "end": 7.74,
+   "p": 0.999
+  },
+  {
+   "word": "cây",
+   "start": 7.74,
+   "end": 8.02,
+   "p": 0.998
+  },
+  {
+   "word": "có",
+   "start": 8.02,
+   "end": 8.2,
+   "p": 0.99
+  },
+  {
+   "word": "phần",
+   "start": 8.2,
+   "end": 8.44,
+   "p": 0.997
+  },
+  {
+   "word": "ruột",
+   "start": 8.44,
+   "end": 8.68,
+   "p": 0.989
+  },
+  {
+   "word": "ngọt",
+   "start": 8.68,
+   "end": 8.98,
+   "p": 0.998
+  },
+  {
+   "word": "hơn",
+   "start": 8.98,
+   "end": 9.06,
+   "p": 0.997
+  },
+  {
+   "word": "những",
+   "start": 9.06,
+   "end": 9.26,
+   "p": 0.988
+  },
+  {
+   "word": "cây",
+   "start": 9.26,
+   "end": 9.38,
+   "p": 0.998
+  },
+  {
+   "word": "khác.",
+   "start": 9.38,
+   "end": 9.6,
+   "p": 0.995
+  }
+ ]
+}

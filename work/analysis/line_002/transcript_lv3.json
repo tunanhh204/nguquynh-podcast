@@ -1,0 +1,347 @@
+{
+ "text": "Lan xin chào Bách và chào tất cả các bạn khán giả. Thật sự là khi thưởng thức những hương vị dân dã của có rất nhiều điều tò mò về câu chuyện đằng sau các nguyên liệu ấy. Nên hôm nay rất vui khi được đến đây để trực tiếp hỏi Bách và Ngư Quỳnh Phút.",
+ "words": [
+  {
+   "word": "Lan",
+   "start": 0.8199999999999996,
+   "end": 1.14,
+   "p": 0.856
+  },
+  {
+   "word": "xin",
+   "start": 1.14,
+   "end": 1.36,
+   "p": 0.999
+  },
+  {
+   "word": "chào",
+   "start": 1.36,
+   "end": 1.5,
+   "p": 1.0
+  },
+  {
+   "word": "Bách",
+   "start": 1.5,
+   "end": 1.7,
+   "p": 0.986
+  },
+  {
+   "word": "và",
+   "start": 1.7,
+   "end": 1.84,
+   "p": 0.999
+  },
+  {
+   "word": "chào",
+   "start": 1.84,
+   "end": 2.02,
+   "p": 0.992
+  },
+  {
+   "word": "tất",
+   "start": 2.02,
+   "end": 2.16,
+   "p": 1.0
+  },
+  {
+   "word": "cả",
+   "start": 2.16,
+   "end": 2.22,
+   "p": 1.0
+  },
+  {
+   "word": "các",
+   "start": 2.22,
+   "end": 2.32,
+   "p": 1.0
+  },
+  {
+   "word": "bạn",
+   "start": 2.32,
+   "end": 2.42,
+   "p": 1.0
+  },
+  {
+   "word": "khán",
+   "start": 2.42,
+   "end": 2.56,
+   "p": 1.0
+  },
+  {
+   "word": "giả.",
+   "start": 2.56,
+   "end": 2.82,
+   "p": 1.0
+  },
+  {
+   "word": "Thật",
+   "start": 2.9,
+   "end": 3.22,
+   "p": 0.993
+  },
+  {
+   "word": "sự",
+   "start": 3.22,
+   "end": 3.3,
+   "p": 1.0
+  },
+  {
+   "word": "là",
+   "start": 3.3,
+   "end": 3.46,
+   "p": 1.0
+  },
+  {
+   "word": "khi",
+   "start": 3.46,
+   "end": 3.6,
+   "p": 1.0
+  },
+  {
+   "word": "thưởng",
+   "start": 3.6,
+   "end": 3.86,
+   "p": 1.0
+  },
+  {
+   "word": "thức",
+   "start": 3.86,
+   "end": 4.08,
+   "p": 1.0
+  },
+  {
+   "word": "những",
+   "start": 4.08,
+   "end": 4.22,
+   "p": 1.0
+  },
+  {
+   "word": "hương",
+   "start": 4.22,
+   "end": 4.48,
+   "p": 1.0
+  },
+  {
+   "word": "vị",
+   "start": 4.48,
+   "end": 4.66,
+   "p": 1.0
+  },
+  {
+   "word": "dân",
+   "start": 4.66,
+   "end": 4.88,
+   "p": 0.999
+  },
+  {
+   "word": "dã",
+   "start": 4.88,
+   "end": 5.04,
+   "p": 0.997
+  },
+  {
+   "word": "của",
+   "start": 5.04,
+   "end": 5.18,
+   "p": 0.923
+  },
+  {
+   "word": "có",
+   "start": 5.18,
+   "end": 5.34,
+   "p": 0.989
+  },
+  {
+   "word": "rất",
+   "start": 5.34,
+   "end": 5.52,
+   "p": 0.999
+  },
+  {
+   "word": "nhiều",
+   "start": 5.52,
+   "end": 5.7,
+   "p": 1.0
+  },
+  {
+   "word": "điều",
+   "start": 5.7,
+   "end": 5.84,
+   "p": 0.999
+  },
+  {
+   "word": "tò",
+   "start": 5.84,
+   "end": 6.08,
+   "p": 1.0
+  },
+  {
+   "word": "mò",
+   "start": 6.08,
+   "end": 6.32,
+   "p": 1.0
+  },
+  {
+   "word": "về",
+   "start": 6.32,
+   "end": 6.44,
+   "p": 1.0
+  },
+  {
+   "word": "câu",
+   "start": 6.44,
+   "end": 6.58,
+   "p": 1.0
+  },
+  {
+   "word": "chuyện",
+   "start": 6.58,
+   "end": 6.82,
+   "p": 1.0
+  },
+  {
+   "word": "đằng",
+   "start": 6.82,
+   "end": 6.96,
+   "p": 0.999
+  },
+  {
+   "word": "sau",
+   "start": 6.96,
+   "end": 7.14,
+   "p": 1.0
+  },
+  {
+   "word": "các",
+   "start": 7.14,
+   "end": 7.26,
+   "p": 1.0
+  },
+  {
+   "word": "nguyên",
+   "start": 7.26,
+   "end": 7.48,
+   "p": 1.0
+  },
+  {
+   "word": "liệu",
+   "start": 7.48,
+   "end": 7.62,
+   "p": 1.0
+  },
+  {
+   "word": "ấy.",
+   "start": 7.62,
+   "end": 7.78,
+   "p": 1.0
+  },
+  {
+   "word": "Nên",
+   "start": 8.08,
+   "end": 8.4,
+   "p": 1.0
+  },
+  {
+   "word": "hôm",
+   "start": 8.4,
+   "end": 8.54,
+   "p": 1.0
+  },
+  {
+   "word": "nay",
+   "start": 8.54,
+   "end": 8.68,
+   "p": 1.0
+  },
+  {
+   "word": "rất",
+   "start": 8.68,
+   "end": 8.82,
+   "p": 1.0
+  },
+  {
+   "word": "vui",
+   "start": 8.82,
+   "end": 9.18,
+   "p": 1.0
+  },
+  {
+   "word": "khi",
+   "start": 9.18,
+   "end": 9.28,
+   "p": 1.0
+  },
+  {
+   "word": "được",
+   "start": 9.28,
+   "end": 9.44,
+   "p": 1.0
+  },
+  {
+   "word": "đến",
+   "start": 9.44,
+   "end": 9.58,
+   "p": 1.0
+  },
+  {
+   "word": "đây",
+   "start": 9.58,
+   "end": 9.8,
+   "p": 1.0
+  },
+  {
+   "word": "để",
+   "start": 9.8,
+   "end": 10.02,
+   "p": 1.0
+  },
+  {
+   "word": "trực",
+   "start": 10.02,
+   "end": 10.26,
+   "p": 1.0
+  },
+  {
+   "word": "tiếp",
+   "start": 10.26,
+   "end": 10.46,
+   "p": 1.0
+  },
+  {
+   "word": "hỏi",
+   "start": 10.46,
+   "end": 10.74,
+   "p": 1.0
+  },
+  {
+   "word": "Bách",
+   "start": 10.74,
+   "end": 10.98,
+   "p": 1.0
+  },
+  {
+   "word": "và",
+   "start": 10.98,
+   "end": 11.12,
+   "p": 1.0
+  },
+  {
+   "word": "Ngư",
+   "start": 11.12,
+   "end": 11.36,
+   "p": 0.968
+  },
+  {
+   "word": "Quỳnh",
+   "start": 11.36,
+   "end": 11.5,
+   "p": 0.999
+  },
+  {
+   "word": "Phút.",
+   "start": 11.5,
+   "end": 11.74,
+   "p": 0.77
+  }
+ ]
+}

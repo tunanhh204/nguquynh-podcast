@@ -1,0 +1,10 @@
+frame=    0 fps=0.0 q=-0.0 size=       0kB time=00:00:00.20 bitrate=   0.0kbits/s speed=0.481x    [silencedetect @ 0x560a5bab6f80] silence_start: 0.0654167
+frame=   27 fps=0.0 q=-0.0 size=N/A time=00:00:01.12 bitrate=N/A speed=1.18x    [silencedetect @ 0x560a5bab6f80] silence_end: 1.19115 | silence_duration: 1.12573
+frame=   47 fps= 32 q=-0.0 size=N/A time=00:00:01.94 bitrate=N/A speed=1.33x    frame=   61 fps= 31 q=-0.0 size=N/A time=00:00:02.54 bitrate=N/A speed=1.29x    frame=   79 fps= 32 q=-0.0 size=N/A time=00:00:03.41 bitrate=N/A speed=1.38x    [silencedetect @ 0x560a5bab6f80] silence_start: 3.52002
+frame=   97 fps= 33 q=-0.0 size=N/A time=00:00:04.04 bitrate=N/A speed=1.36x    [silencedetect @ 0x560a5bab6f80] silence_end: 4.02823 | silence_duration: 0.508208
+frame=  121 fps= 35 q=-0.0 size=N/A time=00:00:05.00 bitrate=N/A speed=1.44x    frame=  142 fps= 36 q=-0.0 size=N/A time=00:00:05.91 bitrate=N/A speed=1.48x    frame=  166 fps= 37 q=-0.0 size=N/A time=00:00:07.14 bitrate=N/A speed=1.59x    frame=  190 fps= 38 q=-0.0 size=N/A time=00:00:08.04 bitrate=N/A speed= 1.6x    frame=  209 fps= 38 q=-0.0 size=N/A time=00:00:08.66 bitrate=N/A speed=1.57x    frame=  228 fps= 37 q=-0.0 size=N/A time=00:00:09.50 bitrate=N/A speed=1.56x    frame=  246 fps= 37 q=-0.0 size=N/A time=00:00:10.32 bitrate=N/A speed=1.56x    frame=  260 fps= 36 q=-0.0 size=N/A time=00:00:10.83 bitrate=N/A speed=1.52x    [silencedetect @ 0x560a5bab6f80] silence_start: 11.3291
+[silencedetect @ 0x560a5bab6f80] silence_end: 11.7518 | silence_duration: 0.42275
+frame=  292 fps= 38 q=-0.0 size=N/A time=00:00:12.20 bitrate=N/A speed= 1.6x    frame=  312 fps= 38 q=-0.0 size=N/A time=00:00:13.14 bitrate=N/A speed=1.61x    frame=  335 fps= 39 q=-0.0 size=N/A time=00:00:14.05 bitrate=N/A speed=1.62x    [silencedetect @ 0x560a5bab6f80] silence_start: 14.2189
+[silencedetect @ 0x560a5bab6f80] silence_end: 15.04 | silence_duration: 0.821125
+[Parsed_volumedetect_1 @ 0x560a5bb18d40] mean_volume: -24.6 dB
+[Parsed_volumedetect_1 @ 0x560a5bb18d40] max_volume: -4.3 dB

@@ -1,0 +1,269 @@
+{
+ "text": "Một loại cây nghe thật thân quen nhỉ? Nhắc đến cây mía, chắc hẳn nhiều người sẽ nghĩ ngay đến những cánh đồng xanh mướt, những con đường làng đầy nắng, hay những buổi chiều hè được thưởng thức một khúc mía ngọt mát.",
+ "words": [
+  {
+   "word": "Một",
+   "start": 0.0,
+   "end": 0.44,
+   "p": 0.827
+  },
+  {
+   "word": "loại",
+   "start": 0.44,
+   "end": 0.66,
+   "p": 0.998
+  },
+  {
+   "word": "cây",
+   "start": 0.66,
+   "end": 0.84,
+   "p": 0.999
+  },
+  {
+   "word": "nghe",
+   "start": 0.84,
+   "end": 1.08,
+   "p": 0.994
+  },
+  {
+   "word": "thật",
+   "start": 1.08,
+   "end": 1.24,
+   "p": 0.996
+  },
+  {
+   "word": "thân",
+   "start": 1.24,
+   "end": 1.44,
+   "p": 0.99
+  },
+  {
+   "word": "quen",
+   "start": 1.44,
+   "end": 1.68,
+   "p": 0.997
+  },
+  {
+   "word": "nhỉ?",
+   "start": 1.68,
+   "end": 2.26,
+   "p": 0.971
+  },
+  {
+   "word": "Nhắc",
+   "start": 2.4,
+   "end": 2.54,
+   "p": 0.982
+  },
+  {
+   "word": "đến",
+   "start": 2.54,
+   "end": 2.7,
+   "p": 0.99
+  },
+  {
+   "word": "cây",
+   "start": 2.7,
+   "end": 2.92,
+   "p": 0.998
+  },
+  {
+   "word": "mía,",
+   "start": 2.92,
+   "end": 3.26,
+   "p": 0.99
+  },
+  {
+   "word": "chắc",
+   "start": 3.5,
+   "end": 3.54,
+   "p": 0.987
+  },
+  {
+   "word": "hẳn",
+   "start": 3.54,
+   "end": 3.74,
+   "p": 0.993
+  },
+  {
+   "word": "nhiều",
+   "start": 3.74,
+   "end": 3.9,
+   "p": 0.981
+  },
+  {
+   "word": "người",
+   "start": 3.9,
+   "end": 4.1,
+   "p": 0.998
+  },
+  {
+   "word": "sẽ",
+   "start": 4.1,
+   "end": 4.26,
+   "p": 0.991
+  },
+  {
+   "word": "nghĩ",
+   "start": 4.26,
+   "end": 4.38,
+   "p": 0.963
+  },
+  {
+   "word": "ngay",
+   "start": 4.38,
+   "end": 4.64,
+   "p": 0.997
+  },
+  {
+   "word": "đến",
+   "start": 4.64,
+   "end": 4.84,
+   "p": 0.93
+  },
+  {
+   "word": "những",
+   "start": 4.84,
+   "end": 5.0,
+   "p": 0.981
+  },
+  {
+   "word": "cánh",
+   "start": 5.0,
+   "end": 5.12,
+   "p": 0.995
+  },
+  {
+   "word": "đồng",
+   "start": 5.12,
+   "end": 5.34,
+   "p": 0.97
+  },
+  {
+   "word": "xanh",
+   "start": 5.34,
+   "end": 5.56,
+   "p": 0.93
+  },
+  {
+   "word": "mướt,",
+   "start": 5.56,
+   "end": 6.02,
+   "p": 0.931
+  },
+  {
+   "word": "những",
+   "start": 6.2,
+   "end": 6.24,
+   "p": 0.99
+  },
+  {
+   "word": "con",
+   "start": 6.24,
+   "end": 6.4,
+   "p": 0.998
+  },
+  {
+   "word": "đường",
+   "start": 6.4,
+   "end": 6.56,
+   "p": 0.998
+  },
+  {
+   "word": "làng",
+   "start": 6.56,
+   "end": 6.8,
+   "p": 0.873
+  },
+  {
+   "word": "đầy",
+   "start": 6.8,
+   "end": 7.02,
+   "p": 0.994
+  },
+  {
+   "word": "nắng,",
+   "start": 7.02,
+   "end": 7.38,
+   "p": 0.997
+  },
+  {
+   "word": "hay",
+   "start": 7.62,
+   "end": 7.7,
+   "p": 0.982
+  },
+  {
+   "word": "những",
+   "start": 7.7,
+   "end": 7.86,
+   "p": 0.998
+  },
+  {
+   "word": "buổi",
+   "start": 7.86,
+   "end": 8.0,
+   "p": 0.988
+  },
+  {
+   "word": "chiều",
+   "start": 8.0,
+   "end": 8.22,
+   "p": 0.986
+  },
+  {
+   "word": "hè",
+   "start": 8.22,
+   "end": 8.42,
+   "p": 0.874
+  },
+  {
+   "word": "được",
+   "start": 8.42,
+   "end": 8.66,
+   "p": 0.945
+  },
+  {
+   "word": "thưởng",
+   "start": 8.66,
+   "end": 8.82,
+   "p": 0.979
+  },
+  {
+   "word": "thức",
+   "start": 8.82,
+   "end": 8.96,
+   "p": 0.988
+  },
+  {
+   "word": "một",
+   "start": 8.96,
+   "end": 9.12,
+   "p": 0.857
+  },
+  {
+   "word": "khúc",
+   "start": 9.12,
+   "end": 9.26,
+   "p": 0.997
+  },
+  {
+   "word": "mía",
+   "start": 9.26,
+   "end": 9.5,
+   "p": 0.998
+  },
+  {
+   "word": "ngọt",
+   "start": 9.5,
+   "end": 9.82,
+   "p": 0.998
+  },
+  {
+   "word": "mát.",
+   "start": 9.82,
+   "end": 9.94,
+   "p": 0.961
+  }
+ ]
+}

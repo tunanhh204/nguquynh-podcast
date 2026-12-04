@@ -1,0 +1,4 @@
+frame=    0 fps=0.0 q=-0.0 size=       0kB time=00:00:00.20 bitrate=   0.0kbits/s speed=1.75x    frame=   68 fps=0.0 q=-0.0 size=N/A time=00:00:02.92 bitrate=N/A speed=4.63x    frame=  132 fps=117 q=-0.0 size=N/A time=00:00:05.45 bitrate=N/A speed=4.82x    [silencedetect @ 0x5619442f1580] silence_start: 6.05987
+[silencedetect @ 0x5619442f1580] silence_end: 8.04267 | silence_duration: 1.98279
+[Parsed_volumedetect_1 @ 0x5619443a4a00] mean_volume: -22.9 dB
+[Parsed_volumedetect_1 @ 0x5619443a4a00] max_volume: -6.3 dB

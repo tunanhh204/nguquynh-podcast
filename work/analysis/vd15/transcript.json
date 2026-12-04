@@ -1,0 +1,239 @@
+{
+ "text": "Khi ấy, mía vẫn chủ yếu sinh trưởng trong môi trường tự nhiên nhiệt đới. Chúng có thân khá to, cao và khỏe, nhưng lượng đường tích lũy trong thân thường chưa cao như những giống mía ngày nay.",
+ "words": [
+  {
+   "word": "Khi",
+   "start": 0.0,
+   "end": 0.4,
+   "p": 0.925
+  },
+  {
+   "word": "ấy,",
+   "start": 0.4,
+   "end": 0.76,
+   "p": 0.977
+  },
+  {
+   "word": "mía",
+   "start": 1.04,
+   "end": 1.16,
+   "p": 0.981
+  },
+  {
+   "word": "vẫn",
+   "start": 1.16,
+   "end": 1.36,
+   "p": 0.96
+  },
+  {
+   "word": "chủ",
+   "start": 1.36,
+   "end": 1.56,
+   "p": 0.989
+  },
+  {
+   "word": "yếu",
+   "start": 1.56,
+   "end": 1.76,
+   "p": 0.996
+  },
+  {
+   "word": "sinh",
+   "start": 1.76,
+   "end": 2.04,
+   "p": 0.999
+  },
+  {
+   "word": "trưởng",
+   "start": 2.04,
+   "end": 2.2,
+   "p": 0.944
+  },
+  {
+   "word": "trong",
+   "start": 2.2,
+   "end": 2.38,
+   "p": 0.994
+  },
+  {
+   "word": "môi",
+   "start": 2.38,
+   "end": 2.58,
+   "p": 0.992
+  },
+  {
+   "word": "trường",
+   "start": 2.58,
+   "end": 2.78,
+   "p": 0.995
+  },
+  {
+   "word": "tự",
+   "start": 2.78,
+   "end": 3.0,
+   "p": 0.999
+  },
+  {
+   "word": "nhiên",
+   "start": 3.0,
+   "end": 3.18,
+   "p": 0.998
+  },
+  {
+   "word": "nhiệt",
+   "start": 3.18,
+   "end": 3.36,
+   "p": 0.92
+  },
+  {
+   "word": "đới.",
+   "start": 3.36,
+   "end": 3.9,
+   "p": 0.94
+  },
+  {
+   "word": "Chúng",
+   "start": 4.3,
+   "end": 4.38,
+   "p": 0.966
+  },
+  {
+   "word": "có",
+   "start": 4.38,
+   "end": 4.56,
+   "p": 0.99
+  },
+  {
+   "word": "thân",
+   "start": 4.56,
+   "end": 4.72,
+   "p": 0.988
+  },
+  {
+   "word": "khá",
+   "start": 4.72,
+   "end": 4.98,
+   "p": 0.989
+  },
+  {
+   "word": "to,",
+   "start": 4.98,
+   "end": 5.24,
+   "p": 0.995
+  },
+  {
+   "word": "cao",
+   "start": 5.54,
+   "end": 5.78,
+   "p": 0.995
+  },
+  {
+   "word": "và",
+   "start": 5.78,
+   "end": 5.92,
+   "p": 0.963
+  },
+  {
+   "word": "khỏe,",
+   "start": 5.92,
+   "end": 6.52,
+   "p": 0.972
+  },
+  {
+   "word": "nhưng",
+   "start": 6.68,
+   "end": 6.82,
+   "p": 0.987
+  },
+  {
+   "word": "lượng",
+   "start": 6.82,
+   "end": 7.06,
+   "p": 0.995
+  },
+  {
+   "word": "đường",
+   "start": 7.06,
+   "end": 7.26,
+   "p": 0.992
+  },
+  {
+   "word": "tích",
+   "start": 7.26,
+   "end": 7.48,
+   "p": 0.988
+  },
+  {
+   "word": "lũy",
+   "start": 7.48,
+   "end": 7.68,
+   "p": 0.832
+  },
+  {
+   "word": "trong",
+   "start": 7.68,
+   "end": 7.82,
+   "p": 0.995
+  },
+  {
+   "word": "thân",
+   "start": 7.82,
+   "end": 8.08,
+   "p": 0.997
+  },
+  {
+   "word": "thường",
+   "start": 8.08,
+   "end": 8.34,
+   "p": 0.971
+  },
+  {
+   "word": "chưa",
+   "start": 8.34,
+   "end": 8.54,
+   "p": 0.99
+  },
+  {
+   "word": "cao",
+   "start": 8.54,
+   "end": 8.88,
+   "p": 0.997
+  },
+  {
+   "word": "như",
+   "start": 8.88,
+   "end": 9.0,
+   "p": 0.988
+  },
+  {
+   "word": "những",
+   "start": 9.0,
+   "end": 9.18,
+   "p": 0.995
+  },
+  {
+   "word": "giống",
+   "start": 9.18,
+   "end": 9.3,
+   "p": 0.988
+  },
+  {
+   "word": "mía",
+   "start": 9.3,
+   "end": 9.52,
+   "p": 0.995
+  },
+  {
+   "word": "ngày",
+   "start": 9.52,
+   "end": 9.74,
+   "p": 0.976
+  },
+  {
+   "word": "nay.",
+   "start": 9.74,
+   "end": 9.9,
+   "p": 0.994
+  }
+ ]
+}

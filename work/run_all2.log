@@ -1,0 +1,156 @@
+probed vd13.mp4
+probed vd12.mp4
+probed vd11.mp4
+probed vd14.mp4
+probed vd16.mp4
+probed vd17.mp4
+probed vd15.mp4
+probed vd19.mp4
+probed vd18.mp4
+== line_001 | Xin chào quý vị và các bạn đang theo dõi kênh podcast của Ngư Quỳnh Foods. Mình là Bách, thành viên của Ngư Quỳnh Foods. Đồng hành cùng chúng ta hôm nay là bạn Lan với chương trình để gửi gắm những thắc mắc thú vị xoay quanh các nguyên liệu truyền thống quen thuộc.
+   match 1.1 Bách 0.94 0.6-12.94s thiếu: ['một vị khách mời đã kết nối'] khác: []
+   speech span: 0.60 - 12.94
+== line_002 | Lan xin chào Bách và chào tất cả các bạn khán giả. Thật sự là khi thưởng thức những hương vị dân dã của có rất nhiều điều tò mò về câu chuyện đằng sau các nguyên liệu ấy. Nên hôm nay rất vui khi được đến đây để trực tiếp hỏi Bách và Ngư Quỳnh Foods.
+   match 1.2 Lan 0.966 0.9-11.92s thiếu: ['quê hương mình luôn'] khác: []
+   speech span: 0.90 - 11.92
+== line_003 | Bách và Ngư Quỳnh Phút rất sẵn lòng giải đáp cùng Lan, và để mở đầu cho những chăn chở ấy, tập đầu tiên hôm nay sẽ đưa chúng ta khám phá chủ đề về một loại cây vô cùng gần gũi với làng quê Việt Nam, hành trình nguồn gốc và sự phát triển của cây mía.
+   match 1.3 Bách 0.948 1.02-14.2s thiếu: ['foods', 'trăn trở'] khác: ['phút', 'chăn chở']
+   speech span: 1.02 - 14.20
+== line_004 | Đúng điều mình đang tò mò nhất đấy, có bao giờ bạn tự hỏi, cây mía mà chúng ta vẫn thường bắt gặp ở những vùng quê thực ra có nguồn gốc từ đâu không?
+   match 1.4 Lan 1.0 1.1-8.68s thiếu: [] khác: []
+   speech span: 1.10 - 8.68
+== line_005 | Một loại cây nghe thật thân quen nhờ, nhắc đến cây mía, chắc hẳn nhiều người sẽ nghĩ ngay đến những cánh đồng xanh mướt, những con đường làng đầy nắng, hay những buổi chiều hè được thưởng thức một khúc mía ngọt mát.
+   match 1.5 Bách 0.977 0.0-13.62s thiếu: ['nhỉ'] khác: ['nhờ']
+   match 4.3 Lan 0.462 2.08-3.88s thiếu: ['bạn đang', 'mật', 'phải không'] khác: ['nhờ', 'cây']
+   speech span: 0.00 - 13.62
+== line_006 | Đúng vậy, chỉ là một thân cây giản dị thôi nhưng lại mang đến vị ngọt tự nhiên mà có lẽ ai trong chúng ta cũng từng một lần cảm nhận
+   match 1.6 Lan 1.0 1.02-8.96s thiếu: [] khác: []
+   speech span: 1.02 - 8.96
+== line_007 | Thế nhưng, ít ai biết rằng, đằng sau vị ngọt quen thuộc ấy, lại là cả một hành trình lịch sử kéo dài hàng nghìn năm, bắt đầu từ những vùng đất nhiệt đới xa xôi.
+   match 1.7 Bách 1.0 0.0-9.52s thiếu: [] khác: []
+   speech span: 0.00 - 9.52
+== line_008 | Hàng nghìn năm trước, ư? Vậy cây mía đã xuất hiện từ đâu và con người bắt đầu biết đến loại cây này như thế nào?
+   match 1.8 Lan 1.0 0.72-7.46s thiếu: [] khác: []
+   speech span: 0.72 - 7.46
+== line_009 | Theo các nghiên cứu di truyền, cây mía trồng ngày nay có nguồn gốc từ những loài mía hoang dại, trong đó có một loài mang tên Saccharum robustum.
+   match 2.1 Bách 1.0 0.86-9.5s thiếu: [] khác: []
+   speech span: 0.86 - 9.50
+== line_011 | Có một nghiên cứu rất đáng chú ý được công bố trên tạp chí Cell năm 2025. Nghiên cứu này phân tích dữ liệu di chuyển của 390 mẫu mía và đưa ra bằng chứng cho thấy mía cây mía đã được thuần hóa tại khu vực New Guinea vào khoảng 8.000 năm trước.
+   match 2.3 Bách 0.972 0.0-13.24s thiếu: ['truyền'] khác: ['chuyển', 'mía']
+   speech span: 0.00 - 13.24
+== line_012 | Khi ấy, mía vẫn chủ yếu sinh trưởng trong môi trường tự nhiên nhiệt đới. Chúng có thân khá to, cao và khỏe, nhưng lượng đường tích lụy trong thân thường chưa cao như những giống mía ngày nay.
+   match 2.5 Bách 0.974 0.0-10.28s thiếu: ['lũy'] khác: ['lụy']
+   speech span: 0.00 - 10.28
+== line_013 | Thế thì làm sao con người thời đó lại nhận ra trong thân cây có vị ngọt để lựa chọn và trồng trọt nhỉ?
+   match 2.6 Lan 0.98 0.0-6.86s thiếu: ['ấy'] khác: []
+   speech span: 0.00 - 6.86
+== line_014 | Có lẽ mọi chuyện bắt đầu từ những trải nghiệm rất giản dị. Giữa những bụi mía hoang dại, con người có thể đã phát hiện một số cây có phần ruột ngọt hơn những cây khác.
+   match 2.7 Bách 1.0 0.82-9.12s thiếu: [] khác: []
+   speech span: 0.82 - 9.12
+== line_015 | Và họ bắt đầu giữ lại những cây có vị ngọt hơn để tiếp tục gieo trồng phải không?
+   match 2.8 Lan 1.0 0.0-5.08s thiếu: [] khác: []
+   speech span: 0.00 - 5.08
+== line_016 | Chính xác, qua nhiều thế hệ quan sát và chọn lọc, những cây có đặc tính tốt hơn, đặc biệt là khả năng tích lũy đường, dần được giữ lại và nhân giống.
+   match 2.9 Bách 1.0 0.9-9.24s thiếu: [] khác: []
+   speech span: 0.90 - 9.24
+== line_017 | Như vậy, từ những cây mía mọc hoang trong tự nhiên, con người đã từng bước tạo nên những giống mía phù hợp hơn với nhu cầu của mình.
+   match 2.10 Lan 1.0 0.0-8.52s thiếu: [] khác: []
+   speech span: 0.00 - 8.52
+== line_018 | Theo những cuộc di cư của con người, mía dần dần được mang đến nhiều hòn đảo ở khu vực Thái Bình Dương.
+   match 3.2 Bách 0.677 0.0-5.94s thiếu: ['sau đó cây mía tiếp tục được đưa đến những vùng đất khác trong đó có châu á lục địa'] khác: ['dần']
+   speech span: 0.00 - 5.94
+== line_019 | Sau đó, cây mía tiếp tục được đưa đến những vùng đất khác, trong đó có châu Á lục địa.
+   match 3.2 Bách 0.645 0.0-5.82s thiếu: ['theo những cuộc di cư của con người mía dần được mang đến nhiều hòn đảo ở khu vực thái bình dương'] khác: []
+   speech span: 0.00 - 5.82
+== line_020 | Nhưng khi đến những vùng đất mới, liệu cây mía có giữ nguyên những đặc điểm ban đầu không?
+   match 3.3 Lan 1.0 0.62-5.5s thiếu: [] khác: []
+   speech span: 0.62 - 5.50
+== line_021 | Không hẳn đâu, khi được đưa đến châu Á lục địa, mía đã có cơ hội lai tự nhiên với những loài mía hoang dại bản địa. Quá trình này góp phần tạo nên sự đa dạng di truyền và xuất hiện những giống mía mang đặc điểm khác nhau.
+   match 3.4 Bách 1.0 0.0-13.2s thiếu: [] khác: []
+   speech span: 0.00 - 13.20
+== line_022 | Nghe đến đây mới thấy, hành trình của cây mía không đơn giản chỉ là từ một loài cây hoang dại trở thành cây trồng quen thuộc, mà còn là cả một quá trình di chuyển, thích nghi và biến đổi qua nhiều vùng đất.
+   match 3.7 Lan 1.0 1.04-11.86s thiếu: [] khác: []
+   speech span: 1.04 - 11.86
+== line_023 | Chính xác, và có một điều còn thú vị hơn nữa, con người không chỉ tìm ra vị ngọt trong thân mía mà còn từng bước khám phá cách khai thác, chế biến và lưu giữ và lưu giữ vị ngọt tự nhiên ấy.
+   match 3.8 Bách 0.965 0.0-11.22s thiếu: [] khác: ['và lưu giữ']
+   speech span: 0.00 - 11.22
+== line_024 | Ý bạn là từ những thân mía tươi, con người đã tìm cách chế biến thành những nguyên liệu có thể sử dụng và bảo quản lâu hơn.
+   match 4.1 Lan 1.0 0.68-7.6s thiếu: [] khác: []
+   speech span: 0.68 - 7.60
+== line_025 | Đúng vậy, qua thời gian, con người đã phát triển nhiều phương pháp chế biến mía để tạo ra những sản phẩm khác nhau, trong đó có một nguyên cánh rán óng ánh, vị ngọt đậm đậm đà và hương thơm rất riêng.
+   match 4.2 Bách 0.891 0.0-12.04s thiếu: ['liệu rất đặc biệt với màu nâu', 'gián'] khác: ['rán', 'đậm']
+   speech span: 0.00 - 12.04
+== line_026 | Nghe hấp dẫn thật đấy! Nhưng từ những thân mía tươi, người xưa đã làm cách nào để tạo ra thứ mật sánh đặc, thơm ngọt đấy? Và bí quyết nào đã giúp hương vị truyền thống này được lưu giữ qua bao thế hệ?
+   match 4.5 Lan 0.978 0.0-12.18s thiếu: ['ấy'] khác: ['đấy']
+   speech span: 0.00 - 12.18
+== line_027 | Đó cũng chính là câu chuyện mà chúng ta sẽ cùng khám phá trong trường tiếp theo với ngư quình foods.
+   match 4.6 Bách 0.905 0.7-5.86s thiếu: ['chương', 'quỳnh'] khác: ['trường', 'quình']
+   speech span: 0.70 - 5.86
+== line_028 | Hãy cùng Ngư Quỳnh Fút đón chờ chương tiếp theo để khám phá bí quyết làm nên nguyên liệu truyền thống này nhé.
+   match 5.1 Bách 0.957 0.0-6.18s thiếu: ['foods'] khác: ['fút']
+   speech span: 0.00 - 6.18
+== line_029 | Nếu yêu thích những câu chuyện về ẩm thực truyền thống và muốn tìm hiểu thêm về những hương vị thân thuộc của quê hương, đừng quên đăng ký kênh, nhấn nhấn thích và chia sẻ tập podcast này đến những người bạn yêu quý nhé.
+   match 5.2 Bách 0.989 0.94-13.22s thiếu: [] khác: ['nhấn']
+   speech span: 0.94 - 13.22
+== line_030 | Cảm ơn các bạn đã đồng hành cùng Ngư Quỳnh Foods. Hẹn gặp lại trong những câu chuyện tiếp theo.
+   match 5.3 Bách 1.0 0.0-6.5s thiếu: [] khác: []
+   speech span: 0.00 - 6.50
+== vd1 | Xin chào quý vị và các bạn đang theo dõi kênh podcast của Ngư Quỳnh Foods. Mình là Bách, thành viên của Ngư Quỳnh Foods.
+   match 1.1 Bách 0.575 0.94-6.58s thiếu: ['đồng hành cùng chúng ta hôm nay là bạn lan một vị khách mời đã kết nối với chương trình để gửi gắm những thắc mắc thú vị xoay quanh các nguyên liệu truyền thống quen thuộc'] khác: []
+   speech span: 0.94 - 6.58
+== vd2 | Đồng hành cùng chúng ta hôm nay là bạn Lan, một vị khách mời đã kết nối với chương trình để gửi gắm những thắc mắc thú vị, xoay quanh các nguyên liệu truyền thống quen thuộc.
+   match 1.1 Bách 0.747 0.5-9.48s thiếu: ['xin chào quý vị và các bạn đang theo dõi kênh podcast của ngư quỳnh foods mình là bách thành viên của ngư quỳnh foods'] khác: []
+   speech span: 0.50 - 9.48
+== vd3 | Lan xin chào Bách và chào tất cả các bạn khán giả. Thật sự là khi thưởng thức những hương vị dân dã của quê hương
+   match 1.2 Lan 0.598 0.0-6.78s thiếu: ['mình luôn có rất nhiều điều tò mò về câu chuyện đằng sau các nguyên liệu ấy nên hôm nay rất vui khi được đến đây để trực tiếp hỏi bách và ngư quỳnh foods'] khác: []
+   speech span: 0.00 - 6.78
+== vd4 | Mình luôn có rất nhiều điều tò mò về câu chuyện đằng sau các nguyên liệu nên hôm nay rất vui khi được đến đây để trực tiếp hỏi Bách và Ngư Quỳnh Phúc.
+   match 1.2 Lan 0.695 0.52-8.84s thiếu: ['lan xin chào bách và chào tất cả các bạn khán giả thật sự là khi thưởng thức những hương vị dân dã của quê hương', 'ấy', 'foods'] khác: ['phúc']
+   speech span: 0.52 - 8.84
+== vd5 | Bách và Ngư Quỳnh Phút rất sẵn lòng giải đáp cùng Lan và để mở đầu cho những chăn chở ấy.
+   match 1.3 Bách 0.456 0.0-5.7s thiếu: ['foods', 'trăn trở', 'tập đầu tiên hôm nay sẽ đưa chúng ta khám phá chủ đề về một loại cây vô cùng gần gũi với làng quê việt nam hành trình nguồn gốc và sự phát triển của cây mía'] khác: ['phút', 'chăn chở']
+   speech span: 0.00 - 5.70
+== vd6 | Tập đầu tiên hôm nay sẽ đưa chúng ta khám phá chủ đề về một loại cây vô cùng gần gũi với làng quê Việt Nam. Hành trình nguồn gốc và sự phát triển của cây mía.
+   match 1.3 Bách 0.779 0.0-9.62s thiếu: ['bách và ngư quỳnh foods rất sẵn lòng giải đáp cùng lan và để mở đầu cho những trăn trở ấy'] khác: []
+   speech span: 0.00 - 9.62
+== vd7 | Đúng điều mình đang tò mò nhất đấy, có bao giờ bạn tự hỏi, cây mía mà chúng ta vẫn thường bắt gặp ở những vùng quê thực ra có nguồn gốc từ đâu không?
+   match 1.4 Lan 1.0 0.46-9.18s thiếu: [] khác: []
+   speech span: 0.46 - 9.18
+== vd8 | Một loại cây nghe thật thân quen nhỉ? Nhắc đến cây mía, chắc hẳn nhiều người sẽ nghĩ ngay đến những cánh đồng xanh mướt, những con đường làng đầy nắng, hay những buổi chiều hè được thưởng thức một khúc mía ngọt mát.
+   match 1.5 Bách 1.0 0.0-9.94s thiếu: [] khác: []
+   match 4.3 Lan 0.462 1.68-3.26s thiếu: ['bạn đang', 'mật', 'phải không'] khác: ['nhỉ', 'cây']
+   speech span: 0.00 - 9.94
+== vd9 | Đúng vậy, chỉ là một thân cây giản dị thôi, nhưng lại mang đến vị ngọt tự nhiên mà có lẽ ai trong chúng ta cũng từng một lần cảm nhận.
+   match 1.6 Lan 1.0 0.78-9.72s thiếu: [] khác: []
+   speech span: 0.78 - 9.72
+== vd10 | Thế nhưng, ít ai biết rằng, đằng sau vị ngọt quen thuộc ấy, lại là cả một hành trình lịch sử kéo dài hàng nghìn năm, bắt đầu từ những vùng đất nhiệt đới xa xôi.
+   match 1.7 Bách 1.0 0.0-9.7s thiếu: [] khác: []
+   speech span: 0.00 - 9.70
+== vd11 | Hàng nghìn năm trước, vậy cây mía đã xuất hiện từ đâu và con người bắt đầu biết đến loại cây này như thế nào?
+   match 1.8 Lan 0.98 0.96-6.82s thiếu: ['ư'] khác: []
+   speech span: 0.96 - 6.82
+== vd12 | Vậy con người đã bắt đầu thuần hóa và trồng cây mía từ khi nào?
+   match 2.2 Lan 1.0 0.8-4.48s thiếu: [] khác: []
+   speech span: 0.80 - 4.48
+== vd13 | Có một nghiên cứu rất đáng chú ý được công bố trên tạp chí Cell năm 2025.
+   match 2.3 Bách 0.479 0.44-4.64s thiếu: ['nghiên cứu này phân tích dữ liệu di truyền của 390 mẫu mía và đưa ra bằng chứng cho thấy cây mía đã được thuần hóa tại khu vực new guinea vào khoảng 8 000 năm trước'] khác: []
+   speech span: 0.44 - 4.64
+== vd14 | Nghiên cứu này phân tích dữ liệu di truyền của 390 mẫu mía và đưa ra bằng chứng cho thấy cây mía đã được thuần hóa tại khu vực New Guinea vào khoảng 8.000 năm trước.
+   match 2.3 Bách 0.813 0.0-9.66s thiếu: ['có một nghiên cứu rất đáng chú ý được công bố trên tạp chí cell năm 2025'] khác: []
+   speech span: 0.00 - 9.66
+== vd15 | Khi ấy, mía vẫn chủ yếu sinh trưởng trong môi trường tự nhiên nhiệt đới. Chúng có thân khá to, cao và khỏe, nhưng lượng đường tích lũy trong thân thường chưa cao như những giống mía ngày nay.
+   match 2.5 Bách 1.0 0.0-9.9s thiếu: [] khác: []
+   speech span: 0.00 - 9.90
+== vd16 | Thế thì làm sao con người thời đó lại nhận ra trong thân cây có vị ngọt để lựa chọn và trồng trọt nhỉ?
+   match 2.6 Lan 0.98 0.0-7.12s thiếu: ['ấy'] khác: []
+   speech span: 0.00 - 7.12
+== vd17 | Có lẽ mọi chuyện bắt đầu từ những trải nghiệm rất giản dị. Giữa những bụi mía hoang dại, con người có thể đã phát hiện một số cây có phần ruột ngọt hơn những cây khác.
+   match 2.7 Bách 1.0 0.98-9.6s thiếu: [] khác: []
+   speech span: 0.98 - 9.60
+== vd18 | Phát hiện một số cây có phần ruột ngọt hơn những cây khác.
+   match 2.7 Bách 0.52 2.44-5.74s thiếu: ['có lẽ mọi chuyện bắt đầu từ những trải nghiệm rất giản dị giữa những bụi mía hoang dại con người có thể đã'] khác: []
+   speech span: 2.44 - 5.74
+== vd19 | Và họ bắt đầu giữ lại những cây có vị ngọt hơn để tiếp tục gieo trồng phải không?
+   match 2.8 Lan 1.0 0.0-4.92s thiếu: [] khác: []
+   speech span: 0.00 - 4.92
+ALLDONE

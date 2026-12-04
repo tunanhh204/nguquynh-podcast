@@ -1,0 +1,275 @@
+{
+ "text": "Nghe đến đây mới thấy, hành trình của cây mía không đơn giản chỉ là từ một loài cây hoang dại trở thành cây trồng quen thuộc, mà còn là cả một quá trình di chuyển, thích nghi và biến đổi qua nhiều vùng đất.",
+ "words": [
+  {
+   "word": "Nghe",
+   "start": 1.0399999999999996,
+   "end": 1.44,
+   "p": 0.932
+  },
+  {
+   "word": "đến",
+   "start": 1.44,
+   "end": 1.58,
+   "p": 0.981
+  },
+  {
+   "word": "đây",
+   "start": 1.58,
+   "end": 1.76,
+   "p": 0.993
+  },
+  {
+   "word": "mới",
+   "start": 1.76,
+   "end": 1.9,
+   "p": 0.989
+  },
+  {
+   "word": "thấy,",
+   "start": 1.9,
+   "end": 2.28,
+   "p": 0.996
+  },
+  {
+   "word": "hành",
+   "start": 2.46,
+   "end": 2.58,
+   "p": 0.985
+  },
+  {
+   "word": "trình",
+   "start": 2.58,
+   "end": 2.74,
+   "p": 0.997
+  },
+  {
+   "word": "của",
+   "start": 2.74,
+   "end": 2.9,
+   "p": 0.978
+  },
+  {
+   "word": "cây",
+   "start": 2.9,
+   "end": 3.02,
+   "p": 0.991
+  },
+  {
+   "word": "mía",
+   "start": 3.02,
+   "end": 3.26,
+   "p": 0.938
+  },
+  {
+   "word": "không",
+   "start": 3.26,
+   "end": 3.48,
+   "p": 0.986
+  },
+  {
+   "word": "đơn",
+   "start": 3.48,
+   "end": 3.7,
+   "p": 0.986
+  },
+  {
+   "word": "giản",
+   "start": 3.7,
+   "end": 3.92,
+   "p": 0.997
+  },
+  {
+   "word": "chỉ",
+   "start": 3.92,
+   "end": 4.12,
+   "p": 0.977
+  },
+  {
+   "word": "là",
+   "start": 4.12,
+   "end": 4.28,
+   "p": 0.945
+  },
+  {
+   "word": "từ",
+   "start": 4.28,
+   "end": 4.44,
+   "p": 0.961
+  },
+  {
+   "word": "một",
+   "start": 4.44,
+   "end": 4.64,
+   "p": 0.885
+  },
+  {
+   "word": "loài",
+   "start": 4.64,
+   "end": 4.76,
+   "p": 0.916
+  },
+  {
+   "word": "cây",
+   "start": 4.76,
+   "end": 4.96,
+   "p": 0.999
+  },
+  {
+   "word": "hoang",
+   "start": 4.96,
+   "end": 5.28,
+   "p": 0.977
+  },
+  {
+   "word": "dại",
+   "start": 5.28,
+   "end": 5.44,
+   "p": 0.982
+  },
+  {
+   "word": "trở",
+   "start": 5.44,
+   "end": 5.68,
+   "p": 0.961
+  },
+  {
+   "word": "thành",
+   "start": 5.68,
+   "end": 5.88,
+   "p": 0.999
+  },
+  {
+   "word": "cây",
+   "start": 5.88,
+   "end": 6.12,
+   "p": 0.996
+  },
+  {
+   "word": "trồng",
+   "start": 6.12,
+   "end": 6.28,
+   "p": 0.921
+  },
+  {
+   "word": "quen",
+   "start": 6.28,
+   "end": 6.56,
+   "p": 0.998
+  },
+  {
+   "word": "thuộc,",
+   "start": 6.56,
+   "end": 7.12,
+   "p": 0.994
+  },
+  {
+   "word": "mà",
+   "start": 7.26,
+   "end": 7.46,
+   "p": 0.988
+  },
+  {
+   "word": "còn",
+   "start": 7.46,
+   "end": 7.66,
+   "p": 0.995
+  },
+  {
+   "word": "là",
+   "start": 7.66,
+   "end": 7.86,
+   "p": 0.988
+  },
+  {
+   "word": "cả",
+   "start": 7.86,
+   "end": 8.06,
+   "p": 0.994
+  },
+  {
+   "word": "một",
+   "start": 8.06,
+   "end": 8.32,
+   "p": 0.971
+  },
+  {
+   "word": "quá",
+   "start": 8.32,
+   "end": 8.48,
+   "p": 0.989
+  },
+  {
+   "word": "trình",
+   "start": 8.48,
+   "end": 8.76,
+   "p": 0.999
+  },
+  {
+   "word": "di",
+   "start": 8.76,
+   "end": 8.96,
+   "p": 0.995
+  },
+  {
+   "word": "chuyển,",
+   "start": 8.96,
+   "end": 9.56,
+   "p": 0.978
+  },
+  {
+   "word": "thích",
+   "start": 9.72,
+   "end": 9.9,
+   "p": 0.993
+  },
+  {
+   "word": "nghi",
+   "start": 9.9,
+   "end": 10.1,
+   "p": 0.988
+  },
+  {
+   "word": "và",
+   "start": 10.1,
+   "end": 10.48,
+   "p": 0.964
+  },
+  {
+   "word": "biến",
+   "start": 10.48,
+   "end": 10.78,
+   "p": 0.997
+  },
+  {
+   "word": "đổi",
+   "start": 10.78,
+   "end": 10.98,
+   "p": 0.995
+  },
+  {
+   "word": "qua",
+   "start": 10.98,
+   "end": 11.26,
+   "p": 0.991
+  },
+  {
+   "word": "nhiều",
+   "start": 11.26,
+   "end": 11.46,
+   "p": 0.996
+  },
+  {
+   "word": "vùng",
+   "start": 11.46,
+   "end": 11.64,
+   "p": 0.999
+  },
+  {
+   "word": "đất.",
+   "start": 11.64,
+   "end": 11.86,
+   "p": 0.999
+  }
+ ]
+}

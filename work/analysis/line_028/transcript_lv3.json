@@ -1,0 +1,143 @@
+{
+ "text": "Hãy cùng Ngư Quỳnh Food đón chờ chương tiếp theo để khám phá bí quyết làm nên nguyên liệu truyền thống này nhé!",
+ "words": [
+  {
+   "word": "Hãy",
+   "start": 0.0,
+   "end": 0.7,
+   "p": 0.999
+  },
+  {
+   "word": "cùng",
+   "start": 0.7,
+   "end": 0.86,
+   "p": 1.0
+  },
+  {
+   "word": "Ngư",
+   "start": 0.86,
+   "end": 1.12,
+   "p": 0.988
+  },
+  {
+   "word": "Quỳnh",
+   "start": 1.12,
+   "end": 1.28,
+   "p": 0.998
+  },
+  {
+   "word": "Food",
+   "start": 1.28,
+   "end": 1.46,
+   "p": 0.702
+  },
+  {
+   "word": "đón",
+   "start": 1.46,
+   "end": 1.9,
+   "p": 0.975
+  },
+  {
+   "word": "chờ",
+   "start": 1.9,
+   "end": 2.18,
+   "p": 0.999
+  },
+  {
+   "word": "chương",
+   "start": 2.18,
+   "end": 2.36,
+   "p": 0.99
+  },
+  {
+   "word": "tiếp",
+   "start": 2.36,
+   "end": 2.5,
+   "p": 1.0
+  },
+  {
+   "word": "theo",
+   "start": 2.5,
+   "end": 2.78,
+   "p": 1.0
+  },
+  {
+   "word": "để",
+   "start": 2.78,
+   "end": 3.26,
+   "p": 1.0
+  },
+  {
+   "word": "khám",
+   "start": 3.26,
+   "end": 3.58,
+   "p": 1.0
+  },
+  {
+   "word": "phá",
+   "start": 3.58,
+   "end": 3.86,
+   "p": 1.0
+  },
+  {
+   "word": "bí",
+   "start": 3.86,
+   "end": 4.04,
+   "p": 1.0
+  },
+  {
+   "word": "quyết",
+   "start": 4.04,
+   "end": 4.32,
+   "p": 1.0
+  },
+  {
+   "word": "làm",
+   "start": 4.32,
+   "end": 4.54,
+   "p": 1.0
+  },
+  {
+   "word": "nên",
+   "start": 4.54,
+   "end": 4.76,
+   "p": 0.998
+  },
+  {
+   "word": "nguyên",
+   "start": 4.76,
+   "end": 4.98,
+   "p": 1.0
+  },
+  {
+   "word": "liệu",
+   "start": 4.98,
+   "end": 5.2,
+   "p": 1.0
+  },
+  {
+   "word": "truyền",
+   "start": 5.2,
+   "end": 5.44,
+   "p": 1.0
+  },
+  {
+   "word": "thống",
+   "start": 5.44,
+   "end": 5.62,
+   "p": 1.0
+  },
+  {
+   "word": "này",
+   "start": 5.62,
+   "end": 5.74,
+   "p": 1.0
+  },
+  {
+   "word": "nhé!",
+   "start": 5.74,
+   "end": 5.94,
+   "p": 0.997
+  }
+ ]
+}

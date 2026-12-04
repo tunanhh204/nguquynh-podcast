@@ -1,0 +1,125 @@
+{
+ "text": "Cảm ơn các bạn đã đồng hành cùng Ngư Quỳnh Phút. Hẹn gặp lại trong những câu chuyện tiếp theo.",
+ "words": [
+  {
+   "word": "Cảm",
+   "start": 0.8200000000000001,
+   "end": 1.26,
+   "p": 0.976
+  },
+  {
+   "word": "ơn",
+   "start": 1.26,
+   "end": 1.4,
+   "p": 1.0
+  },
+  {
+   "word": "các",
+   "start": 1.4,
+   "end": 1.48,
+   "p": 1.0
+  },
+  {
+   "word": "bạn",
+   "start": 1.48,
+   "end": 1.68,
+   "p": 1.0
+  },
+  {
+   "word": "đã",
+   "start": 1.68,
+   "end": 1.96,
+   "p": 0.999
+  },
+  {
+   "word": "đồng",
+   "start": 1.96,
+   "end": 2.26,
+   "p": 0.999
+  },
+  {
+   "word": "hành",
+   "start": 2.26,
+   "end": 2.48,
+   "p": 1.0
+  },
+  {
+   "word": "cùng",
+   "start": 2.48,
+   "end": 2.64,
+   "p": 0.999
+  },
+  {
+   "word": "Ngư",
+   "start": 2.64,
+   "end": 2.94,
+   "p": 0.984
+  },
+  {
+   "word": "Quỳnh",
+   "start": 2.94,
+   "end": 3.14,
+   "p": 0.995
+  },
+  {
+   "word": "Phút.",
+   "start": 3.14,
+   "end": 3.34,
+   "p": 0.651
+  },
+  {
+   "word": "Hẹn",
+   "start": 3.62,
+   "end": 4.06,
+   "p": 1.0
+  },
+  {
+   "word": "gặp",
+   "start": 4.06,
+   "end": 4.3,
+   "p": 1.0
+  },
+  {
+   "word": "lại",
+   "start": 4.3,
+   "end": 4.44,
+   "p": 1.0
+  },
+  {
+   "word": "trong",
+   "start": 4.44,
+   "end": 5.04,
+   "p": 0.999
+  },
+  {
+   "word": "những",
+   "start": 5.04,
+   "end": 5.4,
+   "p": 1.0
+  },
+  {
+   "word": "câu",
+   "start": 5.4,
+   "end": 5.68,
+   "p": 1.0
+  },
+  {
+   "word": "chuyện",
+   "start": 5.68,
+   "end": 5.94,
+   "p": 1.0
+  },
+  {
+   "word": "tiếp",
+   "start": 5.94,
+   "end": 6.08,
+   "p": 1.0
+  },
+  {
+   "word": "theo.",
+   "start": 6.08,
+   "end": 6.3,
+   "p": 1.0
+  }
+ ]
+}

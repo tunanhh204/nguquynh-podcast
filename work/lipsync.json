@@ -1,0 +1,942 @@
+{
+ "line_001": {
+  "frames": 360,
+  "layout": "two",
+  "speaker": {
+   "face_box": [
+    233,
+    202,
+    79,
+    79
+   ],
+   "best_lag_frames": -1,
+   "r_best": 0.407,
+   "r_zero": 0.373,
+   "mouth_motion_mean": 7.4
+  },
+  "listener": {
+   "face_box": [
+    691,
+    212,
+    74,
+    74
+   ],
+   "best_lag_frames": 8,
+   "r_best": 0.017,
+   "r_zero": -0.252,
+   "mouth_motion_mean": 3.81
+  }
+ },
+ "line_002": {
+  "frames": 360,
+  "layout": "two",
+  "speaker": {
+   "face_box": [
+    674,
+    214,
+    71,
+    71
+   ],
+   "best_lag_frames": -2,
+   "r_best": 0.563,
+   "r_zero": 0.52,
+   "mouth_motion_mean": 6.24
+  },
+  "listener": {
+   "face_box": [
+    241,
+    208,
+    73,
+    73
+   ],
+   "best_lag_frames": 7,
+   "r_best": -0.191,
+   "r_zero": -0.305,
+   "mouth_motion_mean": 3.03
+  }
+ },
+ "line_003": {
+  "frames": 360,
+  "layout": "two",
+  "speaker": {
+   "face_box": [
+    235,
+    202,
+    78,
+    78
+   ],
+   "best_lag_frames": -2,
+   "r_best": 0.369,
+   "r_zero": 0.28,
+   "mouth_motion_mean": 7.75
+  },
+  "listener": {
+   "face_box": [
+    688,
+    212,
+    73,
+    73
+   ],
+   "best_lag_frames": 8,
+   "r_best": -0.122,
+   "r_zero": -0.317,
+   "mouth_motion_mean": 3.96
+  }
+ },
+ "line_004": {
+  "frames": 312,
+  "layout": "two",
+  "speaker": {
+   "face_box": [
+    670,
+    217,
+    67,
+    67
+   ],
+   "best_lag_frames": -2,
+   "r_best": 0.617,
+   "r_zero": 0.553,
+   "mouth_motion_mean": 5.13
+  },
+  "listener": {
+   "face_box": [
+    236,
+    203,
+    74,
+    74
+   ],
+   "best_lag_frames": 8,
+   "r_best": -0.174,
+   "r_zero": -0.36,
+   "mouth_motion_mean": 2.44
+  }
+ },
+ "line_005": {
+  "frames": 336,
+  "layout": "two",
+  "speaker": {
+   "face_box": [
+    222,
+    158,
+    90,
+    90
+   ],
+   "best_lag_frames": -3,
+   "r_best": 0.383,
+   "r_zero": 0.253,
+   "mouth_motion_mean": 6.32
+  },
+  "listener": {
+   "face_box": [
+    706,
+    168,
+    92,
+    92
+   ],
+   "best_lag_frames": 8,
+   "r_best": -0.145,
+   "r_zero": -0.376,
+   "mouth_motion_mean": 2.48
+  }
+ },
+ "line_006": {
+  "frames": 240,
+  "layout": "two",
+  "speaker": {
+   "face_box": [
+    692,
+    171,
+    86,
+    86
+   ],
+   "best_lag_frames": -3,
+   "r_best": 0.315,
+   "r_zero": 0.22,
+   "mouth_motion_mean": 5.9
+  },
+  "listener": {
+   "face_box": [
+    237,
+    168,
+    81,
+    81
+   ],
+   "best_lag_frames": 4,
+   "r_best": -0.372,
+   "r_zero": -0.374,
+   "mouth_motion_mean": 2.61
+  }
+ },
+ "line_007": {
+  "frames": 312,
+  "layout": "two",
+  "speaker": {
+   "face_box": [
+    238,
+    203,
+    75,
+    75
+   ],
+   "best_lag_frames": -2,
+   "r_best": 0.453,
+   "r_zero": 0.349,
+   "mouth_motion_mean": 5.37
+  },
+  "listener": {
+   "face_box": [
+    685,
+    212,
+    75,
+    75
+   ],
+   "best_lag_frames": -4,
+   "r_best": -0.197,
+   "r_zero": -0.237,
+   "mouth_motion_mean": 2.86
+  }
+ },
+ "line_008": {
+  "frames": 216,
+  "layout": "solo",
+  "speaker": {
+   "face_box": [
+    620,
+    174,
+    104,
+    104
+   ],
+   "best_lag_frames": -5,
+   "r_best": 0.64,
+   "r_zero": 0.526,
+   "mouth_motion_mean": 4.6
+  }
+ },
+ "line_010": {
+  "frames": 120,
+  "layout": "two",
+  "speaker": {
+   "face_box": [
+    699,
+    167,
+    93,
+    93
+   ],
+   "best_lag_frames": -2,
+   "r_best": 0.494,
+   "r_zero": 0.412,
+   "mouth_motion_mean": 4.77
+  },
+  "listener": {
+   "face_box": [
+    206,
+    158,
+    100,
+    100
+   ],
+   "best_lag_frames": -8,
+   "r_best": 0.071,
+   "r_zero": -0.439,
+   "mouth_motion_mean": 1.22
+  }
+ },
+ "line_013": {
+  "frames": 192,
+  "layout": "solo",
+  "speaker": {
+   "face_box": [
+    620,
+    174,
+    105,
+    105
+   ],
+   "best_lag_frames": 0,
+   "r_best": 0.394,
+   "r_zero": 0.394,
+   "mouth_motion_mean": 5.68
+  }
+ },
+ "line_014": {
+  "frames": 288,
+  "layout": "solo",
+  "speaker": {
+   "face_box": [
+    470,
+    115,
+    126,
+    126
+   ],
+   "best_lag_frames": -4,
+   "r_best": 0.647,
+   "r_zero": 0.62,
+   "mouth_motion_mean": 5.63
+  }
+ },
+ "line_015": {
+  "frames": 144,
+  "layout": "solo",
+  "speaker": {
+   "face_box": [
+    618,
+    175,
+    102,
+    102
+   ],
+   "best_lag_frames": -1,
+   "r_best": 0.244,
+   "r_zero": 0.182,
+   "mouth_motion_mean": 6.42
+  }
+ },
+ "line_016": {
+  "frames": 264,
+  "layout": "two",
+  "speaker": {
+   "face_box": [
+    213,
+    159,
+    94,
+    94
+   ],
+   "best_lag_frames": -1,
+   "r_best": 0.493,
+   "r_zero": 0.461,
+   "mouth_motion_mean": 6.07
+  },
+  "listener": {
+   "face_box": [
+    709,
+    170,
+    93,
+    93
+   ],
+   "best_lag_frames": 5,
+   "r_best": -0.163,
+   "r_zero": -0.312,
+   "mouth_motion_mean": 4.04
+  }
+ },
+ "line_017": {
+  "frames": 240,
+  "layout": "two",
+  "speaker": {
+   "face_box": [
+    702,
+    168,
+    94,
+    94
+   ],
+   "best_lag_frames": -2,
+   "r_best": 0.491,
+   "r_zero": 0.353,
+   "mouth_motion_mean": 5.01
+  },
+  "listener": {
+   "face_box": [
+    215,
+    162,
+    90,
+    90
+   ],
+   "best_lag_frames": 8,
+   "r_best": -0.465,
+   "r_zero": -0.603,
+   "mouth_motion_mean": 2.74
+  }
+ },
+ "line_020": {
+  "frames": 144,
+  "layout": "two",
+  "speaker": {
+   "face_box": [
+    702,
+    169,
+    88,
+    88
+   ],
+   "best_lag_frames": -4,
+   "r_best": 0.467,
+   "r_zero": 0.248,
+   "mouth_motion_mean": 4.11
+  },
+  "listener": {
+   "face_box": [
+    233,
+    166,
+    86,
+    86
+   ],
+   "best_lag_frames": -8,
+   "r_best": 0.052,
+   "r_zero": -0.2,
+   "mouth_motion_mean": 1.53
+  }
+ },
+ "line_022": {
+  "frames": 336,
+  "layout": "solo",
+  "speaker": {
+   "face_box": [
+    624,
+    175,
+    104,
+    104
+   ],
+   "best_lag_frames": -2,
+   "r_best": 0.538,
+   "r_zero": 0.477,
+   "mouth_motion_mean": 5.86
+  }
+ },
+ "line_023": {
+  "frames": 312,
+  "layout": "two",
+  "speaker": {
+   "face_box": [
+    226,
+    161,
+    88,
+    88
+   ],
+   "best_lag_frames": -2,
+   "r_best": 0.494,
+   "r_zero": 0.331,
+   "mouth_motion_mean": 6.84
+  },
+  "listener": {
+   "face_box": [
+    700,
+    175,
+    84,
+    84
+   ],
+   "best_lag_frames": 4,
+   "r_best": -0.087,
+   "r_zero": -0.161,
+   "mouth_motion_mean": 3.92
+  }
+ },
+ "line_024": {
+  "frames": 216,
+  "layout": "solo",
+  "speaker": {
+   "face_box": [
+    617,
+    173,
+    105,
+    105
+   ],
+   "best_lag_frames": -1,
+   "r_best": 0.188,
+   "r_zero": 0.129,
+   "mouth_motion_mean": 6.29
+  }
+ },
+ "line_025": {
+  "frames": 336,
+  "layout": "solo",
+  "speaker": {
+   "face_box": [
+    462,
+    109,
+    134,
+    134
+   ],
+   "best_lag_frames": -2,
+   "r_best": 0.597,
+   "r_zero": 0.449,
+   "mouth_motion_mean": 7.15
+  }
+ },
+ "line_026": {
+  "frames": 336,
+  "layout": "solo",
+  "speaker": {
+   "face_box": [
+    613,
+    176,
+    100,
+    100
+   ],
+   "best_lag_frames": -2,
+   "r_best": 0.473,
+   "r_zero": 0.292,
+   "mouth_motion_mean": 5.93
+  }
+ },
+ "line_027": {
+  "frames": 168,
+  "layout": "two",
+  "speaker": {
+   "face_box": [
+    213,
+    157,
+    97,
+    97
+   ],
+   "best_lag_frames": -2,
+   "r_best": 0.542,
+   "r_zero": 0.455,
+   "mouth_motion_mean": 6.1
+  },
+  "listener": {
+   "face_box": [
+    702,
+    173,
+    85,
+    85
+   ],
+   "best_lag_frames": 7,
+   "r_best": -0.393,
+   "r_zero": -0.523,
+   "mouth_motion_mean": 3.48
+  }
+ },
+ "line_028": {
+  "frames": 192,
+  "layout": "solo",
+  "speaker": {
+   "face_box": [
+    460,
+    112,
+    131,
+    131
+   ],
+   "best_lag_frames": -2,
+   "r_best": 0.627,
+   "r_zero": 0.523,
+   "mouth_motion_mean": 7.61
+  }
+ },
+ "line_029": {
+  "frames": 336,
+  "layout": "two",
+  "speaker": {
+   "face_box": [
+    210,
+    157,
+    97,
+    97
+   ],
+   "best_lag_frames": -2,
+   "r_best": 0.385,
+   "r_zero": 0.262,
+   "mouth_motion_mean": 6.46
+  },
+  "listener": {
+   "face_box": [
+    704,
+    170,
+    90,
+    90
+   ],
+   "best_lag_frames": 5,
+   "r_best": -0.24,
+   "r_zero": -0.389,
+   "mouth_motion_mean": 2.54
+  }
+ },
+ "line_030": {
+  "frames": 168,
+  "layout": "solo",
+  "speaker": {
+   "face_box": [
+    467,
+    113,
+    128,
+    128
+   ],
+   "best_lag_frames": -2,
+   "r_best": 0.656,
+   "r_zero": 0.531,
+   "mouth_motion_mean": 7.28
+  }
+ },
+ "vd1": {
+  "frames": 168,
+  "layout": "two",
+  "speaker": {
+   "face_box": [
+    236,
+    200,
+    80,
+    80
+   ],
+   "best_lag_frames": -2,
+   "r_best": 0.447,
+   "r_zero": 0.37,
+   "mouth_motion_mean": 6.49
+  },
+  "listener": {
+   "face_box": [
+    687,
+    213,
+    75,
+    75
+   ],
+   "best_lag_frames": 8,
+   "r_best": -0.09,
+   "r_zero": -0.43,
+   "mouth_motion_mean": 3.95
+  }
+ },
+ "vd2": {
+  "frames": 240,
+  "layout": "two",
+  "speaker": {
+   "face_box": [
+    236,
+    202,
+    77,
+    77
+   ],
+   "best_lag_frames": -2,
+   "r_best": 0.33,
+   "r_zero": 0.27,
+   "mouth_motion_mean": 6.38
+  },
+  "listener": {
+   "face_box": [
+    689,
+    213,
+    74,
+    74
+   ],
+   "best_lag_frames": 8,
+   "r_best": -0.166,
+   "r_zero": -0.463,
+   "mouth_motion_mean": 3.23
+  }
+ },
+ "vd3": {
+  "frames": 168,
+  "layout": "two",
+  "speaker": {
+   "face_box": [
+    675,
+    213,
+    72,
+    72
+   ],
+   "best_lag_frames": -2,
+   "r_best": 0.208,
+   "r_zero": 0.181,
+   "mouth_motion_mean": 6.31
+  },
+  "listener": {
+   "face_box": [
+    179,
+    192,
+    63,
+    63
+   ],
+   "best_lag_frames": 4,
+   "r_best": 0.117,
+   "r_zero": -0.086,
+   "mouth_motion_mean": 1.83
+  }
+ },
+ "vd4": {
+  "frames": 240,
+  "layout": "two",
+  "speaker": {
+   "face_box": [
+    672,
+    217,
+    64,
+    64
+   ],
+   "best_lag_frames": 2,
+   "r_best": 0.382,
+   "r_zero": 0.298,
+   "mouth_motion_mean": 6.13
+  },
+  "listener": {
+   "face_box": [
+    243,
+    209,
+    72,
+    72
+   ],
+   "best_lag_frames": -7,
+   "r_best": -0.142,
+   "r_zero": -0.409,
+   "mouth_motion_mean": 3.14
+  }
+ },
+ "vd5": {
+  "frames": 144,
+  "layout": "two",
+  "speaker": {
+   "face_box": [
+    236,
+    203,
+    78,
+    78
+   ],
+   "best_lag_frames": -1,
+   "r_best": 0.366,
+   "r_zero": 0.343,
+   "mouth_motion_mean": 8.33
+  },
+  "listener": {
+   "face_box": [
+    688,
+    212,
+    74,
+    74
+   ],
+   "best_lag_frames": 5,
+   "r_best": 0.065,
+   "r_zero": -0.255,
+   "mouth_motion_mean": 4.02
+  }
+ },
+ "vd6": {
+  "frames": 240,
+  "layout": "two",
+  "speaker": {
+   "face_box": [
+    235,
+    203,
+    78,
+    78
+   ],
+   "best_lag_frames": -2,
+   "r_best": 0.507,
+   "r_zero": 0.386,
+   "mouth_motion_mean": 6.84
+  },
+  "listener": {
+   "face_box": [
+    687,
+    213,
+    74,
+    74
+   ],
+   "best_lag_frames": 7,
+   "r_best": -0.113,
+   "r_zero": -0.321,
+   "mouth_motion_mean": 3.17
+  }
+ },
+ "vd7": {
+  "frames": 240,
+  "layout": "two",
+  "speaker": {
+   "face_box": [
+    676,
+    214,
+    76,
+    76
+   ],
+   "best_lag_frames": -2,
+   "r_best": 0.418,
+   "r_zero": 0.352,
+   "mouth_motion_mean": 6.28
+  },
+  "listener": {
+   "face_box": [
+    237,
+    204,
+    74,
+    74
+   ],
+   "best_lag_frames": 8,
+   "r_best": -0.318,
+   "r_zero": -0.502,
+   "mouth_motion_mean": 2.3
+  }
+ },
+ "vd8": {
+  "frames": 240,
+  "layout": "two",
+  "speaker": {
+   "face_box": [
+    212,
+    156,
+    93,
+    93
+   ],
+   "best_lag_frames": -1,
+   "r_best": 0.451,
+   "r_zero": 0.313,
+   "mouth_motion_mean": 6.3
+  },
+  "listener": {
+   "face_box": [
+    697,
+    170,
+    87,
+    87
+   ],
+   "best_lag_frames": 8,
+   "r_best": 0.15,
+   "r_zero": -0.214,
+   "mouth_motion_mean": 2.46
+  }
+ },
+ "vd9": {
+  "frames": 240,
+  "layout": "two",
+  "speaker": {
+   "face_box": [
+    697,
+    174,
+    81,
+    81
+   ],
+   "best_lag_frames": -2,
+   "r_best": 0.165,
+   "r_zero": 0.15,
+   "mouth_motion_mean": 6.44
+  },
+  "listener": {
+   "face_box": [
+    238,
+    164,
+    85,
+    85
+   ],
+   "best_lag_frames": 8,
+   "r_best": -0.096,
+   "r_zero": -0.407,
+   "mouth_motion_mean": 2.88
+  }
+ },
+ "vd10": {
+  "frames": 240,
+  "layout": "two",
+  "speaker": {
+   "face_box": [
+    241,
+    203,
+    76,
+    76
+   ],
+   "best_lag_frames": -4,
+   "r_best": 0.52,
+   "r_zero": 0.228,
+   "mouth_motion_mean": 6.43
+  },
+  "listener": {
+   "face_box": [
+    690,
+    212,
+    75,
+    75
+   ],
+   "best_lag_frames": 6,
+   "r_best": 0.079,
+   "r_zero": -0.16,
+   "mouth_motion_mean": 2.91
+  }
+ },
+ "vd11": {
+  "frames": 216,
+  "layout": "solo",
+  "speaker": {
+   "face_box": [
+    260,
+    134,
+    193,
+    193
+   ],
+   "best_lag_frames": -4,
+   "r_best": 0.715,
+   "r_zero": 0.669,
+   "mouth_motion_mean": 4.11
+  }
+ },
+ "vd12": {
+  "frames": 120,
+  "layout": "two",
+  "speaker": {
+   "face_box": [
+    700,
+    167,
+    92,
+    92
+   ],
+   "best_lag_frames": -4,
+   "r_best": 0.406,
+   "r_zero": 0.265,
+   "mouth_motion_mean": 4.74
+  },
+  "listener": {
+   "face_box": [
+    221,
+    164,
+    89,
+    89
+   ],
+   "best_lag_frames": -8,
+   "r_best": -0.327,
+   "r_zero": -0.628,
+   "mouth_motion_mean": 2.04
+  }
+ },
+ "vd13": {
+  "frames": 120,
+  "layout": "solo",
+  "speaker": {
+   "face_box": [
+    521,
+    141,
+    183,
+    183
+   ],
+   "best_lag_frames": -2,
+   "r_best": 0.501,
+   "r_zero": 0.332,
+   "mouth_motion_mean": 7.13
+  }
+ },
+ "vd16": {
+  "frames": 192,
+  "layout": "solo",
+  "speaker": {
+   "face_box": [
+    399,
+    137,
+    173,
+    173
+   ],
+   "best_lag_frames": -8,
+   "r_best": 0.201,
+   "r_zero": 0.141,
+   "mouth_motion_mean": 5.51
+  }
+ },
+ "vd17": {
+  "frames": 240,
+  "layout": "solo",
+  "speaker": {
+   "face_box": [
+    448,
+    103,
+    194,
+    194
+   ],
+   "best_lag_frames": -4,
+   "r_best": 0.491,
+   "r_zero": 0.433,
+   "mouth_motion_mean": 6.08
+  }
+ },
+ "vd19": {
+  "frames": 144,
+  "layout": "solo",
+  "speaker": {
+   "face_box": [
+    279,
+    134,
+    182,
+    182
+   ],
+   "best_lag_frames": -1,
+   "r_best": 0.562,
+   "r_zero": 0.481,
+   "mouth_motion_mean": 5.33
+  }
+ }
+}

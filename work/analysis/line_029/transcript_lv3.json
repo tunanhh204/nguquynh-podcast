@@ -1,0 +1,281 @@
+{
+ "text": "Nếu yêu thích những câu chuyện về ẩm thực truyền thống và muốn tìm hiểu thêm về những hương vị thân thuộc của quê hương, đừng quên đăng ký kênh, nhấn, nhấn thích và chia sẻ tập podcast này đến những người bạn yêu quý nhé!",
+ "words": [
+  {
+   "word": "Nếu",
+   "start": 0.8199999999999996,
+   "end": 1.3,
+   "p": 0.989
+  },
+  {
+   "word": "yêu",
+   "start": 1.3,
+   "end": 1.4,
+   "p": 1.0
+  },
+  {
+   "word": "thích",
+   "start": 1.4,
+   "end": 1.64,
+   "p": 1.0
+  },
+  {
+   "word": "những",
+   "start": 1.64,
+   "end": 1.74,
+   "p": 1.0
+  },
+  {
+   "word": "câu",
+   "start": 1.74,
+   "end": 1.92,
+   "p": 1.0
+  },
+  {
+   "word": "chuyện",
+   "start": 1.92,
+   "end": 2.18,
+   "p": 1.0
+  },
+  {
+   "word": "về",
+   "start": 2.18,
+   "end": 2.32,
+   "p": 1.0
+  },
+  {
+   "word": "ẩm",
+   "start": 2.32,
+   "end": 2.52,
+   "p": 1.0
+  },
+  {
+   "word": "thực",
+   "start": 2.52,
+   "end": 2.6,
+   "p": 1.0
+  },
+  {
+   "word": "truyền",
+   "start": 2.6,
+   "end": 2.86,
+   "p": 1.0
+  },
+  {
+   "word": "thống",
+   "start": 2.86,
+   "end": 3.08,
+   "p": 1.0
+  },
+  {
+   "word": "và",
+   "start": 3.08,
+   "end": 3.5,
+   "p": 0.975
+  },
+  {
+   "word": "muốn",
+   "start": 3.5,
+   "end": 3.78,
+   "p": 1.0
+  },
+  {
+   "word": "tìm",
+   "start": 3.78,
+   "end": 4.0,
+   "p": 1.0
+  },
+  {
+   "word": "hiểu",
+   "start": 4.0,
+   "end": 4.26,
+   "p": 1.0
+  },
+  {
+   "word": "thêm",
+   "start": 4.26,
+   "end": 4.56,
+   "p": 1.0
+  },
+  {
+   "word": "về",
+   "start": 4.56,
+   "end": 4.74,
+   "p": 1.0
+  },
+  {
+   "word": "những",
+   "start": 4.74,
+   "end": 4.94,
+   "p": 1.0
+  },
+  {
+   "word": "hương",
+   "start": 4.94,
+   "end": 5.22,
+   "p": 1.0
+  },
+  {
+   "word": "vị",
+   "start": 5.22,
+   "end": 5.38,
+   "p": 1.0
+  },
+  {
+   "word": "thân",
+   "start": 5.38,
+   "end": 5.64,
+   "p": 1.0
+  },
+  {
+   "word": "thuộc",
+   "start": 5.64,
+   "end": 5.9,
+   "p": 1.0
+  },
+  {
+   "word": "của",
+   "start": 5.9,
+   "end": 6.04,
+   "p": 1.0
+  },
+  {
+   "word": "quê",
+   "start": 6.04,
+   "end": 6.2,
+   "p": 1.0
+  },
+  {
+   "word": "hương,",
+   "start": 6.2,
+   "end": 6.5,
+   "p": 1.0
+  },
+  {
+   "word": "đừng",
+   "start": 6.9399999999999995,
+   "end": 7.18,
+   "p": 1.0
+  },
+  {
+   "word": "quên",
+   "start": 7.18,
+   "end": 7.48,
+   "p": 1.0
+  },
+  {
+   "word": "đăng",
+   "start": 7.48,
+   "end": 7.74,
+   "p": 1.0
+  },
+  {
+   "word": "ký",
+   "start": 7.74,
+   "end": 7.92,
+   "p": 1.0
+  },
+  {
+   "word": "kênh,",
+   "start": 7.92,
+   "end": 8.26,
+   "p": 1.0
+  },
+  {
+   "word": "nhấn,",
+   "start": 8.26,
+   "end": 8.78,
+   "p": 1.0
+  },
+  {
+   "word": "nhấn",
+   "start": 8.8,
+   "end": 9.2,
+   "p": 1.0
+  },
+  {
+   "word": "thích",
+   "start": 9.2,
+   "end": 9.44,
+   "p": 0.999
+  },
+  {
+   "word": "và",
+   "start": 9.44,
+   "end": 10.0,
+   "p": 0.996
+  },
+  {
+   "word": "chia",
+   "start": 10.0,
+   "end": 10.36,
+   "p": 1.0
+  },
+  {
+   "word": "sẻ",
+   "start": 10.36,
+   "end": 10.72,
+   "p": 1.0
+  },
+  {
+   "word": "tập",
+   "start": 10.72,
+   "end": 10.94,
+   "p": 1.0
+  },
+  {
+   "word": "podcast",
+   "start": 10.94,
+   "end": 11.2,
+   "p": 1.0
+  },
+  {
+   "word": "này",
+   "start": 11.2,
+   "end": 11.52,
+   "p": 1.0
+  },
+  {
+   "word": "đến",
+   "start": 11.52,
+   "end": 11.9,
+   "p": 0.999
+  },
+  {
+   "word": "những",
+   "start": 11.9,
+   "end": 12.02,
+   "p": 1.0
+  },
+  {
+   "word": "người",
+   "start": 12.02,
+   "end": 12.22,
+   "p": 1.0
+  },
+  {
+   "word": "bạn",
+   "start": 12.22,
+   "end": 12.38,
+   "p": 1.0
+  },
+  {
+   "word": "yêu",
+   "start": 12.38,
+   "end": 12.58,
+   "p": 1.0
+  },
+  {
+   "word": "quý",
+   "start": 12.58,
+   "end": 12.86,
+   "p": 1.0
+  },
+  {
+   "word": "nhé!",
+   "start": 12.86,
+   "end": 13.04,
+   "p": 0.997
+  }
+ ]
+}

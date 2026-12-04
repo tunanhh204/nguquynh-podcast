@@ -1,0 +1,15 @@
+[
+ {
+  "id": "2.5",
+  "speaker": "Bách",
+  "score": 0.974,
+  "start": 0.0,
+  "end": 10.28,
+  "ref_missing": [
+   "lũy"
+  ],
+  "heard_diff": [
+   "lụy"
+  ]
+ }
+]

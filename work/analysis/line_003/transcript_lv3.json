@@ -1,0 +1,353 @@
+{
+ "text": "Bách và Ngư Quỳnh Phút rất sẵn lòng giải đáp cùng Lan. Và để mở đầu cho những chăn trở ấy, tập đầu tiên hôm nay sẽ đưa chúng ta khám phá chủ đề về một loại cây vô cùng gần gũi với làng quê Việt Nam, hành trình nguồn gốc và sự phát triển của cây mía.",
+ "words": [
+  {
+   "word": "Bách",
+   "start": 0.8999999999999988,
+   "end": 1.3,
+   "p": 0.996
+  },
+  {
+   "word": "và",
+   "start": 1.3,
+   "end": 1.42,
+   "p": 1.0
+  },
+  {
+   "word": "Ngư",
+   "start": 1.42,
+   "end": 1.64,
+   "p": 0.984
+  },
+  {
+   "word": "Quỳnh",
+   "start": 1.64,
+   "end": 1.8,
+   "p": 0.998
+  },
+  {
+   "word": "Phút",
+   "start": 1.8,
+   "end": 2.02,
+   "p": 0.981
+  },
+  {
+   "word": "rất",
+   "start": 2.02,
+   "end": 2.26,
+   "p": 0.999
+  },
+  {
+   "word": "sẵn",
+   "start": 2.26,
+   "end": 2.54,
+   "p": 1.0
+  },
+  {
+   "word": "lòng",
+   "start": 2.54,
+   "end": 2.7,
+   "p": 1.0
+  },
+  {
+   "word": "giải",
+   "start": 2.7,
+   "end": 2.9,
+   "p": 1.0
+  },
+  {
+   "word": "đáp",
+   "start": 2.9,
+   "end": 3.04,
+   "p": 1.0
+  },
+  {
+   "word": "cùng",
+   "start": 3.04,
+   "end": 3.14,
+   "p": 0.993
+  },
+  {
+   "word": "Lan.",
+   "start": 3.14,
+   "end": 3.34,
+   "p": 0.989
+  },
+  {
+   "word": "Và",
+   "start": 3.66,
+   "end": 4.06,
+   "p": 1.0
+  },
+  {
+   "word": "để",
+   "start": 4.06,
+   "end": 4.22,
+   "p": 1.0
+  },
+  {
+   "word": "mở",
+   "start": 4.22,
+   "end": 4.42,
+   "p": 1.0
+  },
+  {
+   "word": "đầu",
+   "start": 4.42,
+   "end": 4.56,
+   "p": 1.0
+  },
+  {
+   "word": "cho",
+   "start": 4.56,
+   "end": 4.74,
+   "p": 1.0
+  },
+  {
+   "word": "những",
+   "start": 4.74,
+   "end": 4.88,
+   "p": 1.0
+  },
+  {
+   "word": "chăn",
+   "start": 4.88,
+   "end": 5.1,
+   "p": 0.894
+  },
+  {
+   "word": "trở",
+   "start": 5.1,
+   "end": 5.26,
+   "p": 0.974
+  },
+  {
+   "word": "ấy,",
+   "start": 5.26,
+   "end": 5.4,
+   "p": 1.0
+  },
+  {
+   "word": "tập",
+   "start": 5.56,
+   "end": 5.94,
+   "p": 0.999
+  },
+  {
+   "word": "đầu",
+   "start": 5.94,
+   "end": 6.04,
+   "p": 1.0
+  },
+  {
+   "word": "tiên",
+   "start": 6.04,
+   "end": 6.26,
+   "p": 1.0
+  },
+  {
+   "word": "hôm",
+   "start": 6.26,
+   "end": 6.4,
+   "p": 1.0
+  },
+  {
+   "word": "nay",
+   "start": 6.4,
+   "end": 6.56,
+   "p": 1.0
+  },
+  {
+   "word": "sẽ",
+   "start": 6.56,
+   "end": 6.76,
+   "p": 1.0
+  },
+  {
+   "word": "đưa",
+   "start": 6.76,
+   "end": 6.96,
+   "p": 1.0
+  },
+  {
+   "word": "chúng",
+   "start": 6.96,
+   "end": 7.0,
+   "p": 1.0
+  },
+  {
+   "word": "ta",
+   "start": 7.0,
+   "end": 7.24,
+   "p": 1.0
+  },
+  {
+   "word": "khám",
+   "start": 7.24,
+   "end": 7.46,
+   "p": 1.0
+  },
+  {
+   "word": "phá",
+   "start": 7.46,
+   "end": 7.7,
+   "p": 1.0
+  },
+  {
+   "word": "chủ",
+   "start": 7.7,
+   "end": 7.92,
+   "p": 1.0
+  },
+  {
+   "word": "đề",
+   "start": 7.92,
+   "end": 8.1,
+   "p": 1.0
+  },
+  {
+   "word": "về",
+   "start": 8.1,
+   "end": 8.26,
+   "p": 1.0
+  },
+  {
+   "word": "một",
+   "start": 8.26,
+   "end": 8.4,
+   "p": 1.0
+  },
+  {
+   "word": "loại",
+   "start": 8.4,
+   "end": 8.64,
+   "p": 1.0
+  },
+  {
+   "word": "cây",
+   "start": 8.64,
+   "end": 8.92,
+   "p": 1.0
+  },
+  {
+   "word": "vô",
+   "start": 8.92,
+   "end": 9.32,
+   "p": 1.0
+  },
+  {
+   "word": "cùng",
+   "start": 9.32,
+   "end": 9.44,
+   "p": 1.0
+  },
+  {
+   "word": "gần",
+   "start": 9.44,
+   "end": 9.7,
+   "p": 1.0
+  },
+  {
+   "word": "gũi",
+   "start": 9.7,
+   "end": 9.98,
+   "p": 1.0
+  },
+  {
+   "word": "với",
+   "start": 9.98,
+   "end": 10.14,
+   "p": 1.0
+  },
+  {
+   "word": "làng",
+   "start": 10.14,
+   "end": 10.36,
+   "p": 0.997
+  },
+  {
+   "word": "quê",
+   "start": 10.36,
+   "end": 10.52,
+   "p": 0.999
+  },
+  {
+   "word": "Việt",
+   "start": 10.52,
+   "end": 10.7,
+   "p": 1.0
+  },
+  {
+   "word": "Nam,",
+   "start": 10.7,
+   "end": 10.94,
+   "p": 1.0
+  },
+  {
+   "word": "hành",
+   "start": 11.439999999999998,
+   "end": 11.84,
+   "p": 0.961
+  },
+  {
+   "word": "trình",
+   "start": 11.84,
+   "end": 12.06,
+   "p": 1.0
+  },
+  {
+   "word": "nguồn",
+   "start": 12.06,
+   "end": 12.32,
+   "p": 1.0
+  },
+  {
+   "word": "gốc",
+   "start": 12.32,
+   "end": 12.54,
+   "p": 1.0
+  },
+  {
+   "word": "và",
+   "start": 12.54,
+   "end": 12.76,
+   "p": 1.0
+  },
+  {
+   "word": "sự",
+   "start": 12.76,
+   "end": 12.96,
+   "p": 1.0
+  },
+  {
+   "word": "phát",
+   "start": 12.96,
+   "end": 13.2,
+   "p": 1.0
+  },
+  {
+   "word": "triển",
+   "start": 13.2,
+   "end": 13.46,
+   "p": 1.0
+  },
+  {
+   "word": "của",
+   "start": 13.46,
+   "end": 13.64,
+   "p": 1.0
+  },
+  {
+   "word": "cây",
+   "start": 13.64,
+   "end": 13.86,
+   "p": 1.0
+  },
+  {
+   "word": "mía.",
+   "start": 13.86,
+   "end": 14.06,
+   "p": 0.996
+  }
+ ]
+}

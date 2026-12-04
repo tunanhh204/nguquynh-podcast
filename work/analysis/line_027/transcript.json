@@ -1,0 +1,131 @@
+{
+ "text": "Đó cũng chính là câu chuyện mà chúng ta sẽ cùng khám phá trong trường tiếp theo với ngư quình foods.",
+ "words": [
+  {
+   "word": "Đó",
+   "start": 0.6999999999999993,
+   "end": 1.14,
+   "p": 0.88
+  },
+  {
+   "word": "cũng",
+   "start": 1.14,
+   "end": 1.32,
+   "p": 0.861
+  },
+  {
+   "word": "chính",
+   "start": 1.32,
+   "end": 1.46,
+   "p": 0.95
+  },
+  {
+   "word": "là",
+   "start": 1.46,
+   "end": 1.58,
+   "p": 0.987
+  },
+  {
+   "word": "câu",
+   "start": 1.58,
+   "end": 1.8,
+   "p": 0.973
+  },
+  {
+   "word": "chuyện",
+   "start": 1.8,
+   "end": 2.08,
+   "p": 0.982
+  },
+  {
+   "word": "mà",
+   "start": 2.08,
+   "end": 2.22,
+   "p": 0.677
+  },
+  {
+   "word": "chúng",
+   "start": 2.22,
+   "end": 2.44,
+   "p": 0.997
+  },
+  {
+   "word": "ta",
+   "start": 2.44,
+   "end": 2.6,
+   "p": 0.996
+  },
+  {
+   "word": "sẽ",
+   "start": 2.6,
+   "end": 2.8,
+   "p": 0.948
+  },
+  {
+   "word": "cùng",
+   "start": 2.8,
+   "end": 2.98,
+   "p": 0.991
+  },
+  {
+   "word": "khám",
+   "start": 2.98,
+   "end": 3.24,
+   "p": 0.995
+  },
+  {
+   "word": "phá",
+   "start": 3.24,
+   "end": 3.58,
+   "p": 0.998
+  },
+  {
+   "word": "trong",
+   "start": 3.58,
+   "end": 3.9,
+   "p": 0.956
+  },
+  {
+   "word": "trường",
+   "start": 3.9,
+   "end": 4.1,
+   "p": 0.696
+  },
+  {
+   "word": "tiếp",
+   "start": 4.1,
+   "end": 4.38,
+   "p": 0.997
+  },
+  {
+   "word": "theo",
+   "start": 4.38,
+   "end": 4.9,
+   "p": 0.99
+  },
+  {
+   "word": "với",
+   "start": 4.9,
+   "end": 5.18,
+   "p": 0.862
+  },
+  {
+   "word": "ngư",
+   "start": 5.18,
+   "end": 5.4,
+   "p": 0.813
+  },
+  {
+   "word": "quình",
+   "start": 5.4,
+   "end": 5.62,
+   "p": 0.597
+  },
+  {
+   "word": "foods.",
+   "start": 5.62,
+   "end": 5.86,
+   "p": 0.747
+  }
+ ]
+}

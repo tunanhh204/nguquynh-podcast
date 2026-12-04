@@ -1,0 +1,27 @@
+[
+ {
+  "id": "1.5",
+  "speaker": "Bách",
+  "score": 1.0,
+  "start": 0.0,
+  "end": 9.94,
+  "ref_missing": [],
+  "heard_diff": []
+ },
+ {
+  "id": "4.3",
+  "speaker": "Lan",
+  "score": 0.462,
+  "start": 1.68,
+  "end": 3.26,
+  "ref_missing": [
+   "bạn đang",
+   "mật",
+   "phải không"
+  ],
+  "heard_diff": [
+   "nhỉ",
+   "cây"
+  ]
+ }
+]

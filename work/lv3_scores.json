@@ -1,0 +1,760 @@
+{
+ "1.1|line_001": {
+  "med": {
+   "score": 0.94,
+   "missing": [
+    "một vị khách mời đã kết nối"
+   ],
+   "start": 0.5999999999999988,
+   "end": 12.94
+  },
+  "lv3": {
+   "score": 0.906,
+   "missing": [
+    "foods",
+    "foods",
+    "một vị khách mời đã kết nối"
+   ],
+   "start": 0.399999999999997,
+   "end": 12.72
+  }
+ },
+ "1.1|vd1": {
+  "med": {
+   "score": 1.0,
+   "missing": [],
+   "start": 0.9399999999999997,
+   "end": 6.58
+  },
+  "lv3": {
+   "score": 0.92,
+   "missing": [
+    "foods",
+    "foods"
+   ],
+   "start": 0.7399999999999998,
+   "end": 6.4
+  }
+ },
+ "1.1|vd2": {
+  "med": {
+   "score": 1.0,
+   "missing": [],
+   "start": 0.49999999999999967,
+   "end": 9.48
+  },
+  "lv3": {
+   "score": 1.0,
+   "missing": [],
+   "start": 0.0,
+   "end": 9.34
+  }
+ },
+ "1.2|line_002": {
+  "med": {
+   "score": 0.966,
+   "missing": [
+    "quê hương mình luôn"
+   ],
+   "start": 0.9000000000000006,
+   "end": 11.92
+  },
+  "lv3": {
+   "score": 0.949,
+   "missing": [
+    "quê hương mình luôn",
+    "foods"
+   ],
+   "start": 0.8199999999999996,
+   "end": 11.74
+  }
+ },
+ "1.2|vd3": {
+  "med": {
+   "score": 1.0,
+   "missing": [],
+   "start": 0.0,
+   "end": 6.78
+  },
+  "lv3": {
+   "score": 1.0,
+   "missing": [],
+   "start": 0.0,
+   "end": 6.72
+  }
+ },
+ "1.2|vd4": {
+  "med": {
+   "score": 0.957,
+   "missing": [
+    "ấy",
+    "foods"
+   ],
+   "start": 0.5200000000000005,
+   "end": 8.84
+  },
+  "lv3": {
+   "score": 0.971,
+   "missing": [
+    "foods"
+   ],
+   "start": 0.4600000000000001,
+   "end": 8.68
+  }
+ },
+ "1.3|line_003": {
+  "med": {
+   "score": 0.948,
+   "missing": [
+    "foods",
+    "trăn trở"
+   ],
+   "start": 1.0199999999999991,
+   "end": 14.2
+  },
+  "lv3": {
+   "score": 0.966,
+   "missing": [
+    "foods",
+    "trăn"
+   ],
+   "start": 0.8999999999999988,
+   "end": 14.06
+  }
+ },
+ "1.3|vd5": {
+  "med": {
+   "score": 0.872,
+   "missing": [
+    "foods",
+    "trăn trở ấy"
+   ],
+   "start": 0.0,
+   "end": 5.08
+  },
+  "lv3": {
+   "score": 0.905,
+   "missing": [
+    "foods",
+    "trăn"
+   ],
+   "start": 0.0,
+   "end": 5.5
+  }
+ },
+ "1.3|vd6": {
+  "med": {
+   "score": 1.0,
+   "missing": [],
+   "start": 0.0,
+   "end": 9.62
+  },
+  "lv3": {
+   "score": 1.0,
+   "missing": [],
+   "start": 0.0,
+   "end": 9.52
+  }
+ },
+ "1.4|line_004": {
+  "med": {
+   "score": 1.0,
+   "missing": [],
+   "start": 1.1000000000000005,
+   "end": 8.68
+  },
+  "lv3": {
+   "score": 1.0,
+   "missing": [],
+   "start": 0.9800000000000002,
+   "end": 8.48
+  }
+ },
+ "1.4|vd7": {
+  "med": {
+   "score": 1.0,
+   "missing": [],
+   "start": 0.4600000000000001,
+   "end": 9.18
+  },
+  "lv3": {
+   "score": 1.0,
+   "missing": [],
+   "start": 0.3799999999999999,
+   "end": 9.0
+  }
+ },
+ "1.5|line_005": {
+  "med": {
+   "score": 0.977,
+   "missing": [
+    "nhỉ"
+   ],
+   "start": 0.0,
+   "end": 13.62
+  },
+  "lv3": {
+   "score": 1.0,
+   "missing": [],
+   "start": 0.0,
+   "end": 13.5
+  }
+ },
+ "1.5|vd8": {
+  "med": {
+   "score": 1.0,
+   "missing": [],
+   "start": 0.0,
+   "end": 9.94
+  },
+  "lv3": {
+   "score": 1.0,
+   "missing": [],
+   "start": 0.0,
+   "end": 9.88
+  }
+ },
+ "1.6|line_006": {
+  "med": {
+   "score": 1.0,
+   "missing": [],
+   "start": 1.0199999999999991,
+   "end": 8.96
+  },
+  "lv3": {
+   "score": 1.0,
+   "missing": [],
+   "start": 0.8800000000000001,
+   "end": 8.82
+  }
+ },
+ "1.6|vd9": {
+  "med": {
+   "score": 1.0,
+   "missing": [],
+   "start": 0.7800000000000005,
+   "end": 9.72
+  },
+  "lv3": {
+   "score": 1.0,
+   "missing": [],
+   "start": 0.74,
+   "end": 9.64
+  }
+ },
+ "1.7|line_007": {
+  "med": {
+   "score": 1.0,
+   "missing": [],
+   "start": 0.0,
+   "end": 9.52
+  },
+  "lv3": {
+   "score": 1.0,
+   "missing": [],
+   "start": 0.0,
+   "end": 9.36
+  }
+ },
+ "1.7|vd10": {
+  "med": {
+   "score": 1.0,
+   "missing": [],
+   "start": 0.0,
+   "end": 9.7
+  },
+  "lv3": {
+   "score": 1.0,
+   "missing": [],
+   "start": 0.0,
+   "end": 9.6
+  }
+ },
+ "1.8|line_008": {
+  "med": {
+   "score": 1.0,
+   "missing": [],
+   "start": 0.7200000000000004,
+   "end": 7.46
+  },
+  "lv3": {
+   "score": 1.0,
+   "missing": [],
+   "start": 0.6400000000000003,
+   "end": 7.28
+  }
+ },
+ "1.8|vd11": {
+  "med": {
+   "score": 0.98,
+   "missing": [
+    "ư"
+   ],
+   "start": 0.9600000000000002,
+   "end": 6.82
+  },
+  "lv3": {
+   "score": 1.0,
+   "missing": [],
+   "start": 0.8399999999999996,
+   "end": 6.62
+  }
+ },
+ "2.1|line_009": {
+  "med": {
+   "score": 1.0,
+   "missing": [],
+   "start": 0.8599999999999999,
+   "end": 9.5
+  },
+  "lv3": {
+   "score": 1.0,
+   "missing": [],
+   "start": 0.6400000000000003,
+   "end": 9.34
+  }
+ },
+ "2.2|line_010": {
+  "med": {
+   "score": 1.0,
+   "missing": [],
+   "start": 0.7399999999999998,
+   "end": 4.44
+  },
+  "lv3": {
+   "score": 1.0,
+   "missing": [],
+   "start": 0.5800000000000001,
+   "end": 4.28
+  }
+ },
+ "2.2|vd12": {
+  "med": {
+   "score": 1.0,
+   "missing": [],
+   "start": 0.7999999999999996,
+   "end": 4.48
+  },
+  "lv3": {
+   "score": 1.0,
+   "missing": [],
+   "start": 0.5400000000000003,
+   "end": 4.38
+  }
+ },
+ "2.3|line_011": {
+  "med": {
+   "score": 0.972,
+   "missing": [
+    "truyền"
+   ],
+   "start": 0.0,
+   "end": 13.24
+  },
+  "lv3": {
+   "score": 0.972,
+   "missing": [
+    "truyền"
+   ],
+   "start": 0.0,
+   "end": 13.08
+  }
+ },
+ "2.3|vd13": {
+  "med": {
+   "score": 1.0,
+   "missing": [],
+   "start": 0.4399999999999996,
+   "end": 4.64
+  },
+  "lv3": {
+   "score": 1.0,
+   "missing": [],
+   "start": 0.0,
+   "end": 4.06
+  }
+ },
+ "2.3|vd14": {
+  "med": {
+   "score": 1.0,
+   "missing": [],
+   "start": 0.0,
+   "end": 9.66
+  },
+  "lv3": {
+   "score": 0.986,
+   "missing": [
+    "nghiên"
+   ],
+   "start": 0.46,
+   "end": 9.52
+  }
+ },
+ "2.5|line_012": {
+  "med": {
+   "score": 0.974,
+   "missing": [
+    "lũy"
+   ],
+   "start": 0.0,
+   "end": 10.28
+  },
+  "lv3": {
+   "score": 1.0,
+   "missing": [],
+   "start": 0.0,
+   "end": 10.12
+  }
+ },
+ "2.5|vd15": {
+  "med": {
+   "score": 1.0,
+   "missing": [],
+   "start": 0.0,
+   "end": 9.9
+  },
+  "lv3": {
+   "score": 1.0,
+   "missing": [],
+   "start": 0.0,
+   "end": 9.78
+  }
+ },
+ "2.6|line_013": {
+  "med": {
+   "score": 0.98,
+   "missing": [
+    "ấy"
+   ],
+   "start": 0.0,
+   "end": 6.86
+  },
+  "lv3": {
+   "score": 0.98,
+   "missing": [
+    "ấy"
+   ],
+   "start": 0.0,
+   "end": 6.62
+  }
+ },
+ "2.6|vd16": {
+  "med": {
+   "score": 0.98,
+   "missing": [
+    "ấy"
+   ],
+   "start": 0.0,
+   "end": 7.12
+  },
+  "lv3": {
+   "score": 0.98,
+   "missing": [
+    "ấy"
+   ],
+   "start": 0.0,
+   "end": 6.96
+  }
+ },
+ "2.7|line_014": {
+  "med": {
+   "score": 1.0,
+   "missing": [],
+   "start": 0.8200000000000001,
+   "end": 9.12
+  },
+  "lv3": {
+   "score": 1.0,
+   "missing": [],
+   "start": 0.6799999999999999,
+   "end": 8.96
+  }
+ },
+ "2.7|vd17": {
+  "med": {
+   "score": 1.0,
+   "missing": [],
+   "start": 0.98,
+   "end": 9.6
+  },
+  "lv3": {
+   "score": 1.0,
+   "missing": [],
+   "start": 0.8600000000000001,
+   "end": 9.46
+  }
+ },
+ "2.7|vd18": {
+  "med": {
+   "score": 1.0,
+   "missing": [],
+   "start": 2.4400000000000004,
+   "end": 5.74
+  },
+  "lv3": {
+   "score": 1.0,
+   "missing": [],
+   "start": 2.32,
+   "end": 5.54
+  }
+ },
+ "2.8|line_015": {
+  "med": {
+   "score": 1.0,
+   "missing": [],
+   "start": 0.0,
+   "end": 5.08
+  },
+  "lv3": {
+   "score": 1.0,
+   "missing": [],
+   "start": 0.0,
+   "end": 4.92
+  }
+ },
+ "2.8|vd19": {
+  "med": {
+   "score": 1.0,
+   "missing": [],
+   "start": 0.0,
+   "end": 4.92
+  },
+  "lv3": {
+   "score": 1.0,
+   "missing": [],
+   "start": 0.0,
+   "end": 4.74
+  }
+ },
+ "2.9|line_016": {
+  "med": {
+   "score": 1.0,
+   "missing": [],
+   "start": 0.9000000000000001,
+   "end": 9.24
+  },
+  "lv3": {
+   "score": 1.0,
+   "missing": [],
+   "start": 0.0,
+   "end": 9.06
+  }
+ },
+ "2.10|line_017": {
+  "med": {
+   "score": 1.0,
+   "missing": [],
+   "start": 0.0,
+   "end": 8.52
+  },
+  "lv3": {
+   "score": 1.0,
+   "missing": [],
+   "start": 0.0,
+   "end": 8.3
+  }
+ },
+ "3.2|line_018": {
+  "med": {
+   "score": 1.0,
+   "missing": [],
+   "start": 0.0,
+   "end": 5.94
+  },
+  "lv3": {
+   "score": 1.0,
+   "missing": [],
+   "start": 0.0,
+   "end": 5.8
+  }
+ },
+ "3.2|line_019": {
+  "med": {
+   "score": 1.0,
+   "missing": [],
+   "start": 0.0,
+   "end": 5.82
+  },
+  "lv3": {
+   "score": 1.0,
+   "missing": [],
+   "start": 0.0,
+   "end": 5.68
+  }
+ },
+ "3.3|line_020": {
+  "med": {
+   "score": 1.0,
+   "missing": [],
+   "start": 0.6200000000000001,
+   "end": 5.5
+  },
+  "lv3": {
+   "score": 1.0,
+   "missing": [],
+   "start": 0.5000000000000004,
+   "end": 5.26
+  }
+ },
+ "3.4|line_021": {
+  "med": {
+   "score": 1.0,
+   "missing": [],
+   "start": 0.0,
+   "end": 13.2
+  },
+  "lv3": {
+   "score": 1.0,
+   "missing": [],
+   "start": 0.0,
+   "end": 13.06
+  }
+ },
+ "3.7|line_022": {
+  "med": {
+   "score": 1.0,
+   "missing": [],
+   "start": 1.0399999999999996,
+   "end": 11.86
+  },
+  "lv3": {
+   "score": 1.0,
+   "missing": [],
+   "start": 0.9400000000000002,
+   "end": 11.7
+  }
+ },
+ "3.8|line_023": {
+  "med": {
+   "score": 0.965,
+   "missing": [],
+   "start": 0.0,
+   "end": 11.22
+  },
+  "lv3": {
+   "score": 0.965,
+   "missing": [],
+   "start": 0.0,
+   "end": 11.02
+  }
+ },
+ "4.1|line_024": {
+  "med": {
+   "score": 1.0,
+   "missing": [],
+   "start": 0.6799999999999993,
+   "end": 7.6
+  },
+  "lv3": {
+   "score": 1.0,
+   "missing": [],
+   "start": 0.5999999999999992,
+   "end": 7.4
+  }
+ },
+ "4.2|line_025": {
+  "med": {
+   "score": 0.891,
+   "missing": [
+    "liệu rất đặc biệt với màu nâu",
+    "gián"
+   ],
+   "start": 0.0,
+   "end": 12.04
+  },
+  "lv3": {
+   "score": 0.87,
+   "missing": [
+    "liệu rất đặc biệt với màu nâu",
+    "gián óng"
+   ],
+   "start": 0.0,
+   "end": 11.48
+  }
+ },
+ "4.5|line_026": {
+  "med": {
+   "score": 0.978,
+   "missing": [
+    "ấy"
+   ],
+   "start": 0.0,
+   "end": 12.18
+  },
+  "lv3": {
+   "score": 0.978,
+   "missing": [
+    "ấy"
+   ],
+   "start": 0.0,
+   "end": 12.06
+  }
+ },
+ "4.6|line_027": {
+  "med": {
+   "score": 0.905,
+   "missing": [
+    "chương",
+    "quỳnh"
+   ],
+   "start": 0.6999999999999993,
+   "end": 5.86
+  },
+  "lv3": {
+   "score": 0.952,
+   "missing": [
+    "foods"
+   ],
+   "start": 0.620000000000001,
+   "end": 5.68
+  }
+ },
+ "5.1|line_028": {
+  "med": {
+   "score": 0.957,
+   "missing": [
+    "foods"
+   ],
+   "start": 0.0,
+   "end": 6.18
+  },
+  "lv3": {
+   "score": 0.957,
+   "missing": [
+    "foods"
+   ],
+   "start": 0.0,
+   "end": 5.94
+  }
+ },
+ "5.2|line_029": {
+  "med": {
+   "score": 0.989,
+   "missing": [],
+   "start": 0.9400000000000004,
+   "end": 13.22
+  },
+  "lv3": {
+   "score": 0.989,
+   "missing": [],
+   "start": 0.8199999999999996,
+   "end": 13.04
+  }
+ },
+ "5.3|line_030": {
+  "med": {
+   "score": 1.0,
+   "missing": [],
+   "start": 0.0,
+   "end": 6.5
+  },
+  "lv3": {
+   "score": 0.95,
+   "missing": [
+    "foods"
+   ],
+   "start": 0.8200000000000001,
+   "end": 6.3
+  }
+ }
+}

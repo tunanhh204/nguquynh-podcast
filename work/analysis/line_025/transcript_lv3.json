@@ -1,0 +1,263 @@
+{
+ "text": "Đúng vậy, qua thời gian, con người đã phát triển nhiều phương pháp chế biến mía để tạo ra những sản phẩm khác nhau, trong đó có một nguyên cánh rán ong ánh, vị ngọt đậm đậm đà và hương thơm rất riêng.",
+ "words": [
+  {
+   "word": "Đúng",
+   "start": 0.0,
+   "end": 0.5,
+   "p": 0.983
+  },
+  {
+   "word": "vậy,",
+   "start": 0.5,
+   "end": 0.66,
+   "p": 1.0
+  },
+  {
+   "word": "qua",
+   "start": 0.82,
+   "end": 1.28,
+   "p": 1.0
+  },
+  {
+   "word": "thời",
+   "start": 1.28,
+   "end": 1.46,
+   "p": 1.0
+  },
+  {
+   "word": "gian,",
+   "start": 1.46,
+   "end": 1.82,
+   "p": 1.0
+  },
+  {
+   "word": "con",
+   "start": 1.84,
+   "end": 2.08,
+   "p": 1.0
+  },
+  {
+   "word": "người",
+   "start": 2.08,
+   "end": 2.3,
+   "p": 1.0
+  },
+  {
+   "word": "đã",
+   "start": 2.3,
+   "end": 2.46,
+   "p": 1.0
+  },
+  {
+   "word": "phát",
+   "start": 2.46,
+   "end": 2.64,
+   "p": 1.0
+  },
+  {
+   "word": "triển",
+   "start": 2.64,
+   "end": 2.88,
+   "p": 1.0
+  },
+  {
+   "word": "nhiều",
+   "start": 2.88,
+   "end": 3.04,
+   "p": 1.0
+  },
+  {
+   "word": "phương",
+   "start": 3.04,
+   "end": 3.34,
+   "p": 1.0
+  },
+  {
+   "word": "pháp",
+   "start": 3.34,
+   "end": 3.56,
+   "p": 1.0
+  },
+  {
+   "word": "chế",
+   "start": 3.56,
+   "end": 3.74,
+   "p": 1.0
+  },
+  {
+   "word": "biến",
+   "start": 3.74,
+   "end": 3.9,
+   "p": 1.0
+  },
+  {
+   "word": "mía",
+   "start": 3.9,
+   "end": 4.16,
+   "p": 0.998
+  },
+  {
+   "word": "để",
+   "start": 4.16,
+   "end": 4.5,
+   "p": 0.998
+  },
+  {
+   "word": "tạo",
+   "start": 4.5,
+   "end": 4.82,
+   "p": 1.0
+  },
+  {
+   "word": "ra",
+   "start": 4.82,
+   "end": 4.88,
+   "p": 1.0
+  },
+  {
+   "word": "những",
+   "start": 4.88,
+   "end": 5.1,
+   "p": 1.0
+  },
+  {
+   "word": "sản",
+   "start": 5.1,
+   "end": 5.3,
+   "p": 1.0
+  },
+  {
+   "word": "phẩm",
+   "start": 5.3,
+   "end": 5.54,
+   "p": 1.0
+  },
+  {
+   "word": "khác",
+   "start": 5.54,
+   "end": 5.64,
+   "p": 1.0
+  },
+  {
+   "word": "nhau,",
+   "start": 5.64,
+   "end": 5.96,
+   "p": 1.0
+  },
+  {
+   "word": "trong",
+   "start": 6.02,
+   "end": 6.44,
+   "p": 1.0
+  },
+  {
+   "word": "đó",
+   "start": 6.44,
+   "end": 6.66,
+   "p": 1.0
+  },
+  {
+   "word": "có",
+   "start": 6.66,
+   "end": 6.88,
+   "p": 1.0
+  },
+  {
+   "word": "một",
+   "start": 6.88,
+   "end": 7.02,
+   "p": 0.997
+  },
+  {
+   "word": "nguyên",
+   "start": 7.02,
+   "end": 7.22,
+   "p": 1.0
+  },
+  {
+   "word": "cánh",
+   "start": 7.22,
+   "end": 7.46,
+   "p": 0.999
+  },
+  {
+   "word": "rán",
+   "start": 7.46,
+   "end": 7.7,
+   "p": 0.944
+  },
+  {
+   "word": "ong",
+   "start": 7.7,
+   "end": 7.94,
+   "p": 0.667
+  },
+  {
+   "word": "ánh,",
+   "start": 7.94,
+   "end": 8.18,
+   "p": 0.989
+  },
+  {
+   "word": "vị",
+   "start": 8.22,
+   "end": 8.6,
+   "p": 1.0
+  },
+  {
+   "word": "ngọt",
+   "start": 8.6,
+   "end": 8.9,
+   "p": 1.0
+  },
+  {
+   "word": "đậm",
+   "start": 8.9,
+   "end": 9.12,
+   "p": 0.997
+  },
+  {
+   "word": "đậm",
+   "start": 9.12,
+   "end": 9.52,
+   "p": 0.819
+  },
+  {
+   "word": "đà",
+   "start": 9.52,
+   "end": 9.86,
+   "p": 1.0
+  },
+  {
+   "word": "và",
+   "start": 9.86,
+   "end": 10.1,
+   "p": 0.992
+  },
+  {
+   "word": "hương",
+   "start": 10.1,
+   "end": 10.6,
+   "p": 1.0
+  },
+  {
+   "word": "thơm",
+   "start": 10.6,
+   "end": 10.94,
+   "p": 1.0
+  },
+  {
+   "word": "rất",
+   "start": 10.94,
+   "end": 11.08,
+   "p": 0.999
+  },
+  {
+   "word": "riêng.",
+   "start": 11.08,
+   "end": 11.48,
+   "p": 1.0
+  }
+ ]
+}

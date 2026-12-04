@@ -1,0 +1,8 @@
+frame=    0 fps=0.0 q=-0.0 size=       0kB time=00:00:00.20 bitrate=   0.0kbits/s speed=1.09x    [silencedetect @ 0x55da54fe8500] silence_start: 0
+[silencedetect @ 0x55da54fe8500] silence_end: 0.484646 | silence_duration: 0.484646
+frame=   48 fps=0.0 q=-0.0 size=N/A time=00:00:02.00 bitrate=N/A speed=2.81x    frame=   77 fps= 62 q=-0.0 size=N/A time=00:00:03.16 bitrate=N/A speed=2.57x    [silencedetect @ 0x55da54fe8500] silence_start: 3.57256
+[silencedetect @ 0x55da54fe8500] silence_end: 4.07406 | silence_duration: 0.5015
+frame=  106 fps= 60 q=-0.0 size=N/A time=00:00:04.41 bitrate=N/A speed=2.52x    frame=  143 fps= 63 q=-0.0 size=N/A time=00:00:05.91 bitrate=N/A speed=2.62x    [silencedetect @ 0x55da54fe8500] silence_start: 5.93417
+[silencedetect @ 0x55da54fe8500] silence_end: 6.60775 | silence_duration: 0.673583
+[Parsed_volumedetect_1 @ 0x55da55079740] mean_volume: -21.5 dB
+[Parsed_volumedetect_1 @ 0x55da55079740] max_volume: -3.8 dB

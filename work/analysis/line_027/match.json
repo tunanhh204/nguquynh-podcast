@@ -1,0 +1,17 @@
+[
+ {
+  "id": "4.6",
+  "speaker": "Bách",
+  "score": 0.905,
+  "start": 0.7,
+  "end": 5.86,
+  "ref_missing": [
+   "chương",
+   "quỳnh"
+  ],
+  "heard_diff": [
+   "trường",
+   "quình"
+  ]
+ }
+]

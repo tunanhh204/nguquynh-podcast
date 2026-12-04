@@ -1,0 +1,149 @@
+{
+ "text": "Thế thì làm sao con người thời đó lại nhận ra trong thân cây có vị ngọt để lựa chọn và trồng trọt nhỉ?",
+ "words": [
+  {
+   "word": "Thế",
+   "start": 0.0,
+   "end": 0.84,
+   "p": 0.988
+  },
+  {
+   "word": "thì",
+   "start": 0.84,
+   "end": 0.92,
+   "p": 1.0
+  },
+  {
+   "word": "làm",
+   "start": 0.92,
+   "end": 1.1,
+   "p": 1.0
+  },
+  {
+   "word": "sao",
+   "start": 1.1,
+   "end": 1.36,
+   "p": 1.0
+  },
+  {
+   "word": "con",
+   "start": 1.36,
+   "end": 1.54,
+   "p": 0.999
+  },
+  {
+   "word": "người",
+   "start": 1.54,
+   "end": 1.76,
+   "p": 1.0
+  },
+  {
+   "word": "thời",
+   "start": 1.76,
+   "end": 1.94,
+   "p": 0.999
+  },
+  {
+   "word": "đó",
+   "start": 1.94,
+   "end": 2.18,
+   "p": 1.0
+  },
+  {
+   "word": "lại",
+   "start": 2.18,
+   "end": 2.4,
+   "p": 0.999
+  },
+  {
+   "word": "nhận",
+   "start": 2.4,
+   "end": 2.7,
+   "p": 1.0
+  },
+  {
+   "word": "ra",
+   "start": 2.7,
+   "end": 2.96,
+   "p": 1.0
+  },
+  {
+   "word": "trong",
+   "start": 2.96,
+   "end": 3.26,
+   "p": 0.998
+  },
+  {
+   "word": "thân",
+   "start": 3.26,
+   "end": 3.56,
+   "p": 1.0
+  },
+  {
+   "word": "cây",
+   "start": 3.56,
+   "end": 3.88,
+   "p": 1.0
+  },
+  {
+   "word": "có",
+   "start": 3.88,
+   "end": 4.12,
+   "p": 0.977
+  },
+  {
+   "word": "vị",
+   "start": 4.12,
+   "end": 4.54,
+   "p": 1.0
+  },
+  {
+   "word": "ngọt",
+   "start": 4.54,
+   "end": 4.98,
+   "p": 1.0
+  },
+  {
+   "word": "để",
+   "start": 4.98,
+   "end": 5.42,
+   "p": 0.998
+  },
+  {
+   "word": "lựa",
+   "start": 5.42,
+   "end": 5.7,
+   "p": 1.0
+  },
+  {
+   "word": "chọn",
+   "start": 5.7,
+   "end": 6.04,
+   "p": 1.0
+  },
+  {
+   "word": "và",
+   "start": 6.04,
+   "end": 6.22,
+   "p": 0.999
+  },
+  {
+   "word": "trồng",
+   "start": 6.22,
+   "end": 6.48,
+   "p": 0.993
+  },
+  {
+   "word": "trọt",
+   "start": 6.48,
+   "end": 6.8,
+   "p": 0.983
+  },
+  {
+   "word": "nhỉ?",
+   "start": 6.8,
+   "end": 6.96,
+   "p": 0.994
+  }
+ ]
+}

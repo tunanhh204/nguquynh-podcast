@@ -1,0 +1,35 @@
+{
+    "programs": [
+
+    ],
+    "streams": [
+        {
+            "index": 0,
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1920,
+            "height": 1080,
+            "pix_fmt": "yuv420p",
+            "r_frame_rate": "24/1",
+            "avg_frame_rate": "24/1",
+            "duration": "8.000000",
+            "nb_frames": "192"
+        },
+        {
+            "index": 1,
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "sample_rate": "48000",
+            "channels": 2,
+            "r_frame_rate": "0/0",
+            "avg_frame_rate": "0/0",
+            "duration": "8.042667",
+            "nb_frames": "377"
+        }
+    ],
+    "format": {
+        "duration": "8.042667",
+        "size": "4447563",
+        "bit_rate": "4423968"
+    }
+}

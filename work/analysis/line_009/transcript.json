@@ -1,0 +1,179 @@
+{
+ "text": "Theo các nghiên cứu di truyền, cây mía trồng ngày nay có nguồn gốc từ những loài mía hoang dại, trong đó có một loài mang tên Saccharum robustum.",
+ "words": [
+  {
+   "word": "Theo",
+   "start": 0.8599999999999999,
+   "end": 1.3,
+   "p": 0.945
+  },
+  {
+   "word": "các",
+   "start": 1.3,
+   "end": 1.5,
+   "p": 0.984
+  },
+  {
+   "word": "nghiên",
+   "start": 1.5,
+   "end": 1.72,
+   "p": 0.994
+  },
+  {
+   "word": "cứu",
+   "start": 1.72,
+   "end": 1.94,
+   "p": 1.0
+  },
+  {
+   "word": "di",
+   "start": 1.94,
+   "end": 2.14,
+   "p": 0.975
+  },
+  {
+   "word": "truyền,",
+   "start": 2.14,
+   "end": 2.62,
+   "p": 0.851
+  },
+  {
+   "word": "cây",
+   "start": 2.82,
+   "end": 2.92,
+   "p": 0.998
+  },
+  {
+   "word": "mía",
+   "start": 2.92,
+   "end": 3.14,
+   "p": 0.983
+  },
+  {
+   "word": "trồng",
+   "start": 3.14,
+   "end": 3.36,
+   "p": 0.936
+  },
+  {
+   "word": "ngày",
+   "start": 3.36,
+   "end": 3.6,
+   "p": 0.978
+  },
+  {
+   "word": "nay",
+   "start": 3.6,
+   "end": 3.82,
+   "p": 0.988
+  },
+  {
+   "word": "có",
+   "start": 3.82,
+   "end": 4.04,
+   "p": 0.993
+  },
+  {
+   "word": "nguồn",
+   "start": 4.04,
+   "end": 4.26,
+   "p": 0.998
+  },
+  {
+   "word": "gốc",
+   "start": 4.26,
+   "end": 4.46,
+   "p": 0.993
+  },
+  {
+   "word": "từ",
+   "start": 4.46,
+   "end": 4.68,
+   "p": 0.989
+  },
+  {
+   "word": "những",
+   "start": 4.68,
+   "end": 4.9,
+   "p": 0.998
+  },
+  {
+   "word": "loài",
+   "start": 4.9,
+   "end": 5.08,
+   "p": 0.777
+  },
+  {
+   "word": "mía",
+   "start": 5.08,
+   "end": 5.32,
+   "p": 0.998
+  },
+  {
+   "word": "hoang",
+   "start": 5.32,
+   "end": 5.66,
+   "p": 0.973
+  },
+  {
+   "word": "dại,",
+   "start": 5.66,
+   "end": 6.04,
+   "p": 0.952
+  },
+  {
+   "word": "trong",
+   "start": 6.38,
+   "end": 6.52,
+   "p": 0.991
+  },
+  {
+   "word": "đó",
+   "start": 6.52,
+   "end": 6.8,
+   "p": 0.999
+  },
+  {
+   "word": "có",
+   "start": 6.8,
+   "end": 6.98,
+   "p": 0.988
+  },
+  {
+   "word": "một",
+   "start": 6.98,
+   "end": 7.16,
+   "p": 0.925
+  },
+  {
+   "word": "loài",
+   "start": 7.16,
+   "end": 7.46,
+   "p": 0.986
+  },
+  {
+   "word": "mang",
+   "start": 7.46,
+   "end": 7.68,
+   "p": 0.998
+  },
+  {
+   "word": "tên",
+   "start": 7.68,
+   "end": 8.18,
+   "p": 0.998
+  },
+  {
+   "word": "Saccharum",
+   "start": 8.18,
+   "end": 8.9,
+   "p": 0.768
+  },
+  {
+   "word": "robustum.",
+   "start": 8.9,
+   "end": 9.5,
+   "p": 0.987
+  }
+ ]
+}

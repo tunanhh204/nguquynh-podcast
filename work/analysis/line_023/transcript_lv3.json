@@ -1,0 +1,269 @@
+{
+ "text": "Chính xác và có một điều còn thú vị hơn nữa, con người không chỉ tìm ra vị ngọt trong thân mía, mà còn từng bước khám phá cách khai thác, chế biến và lưu giữ và lưu giữ vị ngọt tự nhiên ấy.",
+ "words": [
+  {
+   "word": "Chính",
+   "start": 0.0,
+   "end": 0.54,
+   "p": 0.991
+  },
+  {
+   "word": "xác",
+   "start": 0.54,
+   "end": 0.84,
+   "p": 1.0
+  },
+  {
+   "word": "và",
+   "start": 0.84,
+   "end": 1.2,
+   "p": 0.589
+  },
+  {
+   "word": "có",
+   "start": 1.2,
+   "end": 1.46,
+   "p": 0.998
+  },
+  {
+   "word": "một",
+   "start": 1.46,
+   "end": 1.6,
+   "p": 0.983
+  },
+  {
+   "word": "điều",
+   "start": 1.6,
+   "end": 1.78,
+   "p": 1.0
+  },
+  {
+   "word": "còn",
+   "start": 1.78,
+   "end": 1.9,
+   "p": 0.999
+  },
+  {
+   "word": "thú",
+   "start": 1.9,
+   "end": 2.12,
+   "p": 1.0
+  },
+  {
+   "word": "vị",
+   "start": 2.12,
+   "end": 2.24,
+   "p": 1.0
+  },
+  {
+   "word": "hơn",
+   "start": 2.24,
+   "end": 2.36,
+   "p": 1.0
+  },
+  {
+   "word": "nữa,",
+   "start": 2.36,
+   "end": 2.56,
+   "p": 1.0
+  },
+  {
+   "word": "con",
+   "start": 2.72,
+   "end": 3.24,
+   "p": 0.978
+  },
+  {
+   "word": "người",
+   "start": 3.24,
+   "end": 3.46,
+   "p": 1.0
+  },
+  {
+   "word": "không",
+   "start": 3.46,
+   "end": 3.68,
+   "p": 1.0
+  },
+  {
+   "word": "chỉ",
+   "start": 3.68,
+   "end": 3.88,
+   "p": 1.0
+  },
+  {
+   "word": "tìm",
+   "start": 3.88,
+   "end": 4.14,
+   "p": 1.0
+  },
+  {
+   "word": "ra",
+   "start": 4.14,
+   "end": 4.26,
+   "p": 0.862
+  },
+  {
+   "word": "vị",
+   "start": 4.26,
+   "end": 4.44,
+   "p": 1.0
+  },
+  {
+   "word": "ngọt",
+   "start": 4.44,
+   "end": 4.7,
+   "p": 1.0
+  },
+  {
+   "word": "trong",
+   "start": 4.7,
+   "end": 4.84,
+   "p": 1.0
+  },
+  {
+   "word": "thân",
+   "start": 4.84,
+   "end": 5.02,
+   "p": 0.999
+  },
+  {
+   "word": "mía,",
+   "start": 5.02,
+   "end": 5.22,
+   "p": 0.998
+  },
+  {
+   "word": "mà",
+   "start": 5.34,
+   "end": 5.84,
+   "p": 0.999
+  },
+  {
+   "word": "còn",
+   "start": 5.84,
+   "end": 6.0,
+   "p": 1.0
+  },
+  {
+   "word": "từng",
+   "start": 6.0,
+   "end": 6.34,
+   "p": 1.0
+  },
+  {
+   "word": "bước",
+   "start": 6.34,
+   "end": 6.52,
+   "p": 1.0
+  },
+  {
+   "word": "khám",
+   "start": 6.52,
+   "end": 6.76,
+   "p": 1.0
+  },
+  {
+   "word": "phá",
+   "start": 6.76,
+   "end": 7.06,
+   "p": 1.0
+  },
+  {
+   "word": "cách",
+   "start": 7.06,
+   "end": 7.24,
+   "p": 0.998
+  },
+  {
+   "word": "khai",
+   "start": 7.24,
+   "end": 7.54,
+   "p": 1.0
+  },
+  {
+   "word": "thác,",
+   "start": 7.54,
+   "end": 7.82,
+   "p": 1.0
+  },
+  {
+   "word": "chế",
+   "start": 7.86,
+   "end": 8.12,
+   "p": 1.0
+  },
+  {
+   "word": "biến",
+   "start": 8.12,
+   "end": 8.42,
+   "p": 1.0
+  },
+  {
+   "word": "và",
+   "start": 8.42,
+   "end": 8.68,
+   "p": 0.977
+  },
+  {
+   "word": "lưu",
+   "start": 8.68,
+   "end": 8.94,
+   "p": 1.0
+  },
+  {
+   "word": "giữ",
+   "start": 8.94,
+   "end": 9.22,
+   "p": 1.0
+  },
+  {
+   "word": "và",
+   "start": 9.22,
+   "end": 9.48,
+   "p": 0.492
+  },
+  {
+   "word": "lưu",
+   "start": 9.48,
+   "end": 9.88,
+   "p": 1.0
+  },
+  {
+   "word": "giữ",
+   "start": 9.88,
+   "end": 10.14,
+   "p": 1.0
+  },
+  {
+   "word": "vị",
+   "start": 10.14,
+   "end": 10.26,
+   "p": 1.0
+  },
+  {
+   "word": "ngọt",
+   "start": 10.26,
+   "end": 10.52,
+   "p": 1.0
+  },
+  {
+   "word": "tự",
+   "start": 10.52,
+   "end": 10.7,
+   "p": 1.0
+  },
+  {
+   "word": "nhiên",
+   "start": 10.7,
+   "end": 10.9,
+   "p": 1.0
+  },
+  {
+   "word": "ấy.",
+   "start": 10.9,
+   "end": 11.02,
+   "p": 0.999
+  }
+ ]
+}

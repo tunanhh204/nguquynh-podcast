@@ -1,0 +1,450 @@
+{
+ "_note": "Ánh xạ ứng viên clip cho từng đoạn DOCX, xác định từ âm thanh thực tế (2 lượt ASR + năng lượng) và hình ảnh. speech_end ghi đè khi sau câu còn tiếng không lời.",
+ "entries": {
+  "1.1": {
+   "candidates": [
+    {
+     "clip": "line_001",
+     "speech_end": 12.75,
+     "visual": "Toàn cảnh 2 người, Bách nói, Lan nghe ngậm miệng. Sạch.",
+     "verdict": "THIẾU CỤM \"một vị khách mời đã kết nối\" (đã kiểm chứng)"
+    },
+    {
+     "clip": "vd1",
+     "part": "nửa đầu, đến \"…thành viên của Ngư Quỳnh Foods\"",
+     "part_text": "Xin chào quý vị và các bạn đang theo dõi kênh podcast của Ngư Quỳnh Foods! Mình là Bách – thành viên của Ngư Quỳnh Foods.",
+     "visual": "Toàn cảnh 2 người, cùng khung với line_001. Sạch.",
+     "verdict": "đủ phần đầu"
+    },
+    {
+     "clip": "vd2",
+     "part": "nửa sau, từ \"Đồng hành cùng chúng ta…\"",
+     "part_text": "Đồng hành cùng chúng ta hôm nay là bạn Lan, một vị khách mời đã kết nối với chương trình để gửi gắm những thắc mắc thú vị xoay quanh các nguyên liệu truyền thống quen thuộc.",
+     "visual": "Toàn cảnh 2 người, cùng khung. Sạch.",
+     "verdict": "đủ phần sau"
+    }
+   ],
+   "recommend": "**vd1 + vd2** (đủ lời). line_001 thiếu chữ → loại. Điểm nối vd1→vd2 cùng khung toàn cảnh: tư thế lệch nhẹ (jump cut), cần anh/chị xem duyệt."
+  },
+  "1.2": {
+   "candidates": [
+    {
+     "clip": "line_002",
+     "visual": "Toàn cảnh 2 người, Lan nói, Bách nghe không mấp máy. Sạch.",
+     "verdict": "THIẾU CỤM \"quê hương, mình luôn\" (đã kiểm chứng)"
+    },
+    {
+     "clip": "vd3",
+     "part": "nửa đầu, đến \"…dân dã của quê hương\"",
+     "part_text": "Lan xin chào Bách và chào tất cả các bạn khán giả! Thật sự là khi thưởng thức những hương vị dân dã của quê hương,",
+     "visual": "Toàn cảnh 2 người. Sạch.",
+     "verdict": "đủ phần đầu"
+    },
+    {
+     "clip": "vd4",
+     "part": "nửa sau, từ \"mình luôn có…\"",
+     "part_text": "mình luôn có rất nhiều điều tò mò về câu chuyện đằng sau các nguyên liệu ấy, nên hôm nay rất vui khi được đến đây để trực tiếp hỏi Bách và Ngư Quỳnh Foods.",
+     "visual": "Toàn cảnh 2 người. Sạch.",
+     "verdict": "đủ phần sau (ASR2 khớp 100%; ASR1 nghi thiếu \"ấy\" – chỉ 1 model)"
+    }
+   ],
+   "recommend": "**vd3 + vd4**. line_002 thiếu chữ → loại. Jump cut cùng khung tại điểm nối, cần duyệt."
+  },
+  "1.3": {
+   "candidates": [
+    {
+     "clip": "line_003",
+     "visual": "Toàn cảnh 2 người, Bách nói. Lời bắt đầu ngay trong lúc quay đầu (0–0,4s).",
+     "verdict": "đủ lời"
+    },
+    {
+     "clip": "vd5",
+     "part": "nửa đầu, đến \"…những trăn trở ấy\"",
+     "part_text": "Bách và Ngư Quỳnh Foods rất sẵn lòng giải đáp cùng Lan! Và để mở đầu cho những trăn trở ấy,",
+     "visual": "Toàn cảnh 2 người. Lời bắt đầu 0,02s (trùng lúc quay đầu).",
+     "verdict": "đủ phần đầu"
+    },
+    {
+     "clip": "vd6",
+     "part": "nửa sau, từ \"tập đầu tiên…\"",
+     "part_text": "tập đầu tiên hôm nay sẽ đưa chúng ta khám phá chủ đề về một loại cây vô cùng gần gũi với làng quê Việt Nam: Hành trình nguồn gốc và sự phát triển của cây mía.",
+     "visual": "Toàn cảnh 2 người. Sạch.",
+     "verdict": "đủ phần sau"
+    }
+   ],
+   "recommend": "**line_003** (đủ lời trong 1 clip liền, không cần nối). vd5+vd6 làm dự phòng."
+  },
+  "1.4": {
+   "candidates": [
+    {
+     "clip": "line_004",
+     "visual": "Toàn cảnh 2 người, Lan nói. Sạch.",
+     "verdict": "đủ lời"
+    },
+    {
+     "clip": "vd7",
+     "visual": "Toàn cảnh 2 người, Lan nói. Sạch.",
+     "verdict": "đủ lời"
+    }
+   ],
+   "recommend": "**line_004** (r=0,62 so với vd7 0,42). vd7 dự phòng."
+  },
+  "1.5": {
+   "candidates": [
+    {
+     "clip": "line_005",
+     "visual": "Trung cảnh 2 người, Bách nói. Sạch.",
+     "verdict": "đủ lời"
+    },
+    {
+     "clip": "vd8",
+     "visual": "Trung cảnh 2 người, Bách nói. Sạch.",
+     "verdict": "đủ lời"
+    }
+   ],
+   "recommend": "**vd8** (r=0,45 so với 0,38). line_005 dự phòng."
+  },
+  "1.6": {
+   "candidates": [
+    {
+     "clip": "line_006",
+     "visual": "Trung cảnh 2 người, Lan nói. Sạch.",
+     "verdict": "đủ lời"
+    },
+    {
+     "clip": "vd9",
+     "visual": "Trung cảnh 2 người, Lan nói. Sạch.",
+     "verdict": "đủ lời"
+    }
+   ],
+   "recommend": "**line_006** (khẩu hình rõ hơn vd9)."
+  },
+  "1.7": {
+   "candidates": [
+    {
+     "clip": "line_007",
+     "speech_end": 9.45,
+     "visual": "Toàn cảnh 2 người, Bách nói. Có tiếng không lời 10,5–10,9s sau câu.",
+     "verdict": "đủ lời"
+    },
+    {
+     "clip": "vd10",
+     "visual": "Toàn cảnh 2 người, Bách nói. Sạch.",
+     "verdict": "đủ lời"
+    }
+   ],
+   "recommend": "**vd10** (r=0,52 so với 0,45). line_007 dự phòng."
+  },
+  "1.8": {
+   "candidates": [
+    {
+     "clip": "line_008",
+     "visual": "Trung cận Lan (ngang eo). Sạch.",
+     "verdict": "đủ lời"
+    },
+    {
+     "clip": "vd11",
+     "visual": "CẬN CẢNH thật Lan, góc chéo. Sạch.",
+     "verdict": "đủ lời"
+    }
+   ],
+   "recommend": "**vd11** (cận thật, r=0,71). line_008 dự phòng."
+  },
+  "2.1": {
+   "candidates": [
+    {
+     "clip": "line_009",
+     "visual": "B-roll mía hoang trong rừng sương mù, 2 shot. Sạch.",
+     "verdict": "đủ lời (giọng đọc ngoài hình)"
+    }
+   ],
+   "recommend": "**line_009** (nguồn duy nhất)."
+  },
+  "2.2": {
+   "candidates": [
+    {
+     "clip": "line_010",
+     "visual": "Trung cảnh 2 người, Lan nói. Sạch.",
+     "verdict": "đủ lời"
+    },
+    {
+     "clip": "vd12",
+     "visual": "Trung cảnh 2 người, Lan nói. Bách mở miệng ở ~4,5s.",
+     "verdict": "đủ lời"
+    }
+   ],
+   "recommend": "**line_010** (không có lỗi người nghe). vd12 dự phòng, OUT ≤ 4,48s."
+  },
+  "2.3": {
+   "candidates": [
+    {
+     "clip": "line_011",
+     "visual": "B-roll flycam rừng + sông; 6,5–10s chồng mờ 2 lớp cảnh phòng thí nghiệm (lỗi hình).",
+     "verdict": "khác DOCX: \"di chuyển\" thay \"di truyền\" @6,0s (2 ASR + thanh điệu khác vd14), thừa \"mía\" @8,9s (2 ASR)"
+    },
+    {
+     "clip": "vd13",
+     "part": "câu 1 \"Có một nghiên cứu… năm 2025\"",
+     "part_text": "Có một nghiên cứu rất đáng chú ý được công bố trên tạp chí Cell năm 2025.",
+     "visual": "CẬN CẢNH thật Bách. Sạch.",
+     "verdict": "đủ câu 1"
+    },
+    {
+     "clip": "vd14",
+     "part": "câu 2 \"Nghiên cứu này phân tích… 8.000 năm trước\"",
+     "part_text": "Nghiên cứu này phân tích dữ liệu di truyền của 390 mẫu mía và đưa ra bằng chứng cho thấy cây mía đã được thuần hóa tại khu vực New Guinea vào khoảng 8.000 năm trước.",
+     "visual": "B-roll phòng thí nghiệm (tay găng xanh, ống mẫu lá mía). Sạch. **vd14.mp4 = video.mp4** (1 file duy nhất, SHA-256 2461d311…4d21).",
+     "verdict": "đủ câu 2, đọc đúng \"di truyền\" (giọng đọc ngoài hình). Bản thu khác line_011 (tương quan âm 0,27)"
+    }
+   ],
+   "recommend": "**vd13 → vd14 (= video.mp4)** (đúng cấu trúc DOCX; tránh lỗi chồng mờ và phát âm của line_011). line_011: LOẠI."
+  },
+  "2.4": {
+   "candidates": [],
+   "recommend": ""
+  },
+  "2.5": {
+   "candidates": [
+    {
+     "clip": "line_012",
+     "visual": "B-roll mía hoang; viền đen 0–2,375s trong khi lời bắt đầu 0,19s.",
+     "verdict": "đủ lời"
+    },
+    {
+     "clip": "vd15",
+     "visual": "B-roll mía hoang, lia từ gốc lên ngọn. Không viền đen.",
+     "verdict": "đủ lời"
+    }
+   ],
+   "recommend": "**vd15** (cùng lời, không viền đen). line_012: DỰ PHÒNG."
+  },
+  "2.6": {
+   "candidates": [
+    {
+     "clip": "line_013",
+     "visual": "Trung cận Lan. Sạch.",
+     "verdict": "thiếu chữ \"ấy\" @3,9s (2 ASR). Ý câu không đổi"
+    },
+    {
+     "clip": "vd16",
+     "visual": "CẬN CẢNH Lan, máy di chuyển vòng nhẹ.",
+     "verdict": "thiếu chữ \"ấy\" @3,9s (2 ASR). Ý câu không đổi"
+    }
+   ],
+   "recommend": "**line_013** (theo bảng cỡ cảnh). Cả 2 bản thiếu chữ \"ấy\"."
+  },
+  "2.7": {
+   "candidates": [
+    {
+     "clip": "line_014",
+     "visual": "Trung cận Bách. Không có B-roll bên trong.",
+     "verdict": "đủ lời"
+    },
+    {
+     "clip": "vd17",
+     "visual": "CẬN CẢNH Bách, máy đẩy vào. Sạch.",
+     "verdict": "đủ lời"
+    },
+    {
+     "clip": "vd18",
+     "part": "giọng đọc nửa sau \"phát hiện một số cây…\"",
+     "part_text": "phát hiện một số cây có phần ruột ngọt hơn những cây khác.",
+     "visual": "B-roll tay tước thân mía, cận ruột trắng. Sạch.",
+     "verdict": "chỉ có nửa câu sau, thiếu đầu câu → chỉ dùng HÌNH"
+    }
+   ],
+   "recommend": "**vd17 (tiếng + hình) → đè hình vd18 nguồn 0–4,30s** lên nửa sau câu (chờ duyệt). Hình bẻ mía và ruột mía khớp đúng \"phát hiện… phần ruột ngọt hơn\"."
+  },
+  "2.8": {
+   "candidates": [
+    {
+     "clip": "line_015",
+     "visual": "Trung cận Lan. Lời bắt đầu trong lúc quay đầu.",
+     "verdict": "đủ lời"
+    },
+    {
+     "clip": "vd19",
+     "visual": "CẬN CẢNH Lan. Lời bắt đầu 0,07s trong lúc quay đầu.",
+     "verdict": "đủ lời"
+    }
+   ],
+   "recommend": "**vd19** (khẩu hình tốt hơn: r=0,56 so với 0,24)."
+  },
+  "2.9": {
+   "candidates": [
+    {
+     "clip": "line_016",
+     "visual": "Trung cảnh 2 người, Bách nói. Không có B-roll bên trong.",
+     "verdict": "đủ lời"
+    }
+   ],
+   "recommend": "**line_016**. B-roll \"chọn cây, cắt hom, trồng hom\": không có → nhóm C1."
+  },
+  "2.10": {
+   "candidates": [
+    {
+     "clip": "line_017",
+     "visual": "Trung cảnh 2 người, Lan nói. Sạch.",
+     "verdict": "đủ lời"
+    }
+   ],
+   "recommend": "**line_017**."
+  },
+  "2.11": {
+   "candidates": [],
+   "recommend": ""
+  },
+  "3.1": {
+   "candidates": [],
+   "recommend": ""
+  },
+  "3.2": {
+   "candidates": [
+    {
+     "clip": "line_018",
+     "part": "câu 1",
+     "speech_end": 5.95,
+     "part_text": "Theo những cuộc di cư của con người, mía dần dần được mang đến nhiều hòn đảo ở khu vực Thái Bình Dương.",
+     "visual": "B-roll flycam đảo nhiệt đới → cụm mía trên đồi. Sạch.",
+     "verdict": "đủ câu 1"
+    },
+    {
+     "clip": "line_019",
+     "part": "câu 2",
+     "part_text": "Sau đó, cây mía tiếp tục được đưa đến những vùng đất khác, trong đó có châu Á lục địa.",
+     "visual": "B-roll đồng cỏ mía có bông; viền đen 0–2,583s, lời bắt đầu 0,48s.",
+     "verdict": "đủ câu 2"
+    }
+   ],
+   "recommend": "**line_018 → line_019**. line_019 viền đen 0–2,583s: chưa xử lý, chờ chọn phương án (ảnh so sánh trong work/compare/line019/). Bản đồ → nhóm C5."
+  },
+  "3.3": {
+   "candidates": [
+    {
+     "clip": "line_020",
+     "visual": "Trung cảnh 2 người, Lan nói. Sạch.",
+     "verdict": "đủ lời"
+    }
+   ],
+   "recommend": "**line_020**."
+  },
+  "3.4": {
+   "candidates": [
+    {
+     "clip": "line_021",
+     "visual": "B-roll ruộng mía nhiều giống. Sạch.",
+     "verdict": "đủ lời"
+    }
+   ],
+   "recommend": "**line_021**."
+  },
+  "3.5": {
+   "candidates": [],
+   "recommend": ""
+  },
+  "3.6": {
+   "candidates": [],
+   "recommend": ""
+  },
+  "3.7": {
+   "candidates": [
+    {
+     "clip": "line_022",
+     "visual": "Trung cận Lan. Sạch.",
+     "verdict": "đủ lời"
+    }
+   ],
+   "recommend": "**line_022**."
+  },
+  "3.8": {
+   "candidates": [
+    {
+     "clip": "line_023",
+     "visual": "Trung cảnh 2 người, Bách nói. Không có B-roll bên trong.",
+     "verdict": "LẶP \"và lưu giữ\" 8,42–9,22s (đã kiểm chứng: 2 ASR, mốc từ liên tục)"
+    }
+   ],
+   "recommend": "**line_023**. Lặp \"và lưu giữ\": chưa quyết định cắt. B-roll khai thác, ép, lọc, cô đặc: KHÔNG có nguồn phù hợp (vd18 không thể hiện các công đoạn này) → nhóm C2."
+  },
+  "4.1": {
+   "candidates": [
+    {
+     "clip": "line_024",
+     "visual": "Trung cận Lan. Sạch.",
+     "verdict": "đủ lời"
+    }
+   ],
+   "recommend": "**line_024**."
+  },
+  "4.2": {
+   "candidates": [
+    {
+     "clip": "line_025",
+     "speech_end": 11.55,
+     "visual": "Trung cận Bách. Không có B-roll bên trong. Có tiếng lạ ở 13,75s (cuối clip).",
+     "verdict": "THIẾU \"liệu rất đặc biệt, với màu nâu\" @7,24–7,42s + lặp \"đậm\" @9,1s (đã kiểm chứng: 2 ASR, khoảng trống 0,18s không đủ chứa 7 chữ)"
+    }
+   ],
+   "recommend": "**Nhóm B: cần clip quay lại.** line_025 chỉ giữ chỗ tạm (lỗi lời). B-roll mật mía → nhóm C3."
+  },
+  "4.3": {
+   "candidates": [],
+   "recommend": ""
+  },
+  "4.4": {
+   "candidates": [],
+   "recommend": ""
+  },
+  "4.5": {
+   "candidates": [
+    {
+     "clip": "line_026",
+     "speech_end": 12.25,
+     "visual": "Trung cận Lan. Không có B-roll bên trong. Tiếng không lời 13,0–13,4s.",
+     "verdict": "\"thơm ngọt ấy\" = ĐÚNG DOCX, ĐÃ XÁC MINH TRỰC TIẾP BẰNG TAI người dùng (04/12/2026). Lịch sử: ASR 2 model nghe \"đấy\" với độ tin cậy thấp (0,21 / 0,68) = nhận dạng sai; phân tích âm học (không rung dây thanh trong khoảng khép) nghiêng về \"ấy\" – khớp kết luận cuối"
+    }
+   ],
+   "recommend": "**line_026**. Lời thoại đúng DOCX (\"…thơm ngọt ấy?\") – đã chốt, không sửa âm thanh, không quay lại. Thiếu B-roll (nhóm C4)."
+  },
+  "4.6": {
+   "candidates": [
+    {
+     "clip": "line_027",
+     "visual": "Trung cảnh 2 người. Lan cười mở miệng ~6,5s.",
+     "verdict": "\"chương tiếp theo\" ĐÚNG DOCX (đã kiểm chứng: large-v3 + đường thanh điệu phẳng = thanh ngang; medium nghe nhầm \"trường\" p=0,70)"
+    }
+   ],
+   "recommend": "**line_027**. OUT ≤ 6,1s."
+  },
+  "5.1": {
+   "candidates": [
+    {
+     "clip": "line_028",
+     "visual": "Trung cận Bách. Sạch.",
+     "verdict": "đủ lời"
+    }
+   ],
+   "recommend": "**line_028**."
+  },
+  "5.2": {
+   "candidates": [
+    {
+     "clip": "line_029",
+     "visual": "Trung cảnh 2 người, Bách nói. Sạch.",
+     "verdict": "lặp \"nhấn, nhấn\" 8,26–8,80s (2 ASR)"
+    }
+   ],
+   "recommend": "**line_029**. Lặp \"nhấn, nhấn\": giữ nguyên hoặc tạo lại (cắt sẽ lộ jump cut)."
+  },
+  "5.3": {
+   "candidates": [
+    {
+     "clip": "line_030",
+     "visual": "Trung cận Bách. Sạch.",
+     "verdict": "đủ lời"
+    }
+   ],
+   "recommend": "**line_030**."
+  }
+ }
+}

@@ -1,0 +1,173 @@
+{
+ "text": "Ý bạn là từ những thân mía tươi, con người đã tìm cách chế biến thành những nguyên liệu có thể sử dụng và bảo quản lâu hơn?",
+ "words": [
+  {
+   "word": "Ý",
+   "start": 0.5999999999999992,
+   "end": 1.04,
+   "p": 0.998
+  },
+  {
+   "word": "bạn",
+   "start": 1.04,
+   "end": 1.18,
+   "p": 0.999
+  },
+  {
+   "word": "là",
+   "start": 1.18,
+   "end": 1.4,
+   "p": 1.0
+  },
+  {
+   "word": "từ",
+   "start": 1.4,
+   "end": 1.66,
+   "p": 0.998
+  },
+  {
+   "word": "những",
+   "start": 1.66,
+   "end": 1.86,
+   "p": 1.0
+  },
+  {
+   "word": "thân",
+   "start": 1.86,
+   "end": 2.12,
+   "p": 1.0
+  },
+  {
+   "word": "mía",
+   "start": 2.12,
+   "end": 2.34,
+   "p": 0.998
+  },
+  {
+   "word": "tươi,",
+   "start": 2.34,
+   "end": 2.76,
+   "p": 1.0
+  },
+  {
+   "word": "con",
+   "start": 2.8,
+   "end": 3.14,
+   "p": 1.0
+  },
+  {
+   "word": "người",
+   "start": 3.14,
+   "end": 3.38,
+   "p": 1.0
+  },
+  {
+   "word": "đã",
+   "start": 3.38,
+   "end": 3.6,
+   "p": 1.0
+  },
+  {
+   "word": "tìm",
+   "start": 3.6,
+   "end": 3.88,
+   "p": 1.0
+  },
+  {
+   "word": "cách",
+   "start": 3.88,
+   "end": 4.06,
+   "p": 1.0
+  },
+  {
+   "word": "chế",
+   "start": 4.06,
+   "end": 4.4,
+   "p": 1.0
+  },
+  {
+   "word": "biến",
+   "start": 4.4,
+   "end": 4.68,
+   "p": 1.0
+  },
+  {
+   "word": "thành",
+   "start": 4.68,
+   "end": 4.84,
+   "p": 1.0
+  },
+  {
+   "word": "những",
+   "start": 4.84,
+   "end": 5.08,
+   "p": 1.0
+  },
+  {
+   "word": "nguyên",
+   "start": 5.08,
+   "end": 5.28,
+   "p": 1.0
+  },
+  {
+   "word": "liệu",
+   "start": 5.28,
+   "end": 5.6,
+   "p": 1.0
+  },
+  {
+   "word": "có",
+   "start": 5.6,
+   "end": 5.74,
+   "p": 1.0
+  },
+  {
+   "word": "thể",
+   "start": 5.74,
+   "end": 5.92,
+   "p": 1.0
+  },
+  {
+   "word": "sử",
+   "start": 5.92,
+   "end": 6.18,
+   "p": 1.0
+  },
+  {
+   "word": "dụng",
+   "start": 6.18,
+   "end": 6.5,
+   "p": 1.0
+  },
+  {
+   "word": "và",
+   "start": 6.5,
+   "end": 6.58,
+   "p": 1.0
+  },
+  {
+   "word": "bảo",
+   "start": 6.58,
+   "end": 6.84,
+   "p": 1.0
+  },
+  {
+   "word": "quản",
+   "start": 6.84,
+   "end": 7.02,
+   "p": 1.0
+  },
+  {
+   "word": "lâu",
+   "start": 7.02,
+   "end": 7.24,
+   "p": 1.0
+  },
+  {
+   "word": "hơn?",
+   "start": 7.24,
+   "end": 7.4,
+   "p": 1.0
+  }
+ ]
+}

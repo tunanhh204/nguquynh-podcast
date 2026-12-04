@@ -1,0 +1,119 @@
+{
+ "text": "Và họ bắt đầu giữ lại những cây có vị ngọt hơn để tiếp tục gieo trồng phải không?",
+ "words": [
+  {
+   "word": "Và",
+   "start": 0.0,
+   "end": 0.48,
+   "p": 0.652
+  },
+  {
+   "word": "họ",
+   "start": 0.48,
+   "end": 0.76,
+   "p": 1.0
+  },
+  {
+   "word": "bắt",
+   "start": 0.76,
+   "end": 1.02,
+   "p": 1.0
+  },
+  {
+   "word": "đầu",
+   "start": 1.02,
+   "end": 1.16,
+   "p": 1.0
+  },
+  {
+   "word": "giữ",
+   "start": 1.16,
+   "end": 1.38,
+   "p": 1.0
+  },
+  {
+   "word": "lại",
+   "start": 1.38,
+   "end": 1.56,
+   "p": 0.999
+  },
+  {
+   "word": "những",
+   "start": 1.56,
+   "end": 1.74,
+   "p": 0.998
+  },
+  {
+   "word": "cây",
+   "start": 1.74,
+   "end": 2.06,
+   "p": 1.0
+  },
+  {
+   "word": "có",
+   "start": 2.06,
+   "end": 2.14,
+   "p": 0.999
+  },
+  {
+   "word": "vị",
+   "start": 2.14,
+   "end": 2.32,
+   "p": 1.0
+  },
+  {
+   "word": "ngọt",
+   "start": 2.32,
+   "end": 2.62,
+   "p": 1.0
+  },
+  {
+   "word": "hơn",
+   "start": 2.62,
+   "end": 2.82,
+   "p": 1.0
+  },
+  {
+   "word": "để",
+   "start": 2.82,
+   "end": 3.52,
+   "p": 0.988
+  },
+  {
+   "word": "tiếp",
+   "start": 3.52,
+   "end": 3.76,
+   "p": 1.0
+  },
+  {
+   "word": "tục",
+   "start": 3.76,
+   "end": 4.02,
+   "p": 1.0
+  },
+  {
+   "word": "gieo",
+   "start": 4.02,
+   "end": 4.16,
+   "p": 0.977
+  },
+  {
+   "word": "trồng",
+   "start": 4.16,
+   "end": 4.44,
+   "p": 0.97
+  },
+  {
+   "word": "phải",
+   "start": 4.44,
+   "end": 4.54,
+   "p": 0.929
+  },
+  {
+   "word": "không?",
+   "start": 4.54,
+   "end": 4.74,
+   "p": 1.0
+  }
+ ]
+}

@@ -1,0 +1,305 @@
+{
+ "text": "Không hẳn đâu. Khi được đưa đến châu Á lục địa, mía đã có cơ hội lai tự nhiên với những loài mía hoang dại bản địa. Quá trình này góp phần tạo nên sự đa dạng di truyền và xuất hiện những giống mía mang đặc điểm khác nhau.",
+ "words": [
+  {
+   "word": "Không",
+   "start": 0.0,
+   "end": 0.5,
+   "p": 0.989
+  },
+  {
+   "word": "hẳn",
+   "start": 0.5,
+   "end": 0.8,
+   "p": 0.999
+  },
+  {
+   "word": "đâu.",
+   "start": 0.8,
+   "end": 0.88,
+   "p": 1.0
+  },
+  {
+   "word": "Khi",
+   "start": 1.32,
+   "end": 1.76,
+   "p": 1.0
+  },
+  {
+   "word": "được",
+   "start": 1.76,
+   "end": 1.86,
+   "p": 0.999
+  },
+  {
+   "word": "đưa",
+   "start": 1.86,
+   "end": 2.1,
+   "p": 1.0
+  },
+  {
+   "word": "đến",
+   "start": 2.1,
+   "end": 2.2,
+   "p": 0.999
+  },
+  {
+   "word": "châu",
+   "start": 2.2,
+   "end": 2.44,
+   "p": 0.989
+  },
+  {
+   "word": "Á",
+   "start": 2.44,
+   "end": 2.58,
+   "p": 0.996
+  },
+  {
+   "word": "lục",
+   "start": 2.58,
+   "end": 2.78,
+   "p": 0.988
+  },
+  {
+   "word": "địa,",
+   "start": 2.78,
+   "end": 3.1,
+   "p": 0.997
+  },
+  {
+   "word": "mía",
+   "start": 3.12,
+   "end": 3.62,
+   "p": 0.997
+  },
+  {
+   "word": "đã",
+   "start": 3.62,
+   "end": 3.76,
+   "p": 1.0
+  },
+  {
+   "word": "có",
+   "start": 3.76,
+   "end": 3.9,
+   "p": 1.0
+  },
+  {
+   "word": "cơ",
+   "start": 3.9,
+   "end": 4.18,
+   "p": 1.0
+  },
+  {
+   "word": "hội",
+   "start": 4.18,
+   "end": 4.36,
+   "p": 1.0
+  },
+  {
+   "word": "lai",
+   "start": 4.36,
+   "end": 4.54,
+   "p": 0.997
+  },
+  {
+   "word": "tự",
+   "start": 4.54,
+   "end": 4.74,
+   "p": 1.0
+  },
+  {
+   "word": "nhiên",
+   "start": 4.74,
+   "end": 5.06,
+   "p": 1.0
+  },
+  {
+   "word": "với",
+   "start": 5.06,
+   "end": 5.2,
+   "p": 0.999
+  },
+  {
+   "word": "những",
+   "start": 5.2,
+   "end": 5.38,
+   "p": 1.0
+  },
+  {
+   "word": "loài",
+   "start": 5.38,
+   "end": 5.62,
+   "p": 0.998
+  },
+  {
+   "word": "mía",
+   "start": 5.62,
+   "end": 5.82,
+   "p": 1.0
+  },
+  {
+   "word": "hoang",
+   "start": 5.82,
+   "end": 6.06,
+   "p": 0.995
+  },
+  {
+   "word": "dại",
+   "start": 6.06,
+   "end": 6.28,
+   "p": 0.991
+  },
+  {
+   "word": "bản",
+   "start": 6.28,
+   "end": 6.5,
+   "p": 0.997
+  },
+  {
+   "word": "địa.",
+   "start": 6.5,
+   "end": 6.8,
+   "p": 1.0
+  },
+  {
+   "word": "Quá",
+   "start": 7.320000000000002,
+   "end": 7.76,
+   "p": 1.0
+  },
+  {
+   "word": "trình",
+   "start": 7.76,
+   "end": 7.94,
+   "p": 1.0
+  },
+  {
+   "word": "này",
+   "start": 7.94,
+   "end": 8.08,
+   "p": 1.0
+  },
+  {
+   "word": "góp",
+   "start": 8.08,
+   "end": 8.56,
+   "p": 0.994
+  },
+  {
+   "word": "phần",
+   "start": 8.56,
+   "end": 8.78,
+   "p": 1.0
+  },
+  {
+   "word": "tạo",
+   "start": 8.78,
+   "end": 9.04,
+   "p": 1.0
+  },
+  {
+   "word": "nên",
+   "start": 9.04,
+   "end": 9.14,
+   "p": 1.0
+  },
+  {
+   "word": "sự",
+   "start": 9.14,
+   "end": 9.36,
+   "p": 1.0
+  },
+  {
+   "word": "đa",
+   "start": 9.36,
+   "end": 9.66,
+   "p": 1.0
+  },
+  {
+   "word": "dạng",
+   "start": 9.66,
+   "end": 9.86,
+   "p": 1.0
+  },
+  {
+   "word": "di",
+   "start": 9.86,
+   "end": 9.94,
+   "p": 0.999
+  },
+  {
+   "word": "truyền",
+   "start": 9.94,
+   "end": 10.36,
+   "p": 1.0
+  },
+  {
+   "word": "và",
+   "start": 10.36,
+   "end": 10.68,
+   "p": 0.997
+  },
+  {
+   "word": "xuất",
+   "start": 10.68,
+   "end": 11.08,
+   "p": 1.0
+  },
+  {
+   "word": "hiện",
+   "start": 11.08,
+   "end": 11.22,
+   "p": 1.0
+  },
+  {
+   "word": "những",
+   "start": 11.22,
+   "end": 11.42,
+   "p": 1.0
+  },
+  {
+   "word": "giống",
+   "start": 11.42,
+   "end": 11.64,
+   "p": 0.995
+  },
+  {
+   "word": "mía",
+   "start": 11.64,
+   "end": 11.94,
+   "p": 1.0
+  },
+  {
+   "word": "mang",
+   "start": 11.94,
+   "end": 12.1,
+   "p": 0.999
+  },
+  {
+   "word": "đặc",
+   "start": 12.1,
+   "end": 12.38,
+   "p": 0.999
+  },
+  {
+   "word": "điểm",
+   "start": 12.38,
+   "end": 12.58,
+   "p": 1.0
+  },
+  {
+   "word": "khác",
+   "start": 12.58,
+   "end": 12.7,
+   "p": 1.0
+  },
+  {
+   "word": "nhau.",
+   "start": 12.7,
+   "end": 13.06,
+   "p": 1.0
+  }
+ ]
+}

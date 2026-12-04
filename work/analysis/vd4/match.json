@@ -1,0 +1,17 @@
+[
+ {
+  "id": "1.2",
+  "speaker": "Lan",
+  "score": 0.695,
+  "start": 0.52,
+  "end": 8.84,
+  "ref_missing": [
+   "lan xin chào bách và chào tất cả các bạn khán giả thật sự là khi thưởng thức những hương vị dân dã của quê hương",
+   "ấy",
+   "foods"
+  ],
+  "heard_diff": [
+   "phúc"
+  ]
+ }
+]

@@ -1,0 +1,17 @@
+[
+ {
+  "id": "4.2",
+  "speaker": "Bách",
+  "score": 0.891,
+  "start": 0.0,
+  "end": 12.04,
+  "ref_missing": [
+   "liệu rất đặc biệt với màu nâu",
+   "gián"
+  ],
+  "heard_diff": [
+   "rán",
+   "đậm"
+  ]
+ }
+]

@@ -1,0 +1,13 @@
+[
+ {
+  "id": "1.8",
+  "speaker": "Lan",
+  "score": 0.98,
+  "start": 0.96,
+  "end": 6.82,
+  "ref_missing": [
+   "ư"
+  ],
+  "heard_diff": []
+ }
+]

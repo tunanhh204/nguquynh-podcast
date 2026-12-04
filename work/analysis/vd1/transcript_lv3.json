@@ -1,0 +1,155 @@
+{
+ "text": "Xin chào quý vị và các bạn đang theo dõi kênh podcast của Ngư Quỳnh Food. Mình là Bách, thành viên của Ngư Quỳnh Food.",
+ "words": [
+  {
+   "word": "Xin",
+   "start": 0.7399999999999998,
+   "end": 1.12,
+   "p": 0.989
+  },
+  {
+   "word": "chào",
+   "start": 1.12,
+   "end": 1.38,
+   "p": 1.0
+  },
+  {
+   "word": "quý",
+   "start": 1.38,
+   "end": 1.54,
+   "p": 1.0
+  },
+  {
+   "word": "vị",
+   "start": 1.54,
+   "end": 1.64,
+   "p": 1.0
+  },
+  {
+   "word": "và",
+   "start": 1.64,
+   "end": 1.78,
+   "p": 1.0
+  },
+  {
+   "word": "các",
+   "start": 1.78,
+   "end": 1.84,
+   "p": 1.0
+  },
+  {
+   "word": "bạn",
+   "start": 1.84,
+   "end": 2.08,
+   "p": 1.0
+  },
+  {
+   "word": "đang",
+   "start": 2.08,
+   "end": 2.2,
+   "p": 1.0
+  },
+  {
+   "word": "theo",
+   "start": 2.2,
+   "end": 2.38,
+   "p": 1.0
+  },
+  {
+   "word": "dõi",
+   "start": 2.38,
+   "end": 2.6,
+   "p": 1.0
+  },
+  {
+   "word": "kênh",
+   "start": 2.6,
+   "end": 2.8,
+   "p": 1.0
+  },
+  {
+   "word": "podcast",
+   "start": 2.8,
+   "end": 3.0,
+   "p": 0.999
+  },
+  {
+   "word": "của",
+   "start": 3.0,
+   "end": 3.4,
+   "p": 1.0
+  },
+  {
+   "word": "Ngư",
+   "start": 3.4,
+   "end": 3.6,
+   "p": 0.989
+  },
+  {
+   "word": "Quỳnh",
+   "start": 3.6,
+   "end": 3.8,
+   "p": 0.997
+  },
+  {
+   "word": "Food.",
+   "start": 3.8,
+   "end": 3.96,
+   "p": 0.672
+  },
+  {
+   "word": "Mình",
+   "start": 4.34,
+   "end": 4.72,
+   "p": 1.0
+  },
+  {
+   "word": "là",
+   "start": 4.72,
+   "end": 4.8,
+   "p": 1.0
+  },
+  {
+   "word": "Bách,",
+   "start": 4.8,
+   "end": 5.02,
+   "p": 0.996
+  },
+  {
+   "word": "thành",
+   "start": 5.1,
+   "end": 5.4,
+   "p": 0.999
+  },
+  {
+   "word": "viên",
+   "start": 5.4,
+   "end": 5.72,
+   "p": 1.0
+  },
+  {
+   "word": "của",
+   "start": 5.72,
+   "end": 5.84,
+   "p": 1.0
+  },
+  {
+   "word": "Ngư",
+   "start": 5.84,
+   "end": 6.06,
+   "p": 1.0
+  },
+  {
+   "word": "Quỳnh",
+   "start": 6.06,
+   "end": 6.22,
+   "p": 1.0
+  },
+  {
+   "word": "Food.",
+   "start": 6.22,
+   "end": 6.4,
+   "p": 1.0
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'line_022.mp4':
+  Metadata:
+    major_brand     : mp42
+    minor_version   : 0
+    compatible_brands: isommp42
+  Duration: 00:00:14.04, start: 0.000000, bitrate: 4057 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, smpte170m/bt709/iec61966-2-1, progressive), 1920x1080, 3364 kb/s, 24 fps, 24 tbr, 90k tbn (default)
+    Metadata:
+      handler_name    : ISO Media file produced by Google Inc.
+      vendor_id       : [0][0][0][0]
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 128 kb/s (default)
+    Metadata:
+      handler_name    : ISO Media file produced by Google Inc.
+      vendor_id       : [0][0][0][0]
+[Parsed_volumedetect_1 @ 0x561e82e8a000] n_samples: 0
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> wrapped_avframe (native))
+  Stream #0:1 -> #0:1 (aac (native) -> pcm_s16le (native))
+Output #0, null, to 'pipe:':
+  Metadata:
+    major_brand     : mp42
+    minor_version   : 0
+    compatible_brands: isommp42
+    encoder         : Lavf60.16.100
+  Stream #0:0(und): Video: wrapped_avframe, yuv420p(tv, smpte170m/bt709/iec61966-2-1, progressive), 1920x1080, q=2-31, 200 kb/s, 24 fps, 24 tbn (default)
+    Metadata:
+      handler_name    : ISO Media file produced by Google Inc.
+      vendor_id       : [0][0][0][0]
+      encoder         : Lavc60.31.102 wrapped_avframe
+  Stream #0:1(und): Audio: pcm_s16le, 48000 Hz, stereo, s16, 1536 kb/s (default)
+    Metadata:
+      handler_name    : ISO Media file produced by Google Inc.
+      vendor_id       : [0][0][0][0]
+      encoder         : Lavc60.31.102 pcm_s16le
+frame=    0 fps=0.0 q=-0.0 size=       0kB time=00:00:00.20 bitrate=   0.0kbits/s speed=1.55x    [silencedetect @ 0x561e82e0b000] silence_start: 0
+[silencedetect @ 0x561e82e0b000] silence_end: 1.23798 | silence_duration: 1.23798
+frame=   60 fps=0.0 q=-0.0 size=N/A time=00:00:02.50 bitrate=N/A speed=3.88x    frame=  123 fps=107 q=-0.0 size=N/A time=00:00:05.35 bitrate=N/A speed=4.65x    frame=  180 fps=108 q=-0.0 size=N/A time=00:00:07.59 bitrate=N/A speed=4.56x    frame=  235 fps=108 q=-0.0 size=N/A time=00:00:09.85 bitrate=N/A speed=4.54x    frame=  284 fps=106 q=-0.0 size=N/A time=00:00:11.83 bitrate=N/A speed=4.42x    [silencedetect @ 0x561e82e0b000] silence_start: 11.7505
+[out#0/null @ 0x561e82cc8a00] video:158kB audio:2632kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: unknown
+frame=  336 fps=108 q=-0.0 Lsize=N/A time=00:00:14.01 bitrate=N/A speed=4.53x    
+[silencedetect @ 0x561e82e0b000] silence_end: 14.0373 | silence_duration: 2.28685
+[Parsed_volumedetect_1 @ 0x561e82e79700] n_samples: 1347584
+[Parsed_volumedetect_1 @ 0x561e82e79700] mean_volume: -24.4 dB
+[Parsed_volumedetect_1 @ 0x561e82e79700] max_volume: -8.1 dB
+[Parsed_volumedetect_1 @ 0x561e82e79700] histogram_8db: 91
+[Parsed_volumedetect_1 @ 0x561e82e79700] histogram_9db: 406
+[Parsed_volumedetect_1 @ 0x561e82e79700] histogram_10db: 1218

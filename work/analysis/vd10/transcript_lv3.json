@@ -1,0 +1,221 @@
+{
+ "text": "Thế nhưng, ít ai biết rằng, đằng sau vị ngọt quen thuộc ấy lại là cả một hành trình lịch sử kéo dài hàng nghìn năm, bắt đầu từ những vùng đất nhiệt đới xa xôi.",
+ "words": [
+  {
+   "word": "Thế",
+   "start": 0.0,
+   "end": 0.54,
+   "p": 0.996
+  },
+  {
+   "word": "nhưng,",
+   "start": 0.54,
+   "end": 0.68,
+   "p": 1.0
+  },
+  {
+   "word": "ít",
+   "start": 0.82,
+   "end": 1.32,
+   "p": 1.0
+  },
+  {
+   "word": "ai",
+   "start": 1.32,
+   "end": 1.42,
+   "p": 1.0
+  },
+  {
+   "word": "biết",
+   "start": 1.42,
+   "end": 1.58,
+   "p": 1.0
+  },
+  {
+   "word": "rằng,",
+   "start": 1.58,
+   "end": 1.8,
+   "p": 1.0
+  },
+  {
+   "word": "đằng",
+   "start": 1.96,
+   "end": 2.5,
+   "p": 0.999
+  },
+  {
+   "word": "sau",
+   "start": 2.5,
+   "end": 2.72,
+   "p": 1.0
+  },
+  {
+   "word": "vị",
+   "start": 2.72,
+   "end": 2.9,
+   "p": 0.999
+  },
+  {
+   "word": "ngọt",
+   "start": 2.9,
+   "end": 3.16,
+   "p": 1.0
+  },
+  {
+   "word": "quen",
+   "start": 3.16,
+   "end": 3.38,
+   "p": 1.0
+  },
+  {
+   "word": "thuộc",
+   "start": 3.38,
+   "end": 3.56,
+   "p": 1.0
+  },
+  {
+   "word": "ấy",
+   "start": 3.56,
+   "end": 3.72,
+   "p": 1.0
+  },
+  {
+   "word": "lại",
+   "start": 3.72,
+   "end": 4.2,
+   "p": 0.988
+  },
+  {
+   "word": "là",
+   "start": 4.2,
+   "end": 4.36,
+   "p": 1.0
+  },
+  {
+   "word": "cả",
+   "start": 4.36,
+   "end": 4.54,
+   "p": 1.0
+  },
+  {
+   "word": "một",
+   "start": 4.54,
+   "end": 4.76,
+   "p": 1.0
+  },
+  {
+   "word": "hành",
+   "start": 4.76,
+   "end": 5.0,
+   "p": 1.0
+  },
+  {
+   "word": "trình",
+   "start": 5.0,
+   "end": 5.24,
+   "p": 1.0
+  },
+  {
+   "word": "lịch",
+   "start": 5.24,
+   "end": 5.44,
+   "p": 1.0
+  },
+  {
+   "word": "sử",
+   "start": 5.44,
+   "end": 5.7,
+   "p": 1.0
+  },
+  {
+   "word": "kéo",
+   "start": 5.7,
+   "end": 6.0,
+   "p": 1.0
+  },
+  {
+   "word": "dài",
+   "start": 6.0,
+   "end": 6.26,
+   "p": 1.0
+  },
+  {
+   "word": "hàng",
+   "start": 6.26,
+   "end": 6.4,
+   "p": 1.0
+  },
+  {
+   "word": "nghìn",
+   "start": 6.4,
+   "end": 6.68,
+   "p": 0.999
+  },
+  {
+   "word": "năm,",
+   "start": 6.68,
+   "end": 6.88,
+   "p": 1.0
+  },
+  {
+   "word": "bắt",
+   "start": 7.34,
+   "end": 7.56,
+   "p": 1.0
+  },
+  {
+   "word": "đầu",
+   "start": 7.56,
+   "end": 7.78,
+   "p": 1.0
+  },
+  {
+   "word": "từ",
+   "start": 7.78,
+   "end": 7.96,
+   "p": 1.0
+  },
+  {
+   "word": "những",
+   "start": 7.96,
+   "end": 8.14,
+   "p": 1.0
+  },
+  {
+   "word": "vùng",
+   "start": 8.14,
+   "end": 8.42,
+   "p": 1.0
+  },
+  {
+   "word": "đất",
+   "start": 8.42,
+   "end": 8.6,
+   "p": 1.0
+  },
+  {
+   "word": "nhiệt",
+   "start": 8.6,
+   "end": 8.82,
+   "p": 1.0
+  },
+  {
+   "word": "đới",
+   "start": 8.82,
+   "end": 9.08,
+   "p": 0.999
+  },
+  {
+   "word": "xa",
+   "start": 9.08,
+   "end": 9.34,
+   "p": 0.999
+  },
+  {
+   "word": "xôi.",
+   "start": 9.34,
+   "end": 9.6,
+   "p": 0.997
+  }
+ ]
+}

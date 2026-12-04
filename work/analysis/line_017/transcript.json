@@ -1,0 +1,179 @@
+{
+ "text": "Như vậy, từ những cây mía mọc hoang trong tự nhiên, con người đã từng bước tạo nên những giống mía phù hợp hơn với nhu cầu của mình.",
+ "words": [
+  {
+   "word": "Như",
+   "start": 0.0,
+   "end": 0.84,
+   "p": 0.851
+  },
+  {
+   "word": "vậy,",
+   "start": 0.84,
+   "end": 1.22,
+   "p": 0.997
+  },
+  {
+   "word": "từ",
+   "start": 1.4,
+   "end": 1.62,
+   "p": 0.994
+  },
+  {
+   "word": "những",
+   "start": 1.62,
+   "end": 1.86,
+   "p": 0.998
+  },
+  {
+   "word": "cây",
+   "start": 1.86,
+   "end": 2.08,
+   "p": 0.997
+  },
+  {
+   "word": "mía",
+   "start": 2.08,
+   "end": 2.36,
+   "p": 0.964
+  },
+  {
+   "word": "mọc",
+   "start": 2.36,
+   "end": 2.72,
+   "p": 0.979
+  },
+  {
+   "word": "hoang",
+   "start": 2.72,
+   "end": 2.96,
+   "p": 0.971
+  },
+  {
+   "word": "trong",
+   "start": 2.96,
+   "end": 3.16,
+   "p": 0.996
+  },
+  {
+   "word": "tự",
+   "start": 3.16,
+   "end": 3.38,
+   "p": 0.998
+  },
+  {
+   "word": "nhiên,",
+   "start": 3.38,
+   "end": 4.02,
+   "p": 0.998
+  },
+  {
+   "word": "con",
+   "start": 4.22,
+   "end": 4.32,
+   "p": 0.992
+  },
+  {
+   "word": "người",
+   "start": 4.32,
+   "end": 4.58,
+   "p": 0.997
+  },
+  {
+   "word": "đã",
+   "start": 4.58,
+   "end": 4.9,
+   "p": 0.997
+  },
+  {
+   "word": "từng",
+   "start": 4.9,
+   "end": 5.14,
+   "p": 0.997
+  },
+  {
+   "word": "bước",
+   "start": 5.14,
+   "end": 5.4,
+   "p": 0.998
+  },
+  {
+   "word": "tạo",
+   "start": 5.4,
+   "end": 5.64,
+   "p": 0.991
+  },
+  {
+   "word": "nên",
+   "start": 5.64,
+   "end": 5.9,
+   "p": 0.987
+  },
+  {
+   "word": "những",
+   "start": 5.9,
+   "end": 6.1,
+   "p": 0.995
+  },
+  {
+   "word": "giống",
+   "start": 6.1,
+   "end": 6.28,
+   "p": 0.919
+  },
+  {
+   "word": "mía",
+   "start": 6.28,
+   "end": 6.78,
+   "p": 0.998
+  },
+  {
+   "word": "phù",
+   "start": 6.78,
+   "end": 7.14,
+   "p": 0.991
+  },
+  {
+   "word": "hợp",
+   "start": 7.14,
+   "end": 7.36,
+   "p": 1.0
+  },
+  {
+   "word": "hơn",
+   "start": 7.36,
+   "end": 7.54,
+   "p": 0.993
+  },
+  {
+   "word": "với",
+   "start": 7.54,
+   "end": 7.74,
+   "p": 0.986
+  },
+  {
+   "word": "nhu",
+   "start": 7.74,
+   "end": 7.94,
+   "p": 0.994
+  },
+  {
+   "word": "cầu",
+   "start": 7.94,
+   "end": 8.1,
+   "p": 0.998
+  },
+  {
+   "word": "của",
+   "start": 8.1,
+   "end": 8.32,
+   "p": 0.994
+  },
+  {
+   "word": "mình.",
+   "start": 8.32,
+   "end": 8.52,
+   "p": 0.999
+  }
+ ]
+}

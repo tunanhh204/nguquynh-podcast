@@ -1,0 +1,227 @@
+{
+ "text": "Đồng hành cùng chúng ta hôm nay là bạn Lan, một vị khách mời đã kết nối với chương trình để gửi gắm những thắc mắc thú vị xoay quanh các nguyên liệu truyền thống quen thuộc.",
+ "words": [
+  {
+   "word": "Đồng",
+   "start": 0.0,
+   "end": 0.78,
+   "p": 0.996
+  },
+  {
+   "word": "hành",
+   "start": 0.78,
+   "end": 0.96,
+   "p": 1.0
+  },
+  {
+   "word": "cùng",
+   "start": 0.96,
+   "end": 1.08,
+   "p": 0.999
+  },
+  {
+   "word": "chúng",
+   "start": 1.08,
+   "end": 1.22,
+   "p": 1.0
+  },
+  {
+   "word": "ta",
+   "start": 1.22,
+   "end": 1.4,
+   "p": 1.0
+  },
+  {
+   "word": "hôm",
+   "start": 1.4,
+   "end": 1.58,
+   "p": 1.0
+  },
+  {
+   "word": "nay",
+   "start": 1.58,
+   "end": 1.72,
+   "p": 1.0
+  },
+  {
+   "word": "là",
+   "start": 1.72,
+   "end": 1.9,
+   "p": 1.0
+  },
+  {
+   "word": "bạn",
+   "start": 1.9,
+   "end": 2.02,
+   "p": 0.998
+  },
+  {
+   "word": "Lan,",
+   "start": 2.02,
+   "end": 2.28,
+   "p": 1.0
+  },
+  {
+   "word": "một",
+   "start": 2.42,
+   "end": 2.86,
+   "p": 1.0
+  },
+  {
+   "word": "vị",
+   "start": 2.86,
+   "end": 3.02,
+   "p": 1.0
+  },
+  {
+   "word": "khách",
+   "start": 3.02,
+   "end": 3.26,
+   "p": 1.0
+  },
+  {
+   "word": "mời",
+   "start": 3.26,
+   "end": 3.54,
+   "p": 1.0
+  },
+  {
+   "word": "đã",
+   "start": 3.54,
+   "end": 3.7,
+   "p": 1.0
+  },
+  {
+   "word": "kết",
+   "start": 3.7,
+   "end": 4.04,
+   "p": 1.0
+  },
+  {
+   "word": "nối",
+   "start": 4.04,
+   "end": 4.24,
+   "p": 1.0
+  },
+  {
+   "word": "với",
+   "start": 4.24,
+   "end": 4.34,
+   "p": 1.0
+  },
+  {
+   "word": "chương",
+   "start": 4.34,
+   "end": 4.56,
+   "p": 1.0
+  },
+  {
+   "word": "trình",
+   "start": 4.56,
+   "end": 4.82,
+   "p": 1.0
+  },
+  {
+   "word": "để",
+   "start": 4.82,
+   "end": 5.22,
+   "p": 0.999
+  },
+  {
+   "word": "gửi",
+   "start": 5.22,
+   "end": 5.56,
+   "p": 1.0
+  },
+  {
+   "word": "gắm",
+   "start": 5.56,
+   "end": 5.76,
+   "p": 0.998
+  },
+  {
+   "word": "những",
+   "start": 5.76,
+   "end": 5.88,
+   "p": 1.0
+  },
+  {
+   "word": "thắc",
+   "start": 5.88,
+   "end": 6.14,
+   "p": 1.0
+  },
+  {
+   "word": "mắc",
+   "start": 6.14,
+   "end": 6.32,
+   "p": 1.0
+  },
+  {
+   "word": "thú",
+   "start": 6.32,
+   "end": 6.5,
+   "p": 1.0
+  },
+  {
+   "word": "vị",
+   "start": 6.5,
+   "end": 6.7,
+   "p": 1.0
+  },
+  {
+   "word": "xoay",
+   "start": 6.7,
+   "end": 7.48,
+   "p": 0.987
+  },
+  {
+   "word": "quanh",
+   "start": 7.48,
+   "end": 7.78,
+   "p": 1.0
+  },
+  {
+   "word": "các",
+   "start": 7.78,
+   "end": 7.9,
+   "p": 1.0
+  },
+  {
+   "word": "nguyên",
+   "start": 7.9,
+   "end": 8.1,
+   "p": 1.0
+  },
+  {
+   "word": "liệu",
+   "start": 8.1,
+   "end": 8.36,
+   "p": 1.0
+  },
+  {
+   "word": "truyền",
+   "start": 8.36,
+   "end": 8.58,
+   "p": 1.0
+  },
+  {
+   "word": "thống",
+   "start": 8.58,
+   "end": 8.84,
+   "p": 1.0
+  },
+  {
+   "word": "quen",
+   "start": 8.84,
+   "end": 9.08,
+   "p": 1.0
+  },
+  {
+   "word": "thuộc.",
+   "start": 9.08,
+   "end": 9.34,
+   "p": 1.0
+  }
+ ]
+}

@@ -1,0 +1,143 @@
+{
+ "text": "Theo những cuộc di cư của con người, mía dần dần được mang đến nhiều hòn đảo ở khu vực Thái Bình Dương.",
+ "words": [
+  {
+   "word": "Theo",
+   "start": 0.0,
+   "end": 0.74,
+   "p": 0.947
+  },
+  {
+   "word": "những",
+   "start": 0.74,
+   "end": 0.96,
+   "p": 0.993
+  },
+  {
+   "word": "cuộc",
+   "start": 0.96,
+   "end": 1.12,
+   "p": 0.99
+  },
+  {
+   "word": "di",
+   "start": 1.12,
+   "end": 1.38,
+   "p": 0.951
+  },
+  {
+   "word": "cư",
+   "start": 1.38,
+   "end": 1.54,
+   "p": 0.986
+  },
+  {
+   "word": "của",
+   "start": 1.54,
+   "end": 1.76,
+   "p": 0.994
+  },
+  {
+   "word": "con",
+   "start": 1.76,
+   "end": 1.92,
+   "p": 0.996
+  },
+  {
+   "word": "người,",
+   "start": 1.92,
+   "end": 2.38,
+   "p": 0.998
+  },
+  {
+   "word": "mía",
+   "start": 2.62,
+   "end": 2.76,
+   "p": 0.929
+  },
+  {
+   "word": "dần",
+   "start": 2.76,
+   "end": 3.06,
+   "p": 0.992
+  },
+  {
+   "word": "dần",
+   "start": 3.06,
+   "end": 3.26,
+   "p": 0.992
+  },
+  {
+   "word": "được",
+   "start": 3.26,
+   "end": 3.48,
+   "p": 0.981
+  },
+  {
+   "word": "mang",
+   "start": 3.48,
+   "end": 3.64,
+   "p": 0.994
+  },
+  {
+   "word": "đến",
+   "start": 3.64,
+   "end": 3.9,
+   "p": 0.995
+  },
+  {
+   "word": "nhiều",
+   "start": 3.9,
+   "end": 4.18,
+   "p": 0.995
+  },
+  {
+   "word": "hòn",
+   "start": 4.18,
+   "end": 4.42,
+   "p": 0.922
+  },
+  {
+   "word": "đảo",
+   "start": 4.42,
+   "end": 4.7,
+   "p": 0.995
+  },
+  {
+   "word": "ở",
+   "start": 4.7,
+   "end": 4.92,
+   "p": 0.989
+  },
+  {
+   "word": "khu",
+   "start": 4.92,
+   "end": 5.06,
+   "p": 0.993
+  },
+  {
+   "word": "vực",
+   "start": 5.06,
+   "end": 5.28,
+   "p": 0.997
+  },
+  {
+   "word": "Thái",
+   "start": 5.28,
+   "end": 5.48,
+   "p": 0.99
+  },
+  {
+   "word": "Bình",
+   "start": 5.48,
+   "end": 5.68,
+   "p": 0.985
+  },
+  {
+   "word": "Dương.",
+   "start": 5.68,
+   "end": 5.94,
+   "p": 0.988
+  }
+ ]
+}

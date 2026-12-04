@@ -1,0 +1,422 @@
+[
+ {
+  "entry": "1.1",
+  "clip": "vd1",
+  "src_in": 0.9,
+  "src_out": 6.84,
+  "dur": 5.94,
+  "rec_in": 0.0,
+  "role": "Toàn cảnh 2 người",
+  "note": "Nối vd1→vd2 cùng khung (cần duyệt điểm nối)"
+ },
+ {
+  "entry": "1.1",
+  "clip": "vd2",
+  "src_in": 0.48,
+  "src_out": 9.66,
+  "dur": 9.18,
+  "rec_in": 5.94,
+  "role": "Toàn cảnh 2 người",
+  "note": ""
+ },
+ {
+  "entry": "1.2",
+  "clip": "vd3",
+  "src_in": 0.39,
+  "src_out": 7.0,
+  "dur": 6.61,
+  "rec_in": 15.12,
+  "role": "Toàn cảnh 2 người",
+  "note": "Nối vd3→vd4 cùng khung (cần duyệt điểm nối); lời bắt đầu 0,49s, trùng lúc quay đầu (0–0,4s)"
+ },
+ {
+  "entry": "1.2",
+  "clip": "vd4",
+  "src_in": 0.53,
+  "src_out": 9.99,
+  "dur": 9.46,
+  "rec_in": 21.73,
+  "role": "Toàn cảnh 2 người",
+  "note": ""
+ },
+ {
+  "entry": "1.3",
+  "clip": "line_003",
+  "src_in": 0.0,
+  "src_out": 14.49,
+  "dur": 14.49,
+  "rec_in": 31.19,
+  "role": "Toàn cảnh 2 người",
+  "note": "lời bắt đầu 0,03s, trùng lúc quay đầu (0–0,4s)"
+ },
+ {
+  "entry": "1.4",
+  "clip": "line_004",
+  "src_in": 1.03,
+  "src_out": 8.91,
+  "dur": 7.88,
+  "rec_in": 45.68,
+  "role": "Toàn cảnh 2 người",
+  "note": ""
+ },
+ {
+  "entry": "1.5",
+  "clip": "vd8",
+  "src_in": 0.17,
+  "src_out": 9.99,
+  "dur": 9.82,
+  "rec_in": 53.56,
+  "role": "Trung cảnh 2 người",
+  "note": "lời bắt đầu 0,27s, trùng lúc quay đầu (0–0,4s)"
+ },
+ {
+  "entry": "1.6",
+  "clip": "line_006",
+  "src_in": 1.04,
+  "src_out": 9.99,
+  "dur": 8.95,
+  "rec_in": 63.38,
+  "role": "Trung cảnh 2 người",
+  "note": ""
+ },
+ {
+  "entry": "1.7",
+  "clip": "vd10",
+  "src_in": 0.38,
+  "src_out": 9.99,
+  "dur": 9.61,
+  "rec_in": 72.33,
+  "role": "Toàn cảnh 2 người",
+  "note": "lời bắt đầu 0,48s, trùng lúc quay đầu (0–0,4s)"
+ },
+ {
+  "entry": "1.8",
+  "clip": "vd11",
+  "src_in": 0.93,
+  "src_out": 7.04,
+  "dur": 6.11,
+  "rec_in": 81.94,
+  "role": "Cận cảnh Lan",
+  "note": ""
+ },
+ {
+  "entry": "2.1",
+  "clip": "line_009",
+  "src_in": 0.88,
+  "src_out": 9.78,
+  "dur": 8.9,
+  "rec_in": 88.05,
+  "role": "B-roll + giọng Bách",
+  "note": ""
+ },
+ {
+  "entry": "2.2",
+  "clip": "line_010",
+  "src_in": 0.65,
+  "src_out": 4.7,
+  "dur": 4.05,
+  "rec_in": 96.95,
+  "role": "Trung cảnh 2 người",
+  "note": ""
+ },
+ {
+  "entry": "2.3",
+  "clip": "vd13",
+  "src_in": 0.49,
+  "src_out": 4.99,
+  "dur": 4.5,
+  "rec_in": 101.0,
+  "role": "Cận Bách → B-roll lab",
+  "note": ""
+ },
+ {
+  "entry": "2.3",
+  "clip": "vd14",
+  "src_in": 0.1,
+  "src_out": 9.92,
+  "dur": 9.82,
+  "rec_in": 105.5,
+  "role": "Cận Bách → B-roll lab",
+  "note": "vd14 chính là video.mp4 (1 file duy nhất)"
+ },
+ {
+  "entry": "2.4",
+  "group": "A",
+  "missing": true,
+  "est_dur": 7.0,
+  "est_range": [
+   6.2,
+   8.1
+  ],
+  "rec_in_est": 115.32
+ },
+ {
+  "entry": "2.5",
+  "clip": "vd15",
+  "src_in": 0.0,
+  "src_out": 9.99,
+  "dur": 9.99,
+  "rec_in": 122.32,
+  "role": "B-roll + giọng Bách",
+  "note": ""
+ },
+ {
+  "entry": "2.6",
+  "clip": "line_013",
+  "src_in": 0.48,
+  "src_out": 6.97,
+  "dur": 6.49,
+  "rec_in": 132.31,
+  "role": "Trung cận Lan",
+  "note": "Thiếu chữ \"ấy\" (\"thân cây ấy\") @3,9s theo 2 ASR, ý câu không đổi; vd16 cũng thiếu. GIỮ NGUYÊN trong bảng (chưa quyết định)"
+ },
+ {
+  "entry": "2.7",
+  "clip": "vd17",
+  "src_in": 0.97,
+  "src_out": 9.86,
+  "dur": 8.89,
+  "rec_in": 138.8,
+  "role": "Cận Bách → B-roll ruột mía",
+  "note": "Đè hình vd18 (chờ duyệt)"
+ },
+ {
+  "entry": "2.7",
+  "clip": "vd18",
+  "src_in": 0.0,
+  "src_out": 4.3,
+  "overlay_on": "vd17",
+  "overlay_from_src": 5.55,
+  "video_only": true,
+  "pending_approval": true
+ },
+ {
+  "entry": "2.8",
+  "clip": "vd19",
+  "src_in": 0.0,
+  "src_out": 5.14,
+  "dur": 5.14,
+  "rec_in": 147.69,
+  "role": "Cận cảnh Lan",
+  "note": "lời bắt đầu 0,07s, trùng lúc quay đầu (0–0,4s)"
+ },
+ {
+  "entry": "2.9",
+  "clip": "line_016",
+  "src_in": 0.46,
+  "src_out": 9.51,
+  "dur": 9.05,
+  "rec_in": 152.83,
+  "role": "Trung cảnh 2 người",
+  "note": "Thiếu B-roll (nhóm C1): để podcast thuần cho tới khi có B-roll"
+ },
+ {
+  "entry": "2.10",
+  "clip": "line_017",
+  "src_in": 0.42,
+  "src_out": 8.77,
+  "dur": 8.35,
+  "rec_in": 161.88,
+  "role": "Trung cảnh 2 người",
+  "note": ""
+ },
+ {
+  "entry": "2.11",
+  "group": "A",
+  "missing": true,
+  "est_dur": 8.4,
+  "est_range": [
+   7.3,
+   9.5
+  ],
+  "rec_in_est": 170.23
+ },
+ {
+  "entry": "3.1",
+  "group": "A",
+  "missing": true,
+  "est_dur": 5.8,
+  "est_range": [
+   5.1,
+   6.7
+  ],
+  "rec_in_est": 178.63
+ },
+ {
+  "entry": "3.2",
+  "clip": "line_018",
+  "src_in": 0.3,
+  "src_out": 6.25,
+  "dur": 5.95,
+  "rec_in": 184.43,
+  "role": "B-roll + giọng Bách",
+  "note": "Thiếu bản đồ (nhóm C5)"
+ },
+ {
+  "entry": "3.2",
+  "clip": "line_019",
+  "src_in": 0.28,
+  "src_out": 5.99,
+  "dur": 5.71,
+  "rec_in": 190.38,
+  "role": "B-roll + giọng Bách",
+  "note": "Viền đen 0–2,583s, CHƯA xử lý (chờ chọn giữ nguyên/PA1/PA2)"
+ },
+ {
+  "entry": "3.3",
+  "clip": "line_020",
+  "src_in": 0.52,
+  "src_out": 5.8,
+  "dur": 5.28,
+  "rec_in": 196.09,
+  "role": "Trung cảnh 2 người",
+  "note": ""
+ },
+ {
+  "entry": "3.4",
+  "clip": "line_021",
+  "src_in": 0.22,
+  "src_out": 13.41,
+  "dur": 13.19,
+  "rec_in": 201.37,
+  "role": "B-roll + giọng Bách",
+  "note": ""
+ },
+ {
+  "entry": "3.5",
+  "group": "A",
+  "missing": true,
+  "est_dur": 7.0,
+  "est_range": [
+   6.2,
+   8.1
+  ],
+  "rec_in_est": 214.56
+ },
+ {
+  "entry": "3.6",
+  "group": "A",
+  "missing": true,
+  "est_dur": 8.4,
+  "est_range": [
+   7.3,
+   9.5
+  ],
+  "rec_in_est": 221.56
+ },
+ {
+  "entry": "3.7",
+  "clip": "line_022",
+  "src_in": 1.02,
+  "src_out": 12.03,
+  "dur": 11.01,
+  "rec_in": 229.96,
+  "role": "Trung cận Lan",
+  "note": ""
+ },
+ {
+  "entry": "3.8",
+  "clip": "line_023",
+  "src_in": 0.34,
+  "src_out": 11.47,
+  "dur": 11.13,
+  "rec_in": 240.97,
+  "role": "Trung cảnh 2 người",
+  "note": "Lặp \"và lưu giữ\" 8,42–9,22s: GIỮ NGUYÊN trong bảng (chưa quyết định cắt). Thiếu B-roll (nhóm C2); lời bắt đầu 0,44s, trùng lúc quay đầu (0–0,4s)"
+ },
+ {
+  "entry": "4.1",
+  "clip": "line_024",
+  "src_in": 0.76,
+  "src_out": 7.83,
+  "dur": 7.07,
+  "rec_in": 252.1,
+  "role": "Trung cận Lan",
+  "note": ""
+ },
+ {
+  "entry": "4.2",
+  "group": "B",
+  "placeholder_clip": "line_025",
+  "placeholder_in": 0.3,
+  "placeholder_out": 11.85,
+  "est_dur": 12.9,
+  "est_range": [
+   11.2,
+   14.7
+  ],
+  "rec_in_est": 259.17
+ },
+ {
+  "entry": "4.3",
+  "group": "A",
+  "missing": true,
+  "est_dur": 2.4,
+  "est_range": [
+   2.2,
+   2.8
+  ],
+  "rec_in_est": 272.07
+ },
+ {
+  "entry": "4.4",
+  "group": "A",
+  "missing": true,
+  "est_dur": 6.6,
+  "est_range": [
+   5.8,
+   7.5
+  ],
+  "rec_in_est": 274.47
+ },
+ {
+  "entry": "4.5",
+  "clip": "line_026",
+  "src_in": 0.01,
+  "src_out": 12.55,
+  "dur": 12.54,
+  "rec_in": 281.07,
+  "role": "Trung cận Lan",
+  "note": "Lời đúng DOCX (\"thơm ngọt ấy\", đã xác minh bằng tai người dùng). Thiếu B-roll (nhóm C4); lời bắt đầu 0,11s, trùng lúc quay đầu (0–0,4s)"
+ },
+ {
+  "entry": "4.6",
+  "clip": "line_027",
+  "src_in": 0.67,
+  "src_out": 6.1,
+  "dur": 5.43,
+  "rec_in": 293.61,
+  "role": "Trung cảnh 2 người",
+  "note": "OUT ≤ 6,10s"
+ },
+ {
+  "entry": "5.1",
+  "clip": "line_028",
+  "src_in": 0.42,
+  "src_out": 6.34,
+  "dur": 5.92,
+  "rec_in": 299.04,
+  "role": "Trung cận Bách",
+  "note": ""
+ },
+ {
+  "entry": "5.2",
+  "clip": "line_029",
+  "src_in": 0.98,
+  "src_out": 13.39,
+  "dur": 12.41,
+  "rec_in": 304.96,
+  "role": "Trung cảnh 2 người",
+  "note": "Lặp \"nhấn, nhấn\": GIỮ NGUYÊN trong bảng (chưa quyết định)"
+ },
+ {
+  "entry": "5.3",
+  "clip": "line_030",
+  "src_in": 0.98,
+  "src_out": 6.75,
+  "dur": 5.77,
+  "rec_in": 317.37,
+  "role": "Trung cận Bách",
+  "note": ""
+ }
+]

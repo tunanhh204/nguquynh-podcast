@@ -1,0 +1,17 @@
+[
+ {
+  "id": "1.3",
+  "speaker": "Bách",
+  "score": 0.948,
+  "start": 1.02,
+  "end": 14.2,
+  "ref_missing": [
+   "foods",
+   "trăn trở"
+  ],
+  "heard_diff": [
+   "phút",
+   "chăn chở"
+  ]
+ }
+]

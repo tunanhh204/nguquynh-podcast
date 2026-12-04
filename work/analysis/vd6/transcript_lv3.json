@@ -1,0 +1,227 @@
+{
+ "text": "Tập đầu tiên hôm nay sẽ đưa chúng ta khám phá chủ đề về một loại cây vô cùng gần gũi với làng quê Việt Nam. Hành trình nguồn gốc và sự phát triển của cây mía.",
+ "words": [
+  {
+   "word": "Tập",
+   "start": 0.0,
+   "end": 0.58,
+   "p": 0.998
+  },
+  {
+   "word": "đầu",
+   "start": 0.58,
+   "end": 0.68,
+   "p": 0.999
+  },
+  {
+   "word": "tiên",
+   "start": 0.68,
+   "end": 0.94,
+   "p": 1.0
+  },
+  {
+   "word": "hôm",
+   "start": 0.94,
+   "end": 1.1,
+   "p": 1.0
+  },
+  {
+   "word": "nay",
+   "start": 1.1,
+   "end": 1.24,
+   "p": 1.0
+  },
+  {
+   "word": "sẽ",
+   "start": 1.24,
+   "end": 1.58,
+   "p": 1.0
+  },
+  {
+   "word": "đưa",
+   "start": 1.58,
+   "end": 1.78,
+   "p": 1.0
+  },
+  {
+   "word": "chúng",
+   "start": 1.78,
+   "end": 1.84,
+   "p": 1.0
+  },
+  {
+   "word": "ta",
+   "start": 1.84,
+   "end": 2.08,
+   "p": 1.0
+  },
+  {
+   "word": "khám",
+   "start": 2.08,
+   "end": 2.36,
+   "p": 1.0
+  },
+  {
+   "word": "phá",
+   "start": 2.36,
+   "end": 2.64,
+   "p": 1.0
+  },
+  {
+   "word": "chủ",
+   "start": 2.64,
+   "end": 2.86,
+   "p": 1.0
+  },
+  {
+   "word": "đề",
+   "start": 2.86,
+   "end": 3.12,
+   "p": 1.0
+  },
+  {
+   "word": "về",
+   "start": 3.12,
+   "end": 3.3,
+   "p": 1.0
+  },
+  {
+   "word": "một",
+   "start": 3.3,
+   "end": 3.46,
+   "p": 0.999
+  },
+  {
+   "word": "loại",
+   "start": 3.46,
+   "end": 3.76,
+   "p": 1.0
+  },
+  {
+   "word": "cây",
+   "start": 3.76,
+   "end": 4.06,
+   "p": 1.0
+  },
+  {
+   "word": "vô",
+   "start": 4.06,
+   "end": 4.38,
+   "p": 1.0
+  },
+  {
+   "word": "cùng",
+   "start": 4.38,
+   "end": 4.56,
+   "p": 1.0
+  },
+  {
+   "word": "gần",
+   "start": 4.56,
+   "end": 4.88,
+   "p": 1.0
+  },
+  {
+   "word": "gũi",
+   "start": 4.88,
+   "end": 5.16,
+   "p": 1.0
+  },
+  {
+   "word": "với",
+   "start": 5.16,
+   "end": 5.32,
+   "p": 1.0
+  },
+  {
+   "word": "làng",
+   "start": 5.32,
+   "end": 5.54,
+   "p": 0.995
+  },
+  {
+   "word": "quê",
+   "start": 5.54,
+   "end": 5.7,
+   "p": 0.999
+  },
+  {
+   "word": "Việt",
+   "start": 5.7,
+   "end": 5.88,
+   "p": 1.0
+  },
+  {
+   "word": "Nam.",
+   "start": 5.88,
+   "end": 6.12,
+   "p": 1.0
+  },
+  {
+   "word": "Hành",
+   "start": 6.9,
+   "end": 7.34,
+   "p": 1.0
+  },
+  {
+   "word": "trình",
+   "start": 7.34,
+   "end": 7.56,
+   "p": 0.996
+  },
+  {
+   "word": "nguồn",
+   "start": 7.56,
+   "end": 7.82,
+   "p": 1.0
+  },
+  {
+   "word": "gốc",
+   "start": 7.82,
+   "end": 8.02,
+   "p": 1.0
+  },
+  {
+   "word": "và",
+   "start": 8.02,
+   "end": 8.16,
+   "p": 1.0
+  },
+  {
+   "word": "sự",
+   "start": 8.16,
+   "end": 8.34,
+   "p": 1.0
+  },
+  {
+   "word": "phát",
+   "start": 8.34,
+   "end": 8.56,
+   "p": 1.0
+  },
+  {
+   "word": "triển",
+   "start": 8.56,
+   "end": 8.82,
+   "p": 1.0
+  },
+  {
+   "word": "của",
+   "start": 8.82,
+   "end": 9.02,
+   "p": 1.0
+  },
+  {
+   "word": "cây",
+   "start": 9.02,
+   "end": 9.28,
+   "p": 1.0
+  },
+  {
+   "word": "mía.",
+   "start": 9.28,
+   "end": 9.52,
+   "p": 0.993
+  }
+ ]
+}
