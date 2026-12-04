@@ -41,3 +41,27 @@ Theo yêu cầu, chưa chỉnh sửa video và không dùng công cụ khác tha
 2. Trình duyệt sẽ chuyển tới `http://localhost:55854/callback?code=…` và báo lỗi không mở được trang. Việc này là bình thường. Chép **toàn bộ URL** trên thanh địa chỉ gửi lại cho tôi.
 3. Tôi dán URL đó vào tiến trình đăng nhập, rồi kiểm tra trạng thái "Connected".
 4. Mở phiên Claude Code mới (cùng môi trường) để có công cụ ChatCut, chạy thử trên bản sao dự án, rồi mới chỉnh sửa.
+
+---
+
+## 6. Cập nhật 04/12/2026 (phiên 2): ĐÃ KIỂM CHỨNG ChatCut hoạt động
+- Container mới nên đã cài lại plugin (chatcut 1.11.5) và đăng nhập lại bằng `claude mcp login --no-browser plugin:chatcut:chatcut`. Trạng thái: **√ Connected**.
+- Công cụ ChatCut không có trong phiên chính, nhưng có đủ trong phiên Claude Code chạy nền (`claude -p`) trong cùng container. Mọi bước thử chạy theo cách này.
+- Tài khoản: **gói Free, 3 credit**. Sau khi thử vẫn còn 3.
+
+### Thử trên bản sao (dự án `TEST_COPY_NguQuynh_Tap1_ChatCutProbe`, id `4ac6bbf0-33f6-4781-936c-002d3f85bd0b`)
+Dùng bản sao của line_010 và vd12. Không đụng tới video gốc.
+| Bước | Kết quả |
+|---|---|
+| Tạo dự án 1920×1080, 24 fps | ✔ |
+| Tải clip lên (script `upload-media.mjs`) | ✔ Tối đa 4 file mỗi lượt, mỗi lượt hiệu lực 30 phút |
+| Xếp clip, cắt (split) | ✔ Chính xác tới từng khung |
+| Hòa tan (cross dissolve) 0,5 s | ⚠ Cần phần hình dư ở cả hai đầu điểm cắt. ChatCut tự rút ngắn xuống mức hình dư cho phép (12 → 10 khung) và không tạo khung đứng hình |
+| Phóng 1,15× | ⚠ Không có trường scale. Làm được bằng cách đặt kích thước và vị trí (2208×1242 tại −144,−81). Chỉ phóng cố định, không có keyframe |
+| Xem trước, xuất ngay trên trình duyệt | ✘ `LOCAL_EXPORT_UNAVAILABLE`: phải có tab trình chỉnh sửa ChatCut đang mở |
+| Xuất trên máy chủ ChatCut (cloud) | ✔ 0 credit (dùng 9,58 s trong phần miễn phí), 1080p, H.264 24 fps, 230 khung. Ảnh kiểm tra: `qc_data/chatcut_probe_frames.jpg` |
+
+### Giới hạn quan trọng
+- **Giao diện ChatCut không nhúng được vào phiên đám mây.** Chỉ mở được trong khung Browser pane của ứng dụng Claude Desktop (Windows/macOS).
+- Độ dài clip được làm tròn theo khung (5,0347 s → 121 khung, trong khi luồng hình có 120 khung). Tiếng của file xuất dài hơn hình khoảng 0,04 s. Cần QC lại sau khi xuất.
+- Phần thời lượng miễn phí khi xuất trên máy chủ ChatCut chưa rõ là bao nhiêu. Video dài khoảng 4,5 phút có thể bị tính credit.
