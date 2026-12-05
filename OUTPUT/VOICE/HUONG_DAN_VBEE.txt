@@ -1,0 +1,25 @@
+HƯỚNG DẪN TẠO GIỌNG VBEE CHO NGƯ QUỲNH PODCAST TẬP 1
+
+1. File cần dán vào Vbee
+   - LOI_THOAI_LAN_vbee.txt  -> chọn 1 giọng nữ, xuất 1 file (ví dụ LAN.wav hoặc LAN.mp3)
+   - LOI_THOAI_BACH_vbee.txt -> chọn 1 giọng nam, xuất 1 file (ví dụ BACH.wav hoặc BACH.mp3)
+   Lời giữ đúng nguyên văn DOCX (2.6 đã có chữ "ấy", 4.5 giữ "ấy"). Không cần ghi số mục.
+
+2. Cài đặt nên chọn
+   - Mỗi nhân vật dùng MỘT giọng duy nhất cho toàn bộ file (để giọng đồng nhất).
+   - Tốc độ: bình thường (1.0x). Tôi sẽ tự co giãn nhẹ từng câu cho khớp khẩu hình.
+   - Nếu Vbee có lựa chọn phong cách/cảm xúc: chọn kiểu kể chuyện, trò chuyện, nhẹ nhàng.
+   - Giữa các đoạn (mỗi dòng trống) nên có khoảng nghỉ rõ (~1 giây) để tôi tách câu chính xác.
+   - Xuất chất lượng cao nhất có thể (WAV hoặc MP3 ≥ 192 kbps).
+
+3. Nghe kiểm tra trước khi gửi các từ dễ đọc sai
+   Ngư Quỳnh Foods, Saccharum robustum, Cell, New Guinea, 390, 8.000, 2025.
+   Nếu Vbee đọc sai, sửa cách đọc trong Vbee (không cần sửa file của tôi).
+
+4. Tải 2 file giọng lên đây. Tôi sẽ:
+   - tách từng câu, căn từng cụm từ khớp khẩu hình và đúng cảnh,
+   - xử lý giọng cho ấm, mềm, rõ kiểu podcast (EQ, nén nhẹ, khử xì, không gian phòng nhẹ),
+   - mix nhạc nền, chuẩn âm lượng, xuất bản mới và QC lại.
+
+(Tùy chọn) *_BO_SUNG.txt là 7 mục DOCX chưa có hình (2.4, 2.11, 3.1, 3.5, 3.6, 4.3, 4.4).
+Tạo cùng giọng nếu sau này có clip hình cho các mục đó.
