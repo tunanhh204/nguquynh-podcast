@@ -24,7 +24,7 @@ EDIT = [
  dict(e='1.3', c='line_003', a_in=0.00, a_out=14.49),
  dict(e='1.4', c='line_004', a_in=1.03, a_out=8.91),
  dict(e='1.5', c='vd8', a_in=0.17, a_out=9.99),
- dict(e='1.6', c='line_006', a_in=1.04, a_out=9.833),   # REVISED: bỏ tiếng thở/nhiễu 0,15s cuối clip trước lượt Bách
+ dict(e='1.6', c='line_006', a_in=1.04, a_out=9.125),   # REVISED: lời hết 8,85s; bỏ 0,9s lặng + tiếng nhiễu cuối clip (khoảng nghỉ đổi lượt còn ~0,45s)
  dict(e='1.7', c='vd10', a_in=0.25, a_out=9.99),      # REVISED: lùi điểm vào 0,13s – giữ trọn hơi đầu câu
  dict(e='1.8', c='vd11', a_in=0.93, a_out=7.04),
  dict(e='2.1', c='line_009', a_in=0.88, a_out=9.78),
