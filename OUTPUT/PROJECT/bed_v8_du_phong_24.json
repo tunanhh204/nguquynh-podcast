@@ -1,0 +1,22 @@
+{
+ "fps": 24,
+ "total_s": 301.583333,
+ "samples": 14476000,
+ "music_in": 9.5,
+ "outro_start": 289.583333,
+ "loop": {
+  "src": "MUSIC/DU_PHONG_Sunrise_From_a_Moonbeam_4m35s.mp3",
+  "dur": 275.0,
+  "loop_from": 72.01,
+  "loop_to": 79.18,
+  "similarity": 0.9,
+  "out_len": 283.28
+ },
+ "src_lufs": {
+  "intro": -12.81,
+  "outro": -16.21,
+  "music": -11.33
+ },
+ "stretch": 1.00788,
+ "peak": 0.7084212899208069
+}
