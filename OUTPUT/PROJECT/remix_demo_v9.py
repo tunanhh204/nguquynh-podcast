@@ -1,4 +1,5 @@
-"""final_demo.mp4 (bản dựng của bạn) -> bỏ toàn bộ nhạc nền cũ, giữ lời thoại, chèn nhac_nen1.mp3.
+"""Dùng: python3 remix_demo_v9.py [nhạc.mp3] [out.mp4] [_tag]
+final_demo.mp4 (bản dựng của bạn) -> bỏ toàn bộ nhạc nền cũ, giữ lời thoại, chèn nhac_nen1.mp3.
 Lời thoại lấy từ bản giọng SẠCH (work/clone_v7/dialogue_full.wav, chưa trộn nhạc) và đặt lại đúng theo các chỉnh sửa
 đã đo trong final_demo bằng tương quan chéo (khớp 0,99-1,00):
   thoại  0      -> 240.20 : lệch +9.9996 s (sau intro 10 s)
@@ -9,13 +10,14 @@ Lời thoại lấy từ bản giọng SẠCH (work/clone_v7/dialogue_full.wav, 
 Nhạc: nhac_nen1 (intro + nhạc series + outro). Intro/outro để nguyên mức; phần giữa hạ về mức nền như bản trước
 (-36,7 LUFS) + ducking theo giọng. Toàn bài -16 LUFS / <= -2 dBTP. Hình giữ nguyên (copy luồng, không nén lại).
 """
-import json, subprocess, numpy as np
+import json, subprocess, sys, numpy as np
 ROOT = '/home/user/nguquynh_tap1'; O = f'{ROOT}/OUTPUT'; W = f'{O}/ASSETS/processed/demo_v9'; SR = 48000
 subprocess.run(['mkdir', '-p', W], check=True)
 VID = '/mnt/user-data/uploads/3b6e04cd-bba6-48cb-b473-cc949702f39b/final_demo.mp4'
-MUS = '/root/.claude/uploads/64b47952-3088-56ea-8ac1-2e48c8c761a8/52b8ef13-nhac_nen1.mp3'
+MUS = sys.argv[1] if len(sys.argv) > 1 else '/root/.claude/uploads/64b47952-3088-56ea-8ac1-2e48c8c761a8/52b8ef13-nhac_nen1.mp3'
 DLG = f'{ROOT}/work/clone_v7/dialogue_full.wav'
-OUT = f'{O}/FINAL/final_demo_NHAC_NEN1.mp4'
+OUT = sys.argv[2] if len(sys.argv) > 2 else f'{O}/FINAL/final_demo_NHAC_NEN1.mp4'
+TAG = sys.argv[3] if len(sys.argv) > 3 else ''
 SPEED = 1.1; S, E = 240.65, 259.265
 PIECES = [(0.0, 240.20, 9.9996), (240.20, S, 9.9252), (E, 278.20, 8.2329), (278.20, None, 8.1329)]
 OUTRO_START = 301.466667 - 12.0                     # outro trong nhac_nen1 (bản 30 fps)
@@ -72,5 +74,5 @@ run(['ffmpeg', '-nostdin', '-v', 'error', '-y', '-i', premix, '-af', ln + ',ares
 run(['ffmpeg', '-nostdin', '-v', 'error', '-y', '-i', VID, '-i', final_a, '-map', '0:v:0', '-map', '1:a:0', '-c:v', 'copy', '-tag:v', 'hvc1',
      '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-movflags', '+faststart', '-t', f'{vdur:.6f}', OUT])
 json.dump(dict(video_dur=vdur, pieces=PIECES, speed=dict(start=S, end=E, ratio=SPEED), outro_start=OUTRO_START,
-               voice_lufs=lufs(f'{W}/voice_track.wav'), loudnorm_in=m['input_i']), open(f'{O}/PROJECT/remix_demo_v9.json', 'w'), indent=1)
+               voice_lufs=lufs(f'{W}/voice_track.wav'), loudnorm_in=m['input_i']), open(f'{O}/PROJECT/remix_demo_v9{TAG}.json', 'w'), indent=1)
 print('OK', OUT)
