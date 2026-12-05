@@ -16,3 +16,5 @@ OUTPUT/ASSETS/processed/segments_rev/
 OUTPUT/REPORT/qc_data_rev/final16k.wav
 OUTPUT/REPORT/qc_data_rev/diss/
 OUTPUT/FINAL/NGU_QUYNH_PODCAST_REVISED.mp4
+OUTPUT/PROJECT/build_revised.log
+OUTPUT/PROJECT/qc_rev.log
