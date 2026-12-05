@@ -22,7 +22,9 @@ def lp(x, fc):
     return y
 
 def add(buf, x, t0, gain=1.0):
-    i = int(t0 * SR); j = min(len(buf), i + len(x)); buf[i:j] += gain * x[:j - i]
+    i = int(t0 * SR); j = min(len(buf), i + len(x))
+    if j <= i: return                      # nốt bắt đầu sau khi bài đã hết
+    buf[i:j] += gain * x[:j - i]
 
 t_bar = 0.0; k = 0
 while t_bar < DUR + 2:
