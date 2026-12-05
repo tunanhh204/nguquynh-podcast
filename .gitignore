@@ -25,3 +25,10 @@ OUTPUT/ASSETS/processed/segments_v3/
 work/vbee/*.wav
 work/vbee/*.mp3
 OUTPUT/PROJECT/*.log
+
+# VOICE_REVISED intermediates / large files (final pushed as parts_voice_revised)
+OUTPUT/ASSETS/processed/segments_v4/
+OUTPUT/FINAL/NGU_QUYNH_PODCAST_VOICE_REVISED.mp4
+work/clone_takes/
+work/clone_v4/
+work/v4_inputs/
