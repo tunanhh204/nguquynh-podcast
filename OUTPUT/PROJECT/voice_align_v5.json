@@ -1,5 +1,5 @@
 {
- "total": 266.0417,
+ "total": 267.0833,
  "blocks": [
   {
    "e": "1.1",
@@ -1012,25 +1012,25 @@
    "spk": "bach",
    "take": 0,
    "acc": 0.95,
-   "mode": "gap-min r×0.93",
+   "mode": "lip",
    "start": 261.345,
-   "end": 265.407,
+   "end": 265.713,
    "block_offset": 261.31,
    "seg_in": 260.833,
-   "seg_end": 266.042,
-   "end_max": 265.442,
+   "seg_end": 267.083,
+   "end_max": 266.483,
    "n_clause": 1,
    "gaps": [],
    "gap_types": [],
    "r": [
-    1.116
+    1.2
    ],
    "lag_mean": 0.0,
    "lag_max": 0.0,
    "clauses": [
     {
      "s": 261.345,
-     "e": 265.407,
+     "e": 265.713,
      "ts": 261.345
     }
    ]
