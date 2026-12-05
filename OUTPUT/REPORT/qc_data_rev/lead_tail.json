@@ -2,232 +2,199 @@
  {
   "e": "1.1",
   "c": "vd1",
-  "shot": "W",
   "lead": 0.65,
   "tail": 0.27
  },
  {
   "e": "1.1",
   "c": "vd2",
-  "shot": "W",
   "lead": 0.2,
   "tail": 0.24
  },
  {
   "e": "1.2",
   "c": "vd3",
-  "shot": "W",
   "lead": 0.09,
   "tail": 0.01
  },
  {
   "e": "1.2",
   "c": "vd4",
-  "shot": "W",
   "lead": 0.21,
   "tail": 0.04
  },
  {
   "e": "1.3",
   "c": "line_003",
-  "shot": "W",
   "lead": 0.04,
   "tail": 0.28
  },
  {
   "e": "1.4",
   "c": "line_004",
-  "shot": "W",
   "lead": 0.21,
   "tail": 0.2
  },
  {
   "e": "1.5",
   "c": "vd8",
-  "shot": "W",
   "lead": 0.13,
   "tail": 0.09
  },
  {
   "e": "1.6",
   "c": "line_006",
-  "shot": "W",
   "lead": 0.21,
-  "tail": 0.01
+  "tail": 1.01
  },
  {
   "e": "1.7",
   "c": "vd10",
-  "shot": "W",
-  "lead": 0.0,
+  "lead": 0.25,
   "tail": 0.29
  },
  {
   "e": "1.8",
   "c": "vd11",
-  "shot": "CU-Lan",
   "lead": 0.23,
   "tail": 0.29
  },
  {
   "e": "2.1",
   "c": "line_009",
-  "shot": "BROLL",
-  "lead": 0.22,
+  "lead": 0.23,
   "tail": 0.3
  },
  {
   "e": "2.2",
   "c": "line_010",
-  "shot": "W",
-  "lead": 0.21,
+  "lead": 0.2,
   "tail": 0.3
  },
  {
   "e": "2.3",
   "c": "vd13",
-  "shot": "CU-Bach",
   "lead": 0.21,
   "tail": 0.25
  },
  {
   "e": "2.3",
   "c": "vd14",
-  "shot": "BROLL",
   "lead": 0.08,
   "tail": 0.05
  },
  {
   "e": "2.5",
   "c": "vd15",
-  "shot": "BROLL",
   "lead": 0.21,
   "tail": 0.07
  },
  {
   "e": "2.6",
   "c": "line_013",
-  "shot": "CU-Lan",
-  "lead": 0.2,
-  "tail": 0.28
+  "lead": 0.19,
+  "tail": 0.27
  },
  {
   "e": "2.7",
   "c": "vd17",
-  "shot": "CU-Bach",
-  "lead": 0.02,
+  "lead": 0.03,
   "tail": 0.3
  },
  {
   "e": "2.8",
   "c": "vd19",
-  "shot": "CU-Lan",
   "lead": 0.06,
-  "tail": 0.1
+  "tail": 0.11
  },
  {
   "e": "2.9",
   "c": "line_016",
-  "shot": "W",
-  "lead": 0.22,
+  "lead": 0.21,
   "tail": 0.27
  },
  {
   "e": "2.10",
   "c": "line_017",
-  "shot": "W",
-  "lead": 0.23,
+  "lead": 0.22,
   "tail": 0.27
  },
  {
   "e": "3.2",
   "c": "line_018",
-  "shot": "BROLL",
   "lead": 0.24,
   "tail": 0.33
  },
  {
   "e": "3.2",
   "c": "line_019",
-  "shot": "BROLL",
   "lead": 0.21,
   "tail": 0.3
  },
  {
   "e": "3.3",
   "c": "line_020",
-  "shot": "W",
   "lead": 0.24,
   "tail": 0.28
  },
  {
   "e": "3.4",
   "c": "line_021",
-  "shot": "BROLL",
   "lead": 0.24,
   "tail": 0.3
  },
  {
   "e": "3.7",
   "c": "line_022",
-  "shot": "CU-Lan",
   "lead": 0.24,
   "tail": 0.3
  },
  {
   "e": "3.8",
   "c": "line_023",
-  "shot": "W",
   "lead": 0.13,
   "tail": 0.27
  },
  {
   "e": "4.1",
   "c": "line_024",
-  "shot": "CU-Lan",
   "lead": 0.22,
   "tail": 0.29
  },
  {
   "e": "4.2",
   "c": "line_025",
-  "shot": "CU-Bach",
   "lead": 0.13,
-  "tail": 0.15
+  "tail": 0.14
  },
  {
   "e": "4.5",
   "c": "line_026",
-  "shot": "CU-Lan",
-  "lead": 0.13,
+  "lead": 0.14,
   "tail": 0.46
  },
  {
   "e": "4.6",
   "c": "line_027",
-  "shot": "W",
   "lead": 0.22,
-  "tail": 0.2
+  "tail": 0.21
  },
  {
   "e": "5.1",
   "c": "line_028",
-  "shot": "CU-Bach",
   "lead": 0.22,
   "tail": 0.28
  },
  {
   "e": "5.2",
   "c": "line_029",
-  "shot": "W",
   "lead": 0.2,
   "tail": 0.26
  },
  {
   "e": "5.3",
   "c": "line_030",
-  "shot": "CU-Bach",
-  "lead": 0.19,
-  "tail": 0.53
+  "lead": 0.2,
+  "tail": 0.52
  }
 ]
