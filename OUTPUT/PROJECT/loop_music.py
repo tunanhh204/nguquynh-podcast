@@ -24,6 +24,7 @@ head = y[:, :a]; tail = y[:, b:]
 seam = head[:, -n:] * fo + tail[:, :n] * fi
 z = np.concatenate([head[:, :-n], seam, tail[:, n:]], axis=1)
 N = int(TARGET * sr); z = z[:, :N] if z.shape[1] >= N else np.pad(z, ((0, 0), (0, N - z.shape[1])))
-f = int(4 * sr); z[:, -f:] *= np.linspace(1, 0, f) ** 2               # kết mềm 4 s, đúng độ dài
+FADE = float(sys.argv[4]) if len(sys.argv) > 4 else 4.0           # tham số 4 (tuỳ chọn): độ dài fade cuối, 0 = giữ đoạn kết tự nhiên
+if FADE > 0: f = int(FADE * sr); z[:, -f:] *= np.linspace(1, 0, f) ** 2   # kết mềm, đúng độ dài
 sf.write(out, z.T, sr, subtype='PCM_24')
 print(json.dumps(dict(src=src, dur=round(dur, 2), loop_from=round(ti, 2), loop_to=round(tj, 2), similarity=round(float(s), 3), out_len=round(z.shape[1] / sr, 2))))

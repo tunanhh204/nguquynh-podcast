@@ -1,0 +1,21 @@
+{
+ "fps": 24,
+ "total_s": 301.583333,
+ "samples": 14476000,
+ "music_in": 9.5,
+ "outro_start": 289.583333,
+ "loop": {
+  "src": "/home/user/nguquynh_tap1/OUTPUT/MUSIC/NHAC_NEN_SERIES_The_Color_of_the_Barrel_4m35s.wav",
+  "dur": 275.0,
+  "loop_from": 65.69,
+  "loop_to": 77.25,
+  "similarity": 0.921,
+  "out_len": 285.08
+ },
+ "src_lufs": {
+  "intro": -12.81,
+  "outro": -16.21,
+  "music": -13.26
+ },
+ "peak": 0.7294574975967407
+}
