@@ -34,9 +34,10 @@ def speech_span(it):
     on, off = ws[0]['s'], ws[-1]['e']; e = env(c)
     # tinh chỉnh bằng năng lượng: lùi tối đa 0,12 s nếu vẫn còn tiếng (chữ bắt đầu sớm hơn mốc ASR) – không lùi vào tiếng ầm ừ trước đó
     i = int(on * 100)
-    if e[i:i + 4].max() < -38:                      # mốc ASR sớm hơn tiếng thật -> tiến tới chỗ tiếng bắt đầu (tối đa 0,4 s)
-        nz = np.where(e[i:i + 40] > -38)[0]
-        if len(nz): i += int(nz[0])
+    if e[i:i + 4].max() < -38:                      # mốc ASR sớm hơn tiếng thật -> tiến tới chỗ tiếng bắt đầu bền (≥3 ô liền) (tối đa 1,2 s)
+        w = e[i:i + 120] > -38
+        nz = [k for k in range(len(w) - 2) if w[k] and w[k + 1] and w[k + 2]]
+        if nz: i += int(nz[0])
     for k in range(12):
         if i - 1 >= 0 and e[i - 1] > -38: i -= 1
         else: break
@@ -57,6 +58,7 @@ for k, it in enumerate(EDIT):
     c = it['c']; P = dict(e=it['e'], c=c, a_in=it['a_in'], a_out=it['a_out'], cuts=it.get('cuts', []), why=[])
     if it.get('vo_only') or 'video' in it or framing(c)['kind'] == 'BROLL':
         P['why'].append('B-roll/giọng đọc: giữ nguyên mốc'); plan.append(P); continue
+    if c == 'line_025': it = dict(it, a_out=11.6)   # giọng Vbee nói đúng -> lấy lại câu 2 của 4.2 (hình gốc có đủ 2 câu)
     on, off, ws = speech_span(it)
     P['speech_on'], P['speech_off'] = on, off
     P['first_word'], P['last_word'] = ws[0]['w'], ws[-1]['w']
@@ -73,11 +75,9 @@ for k in range(len(plan) - 1):
     oa = round(A['speech_off'] * FPS); ob = round(B['speech_on'] * FPS)
     best = None
     for da in range(2, 9):                          # ra sau chữ cuối 2–8 khung
-        ia = oa + da
-        if ia > len(fa): break
+        ia = min(oa + da, len(fa))
         for db in range(1, 9):                      # vào trước chữ đầu 1–8 khung
-            ib = ob - db
-            if ib < 0: break
+            ib = max(ob - db, 0)
             score = diff(fa[ia - 1], fb[ib]) + 0.15 * (abs(da - TAIL) + abs(db - LEAD))
             if best is None or score < best[0]: best = (score, ia, ib, diff(fa[ia - 1], fb[ib]))
     base = diff(fa[min(len(fa), round(A['a_out'] * FPS)) - 1], fb[round(B['a_in'] * FPS)])

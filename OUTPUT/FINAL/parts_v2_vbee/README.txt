@@ -1,0 +1,3 @@
+Ghep lai: cat NGU_QUYNH_PODCAST_V2_VBEE.mp4.part* > NGU_QUYNH_PODCAST_V2_VBEE.mp4
+(Windows: copy /b NGU_QUYNH_PODCAST_V2_VBEE.mp4.part00+NGU_QUYNH_PODCAST_V2_VBEE.mp4.part01 NGU_QUYNH_PODCAST_V2_VBEE.mp4)
+Kiem tra: sha256sum so voi SHA256.txt

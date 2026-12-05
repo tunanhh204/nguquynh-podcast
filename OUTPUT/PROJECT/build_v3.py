@@ -63,6 +63,7 @@ _PL = {(p['e'], p['c']): p for p in json.load(open(f'{OUTD}/PROJECT/cuts_v3.json
 for _it in EDIT:
     _p = _PL[(_it['e'], _it['c'])]; _it['a_in'], _it['a_out'] = _p['a_in'], _p['a_out']
     if _it.get('cuts') and not _it.get('vo_only'): _it['cuts'] = [tuple(x) for x in _p['cuts']]
+    if _it['c'] == 'vd17': _it['a_in'] = max(_it['a_in'], 1.1667)   # nguồn vd17 nhảy khung trước 1,17 s
 # Hòa tan (chỉ hình) giữa hai phần tử liên tiếp cùng góc máy & cùng người nói; chỗ cắt trong clip (cuts) -> hòa tan nội bộ.
 DISSOLVE_AFTER = set()                      # V2: không hòa tan
 OVERLAYS = [dict(c='vd18', src_in=0.0, on='vd17', on_src_t=5.60, extend_into_next=0.50)]

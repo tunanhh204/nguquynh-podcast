@@ -1,0 +1,24 @@
+{
+ "exclude": {
+  "bach": [
+   [
+    134.4,
+    137.98
+   ],
+   [
+    169.8,
+    174.4
+   ]
+  ]
+ },
+ "hook": {
+  "spk": "bach",
+  "c": "vd14",
+  "src_in": 4.25,
+  "len": 5.5,
+  "tgt_from": 4.5,
+  "v_from": 63.42,
+  "v_to": 67.64
+ },
+ "exclude_note": "2 doan quang cao Vbee trong file giong Bach (134,45-137,92 s va 170,20-174,3 s), cat theo cho phep cua nguoi dung"
+}
