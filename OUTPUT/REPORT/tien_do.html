@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tiến độ Tập 1</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: bảng theo dõi công việc dựng phim, rõ ràng, bình tĩnh
+   IDEA: một track timeline của phần mềm dựng – mỗi bước là một clip, đầu phát đứng ở % hiện tại
+   PICTURE: track lớn chia clip theo tỉ trọng từng bước, con số % thật to
+   COLOUR and TYPE: trắng, mực đen, đỏ thương hiệu Ngư Quỳnh; Be Vietnam Pro
+   LAYOUT: tiêu đề nhỏ, số % + track ở màn đầu, danh sách bước bên dưới */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141112);--ink:light-dark(#18181a,#f2eeee);--mute:light-dark(#6c6a6c,#a9a3a4);
+--red:light-dark(#c8202a,#ff5a5f);--done:light-dark(#c8202a,#e8444b);--run:light-dark(#f6c9cb,#5a2326);--todo:light-dark(#efeded,#2a2526);--line:light-dark(#e4e1e1,#332d2e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px);max-width:1240px;margin:0 auto}
+h1{font-size:clamp(22px,3vw,30px);line-height:1.15;margin:0 0 4px;font-weight:800;text-wrap:balance}
+.sub{color:var(--mute);margin:0}
+.hero{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(16px,4vw,48px);align-items:end;margin-top:28px}
+.pct{font-size:clamp(64px,12vw,128px);font-weight:800;line-height:.9;color:var(--red);font-variant-numeric:tabular-nums;white-space:nowrap}
+.pct small{font-size:.4em}
+.now{font-weight:600;margin:0 0 10px}
+.track{position:relative;display:flex;height:64px;border-radius:10px;overflow:hidden;background:var(--todo);gap:3px;padding:3px}
+.clip{flex:var(--w) 1 0;border-radius:6px;background:var(--todo);position:relative;overflow:hidden}
+.clip.done{background:var(--done)}
+.clip.run{background:linear-gradient(90deg,var(--done) var(--p),var(--run) var(--p))}
+.head{position:absolute;top:-8px;bottom:-8px;width:2px;background:var(--ink);transform:translateX(-1px);transition:left .6s}
+.head::before{content:"";position:absolute;top:0;left:-6px;border:7px solid transparent;border-top-color:var(--ink)}
+.ruler{display:flex;justify-content:space-between;color:var(--mute);font-size:13px;margin-top:6px}
+.wrap{position:relative;padding-top:8px}
+ol{list-style:none;padding:0;margin:32px 0 0;border-top:1px solid var(--line)}
+li{display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:12px;align-items:start;padding:14px 0;border-bottom:1px solid var(--line)}
+.dot{width:20px;height:20px;border-radius:50%;margin-top:2px;border:2px solid var(--line)}
+li.done .dot{background:var(--done);border-color:var(--done)}
+li.run .dot{border-color:var(--red);background:conic-gradient(var(--red) var(--p),transparent 0)}
+li.run{font-weight:600}
+.note{display:block;color:var(--mute);font-size:14px;font-weight:400}
+.w{color:var(--mute);font-variant-numeric:tabular-nums;white-space:nowrap}
+.upd{color:var(--mute);font-size:13px;margin-top:20px}
+@media(max-width:600px){.hero{grid-template-columns:1fr}.track{height:48px}}
+@media(prefers-reduced-motion:reduce){.head{transition:none}}
+</style>
+</head>
+<body>
+<main class="band">
+  <h1>Ngư Quỳnh Foods Podcast · Tập 1 – bản sửa hoàn chỉnh</h1>
+  <p class="sub">Khớp khẩu hình, chữ “Foods” đọc trọn, giọng liền mạch, khung đã duyệt</p>
+  <div class="hero">
+    <div class="pct" id="pct">0<small>%</small></div>
+    <div>
+      <p class="now" id="now"></p>
+      <div class="wrap"><div class="track" id="track"></div><div class="head" id="head"></div></div>
+      <div class="ruler"><span>0%</span><span>50%</span><span>100%</span></div>
+    </div>
+  </div>
+  <ol id="list"></ol>
+  <p class="upd" id="upd"></p>
+</main>
+<script>
+{
+const UPDATED = '05/12/2026 – cập nhật lần 1';
+// state: done | run | todo ; p = phần trăm đã xong của bước đang chạy
+const STEPS = [
+  {t:'Khung hình (bản đã duyệt, giữ nguyên)', w:10, s:'done'},
+  {t:'Bộ căn khẩu hình mới theo cụm 2–4 chữ', w:15, s:'done', n:'Lệch môi trung vị còn 0,01–0,09 s (trước: tới 0,5 s)'},
+  {t:'Đọc lại 6 câu có chữ “Foods”', w:10, s:'done'},
+  {t:'Ghép chữ “Foods” chuẩn + máy nghe xác nhận', w:10, s:'run', p:60, n:'Lấy chữ “Foods.” giọng Bách đã đọc chuẩn, ghép vào 1.3, 4.6, 5.1, 5.3'},
+  {t:'Căn giọng toàn bài theo khẩu hình mới', w:10, s:'todo'},
+  {t:'Trộn tiếng (hook, nhạc nền, −16 LUFS) + xuất video', w:15, s:'todo'},
+  {t:'Kiểm tra tự động: khựng, hook, Foods, khẩu hình, khung, kết, chồng giọng', w:20, s:'todo'},
+  {t:'Chia file dưới 100 MB, báo cáo, gửi bạn', w:10, s:'todo'}
+];
+const total = STEPS.reduce((a,x)=>a+x.w,0);
+const doneW = STEPS.reduce((a,x)=>a+(x.s==='done'?x.w:x.s==='run'?x.w*(x.p||0)/100:0),0);
+const pct = Math.round(doneW/total*100);
+document.getElementById('pct').innerHTML = pct+'<small>%</small>';
+const cur = STEPS.find(x=>x.s==='run');
+document.getElementById('now').textContent = cur ? 'Đang làm: '+cur.t : (pct>=100?'Hoàn thành – đã gửi video':'Đang chuẩn bị bước tiếp theo');
+document.getElementById('track').innerHTML = STEPS.map(x=>`<div class="clip ${x.s}" style="--w:${x.w};--p:${x.p||0}%" title=""></div>`).join('');
+document.getElementById('head').style.left = `calc(${pct}% )`;
+const esc = s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+document.getElementById('list').innerHTML = STEPS.map(x=>`<li class="${x.s}" style="--p:${x.p||0}%"><span class="dot"></span><span>${esc(x.t)}${x.n?`<span class="note">${esc(x.n)}</span>`:''}</span><span class="w">${x.s==='run'?(x.p||0)+'% · ':''}${x.w}%</span></li>`).join('');
+document.getElementById('upd').textContent = UPDATED;
+}
+</script>
+</body>
+</html>
