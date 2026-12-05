@@ -10,3 +10,9 @@ __pycache__/
 
 # video cuối >100MB: lưu dạng chia phần trong OUTPUT/FINAL/parts/
 OUTPUT/FINAL/NGU_QUYNH_FOODS_PODCAST_FINAL.mp4
+
+# bản REVISED: file trung gian dựng lại được bằng PROJECT/build_revised.py; video cuối lưu chia phần trong OUTPUT/FINAL/parts_revised/
+OUTPUT/ASSETS/processed/segments_rev/
+OUTPUT/REPORT/qc_data_rev/final16k.wav
+OUTPUT/REPORT/qc_data_rev/diss/
+OUTPUT/FINAL/NGU_QUYNH_PODCAST_REVISED.mp4
