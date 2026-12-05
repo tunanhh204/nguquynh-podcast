@@ -17,7 +17,7 @@ VID = '/mnt/user-data/uploads/ddadd757-4516-47a6-82cd-0a092a5359b9/final_demo.mp
 VOICE = f'{O}/ASSETS/processed/demo_v9/voice_track.wav'
 INTRO, OUTRO = f'{O}/ASSETS/intro_outro/intro.mp4', f'{O}/ASSETS/intro_outro/outro.mp4'
 OUTRO_AT = 289.466                                   # vị trí outro trong final_demo (đo bằng tương quan, ncc 1,00)
-BED_DB = -20.7                                       # nhạc giữa: -16 LUFS -> -36,7 LUFS (mức nền như các bản trước)
+BED_DB = -7.5                                        # nhạc giữa: nằm dưới giọng ~8-12 dB, nghe rõ (bản cũ -20,7 dB quá nhỏ, gần như mất)
 
 def run(c): r = subprocess.run(c, capture_output=True, text=True); assert r.returncode == 0, r.stderr[-2000:]; return r
 def load(p, ch=2, sr=SR):
@@ -129,7 +129,7 @@ save(mus, f'{W}/music_track.wav')
 
 # ---------- 5) trộn với giọng (ducking), chuẩn -16 LUFS, ghép vào hình (copy, không nén lại)
 mixfc = ('[0:a]aformat=channel_layouts=stereo,asplit=2[s][key];'
-         '[1:a][key]sidechaincompress=threshold=0.02:ratio=6:attack=40:release=600:makeup=1[md];'
+         '[1:a][key]sidechaincompress=threshold=0.03:ratio=2.5:attack=60:release=700:makeup=1[md];'   # né giọng nhẹ ~3-4 dB
          '[s][md]amix=inputs=2:duration=first:normalize=0[mx]')
 run(['ffmpeg', '-nostdin', '-v', 'error', '-y', '-i', VOICE, '-i', f'{W}/music_track.wav', '-filter_complex', mixfc, '-map', '[mx]', '-c:a', 'pcm_f32le', f'{W}/premix.wav'])
 loudnorm(f'{W}/premix.wav', f'{W}/audio_final.wav')
