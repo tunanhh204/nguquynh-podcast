@@ -1,0 +1,18 @@
+{
+ "song": "MUSIC/NHAC_NEN_SERIES_The_Color_of_the_Barrel_4m35s.mp3",
+ "intro_hit": 6.327,
+ "intro_beat": 0.418,
+ "music_downbeat_at": 9.671,
+ "outro_hit_at": 289.698,
+ "song_downbeat_src": 0.766,
+ "song_final_hit_src": 263.814,
+ "song_final_hit_at": 288.212,
+ "song_beat_end": 0.3715,
+ "loop": {
+  "beats": 40,
+  "from_s": 100.171,
+  "to_s": 115.171,
+  "similarity": 0.875
+ },
+ "stretch": 1.00207
+}

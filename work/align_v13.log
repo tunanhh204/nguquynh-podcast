@@ -1,0 +1,31 @@
+2.3h  bach bản 1   10.08→  22.69 (≤  23.48) nhịp 4.85 âm/s r_câu 0.986 (muốn 1.143) cụm 1.070–1.105 nghỉ [np.float64(0.255)] lệch TV 0.099 p90 0.494 lip
+1.1   bach bản 2   24.64→  38.49 (≤  39.53) nhịp 4.40 âm/s r_câu 1.146 (muốn 1.146) cụm 1.008–1.108 nghỉ [np.float64(0.18), np.float64(0.171), np.float64(0.18)] lệch TV 0.256 p90 0.425 lip-slow
+1.2   lan  bản 0   39.36→  53.94 (≤  54.41) nhịp 4.85 âm/s r_câu 1.035 (muốn 1.167) cụm 1.150–1.159 nghỉ [np.float64(0.52)] lệch TV 0.065 p90 0.178 lip
+1.3   bach bản 2   54.22→  66.85 (≤  67.70) nhịp 4.85 âm/s r_câu 1.034 (muốn 1.106) cụm 0.992–1.092 nghỉ [np.float64(0.24)] lệch TV 0.056 p90 0.201 lip
+1.4   lan  bản 2   67.50→  74.91 (≤  75.37) nhịp 4.85 âm/s r_câu 1.032 (muốn 1.060) cụm 1.060–1.060 nghỉ [] lệch TV 0.035 p90 0.114 lip
+1.5   bach bản 2   75.20→  84.86 (≤  85.20) nhịp 4.85 âm/s r_câu 1.075 (muốn 1.145) cụm 1.145–1.145 nghỉ [] lệch TV 0.035 p90 0.095 lip
+1.6   lan  bản 0   85.03→  92.28 (≤  93.08) nhịp 4.85 âm/s r_câu 1.051 (muốn 1.207) cụm 1.056–1.156 nghỉ [np.float64(0.26)] lệch TV 0.076 p90 0.407 lip
+1.7   bach bản 2   92.90→ 101.96 (≤ 102.58) nhịp 4.45 âm/s r_câu 1.139 (muốn 1.299) cụm 1.276–1.276 nghỉ [] lệch TV 0.188 p90 0.295 lip-slow
+1.8   lan  bản 0  102.45→ 108.06 (≤ 108.49) nhịp 4.85 âm/s r_câu 1.059 (muốn 1.107) cụm 1.107–1.107 nghỉ [] lệch TV 0.098 p90 0.241 lip
+2.1   bach bản 0  108.46→ 116.29 (≤ 117.41) nhịp 4.40 âm/s r_câu 1.056 (muốn 1.269) cụm 1.183–1.183 nghỉ [np.float64(0.45)] lệch TV 0.185 p90 0.245 lip-slow
+2.2   lan  bản 0  117.27→ 120.72 (≤ 121.24) nhịp 4.85 âm/s r_câu 1.063 (muốn 1.186) cụm 1.186–1.186 nghỉ [] lệch TV 0.042 p90 0.142 lip
+2.3   bach bản 1  121.02→ 133.63 (≤ 134.70) nhịp 4.85 âm/s r_câu 0.986 (muốn 1.143) cụm 1.070–1.105 nghỉ [np.float64(0.255)] lệch TV 0.099 p90 0.494 lip
+2.5   bach bản 2  134.63→ 144.33 (≤ 144.70) nhịp 4.85 âm/s r_câu 1.105 (muốn 1.269) cụm 1.236–1.237 nghỉ [np.float64(0.7)] lệch TV 0.177 p90 0.289 lip
+2.6   lan  bản 2  144.49→ 150.26 (≤ 150.95) nhịp 4.85 âm/s r_câu 1.043 (muốn 1.223) cụm 1.169–1.169 nghỉ [] lệch TV 0.087 p90 0.262 lip
+2.7   bach bản 2  150.68→ 159.11 (≤ 159.49) nhịp 4.91 âm/s r_câu 1.093 (muốn 1.093) cụm 1.074–1.148 nghỉ [np.float64(0.63), np.float64(0.26)] lệch TV 0.055 p90 0.101 lip
+2.8   lan  bản 1  159.61→ 164.00 (≤ 164.49) nhịp 4.85 âm/s r_câu 1.053 (muốn 1.199) cụm 1.179–1.179 nghỉ [] lệch TV 0.098 p90 0.237 lip
+2.9   bach bản 2  164.32→ 172.73 (≤ 173.37) nhịp 4.85 âm/s r_câu 0.980 (muốn 1.110) cụm 1.000–1.098 nghỉ [np.float64(0.7), np.float64(0.13)] lệch TV 0.139 p90 0.35 lip
+2.10  lan  bản 0  173.20→ 180.58 (≤ 181.49) nhịp 4.40 âm/s r_câu 1.158 (muốn 1.366) cụm 1.297–1.297 nghỉ [] lệch TV 0.294 p90 0.529 lip-slow
+3.2   bach bản 1  181.42→ 192.11 (≤ 192.91) nhịp 4.85 âm/s r_câu 1.087 (muốn 1.292) cụm 1.217–1.217 nghỉ [np.float64(0.545), np.float64(0.45)] lệch TV 0.147 p90 0.23 lip
+3.3   lan  bản 1  192.79→ 197.42 (≤ 197.95) nhịp 4.60 âm/s r_câu 1.040 (muốn 1.176) cụm 1.165–1.165 nghỉ [] lệch TV 0.175 p90 0.216 lip-slow
+3.4   bach bản 0  197.87→ 210.29 (≤ 211.16) nhịp 4.75 âm/s r_câu 1.114 (muốn 1.275) cụm 1.246–1.248 nghỉ [np.float64(0.64)] lệch TV 0.184 p90 0.331 lip-slow
+3.7   lan  bản 1  211.00→ 220.93 (≤ 221.95) nhịp 4.85 âm/s r_câu 1.054 (muốn 1.148) cụm 1.046–1.146 nghỉ [np.float64(0.36)] lệch TV 0.082 p90 0.521 lip
+3.8   bach bản 0  221.77→ 231.55 (≤ 232.20) nhịp 4.85 âm/s r_câu 1.010 (muốn 1.183) cụm 1.131–1.131 nghỉ [np.float64(0.312)] lệch TV 0.069 p90 0.215 lip
+4.1   lan  bản 2  232.04→ 238.71 (≤ 239.07) nhịp 4.70 âm/s r_câu 1.056 (muốn 1.195) cụm 1.183–1.183 nghỉ [] lệch TV 0.174 p90 0.233 lip-slow
+4.2   bach bản 2  238.88→ 250.08 (≤ 250.45) nhịp 4.85 âm/s r_câu 0.977 (muốn 1.077) cụm 1.038–1.094 nghỉ [np.float64(0.18)] lệch TV 0.118 p90 0.982 lip
+4.5   lan  bản 1  250.61→ 260.75 (≤ 261.56) nhịp 4.85 âm/s r_câu 1.004 (muốn 1.132) cụm 1.052–1.125 nghỉ [np.float64(0.1)] lệch TV 0.106 p90 0.405 lip
+4.6   bach bản 1  261.40→ 266.06 (≤ 266.37) nhịp 4.85 âm/s r_câu 1.007 (muốn 1.082) cụm 1.082–1.082 nghỉ [] lệch TV 0.103 p90 0.211 lip
+5.1   bach bản 1  266.20→ 271.51 (≤ 271.93) nhịp 4.85 âm/s r_câu 0.980 (muốn 1.100) cụm 1.097–1.097 nghỉ [] lệch TV 0.05 p90 0.262 lip
+5.2   bach bản 0  271.75→ 283.18 (≤ 283.64) nhịp 4.40 âm/s r_câu 1.150 (muốn 1.286) cụm 1.286–1.286 nghỉ [] lệch TV 0.359 p90 0.518 lip-slow
+5.3   bach bản 0  283.85→ 288.62 (≤ 288.87) nhịp 4.85 âm/s r_câu 1.133 (muốn 1.187) cụm 1.151–1.219 nghỉ [np.float64(0.451)] lệch TV 0.04 p90 0.063 lip
+OK
