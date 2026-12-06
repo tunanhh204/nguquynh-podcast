@@ -19,8 +19,8 @@ ROOT = '/home/user/nguquynh_tap1'; OUTD = f'{ROOT}/OUTPUT'; TK = f'{ROOT}/work/c
 OUT = f'{ROOT}/work/lipsync/v12'; os.makedirs(f'{OUT}/blocks', exist_ok=True)
 TL = json.load(open(f'{OUTD}/PROJECT/timeline_v7.json')); LINES = json.load(open(f'{TK}/lines.json'))
 TEXT = {L['e']: L['text'] for L in LINES}; SPK = {L['e']: ('lan' if L['spk'] == 'Lan' else 'bach') for L in LINES}
-T_LO, T_HI = float(os.environ.get('T_LO', 4.40)), float(os.environ.get('T_HI', 4.85))   # nhịp chung cả tập (âm tiết/giây)
-T_FIT = 4.95                                                                                # nhanh nhất cho phép khi câu phải gọn trong cảnh
+T_LO, T_HI = float(os.environ.get('T_LO', 4.85)), float(os.environ.get('T_HI', 5.25))   # nhịp chung cả tập (âm tiết/giây)
+T_FIT = float(os.environ.get('T_FIT', 5.40))                                                                                # nhanh nhất cho phép khi câu phải gọn trong cảnh
 IN_DEV, DR = float(os.environ.get('IN_DEV', 0.12)), float(os.environ.get('DR', 0.10))
 MICRO = float(os.environ.get('MICRO', 0.35))                                                  # ngắt hơi rất ngắn được phép giữa 2 cụm trong cùng vế (chỉ khi giọng đang đi trước môi)
 GAP = {'b': (0.10, 0.40), ',': (float(os.environ.get('GC', 0.10)), 0.45), '.': (float(os.environ.get('GD', 0.18)), 0.70)}
@@ -140,6 +140,13 @@ def plan(e, k, tw, start_min, end_max):
             PP.append(P); t = tt
         return PP, t
     r_line = nat / tgt; PP, end = place(r_line); mode = 'lip'
+    # nhanh hơn theo yêu cầu, nhưng không để giọng chạy trước môi quá 0,2 s (trung vị): hạ dần nhịp tới mức sàn T_SAFE
+    def lagmed(PP):
+        lg = [abs((p['s'] + (W[i]['s'] - p['a']) * p['r']) - match[i]['s']) for P, K in zip(PP, KC) for p, q in zip(P, K) for i in q['wi'] if i in match]
+        return float(np.median(lg)) if lg else 0.0
+    T_SAFE = float(os.environ.get('T_SAFE', 4.40)); t2 = tgt
+    while lagmed(PP) > 0.20 and t2 > T_SAFE:
+        t2 = max(T_SAFE, t2 - 0.05); r_line = nat / t2; PP, end = place(r_line); mode = 'lip-slow'
     while end > end_max and nat / r_line < T_FIT:                 # quá cảnh -> nói nhanh hơn chút (đều cả câu)
         r_line -= 0.005; PP, end = place(r_line); mode = 'fit'
     lags = []

@@ -6,6 +6,26 @@ import subprocess, glob, os, sys, numpy as np
 O_ = '/home/user/nguquynh_tap1/OUTPUT'; WS = '/home/user/nguquynh_tap1/work/star'; OUTD = f'{O_}/ASSETS/processed/v12'; os.makedirs(OUTD, exist_ok=True)
 _, _, _, p, w, a0, K = np.load(f'{WS}/model.npy'); geom = np.load(f'{WS}/geom_final.npy'); keff = np.load(f'{WS}/keff_final.npy'); FILL = set(np.load(f'{WS}/fill_frames.npy').tolist()); import cv2
 X0, Y0 = 1440, 640; W, H = 1920, 1080
+# Nắn êm 3 điểm nối clip bị giật to/nhỏ (2:10, 3:10, 4:10) – kế hoạch từ join_fix_v12.py
+import json as _json
+JF = _json.load(open('/home/user/nguquynh_tap1/work/joinfix.json')); _C = np.array([W / 2, H / 2])
+def _mat(sc, th, tx, ty):
+    R = sc * np.array([[np.cos(th), -np.sin(th)], [np.sin(th), np.cos(th)]]); return np.hstack([R, (_C - R @ _C + [tx, ty])[:, None]])
+def _inv(sc, th, tx, ty):
+    Ri = (1 / sc) * np.array([[np.cos(-th), -np.sin(-th)], [np.sin(-th), np.cos(-th)]]); t = -Ri @ np.array([tx, ty]); return [1 / sc, -th, t[0], t[1]]
+def joinfix(i):
+    for P in JF:
+        J, N = P['J'], P['N']
+        if P['side'] == 'after' and J <= i < J + N: q, w = _inv(*P['jump']), 0.5 * (1 + np.cos(np.pi * (i - J) / N))
+        elif P['side'] == 'before' and J - N <= i < J: q, w = P['jump'], 0.5 * (1 - np.cos(np.pi * (i - (J - N) + 1) / N))
+        else: continue
+        sc = 1 + (q[0] - 1) * w; th = q[1] * w; tx = q[2] * w; ty = q[3] * w
+        while True:   # không để lộ mép: góc khung ra phải lấy từ trong ảnh nguồn
+            M = _mat(sc, th, tx, ty); Mi = cv2.invertAffineTransform(M)
+            cn = Mi @ np.array([[0, 0, 1], [W, 0, 1], [0, H, 1], [W, H, 1]], float).T
+            if cn[0].min() >= 0 and cn[0].max() <= W and cn[1].min() >= 0 and cn[1].max() <= H: return M
+            sc *= 1.002
+    return None
 out = sys.argv[1] if len(sys.argv) > 1 else f'{OUTD}/video_1080p.mp4'
 dec = subprocess.Popen(['ffmpeg', '-v', 'error', '-i', glob.glob('/mnt/user-data/uploads/*/final_demo.mp4')[0], '-vf', 'scale=1920:1080:flags=lanczos,format=rgb24',
                         '-f', 'rawvideo', '-'], stdout=subprocess.PIPE)
@@ -31,5 +51,7 @@ while True:
         k = keff[i]; rec = np.clip((patch - k * a) / (1 - a), 0, 255).round().astype(np.uint8)
         band = cv2.dilate(((a[..., 0] > 0.005) & (a[..., 0] < a0 - 0.005)).astype(np.uint8), np.ones((5, 5), np.uint8))
         f[ya:yb, xa:xb] = cv2.inpaint(np.ascontiguousarray(rec), band, 3, cv2.INPAINT_TELEA)
+    M = joinfix(i)
+    if M is not None: f = cv2.warpAffine(np.ascontiguousarray(f), M, (W, H), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_REFLECT)
     enc.stdin.write(f.tobytes()); i += 1
 enc.stdin.close(); enc.wait(); print('OK', i, out)
