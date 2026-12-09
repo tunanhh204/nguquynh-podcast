@@ -57,7 +57,7 @@ STUDIO = ("Fixed Ngư Quỳnh Foods podcast studio from background_podcast.jpg: 
           "three-bay warm-LED white shelving with the central red-and-white 'Ngư Quỳnh FOODS' wall logo, white-and-green floral centerpiece, two gold trophies, product boxes/bottles, green bonsai on the left. "
           "Do not add, remove, or alter any prop, outfit or facial feature.")
 BACH = "Bách (nhan_vat_nam.png): adult Vietnamese man, short neat side-parted black hair, red uniform polo with white trim and 'Ngư Quỳnh Foods' chest logo, seated on the left."
-LAN = "Lan (nhan_vat_nu.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, soft mint-green button-up blouse (NOT white), seated on the right."
+LAN = "Lan (nhan_vat_nu.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, light sky-blue pussy-bow blouse with a soft bow at the collar and puffed sleeves (NOT white), seated on the right."
 NEG = "NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip-sync on listener, extra people, extra dialogue, repeated words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, flicker, frozen-person effect."
 
 def secs(t): return int(math.ceil(len(re.findall(r'\w+', t)) / 4.2)) + 1
@@ -119,7 +119,7 @@ def shade(c, hexc):
     tcPr = c._tc.get_or_add_tcPr(); sh = OxmlElement('w:shd'); sh.set(qn('w:val'),'clear'); sh.set(qn('w:fill'),hexc); tcPr.append(sh)
 P('KỊCH BẢN & BỘ PROMPT TIẾNG ANH TẠO VIDEO AI – NGƯ QUỲNH FOODS', True, 15, (0xB0,0x1E,0x23))
 P('Chủ đề: Khi mật mía ra đời (Tập 2) – nối tiếp Tập 1: Nguồn gốc cây mía', True, 12)
-P('Vai trò nhân vật & khóa ảnh tham chiếu: Bách là nhân viên đại diện của Ngư Quỳnh Foods (polo đỏ, ngồi bên trái, ảnh nhan_vat_nam.png); Lan là khách mời (sơ mi xanh bạc hà, ngồi bên phải, ảnh nhan_vat_nu.png). Bối cảnh khóa cố định theo background_podcast.jpg. Riêng Lan ĐỔI TRANG PHỤC sang sơ mi xanh bạc hà (Bách giữ nguyên polo đỏ): dùng ảnh nhan_vat_nu_ao_xanh_bac_ha.png và toan_canh_ao_xanh_bac_ha.png trong thư mục refs/ thay cho ảnh áo trắng của Tập 1; ảnh Bách và bối cảnh giữ nguyên.')
+P('Vai trò nhân vật & khóa ảnh tham chiếu: Bách là nhân viên đại diện của Ngư Quỳnh Foods (polo đỏ, ngồi bên trái, ảnh nhan_vat_nam.png); Lan là khách mời (áo blouse xanh da trời nhạt có nơ cổ, ngồi bên phải, ảnh nhan_vat_nu.png). Bối cảnh khóa cố định theo background_podcast.jpg. Riêng Lan ĐỔI TRANG PHỤC sang áo blouse xanh da trời nhạt có nơ cổ (Bách giữ nguyên polo đỏ): dùng ảnh nhan_vat_nu_ao_xanh_troi_no.png và toan_canh_ao_xanh_troi_no.png trong thư mục refs/ thay cho ảnh áo trắng của Tập 1; ảnh Bách và bối cảnh giữ nguyên.')
 P('Quy ước: mỗi cảnh tạo thành một clip riêng (16:9, 1280×720, dưới 15 giây), chỉ một người nói mỗi cảnh. Cảnh dẫn chứng chỉ có hình tư liệu và giọng đọc của Bách. Không chữ, phụ đề, logo hay nhạc trong clip. Lời thoại giữ nguyên văn khi tạo clip.')
 P('LƯU Ý XÁC MINH: cột 4 ghi rõ câu nào đã có nguồn, câu nào CHƯA có nguồn trực tiếp. Các câu chưa có nguồn là kiến thức nghề phổ biến, cần đối chiếu với nghệ nhân hoặc hồ sơ sản xuất của Ngư Quỳnh Foods trước khi dùng chính thức. Không đưa số liệu cụ thể (tỷ lệ, nhiệt độ, thời gian) khi chưa có tài liệu.', True, 10, (0xB0,0x1E,0x23))
 cur = None; tbl = None
