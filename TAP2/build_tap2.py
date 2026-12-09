@@ -57,11 +57,11 @@ STUDIO = ("Fixed Ngư Quỳnh Foods podcast studio from background_podcast.jpg: 
           "three-bay warm-LED white shelving with the central red-and-white 'Ngư Quỳnh FOODS' wall logo, white-and-green floral centerpiece, two gold trophies, product boxes/bottles, green bonsai on the left. "
           "Do not add, remove, or alter any prop, outfit or facial feature.")
 BACH = "Bách (nhan_vat_nam.png): adult Vietnamese man, short neat side-parted black hair, red uniform polo with white trim and 'Ngư Quỳnh Foods' chest logo, seated on the left."
-LAN = "Lan (nhan_vat_nu.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, light sky-blue pussy-bow blouse with a soft bow at the collar and puffed sleeves (NOT white), seated on the right."
+LAN = "Lan (nhan_vat_nu_ao_xanh_troi_no.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, light sky-blue pussy-bow blouse with a soft bow at the collar and puffed sleeves (NOT white), seated on the right."
 NEG = "NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip-sync on listener, extra people, extra dialogue, repeated words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, flicker, frozen-person effect."
 
 def secs(t): return int(math.ceil(len(re.findall(r'\w+', t)) / 4.2)) + 1
-def spkinfo(s): return (BACH, 'male', 'left', 'Bách', 'nhan_vat_nam.png') if s == 'Bách' else (LAN, 'female', 'right', 'Lan', 'nhan_vat_nu.png')
+def spkinfo(s): return (BACH, 'male', 'left', 'Bách', 'nhan_vat_nam.png') if s == 'Bách' else (LAN, 'female', 'right', 'Lan', 'nhan_vat_nu_ao_xanh_troi_no.png')
 
 def prompt(l):
     ident, g, seat, nm, ref = spkinfo(l['spk']); t = l['text']; sec = secs(t); sh = l['shot']
@@ -135,7 +135,7 @@ for l, it in zip(L, items):
         h = P(l['part'], True, 12, (0xB0,0x1E,0x23)); tbl = newtbl()
     row = tbl.add_row().cells
     row[0].text = f"{l['e']} – {l['spk']}: {l['text']}"
-    refs = {'wide':'background_podcast.jpg\nnhan_vat_nam.png\nnhan_vat_nu.png'}.get(l['shot'], 'nhan_vat_nam.png\nbackground_podcast.jpg' if l['spk']=='Bách' else 'nhan_vat_nu.png\nbackground_podcast.jpg')
+    refs = {'wide':'toan_canh_ao_xanh_troi_no.png\nbackground_podcast.jpg\nnhan_vat_nam.png\nnhan_vat_nu_ao_xanh_troi_no.png'}.get(l['shot'], 'nhan_vat_nam.png\nbackground_podcast.jpg' if l['spk']=='Bách' else 'nhan_vat_nu_ao_xanh_troi_no.png\nbackground_podcast.jpg')
     if l['shot'] == 'ev': refs = '(không có nhân vật)'
     row[1].text = SHOTLBL[l['shot']] + '\n' + refs + f"\n≈ {it['seconds']} giây"
     row[2].text = it['prompt']; row[3].text = it['verification_note']
