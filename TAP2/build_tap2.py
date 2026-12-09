@@ -53,15 +53,15 @@ SRC_NOTE = {
  '5.5':'Câu tổng kết cảm xúc.','5.6':'Câu kết cảm xúc.',
  '6.1':'Tóm tắt tập, không thêm kiến thức mới.','6.2':'Câu gợi mở sang Tập 3.','6.3':'Chuyển tập: Tập 3 – Nghề nấu mật và bí quyết xưa.','6.4':'Lời chào kết, kêu gọi theo dõi (ngắn, không quảng cáo).'}
 
-STUDIO = ("Fixed Ngư Quỳnh Foods podcast studio from background_podcast.jpg: glossy white podcast table, two black desktop microphones on round stands, "
+STUDIO = ("Fixed Ngư Quỳnh Foods podcast studio from toan_canh.png: glossy white podcast table, two black desktop microphones on round stands, "
           "three-bay warm-LED white shelving with the central red-and-white 'Ngư Quỳnh FOODS' wall logo, white-and-green floral centerpiece, two gold trophies, product boxes/bottles, green bonsai on the left. "
           "Do not add, remove, or alter any prop, outfit or facial feature.")
-BACH = "Bách (nhan_vat_nam.png): adult Vietnamese man, short neat side-parted black hair, red uniform polo with white trim and 'Ngư Quỳnh Foods' chest logo, seated on the left."
-LAN = "Lan (nhan_vat_nu_ao_xanh_troi_no.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, light sky-blue pussy-bow blouse with a soft bow at the collar and puffed sleeves (NOT white), seated on the right."
+BACH = "Bách (bach_can_canh.png): adult Vietnamese man, short neat side-parted black hair, red uniform polo with white trim and 'Ngư Quỳnh Foods' chest logo, seated on the left."
+LAN = "Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, light sky-blue pussy-bow blouse with a soft bow at the collar and puffed sleeves (NOT white), seated on the right."
 NEG = "NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip-sync on listener, extra people, extra dialogue, repeated words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, flicker, frozen-person effect."
 
 def secs(t): return int(math.ceil(len(re.findall(r'\w+', t)) / 4.2)) + 1
-def spkinfo(s): return (BACH, 'male', 'left', 'Bách', 'nhan_vat_nam.png') if s == 'Bách' else (LAN, 'female', 'right', 'Lan', 'nhan_vat_nu_ao_xanh_troi_no.png')
+def spkinfo(s): return (BACH, 'male', 'left', 'Bách', 'bach_can_canh.png') if s == 'Bách' else (LAN, 'female', 'right', 'Lan', 'lan_can_canh.png')
 
 def prompt(l):
     ident, g, seat, nm, ref = spkinfo(l['spk']); t = l['text']; sec = secs(t); sh = l['shot']
@@ -84,7 +84,7 @@ def prompt(l):
     if sh == 'wide':
         who = f"{nm} speaks; the other host listens silently with closed mouth, smiling naturally."
         return (f"GENERATE ONE PODCAST CLIP, landscape 16:9, 1280×720.\n\nSCRIPT SOURCE LOCK: dialogue verbatim from script entry {l['e']}.\n{line}\n\n"
-                f"COMPOSITION: Static eye-level WIDE STUDIO TWO-SHOT locked to background_podcast.jpg. {STUDIO}\nLEFT: {BACH}\nRIGHT: {LAN}\n"
+                f"COMPOSITION: Static eye-level WIDE STUDIO TWO-SHOT locked to toan_canh.png. {STUDIO}\nLEFT: {BACH}\nRIGHT: {LAN}\n"
                 f"SPEAKER LOCK: {who} Animate speech only on {nm}'s mouth, accurate Vietnamese lip-sync. Natural restrained blinking, breathing and small hand gestures; a polite nod on cue.\n\n{voice}\n\n{NEG}")
     size = 'TIGHT CLOSE-UP, head and shoulders, face dominant' if sh == 'cu' else 'MEDIUM CLOSE-UP / waist-up, face clearly readable'
     return (f"GENERATE ONE CONTINUOUS SINGLE-SPEAKER PODCAST CLIP. Landscape 16:9, 1280×720, full-bleed.\n\n"
@@ -119,15 +119,15 @@ def shade(c, hexc):
     tcPr = c._tc.get_or_add_tcPr(); sh = OxmlElement('w:shd'); sh.set(qn('w:val'),'clear'); sh.set(qn('w:fill'),hexc); tcPr.append(sh)
 P('KỊCH BẢN & BỘ PROMPT TIẾNG ANH TẠO VIDEO AI – NGƯ QUỲNH FOODS', True, 15, (0xB0,0x1E,0x23))
 P('Chủ đề: Khi mật mía ra đời (Tập 2) – nối tiếp Tập 1: Nguồn gốc cây mía', True, 12)
-P('Vai trò nhân vật & khóa ảnh tham chiếu: Bách là nhân viên đại diện của Ngư Quỳnh Foods (polo đỏ, ngồi bên trái, ảnh nhan_vat_nam.png); Lan là khách mời (áo blouse xanh da trời nhạt có nơ cổ, ngồi bên phải, ảnh nhan_vat_nu.png). Bối cảnh khóa cố định theo background_podcast.jpg. Riêng Lan ĐỔI TRANG PHỤC sang áo blouse xanh da trời nhạt có nơ cổ (Bách giữ nguyên polo đỏ): dùng Ref 3 và Ref 4 (áo mới, in ngay bên dưới) thay cho ảnh áo trắng của Tập 1; ảnh Bách và bối cảnh (Ref 1, Ref 2) giữ nguyên.')
+P('Ảnh tham chiếu (chỉ 3 ảnh, in ngay bên dưới): Ref 1 toan_canh.png = bối cảnh & toàn cảnh cả hai người; Ref 2 bach_can_canh.png = Bách (polo đỏ, ngồi bên trái) cận cảnh; Ref 3 lan_can_canh.png = Lan (áo blouse xanh da trời nhạt có nơ cổ, ngồi bên phải) cận cảnh. Cảnh toàn cảnh dùng Ref 1; cận cảnh Bách dùng Ref 2; cận cảnh Lan dùng Ref 3.')
 P('Quy ước: mỗi cảnh tạo thành một clip riêng (16:9, 1280×720, dưới 15 giây), chỉ một người nói mỗi cảnh. Cảnh dẫn chứng chỉ có hình tư liệu và giọng đọc của Bách. Không chữ, phụ đề, logo hay nhạc trong clip. Lời thoại giữ nguyên văn khi tạo clip.')
 P('LƯU Ý XÁC MINH: cột 4 ghi rõ câu nào đã có nguồn, câu nào CHƯA có nguồn trực tiếp. Các câu chưa có nguồn là kiến thức nghề phổ biến, cần đối chiếu với nghệ nhân hoặc hồ sơ sản xuất của Ngư Quỳnh Foods trước khi dùng chính thức. Không đưa số liệu cụ thể (tỷ lệ, nhiệt độ, thời gian) khi chưa có tài liệu.', True, 10, (0xB0,0x1E,0x23))
 S='/tmp/claude-0/s/237404319638/scratchpad/'
-rt = d.add_table(rows=2, cols=4); rt.style='Table Grid'
-for c, h, f in zip(rt.rows[0].cells, ['Ref 1 – Bối cảnh (background_podcast.jpg)','Ref 2 – Bách (nhan_vat_nam.png)','Ref 3 – Lan ÁO MỚI, cận cảnh (nhan_vat_nu_ao_xanh_troi_no.png)','Ref 4 – Toàn cảnh ÁO MỚI (toan_canh_ao_xanh_troi_no.png)'], [0]*4):
+rt = d.add_table(rows=2, cols=3); rt.style='Table Grid'
+for c, h in zip(rt.rows[0].cells, ['Ref 1 – Bối cảnh & Toàn cảnh (toan_canh.png)','Ref 2 – Nhân viên Ngư Quỳnh: Bách, cận cảnh (bach_can_canh.png)','Ref 3 – Khách mời: Lan, ÁO MỚI, cận cảnh (lan_can_canh.png)']):
     c.text=''; r=c.paragraphs[0].add_run(h); r.bold=True; r.font.size=Pt(8); r.font.color.rgb=RGBColor(255,255,255); shade(c,'B01E23')
-for c, f in zip(rt.rows[1].cells, ['_bg.jpg','_nam.jpg','_nu.jpg','_tc.jpg']):
-    c.text=''; c.paragraphs[0].add_run().add_picture(S+f, width=Emu(1650000))
+for c, f in zip(rt.rows[1].cells, ['_tc.jpg','_nam.jpg','_nu.jpg']):
+    c.text=''; c.paragraphs[0].add_run().add_picture(S+f, width=Emu(2100000))
 P('')
 cur = None; tbl = None
 def newtbl():
@@ -142,7 +142,7 @@ for l, it in zip(L, items):
         h = P(l['part'], True, 12, (0xB0,0x1E,0x23)); tbl = newtbl()
     row = tbl.add_row().cells
     row[0].text = f"{l['e']} – {l['spk']}: {l['text']}"
-    refs = {'wide':'toan_canh_ao_xanh_troi_no.png\nbackground_podcast.jpg\nnhan_vat_nam.png\nnhan_vat_nu_ao_xanh_troi_no.png'}.get(l['shot'], 'nhan_vat_nam.png\nbackground_podcast.jpg' if l['spk']=='Bách' else 'nhan_vat_nu_ao_xanh_troi_no.png\nbackground_podcast.jpg')
+    refs = {'wide':'toan_canh.png'}.get(l['shot'], 'bach_can_canh.png' if l['spk']=='Bách' else 'lan_can_canh.png')
     if l['shot'] == 'ev': refs = '(không có nhân vật)'
     row[1].text = SHOTLBL[l['shot']] + '\n' + refs + f"\n≈ {it['seconds']} giây"
     row[2].text = it['prompt']; row[3].text = it['verification_note']
