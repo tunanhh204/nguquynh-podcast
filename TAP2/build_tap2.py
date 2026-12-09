@@ -119,9 +119,16 @@ def shade(c, hexc):
     tcPr = c._tc.get_or_add_tcPr(); sh = OxmlElement('w:shd'); sh.set(qn('w:val'),'clear'); sh.set(qn('w:fill'),hexc); tcPr.append(sh)
 P('KỊCH BẢN & BỘ PROMPT TIẾNG ANH TẠO VIDEO AI – NGƯ QUỲNH FOODS', True, 15, (0xB0,0x1E,0x23))
 P('Chủ đề: Khi mật mía ra đời (Tập 2) – nối tiếp Tập 1: Nguồn gốc cây mía', True, 12)
-P('Vai trò nhân vật & khóa ảnh tham chiếu: Bách là nhân viên đại diện của Ngư Quỳnh Foods (polo đỏ, ngồi bên trái, ảnh nhan_vat_nam.png); Lan là khách mời (áo blouse xanh da trời nhạt có nơ cổ, ngồi bên phải, ảnh nhan_vat_nu.png). Bối cảnh khóa cố định theo background_podcast.jpg. Riêng Lan ĐỔI TRANG PHỤC sang áo blouse xanh da trời nhạt có nơ cổ (Bách giữ nguyên polo đỏ): dùng ảnh nhan_vat_nu_ao_xanh_troi_no.png và toan_canh_ao_xanh_troi_no.png trong thư mục refs/ thay cho ảnh áo trắng của Tập 1; ảnh Bách và bối cảnh giữ nguyên.')
+P('Vai trò nhân vật & khóa ảnh tham chiếu: Bách là nhân viên đại diện của Ngư Quỳnh Foods (polo đỏ, ngồi bên trái, ảnh nhan_vat_nam.png); Lan là khách mời (áo blouse xanh da trời nhạt có nơ cổ, ngồi bên phải, ảnh nhan_vat_nu.png). Bối cảnh khóa cố định theo background_podcast.jpg. Riêng Lan ĐỔI TRANG PHỤC sang áo blouse xanh da trời nhạt có nơ cổ (Bách giữ nguyên polo đỏ): dùng Ref 3 và Ref 4 (áo mới, in ngay bên dưới) thay cho ảnh áo trắng của Tập 1; ảnh Bách và bối cảnh (Ref 1, Ref 2) giữ nguyên.')
 P('Quy ước: mỗi cảnh tạo thành một clip riêng (16:9, 1280×720, dưới 15 giây), chỉ một người nói mỗi cảnh. Cảnh dẫn chứng chỉ có hình tư liệu và giọng đọc của Bách. Không chữ, phụ đề, logo hay nhạc trong clip. Lời thoại giữ nguyên văn khi tạo clip.')
 P('LƯU Ý XÁC MINH: cột 4 ghi rõ câu nào đã có nguồn, câu nào CHƯA có nguồn trực tiếp. Các câu chưa có nguồn là kiến thức nghề phổ biến, cần đối chiếu với nghệ nhân hoặc hồ sơ sản xuất của Ngư Quỳnh Foods trước khi dùng chính thức. Không đưa số liệu cụ thể (tỷ lệ, nhiệt độ, thời gian) khi chưa có tài liệu.', True, 10, (0xB0,0x1E,0x23))
+S='/tmp/claude-0/s/237404319638/scratchpad/'
+rt = d.add_table(rows=2, cols=4); rt.style='Table Grid'
+for c, h, f in zip(rt.rows[0].cells, ['Ref 1 – Bối cảnh (background_podcast.jpg)','Ref 2 – Bách (nhan_vat_nam.png)','Ref 3 – Lan ÁO MỚI, cận cảnh (nhan_vat_nu_ao_xanh_troi_no.png)','Ref 4 – Toàn cảnh ÁO MỚI (toan_canh_ao_xanh_troi_no.png)'], [0]*4):
+    c.text=''; r=c.paragraphs[0].add_run(h); r.bold=True; r.font.size=Pt(8); r.font.color.rgb=RGBColor(255,255,255); shade(c,'B01E23')
+for c, f in zip(rt.rows[1].cells, ['_bg.jpg','_nam.jpg','_nu.jpg','_tc.jpg']):
+    c.text=''; c.paragraphs[0].add_run().add_picture(S+f, width=Emu(1650000))
+P('')
 cur = None; tbl = None
 def newtbl():
     t = d.add_table(rows=1, cols=4); t.style = 'Table Grid'; t.autofit = False
