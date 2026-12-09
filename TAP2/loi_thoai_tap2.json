@@ -1,0 +1,318 @@
+[
+ {
+  "part": "PHẦN 1 – MỞ ĐẦU: CHÀO HỎI VÀ NỐI TIẾP TẬP 1",
+  "e": "1.1",
+  "spk": "Bách",
+  "shot": "wide",
+  "text": "Xin chào quý vị và các bạn đã quay trở lại với podcast của Ngư Quỳnh Foods! Mình là Bách, và hôm nay mình rất vui khi tiếp tục được trò chuyện cùng bạn Lan."
+ },
+ {
+  "e": "1.2",
+  "spk": "Lan",
+  "shot": "wide",
+  "text": "Lan xin chào Bách và chào tất cả các bạn! Ở tập trước, chúng ta đã cùng đi qua hành trình hàng nghìn năm của cây mía."
+ },
+ {
+  "e": "1.3",
+  "spk": "Lan",
+  "shot": "mcu",
+  "text": "Và có một điều mình vẫn tò mò mãi: từ những thân mía tươi, người xưa đã làm thế nào để có được thứ mật nâu sánh đặc, thơm ngọt như vậy?"
+ },
+ {
+  "e": "1.4",
+  "spk": "Bách",
+  "shot": "cu",
+  "text": "Đó cũng chính là chủ đề của tập hôm nay: Khi mật mía ra đời. Chúng ta sẽ cùng theo chân cây mía từ ruộng, qua trục ép, lên chảo nấu, cho đến khi trở thành những giọt mật quen thuộc trong gian bếp Việt."
+ },
+ {
+  "part": "PHẦN 2 – TỪ RUỘNG MÍA ĐẾN NƯỚC MÍA",
+  "e": "2.1",
+  "spk": "Lan",
+  "shot": "mcu",
+  "text": "Vậy hành trình ấy bắt đầu từ đâu hả Bách? Sau khi thu hoạch, cây mía được xử lý như thế nào?"
+ },
+ {
+  "e": "2.2",
+  "spk": "Bách",
+  "shot": "cu_ev",
+  "text": "Mọi thứ bắt đầu từ ruộng mía. Khi mía đủ độ chín, người ta chặt cây, tước bỏ lá và phần ngọn, chỉ giữ lại phần thân chứa nhiều nước ngọt nhất.",
+  "ev": "Thu hoạch mía: chặt cây, tước lá, bỏ ngọn",
+  "trigger": "chặt cây, tước bỏ lá và phần ngọn",
+  "src": [
+   1,
+   2
+  ]
+ },
+ {
+  "e": "2.3",
+  "spk": "Bách",
+  "shot": "cu",
+  "text": "Mía chặt về thường được đem ép sớm, vì để lâu, cây mía sẽ mất dần độ tươi và nước mía cũng kém ngon hơn.",
+  "src": [
+   1
+  ]
+ },
+ {
+  "e": "2.4",
+  "spk": "Lan",
+  "shot": "mcu",
+  "text": "Ngày xưa chưa có máy móc hiện đại, thì người ta ép mía bằng cách nào nhỉ?"
+ },
+ {
+  "e": "2.5",
+  "spk": "Bách",
+  "shot": "ev",
+  "text": "Ở nhiều làng nghề, người ta từng dùng trâu kéo những trục ép bằng gỗ hoặc sắt. Từng bó mía được đưa vào giữa các trục, nước mía theo máng chảy ra.",
+  "ev": "Trâu kéo trục ép mía truyền thống, nước mía chảy theo máng",
+  "trigger": "dùng trâu kéo những trục ép",
+  "src": [
+   2,
+   3
+  ]
+ },
+ {
+  "e": "2.6",
+  "spk": "Bách",
+  "shot": "cu",
+  "text": "Còn bã mía thì được phơi khô để làm chất đốt cho chính bếp nấu mật. Ngày nay, phần lớn đã chuyển sang dùng máy ép, nhưng nguyên lý vẫn như vậy.",
+  "src": [
+   3
+  ]
+ },
+ {
+  "e": "2.7",
+  "spk": "Lan",
+  "shot": "mcu",
+  "text": "Thế nước mía vừa ép xong có thể đem nấu ngay được không Bách?"
+ },
+ {
+  "e": "2.8",
+  "spk": "Bách",
+  "shot": "cu_ev",
+  "text": "Chưa đâu Lan ạ. Nước mía mới ép còn lẫn bã vụn và tạp chất, nên người ta phải lọc bỏ cặn trước, rồi mới đổ vào những chiếc chảo lớn đặt trên bếp lửa.",
+  "ev": "Lọc nước mía, đổ vào chảo lớn trên bếp lửa",
+  "trigger": "lọc bỏ cặn trước, rồi mới đổ vào những chiếc chảo lớn",
+  "src": [
+   4,
+   1
+  ]
+ },
+ {
+  "part": "PHẦN 3 – TRÊN CHẢO NẤU: CÔ ĐẶC VÀ VỚT BỌT",
+  "e": "3.1",
+  "spk": "Lan",
+  "shot": "mcu",
+  "text": "Mình hình dung ra những chảo nước mía sôi sùng sục, hơi nước bốc lên nghi ngút. Lúc ấy, trong chảo đang diễn ra điều gì vậy?"
+ },
+ {
+  "e": "3.2",
+  "spk": "Bách",
+  "shot": "ev",
+  "text": "Bản chất của việc nấu mật là cô đặc. Khi đun, nước trong nước mía bốc hơi dần, còn đường và các chất khác ở lại, ngày càng đậm đặc hơn.",
+  "ev": "Chảo nước mía sôi, hơi nước bốc lên",
+  "trigger": "nước trong nước mía bốc hơi dần",
+  "src": [
+   1,
+   6
+  ]
+ },
+ {
+  "e": "3.3",
+  "spk": "Bách",
+  "shot": "cu",
+  "text": "Vì vậy, từ cả một chảo nước mía loãng, sau nhiều giờ trên bếp lửa, chỉ còn lại một phần nhỏ là mật.",
+  "src": [
+   1
+  ]
+ },
+ {
+  "e": "3.4",
+  "spk": "Lan",
+  "shot": "mcu",
+  "text": "Mình nghe nói người nấu mật phải đứng bên chảo vớt bọt suốt cả buổi, có đúng không?"
+ },
+ {
+  "e": "3.5",
+  "spk": "Bách",
+  "shot": "ev",
+  "text": "Đúng vậy! Khi nước mía sôi, tạp chất nổi lên thành lớp bọt, và người thợ phải vớt bọt liên tục. Vớt càng kỹ, mật càng trong và màu càng đẹp.",
+  "ev": "Người thợ vớt bọt trên chảo mật",
+  "trigger": "người thợ phải vớt bọt liên tục",
+  "src": [
+   5,
+   1
+  ]
+ },
+ {
+  "e": "3.6",
+  "spk": "Lan",
+  "shot": "mcu",
+  "text": "Nghe thôi đã thấy đây là công việc cần rất nhiều kiên nhẫn rồi."
+ },
+ {
+  "e": "3.7",
+  "spk": "Bách",
+  "shot": "cu",
+  "text": "Không chỉ kiên nhẫn đâu Lan. Người nấu còn phải giữ lửa cho đều tay, vì lửa quá to thì mật dễ cháy, còn lửa quá nhỏ thì mẻ mật kéo dài rất lâu.",
+  "src": [
+   1
+  ]
+ },
+ {
+  "e": "3.8",
+  "spk": "Bách",
+  "shot": "cu",
+  "text": "Những kinh nghiệm canh lửa, canh mật ấy, chúng ta sẽ kể kỹ hơn ở tập sau nhé."
+ },
+ {
+  "part": "PHẦN 4 – MÀU NÂU CÁNH GIÁN VÀ ĐỘ SÁNH",
+  "e": "4.1",
+  "spk": "Lan",
+  "shot": "mcu",
+  "text": "Có một điều mình rất thắc mắc. Nước mía lúc mới ép có màu vàng xanh nhạt, vậy mà mật mía lại có màu nâu cánh gián. Màu ấy từ đâu mà có?"
+ },
+ {
+  "e": "4.2",
+  "spk": "Bách",
+  "shot": "cu_ev",
+  "text": "Màu nâu ấy hình thành ngay trong quá trình nấu. Khi được đun lâu, đường và một số thành phần tự nhiên trong nước mía biến đổi dưới tác động của nhiệt.",
+  "ev": "Nước mía chuyển màu từ vàng nhạt sang nâu trong chảo",
+  "trigger": "biến đổi dưới tác động của nhiệt",
+  "src": [
+   6,
+   7
+  ]
+ },
+ {
+  "e": "4.3",
+  "spk": "Bách",
+  "shot": "cu",
+  "text": "Đó là phản ứng Maillard và quá trình caramen hóa. Nhờ vậy, mật chuyển dần sang màu nâu và có thêm mùi thơm rất đặc trưng.",
+  "src": [
+   6,
+   7
+  ]
+ },
+ {
+  "e": "4.4",
+  "spk": "Lan",
+  "shot": "mcu",
+  "text": "Còn độ sánh thì sao? Vì sao mật lại đặc quánh như vậy?"
+ },
+ {
+  "e": "4.5",
+  "spk": "Bách",
+  "shot": "cu",
+  "text": "Độ sánh chủ yếu đến từ việc cô đặc. Nước bay hơi càng nhiều, lượng đường trong mật càng cao, mật càng sánh.",
+  "src": [
+   6
+  ]
+ },
+ {
+  "e": "4.6",
+  "spk": "Bách",
+  "shot": "cu_ev",
+  "text": "Ngoài ra, giống mía, độ chín của cây, cách lọc nước mía, nhiệt độ và thời gian nấu đều ảnh hưởng đến màu sắc và độ sánh của từng mẻ mật.",
+  "ev": "Những mẻ mật mía có màu đậm nhạt khác nhau",
+  "trigger": "màu sắc và độ sánh của từng mẻ mật",
+  "src": [
+   6,
+   7
+  ]
+ },
+ {
+  "e": "4.7",
+  "spk": "Lan",
+  "shot": "mcu",
+  "text": "Vậy có phải mật càng sẫm màu, càng đặc thì càng ngon không Bách?"
+ },
+ {
+  "e": "4.8",
+  "spk": "Bách",
+  "shot": "cu",
+  "text": "Chưa chắc đâu Lan. Mật quá sẫm đôi khi là do nấu quá lửa. Vì vậy, chỉ nhìn màu sắc hay độ sánh thì chưa đủ để kết luận chất lượng.",
+  "src": [
+   7
+  ]
+ },
+ {
+  "e": "4.9",
+  "spk": "Bách",
+  "shot": "cu",
+  "text": "Mùi thơm, vị ngọt hài hòa và thông tin rõ ràng về nguồn gốc sản phẩm cũng quan trọng không kém."
+ },
+ {
+  "part": "PHẦN 5 – MẬT MÍA TRONG ĐỜI SỐNG GIA ĐÌNH",
+  "e": "5.1",
+  "spk": "Lan",
+  "shot": "mcu",
+  "text": "Nhắc đến mật mía, mình lại nhớ hồi bé, bà mình hay cất mật trong một chiếc hũ sành nhỏ ở góc bếp, mỗi lần kho cá lại múc ra một ít."
+ },
+ {
+  "e": "5.2",
+  "spk": "Lan",
+  "shot": "mcu",
+  "text": "Ngày xưa, mật mía được dùng và cất giữ trong gia đình như thế nào hả Bách?"
+ },
+ {
+  "e": "5.3",
+  "spk": "Bách",
+  "shot": "cu_ev",
+  "text": "Hình ảnh ấy chắc quen thuộc với rất nhiều gia đình Việt. Ngày trước, mật mía thường được đựng trong chum, vại hay hũ sành, đậy kín để dùng dần.",
+  "ev": "Hũ sành đựng mật mía trong gian bếp quê",
+  "trigger": "đựng trong chum, vại hay hũ sành",
+  "src": [
+   1,
+   8
+  ]
+ },
+ {
+  "e": "5.4",
+  "spk": "Bách",
+  "shot": "ev",
+  "text": "Mật được dùng để kho cá, kho thịt cho món ăn lên màu đẹp, pha nước chấm, nấu chè, hay làm những món quà quê như kẹo cu đơ.",
+  "ev": "Cá kho mật mía, chè, kẹo cu đơ",
+  "trigger": "kho cá, kho thịt … kẹo cu đơ",
+  "src": [
+   1,
+   8
+  ]
+ },
+ {
+  "e": "5.5",
+  "spk": "Lan",
+  "shot": "mcu",
+  "text": "Vậy là từ một chảo nước mía bên bếp lửa, mật mía đã đi vào rất nhiều món ăn, và cả ký ức của mỗi gia đình."
+ },
+ {
+  "e": "5.6",
+  "spk": "Bách",
+  "shot": "cu",
+  "text": "Đúng vậy! Mỗi giọt mật là kết tinh của cây mía, của đôi bàn tay và sự kiên nhẫn của người nấu mật."
+ },
+ {
+  "part": "PHẦN 6 – OUTRO: HẸN GẶP LẠI Ở TẬP TIẾP THEO",
+  "e": "6.1",
+  "spk": "Lan",
+  "shot": "mcu",
+  "text": "Hôm nay mình đã hiểu vì sao nước mía có thể trở thành mật, và vì sao mật lại có màu nâu cánh gián cùng độ sánh đặc trưng."
+ },
+ {
+  "e": "6.2",
+  "spk": "Lan",
+  "shot": "mcu",
+  "text": "Nhưng mình vẫn còn tò mò: người thợ dựa vào đâu để biết một mẻ mật đã đạt độ?"
+ },
+ {
+  "e": "6.3",
+  "spk": "Bách",
+  "shot": "cu",
+  "text": "Đó chính là câu chuyện của tập tiếp theo: Nghề nấu mật và bí quyết xưa. Hãy cùng Ngư Quỳnh Foods đón chờ nhé!"
+ },
+ {
+  "e": "6.4",
+  "spk": "Bách",
+  "shot": "wide",
+  "text": "Nếu thấy tập podcast này thú vị, đừng quên đăng ký kênh, nhấn thích và chia sẻ đến những người bạn yêu quý. Cảm ơn các bạn đã lắng nghe, hẹn gặp lại!"
+ }
+]
