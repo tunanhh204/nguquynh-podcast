@@ -9,7 +9,7 @@
  {
   "e": "1.2",
   "spk": "Lan",
-  "shot": "cu",
+  "shot": "wide",
   "text": "Lan xin chào Bách và chào tất cả các bạn! Ở tập trước, chúng ta đã cùng đi qua hành trình hàng nghìn năm của cây mía."
  },
  {
@@ -21,7 +21,7 @@
  {
   "e": "1.4",
   "spk": "Bách",
-  "shot": "cu",
+  "shot": "wide",
   "text": "Đó cũng chính là chủ đề của tập hôm nay: Khi mật mía ra đời."
  },
  {
@@ -34,7 +34,7 @@
   "part": "PHẦN 2 – TỪ RUỘNG MÍA ĐẾN NƯỚC MÍA",
   "e": "2.1",
   "spk": "Lan",
-  "shot": "cu",
+  "shot": "wide",
   "text": "Vậy hành trình ấy bắt đầu từ đâu hả Bách? Sau khi thu hoạch, cây mía được xử lý như thế nào?"
  },
  {
@@ -52,7 +52,7 @@
  {
   "e": "2.3",
   "spk": "Bách",
-  "shot": "cu",
+  "shot": "wide",
   "text": "Mía chặt về thường được đem ép sớm, vì để lâu, cây mía sẽ mất dần độ tươi và nước mía cũng kém ngon hơn.",
   "src": [
    1
@@ -79,7 +79,7 @@
  {
   "e": "2.6",
   "spk": "Bách",
-  "shot": "cu",
+  "shot": "wide",
   "text": "Còn bã mía thì được phơi khô để làm chất đốt cho chính bếp nấu mật. Ngày nay, phần lớn đã chuyển sang dùng máy ép, nhưng nguyên lý vẫn như vậy.",
   "src": [
    3
@@ -88,7 +88,7 @@
  {
   "e": "2.7",
   "spk": "Lan",
-  "shot": "cu",
+  "shot": "wide",
   "text": "Thế nước mía vừa ép xong có thể đem nấu ngay được không Bách?"
  },
  {
@@ -125,7 +125,7 @@
  {
   "e": "3.3",
   "spk": "Bách",
-  "shot": "cu",
+  "shot": "wide",
   "text": "Vì vậy, từ cả một chảo nước mía loãng, sau nhiều giờ trên bếp lửa, chỉ còn lại một phần nhỏ là mật.",
   "src": [
    1
@@ -152,7 +152,7 @@
  {
   "e": "3.6",
   "spk": "Lan",
-  "shot": "cu",
+  "shot": "wide",
   "text": "Nghe thôi đã thấy đây là công việc cần rất nhiều kiên nhẫn rồi."
  },
  {
@@ -167,14 +167,14 @@
  {
   "e": "3.8",
   "spk": "Bách",
-  "shot": "cu",
+  "shot": "wide",
   "text": "Những kinh nghiệm canh lửa, canh mật ấy, chúng ta sẽ kể kỹ hơn ở tập sau nhé."
  },
  {
   "part": "PHẦN 4 – MÀU NÂU CÁNH GIÁN VÀ ĐỘ SÁNH",
   "e": "4.1",
   "spk": "Lan",
-  "shot": "cu",
+  "shot": "wide",
   "text": "Có một điều mình rất thắc mắc. Nước mía lúc mới ép có màu vàng xanh nhạt, vậy mà mật mía lại có màu nâu cánh gián. Màu ấy từ đâu mà có?"
  },
  {
@@ -192,7 +192,7 @@
  {
   "e": "4.3",
   "spk": "Bách",
-  "shot": "cu",
+  "shot": "wide",
   "text": "Đó là phản ứng Maillard và quá trình caramen hóa. Nhờ vậy, mật chuyển dần sang màu nâu và có thêm mùi thơm rất đặc trưng.",
   "src": [
    6,
@@ -208,7 +208,7 @@
  {
   "e": "4.5",
   "spk": "Bách",
-  "shot": "cu",
+  "shot": "wide",
   "text": "Độ sánh chủ yếu đến từ việc cô đặc. Nước bay hơi càng nhiều, lượng đường trong mật càng cao, mật càng sánh.",
   "src": [
    6
@@ -229,13 +229,13 @@
  {
   "e": "4.7",
   "spk": "Lan",
-  "shot": "cu",
+  "shot": "wide",
   "text": "Vậy có phải mật càng sẫm màu, càng đặc thì càng ngon không Bách?"
  },
  {
   "e": "4.8",
   "spk": "Bách",
-  "shot": "cu",
+  "shot": "wide",
   "text": "Chưa chắc đâu Lan. Mật quá sẫm đôi khi là do nấu quá lửa. Vì vậy, chỉ nhìn màu sắc hay độ sánh thì chưa đủ để kết luận chất lượng.",
   "src": [
    7
@@ -244,7 +244,7 @@
  {
   "e": "4.9",
   "spk": "Bách",
-  "shot": "cu",
+  "shot": "wide",
   "text": "Mùi thơm, vị ngọt hài hòa và thông tin rõ ràng về nguồn gốc sản phẩm cũng quan trọng không kém."
  },
  {
@@ -257,7 +257,7 @@
  {
   "e": "5.2",
   "spk": "Lan",
-  "shot": "cu",
+  "shot": "wide",
   "text": "Ngày xưa, mật mía được dùng và cất giữ trong gia đình như thế nào hả Bách?"
  },
  {
@@ -287,13 +287,13 @@
  {
   "e": "5.5",
   "spk": "Lan",
-  "shot": "cu",
+  "shot": "wide",
   "text": "Vậy là từ một chảo nước mía bên bếp lửa, mật mía đã đi vào rất nhiều món ăn, và cả ký ức của mỗi gia đình."
  },
  {
   "e": "5.6",
   "spk": "Bách",
-  "shot": "cu",
+  "shot": "wide",
   "text": "Đúng vậy! Mỗi giọt mật là kết tinh của cây mía, của đôi bàn tay và sự kiên nhẫn của người nấu mật."
  },
  {
@@ -306,7 +306,7 @@
  {
   "e": "6.2",
   "spk": "Lan",
-  "shot": "cu",
+  "shot": "wide",
   "text": "Nhưng mình vẫn còn tò mò: người thợ dựa vào đâu để biết một mẻ mật đã đạt độ?"
  },
  {

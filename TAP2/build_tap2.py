@@ -82,7 +82,8 @@ def prompt(l):
                 f"{voice}\nLip-sync only during Part A.\n{line}\n\n"
                 f"RESTRAINT: B-roll must not invent text, labels, statistics or identifiable people. {NEG}")
     if sh == 'wide':
-        who = f"{nm} speaks; the other host listens silently with closed mouth, smiling naturally."
+        who = (f"{nm} is the ONLY person who speaks. The other host is the LISTENER: lips stay fully closed and completely still for the entire clip, "
+               f"no lip movement, no mouthing along, no speech sounds, no laughing aloud; only a soft closed-mouth smile, slow blinking and a small nod.")
         return (f"GENERATE ONE PODCAST CLIP, landscape 16:9, 1280×720.\n\nSCRIPT SOURCE LOCK: dialogue verbatim from script entry {l['e']}.\n{line}\n\n"
                 f"COMPOSITION: Static eye-level WIDE STUDIO TWO-SHOT locked to toan_canh.png. {STUDIO}\nLEFT: {BACH}\nRIGHT: {LAN}\n"
                 f"SPEAKER LOCK: {who} Animate speech only on {nm}'s mouth, accurate Vietnamese lip-sync. Natural restrained blinking, breathing and small hand gestures; a polite nod on cue.\n\n{voice}\n\n{NEG}")
