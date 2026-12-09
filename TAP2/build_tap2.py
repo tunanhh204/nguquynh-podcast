@@ -93,6 +93,7 @@ def prompt(l):
             f"PERFORMANCE: {nm} glances slightly toward the other host just off-camera; restrained natural conversational gestures, natural blinking and breathing, subtle head movement.\n\n"
             f"{voice}\n{line}\n\nLip-sync only the visible speaker's mouth. {NEG}")
 
+SRC_NOTE['1.5'] = SRC_NOTE['1.4']
 SHOTLBL = {'wide':'Toàn cảnh (2 người)','cu':'Cận cảnh','cu_ev':'Cận cảnh → chuyển cảnh dẫn chứng','ev':'DẪN CHỨNG (B-roll + giọng đọc Bách)'}
 items = []
 for i, l in enumerate(L, 1):
@@ -101,9 +102,25 @@ for i, l in enumerate(L, 1):
     items.append(dict(n=i, scene_id=f'T2_SCENE_{i:02d}', shot_id=f"t2_{l['e']}", entry=l['e'], kind=kind, shot=sh, shot_label=SHOTLBL[sh], speaker=l['spk'],
                       speaker_gender=g, speaker_seat=seat, text=l['text'], spoken=l['text'], words=len(re.findall(r'\w+', l['text'])), seconds=secs(l['text']),
                       trigger_phrase=l.get('trigger'), evidence_subject=EV.get(l['e']), verification_note=SRC_NOTE[l['e']], prompt=prompt(l)))
+
+# ---- tương thích extension Podcast Studio v2.2: người nói A/B, kind PODCAST/EVIDENCE, cỡ cảnh wide/close, <=10s; ảnh khung đầu nhúng sẵn
+import base64
+AB = {'Bách': 'A', 'Lan': 'B'}
+for it in items:
+    it['speaker_name'] = it['speaker']; it['orig_kind'] = it['kind']; it['orig_shot'] = it['shot']
+    it['speaker'] = AB[it['speaker']]
+    ev = it['shot'] == 'ev'
+    it['kind'] = 'EVIDENCE' if ev else 'PODCAST'
+    it['shot'] = '' if ev else ('wide' if it['shot'] == 'wide' else 'close')
+    it['seconds'] = min(10, it['seconds'])
+def _img(f, name):
+    from PIL import Image; import io
+    im = Image.open('refs/' + f).convert('RGB'); im.thumbnail((1280, 1280)); b = io.BytesIO(); im.save(b, 'JPEG', quality=88)
+    return dict(name=name, url='data:image/jpeg;base64,' + base64.b64encode(b.getvalue()).decode())
+images = dict(wide=_img('toan_canh.png', 'toan_canh.png'), closeA=_img('bach_can_canh.png', 'bach_can_canh.png'), closeB=_img('lan_can_canh.png', 'lan_can_canh.png'))
 meta = dict(schema_version='1.0', title='Ngư Quỳnh Foods – Tập 2: Khi mật mía ra đời – bộ cảnh Google Vids',
             note='Lời thoại do Claude soạn theo đề cương series và các nguồn đã tra; KHÔNG sửa chữ khi tạo clip. Cảnh có verification_note bắt đầu bằng “CHƯA có nguồn” cần xác minh trước khi quay/dựng.',
-            speaker_map=dict(Bach=BACH, Lan=LAN), items=items)
+            speaker_map=dict(A=BACH, B=LAN), images=images, items=items)
 json.dump(meta, open('prompts_tap2_khi_mat_mia_ra_doi.json', 'w'), ensure_ascii=False, indent=1)
 
 # ---------------- DOCX
