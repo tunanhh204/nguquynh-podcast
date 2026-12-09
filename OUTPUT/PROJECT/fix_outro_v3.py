@@ -1,7 +1,7 @@
 import cv2, numpy as np, subprocess, sys
 O='/home/user/podcast_ghep/NguQuynhFoods_Podcast_Outro.mp4'
 OUT='outro_v3_noaudio.mp4'
-SH=44                                   # nâng toàn bộ nội dung lên 44px để có thêm chỗ thở ở đáy
+SH=60                                   # nâng toàn bộ nội dung lên 44px để có thêm chỗ thở ở đáy
 BOX={'label':(720,810,1200,855),'icons':(820,868,1100,942),'web':(750,955,1150,1005)}
 BG={'label':90,'icons':90,'web':80}
 def gray(f): return cv2.cvtColor(f,cv2.COLOR_BGR2GRAY)
@@ -34,22 +34,22 @@ groups.append((s,p)); print('icon groups',groups)
 def crop(a):
     ys,xs=np.where(a>0.08); return a[ys.min():ys.max()+1,xs.min():xs.max()+1]
 icons=[crop(ic[:,a:b+1]) for a,b in groups]
-label=crop(sp['label']); web=crop(sp['web'])
+label=crop(sp['label']); web=crop(sp['web'][:,48:])
 def scaled(a,k): return cv2.resize(a,None,fx=k,fy=k,interpolation=cv2.INTER_CUBIC).clip(0,1)
-LAB=scaled(label,1.0); WEB=scaled(web,1.2)
-ICS=[scaled(a,min(1.25,44/max(a.shape))) for a in icons]
+LAB=scaled(label,0.95)*0.85; WEB=scaled(web,1.1)*0.9
+ICS=[scaled(a,min(2.2,54/max(a.shape))) for a in icons]
 # lớp tĩnh (đường kẻ + vòng tròn) vẽ siêu mẫu 4x
 def layer():
     S=4; big=np.zeros((1080*S//2,1920*S//2),np.float32)  # chỉ dải đáy cho nhẹ: dùng toàn khung nhưng thang 2x
     return None
-CY_LAB=800; CY_IC=898; CY_WEB=992; R=41; GAP=118
+CY_LAB=795; CY_IC=885; CY_WEB=985; R=41; GAP=150
 over_lab=np.zeros((1080,1920),np.float32); over_ic=np.zeros((1080,1920),np.float32)
 lw,lh=LAB.shape[1],LAB.shape[0]
 for sgn in (-1,1):
     x0=960+sgn*(lw//2+34); x1=960+sgn*(lw//2+34+90)
-    cv2.line(over_lab,(x0,CY_LAB),(x1,CY_LAB),0.55,2,cv2.LINE_AA)
+    pass
 cxs=[960-GAP,960,960+GAP]
-for cx in cxs: cv2.circle(over_ic,(cx,CY_IC),R,0.9,3,cv2.LINE_AA)
+pass
 def paste(canvas_alpha,spr,cx,cy):
     h,w=spr.shape; x=int(round(cx-w/2)); y=int(round(cy-h/2))
     canvas_alpha[y:y+h,x:x+w]=np.maximum(canvas_alpha[y:y+h,x:x+w],spr)
