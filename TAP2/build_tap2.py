@@ -93,7 +93,7 @@ def prompt(l):
             f"PERFORMANCE: {nm} glances slightly toward the other host just off-camera; restrained natural conversational gestures, natural blinking and breathing, subtle head movement.\n\n"
             f"{voice}\n{line}\n\nLip-sync only the visible speaker's mouth. {NEG}")
 
-SHOTLBL = {'wide':'Toàn cảnh (2 người)','mcu':'Trung cảnh','cu':'Cận cảnh','cu_ev':'Cận cảnh → chuyển cảnh dẫn chứng','ev':'DẪN CHỨNG (B-roll + giọng đọc Bách)'}
+SHOTLBL = {'wide':'Toàn cảnh (2 người)','cu':'Cận cảnh','cu_ev':'Cận cảnh → chuyển cảnh dẫn chứng','ev':'DẪN CHỨNG (B-roll + giọng đọc Bách)'}
 items = []
 for i, l in enumerate(L, 1):
     ident, g, seat, nm, ref = spkinfo(l['spk']); sh = l['shot']
