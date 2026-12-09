@@ -9,13 +9,13 @@
  {
   "e": "1.2",
   "spk": "Lan",
-  "shot": "wide",
+  "shot": "cu",
   "text": "Lan xin chào Bách và chào tất cả các bạn! Ở tập trước, chúng ta đã cùng đi qua hành trình hàng nghìn năm của cây mía."
  },
  {
   "e": "1.3",
   "spk": "Lan",
-  "shot": "wide",
+  "shot": "cu",
   "text": "Và có một điều mình vẫn tò mò mãi: từ những thân mía tươi, người xưa đã làm thế nào để có được thứ mật nâu sánh đặc, thơm ngọt như vậy?"
  },
  {
@@ -34,13 +34,13 @@
   "part": "PHẦN 2 – TỪ RUỘNG MÍA ĐẾN NƯỚC MÍA",
   "e": "2.1",
   "spk": "Lan",
-  "shot": "wide",
+  "shot": "cu",
   "text": "Vậy hành trình ấy bắt đầu từ đâu hả Bách? Sau khi thu hoạch, cây mía được xử lý như thế nào?"
  },
  {
   "e": "2.2",
   "spk": "Bách",
-  "shot": "cu_ev",
+  "shot": "cu",
   "text": "Mọi thứ bắt đầu từ ruộng mía. Khi mía đủ độ chín, người ta chặt cây, tước bỏ lá và phần ngọn, chỉ giữ lại phần thân chứa nhiều nước ngọt nhất.",
   "ev": "Thu hoạch mía: chặt cây, tước lá, bỏ ngọn",
   "trigger": "chặt cây, tước bỏ lá và phần ngọn",
@@ -61,7 +61,7 @@
  {
   "e": "2.4",
   "spk": "Lan",
-  "shot": "wide",
+  "shot": "cu",
   "text": "Ngày xưa chưa có máy móc hiện đại, thì người ta ép mía bằng cách nào nhỉ?"
  },
  {
@@ -88,13 +88,13 @@
  {
   "e": "2.7",
   "spk": "Lan",
-  "shot": "wide",
+  "shot": "cu",
   "text": "Thế nước mía vừa ép xong có thể đem nấu ngay được không Bách?"
  },
  {
   "e": "2.8",
   "spk": "Bách",
-  "shot": "cu_ev",
+  "shot": "cu",
   "text": "Chưa đâu Lan ạ. Nước mía mới ép còn lẫn bã vụn và tạp chất, nên người ta phải lọc bỏ cặn trước, rồi mới đổ vào những chiếc chảo lớn đặt trên bếp lửa.",
   "ev": "Lọc nước mía, đổ vào chảo lớn trên bếp lửa",
   "trigger": "lọc bỏ cặn trước, rồi mới đổ vào những chiếc chảo lớn",
@@ -134,7 +134,7 @@
  {
   "e": "3.4",
   "spk": "Lan",
-  "shot": "wide",
+  "shot": "cu",
   "text": "Mình nghe nói người nấu mật phải đứng bên chảo vớt bọt suốt cả buổi, có đúng không?"
  },
  {
@@ -152,7 +152,7 @@
  {
   "e": "3.6",
   "spk": "Lan",
-  "shot": "wide",
+  "shot": "cu",
   "text": "Nghe thôi đã thấy đây là công việc cần rất nhiều kiên nhẫn rồi."
  },
  {
@@ -174,13 +174,13 @@
   "part": "PHẦN 4 – MÀU NÂU CÁNH GIÁN VÀ ĐỘ SÁNH",
   "e": "4.1",
   "spk": "Lan",
-  "shot": "wide",
+  "shot": "cu",
   "text": "Có một điều mình rất thắc mắc. Nước mía lúc mới ép có màu vàng xanh nhạt, vậy mà mật mía lại có màu nâu cánh gián. Màu ấy từ đâu mà có?"
  },
  {
   "e": "4.2",
   "spk": "Bách",
-  "shot": "cu_ev",
+  "shot": "cu",
   "text": "Màu nâu ấy hình thành ngay trong quá trình nấu. Khi được đun lâu, đường và một số thành phần tự nhiên trong nước mía biến đổi dưới tác động của nhiệt.",
   "ev": "Nước mía chuyển màu từ vàng nhạt sang nâu trong chảo",
   "trigger": "biến đổi dưới tác động của nhiệt",
@@ -202,7 +202,7 @@
  {
   "e": "4.4",
   "spk": "Lan",
-  "shot": "wide",
+  "shot": "cu",
   "text": "Còn độ sánh thì sao? Vì sao mật lại đặc quánh như vậy?"
  },
  {
@@ -217,7 +217,7 @@
  {
   "e": "4.6",
   "spk": "Bách",
-  "shot": "cu_ev",
+  "shot": "cu",
   "text": "Ngoài ra, giống mía, độ chín của cây, cách lọc nước mía, nhiệt độ và thời gian nấu đều ảnh hưởng đến màu sắc và độ sánh của từng mẻ mật.",
   "ev": "Những mẻ mật mía có màu đậm nhạt khác nhau",
   "trigger": "màu sắc và độ sánh của từng mẻ mật",
@@ -229,7 +229,7 @@
  {
   "e": "4.7",
   "spk": "Lan",
-  "shot": "wide",
+  "shot": "cu",
   "text": "Vậy có phải mật càng sẫm màu, càng đặc thì càng ngon không Bách?"
  },
  {
@@ -251,19 +251,19 @@
   "part": "PHẦN 5 – MẬT MÍA TRONG ĐỜI SỐNG GIA ĐÌNH",
   "e": "5.1",
   "spk": "Lan",
-  "shot": "wide",
+  "shot": "cu",
   "text": "Nhắc đến mật mía, mình lại nhớ hồi bé, bà mình hay cất mật trong một chiếc hũ sành nhỏ ở góc bếp, mỗi lần kho cá lại múc ra một ít."
  },
  {
   "e": "5.2",
   "spk": "Lan",
-  "shot": "wide",
+  "shot": "cu",
   "text": "Ngày xưa, mật mía được dùng và cất giữ trong gia đình như thế nào hả Bách?"
  },
  {
   "e": "5.3",
   "spk": "Bách",
-  "shot": "cu_ev",
+  "shot": "cu",
   "text": "Hình ảnh ấy chắc quen thuộc với rất nhiều gia đình Việt. Ngày trước, mật mía thường được đựng trong chum, vại hay hũ sành, đậy kín để dùng dần.",
   "ev": "Hũ sành đựng mật mía trong gian bếp quê",
   "trigger": "đựng trong chum, vại hay hũ sành",
@@ -287,7 +287,7 @@
  {
   "e": "5.5",
   "spk": "Lan",
-  "shot": "wide",
+  "shot": "cu",
   "text": "Vậy là từ một chảo nước mía bên bếp lửa, mật mía đã đi vào rất nhiều món ăn, và cả ký ức của mỗi gia đình."
  },
  {
@@ -300,13 +300,13 @@
   "part": "PHẦN 6 – OUTRO: HẸN GẶP LẠI Ở TẬP TIẾP THEO",
   "e": "6.1",
   "spk": "Lan",
-  "shot": "wide",
+  "shot": "cu",
   "text": "Hôm nay mình đã hiểu vì sao nước mía có thể trở thành mật, và vì sao mật lại có màu nâu cánh gián cùng độ sánh đặc trưng."
  },
  {
   "e": "6.2",
   "spk": "Lan",
-  "shot": "wide",
+  "shot": "cu",
   "text": "Nhưng mình vẫn còn tò mò: người thợ dựa vào đâu để biết một mẻ mật đã đạt độ?"
  },
  {
