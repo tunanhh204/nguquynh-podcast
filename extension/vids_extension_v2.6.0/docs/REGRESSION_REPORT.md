@@ -1,0 +1,25 @@
+# Regression report v2.6.0 (icon rail + clip grid)
+
+- 83/83 old IDs kept, no duplicates, every `$()` id exists; `node --check` passes; manifest 2.6.0.
+- Screenshots: grid, list, settings drawer, light theme; no page errors (stubbed Chrome APIs).
+- Thumbnails come from IndexedDB vault blobs (`PSVault.blob`), decoded 2 at a time. Not verified with real vault data here: the screenshot used Tập 1 frames injected for demo.
+- Row markup gained one `.thumb` div (hidden in list view); click/select/shot/versions handlers unchanged.
+
+# Regression report v2.5.0 (layout: list + bottom dock + drawers)
+
+Same checks re-run on v2.5.0: 83/83 old IDs kept, all `$()` ids exist, HTML tags balanced, `node --check` passes, screenshots of list, ⋯ menu, Settings and Log drawers in dark and light with no page errors. Tab switching changed only to allow closing a drawer by clicking its icon again or pressing Esc.
+
+## v2.4.0 table (still valid)
+
+| Check | How | Result |
+|---|---|---|
+| All 83 v2.3.21 IDs present, no duplicates | Script: grep ids old vs new | Pass (0 missing, 5 added) |
+| Every `$("id")` in sidepanel.js exists in HTML | Script | Pass |
+| JS-used selectors (`.top`, `.pr-head .mut`, `.tab[data-t]`, `.pane`) | grep + render in headless Chromium | Pass |
+| Syntax of all JS files | `node --check` | Pass |
+| manifest.json valid, version 2.4.0 | json parse | Pass |
+| Side panel renders, both themes, no page errors | Playwright with stubbed chrome APIs and sample session | Pass (screenshots) |
+| Title: page with an input field | Playwright mock page, `title` command | Pass, value set and confirmed |
+| Title: page where the title is text that becomes an input on click | Playwright mock page | Pass |
+| Title on the real Google Vids page | — | **Not verified here** (no Google sign-in in this environment). Vids' real markup may differ; the log says when the title could not be confirmed |
+| Clip creation, download, manifest on real Vids | — | **Not verified here**, logic unchanged from v2.3.21 |
