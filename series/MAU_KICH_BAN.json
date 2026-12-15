@@ -1,0 +1,20 @@
+{
+ "episode": 3,
+ "title": "Nghề nấu mật và bí quyết xưa",
+ "summary": "Một câu tóm tắt nội dung tập.",
+ "sources": [
+  {"id": 1, "publisher": "Tên báo / tổ chức", "title": "Tên bài", "url": "https://...", "accessed": "2026-12-15",
+   "supports": "Nguồn này xác nhận điều gì, càng cụ thể càng tốt"},
+  {"id": 2, "publisher": "Ngư Quỳnh Foods", "title": "Hồ sơ quy trình sản xuất", "doc": "Tài liệu nội bộ do anh Tuấn Anh cung cấp", "accessed": "2026-12-15",
+   "supports": "Dùng cho các câu nói về quy trình của thương hiệu"}
+ ],
+ "lines": [
+  {"part": "PHẦN 1 – MỞ ĐẦU", "e": "1.1", "spk": "A", "shot": "wide", "claim": false,
+   "text": "Lời thoại nguyên văn, tối đa 32 từ.", "note": "Lời chào mở đầu."},
+  {"e": "1.2", "spk": "B", "shot": "close", "claim": false,
+   "text": "Câu hỏi của Lan.", "note": "Câu hỏi dẫn vào chủ đề."},
+  {"part": "PHẦN 2 – ...", "e": "2.1", "spk": "A", "shot": "close", "claim": true, "src": [1],
+   "text": "Câu có nêu kiến thức thì bắt buộc có nguồn.", "note": "Nguồn [1] xác nhận ...",
+   "broll": [{"trigger": "nêu kiến thức", "subject": "English description of ONE continuous documentary shot that shows exactly the spoken fact.", "seconds": 8}]}
+ ]
+}
