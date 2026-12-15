@@ -1,0 +1,450 @@
+// Side Panel: chỉ lo giao diện. Việc bấm nút/dán prompt/tải clip do content.js làm trong tab Google Vids.
+const $ = (id) => document.getElementById(id);
+const VIDS = ["https://docs.google.com/videos/*"];
+let live = null, connected = false, lastList = "", lastLog = 0, activeIsVids = false, bgStream = null;
+
+// ------------------------------------------------------------------ nói chuyện với tab Vids
+async function vidsTab() {
+  let t = await chrome.tabs.query({ url: VIDS, active: true, currentWindow: true });
+  if (!t.length) t = await chrome.tabs.query({ url: VIDS, currentWindow: true });
+  if (!t.length) t = await chrome.tabs.query({ url: VIDS });
+  return t[0] || null;
+}
+async function send(cmd, data) {
+  const tab = await vidsTab();
+  if (!tab) throw new Error("Chưa mở trang Google Vids (docs.google.com/videos).");
+  try {
+    const r = await chrome.tabs.sendMessage(tab.id, { type: "ps:cmd", cmd, ...(data || {}) });
+    if (!r) throw new Error("no response");
+    if (r.ok === false) throw new Error(r.err || "Lỗi không rõ");
+    return r;
+  } catch (e) {
+    if (/Receiving end|no response|Could not establish/i.test(e.message))
+      throw new Error("Trang Vids chưa nạp extension. Hãy bấm F5 (tải lại) trang Vids rồi thử lại.");
+    throw e;
+  }
+}
+const run = (cmd, data) => send(cmd, data).catch((e) => toast(e.message));
+
+function toast(m) {
+  const l = $("log"); const d = document.createElement("div"); d.className = "bad"; d.textContent = "✖ " + m; l.appendChild(d); l.scrollTop = l.scrollHeight;
+  document.querySelector('[data-t="log"]').click();
+}
+
+// ------------------------------------------------------------------ chỉ hoạt động trên Google Vids
+async function updateGate() {
+  const t = (await chrome.tabs.query({ active: true, currentWindow: true }))[0];
+  activeIsVids = !!(t && /^https:\/\/docs\.google\.com\/videos\//.test(t.url || ""));
+  $("gate").hidden = activeIsVids || !!bgStream;           // bật chạy nền thì được đứng ở trang khác
+  $("gateRun").hidden = !(live && live.running);
+  document.documentElement.style.setProperty("--hh", document.querySelector(".top").offsetHeight + "px");
+}
+$("gateGo").onclick = async () => {
+  const t = (await chrome.tabs.query({ url: VIDS, currentWindow: true }))[0] || (await chrome.tabs.query({ url: VIDS }))[0];
+  if (t) { await chrome.tabs.update(t.id, { active: true }); try { await chrome.windows.update(t.windowId, { focused: true }); } catch (_) {} }
+  else chrome.tabs.create({ url: "https://docs.google.com/videos/" });
+};
+$("gateRecheck").onclick = () => ping();
+$("gateBg").onclick = () => toggleBg();
+
+// ------------------------------------------------------------------ chạy nền: giữ tab Vids luôn "đang hiển thị" bằng chia sẻ tab
+function setBgUi() {
+  $("bBg").classList.toggle("on", !!bgStream);
+  $("bgTxt").textContent = bgStream ? "Chạy nền đang bật · bấm để tắt" : "Bật chạy nền";
+}
+function stopBg() {
+  if (bgStream) bgStream.getTracks().forEach((t) => { t.onended = null; t.stop(); });
+  bgStream = null; $("bgVideo").srcObject = null; setBgUi(); updateGate();
+}
+async function toggleBg() {
+  if (bgStream) { stopBg(); return; }
+  try {
+    const st = await navigator.mediaDevices.getDisplayMedia({
+      video: { frameRate: 2 }, audio: false, preferCurrentTab: false,
+      selfBrowserSurface: "exclude", surfaceSwitching: "exclude", monitorTypeSurfaces: "exclude",
+    });
+    const tr = st.getVideoTracks()[0], surf = (tr.getSettings() || {}).displaySurface;
+    if (surf && surf !== "browser") {
+      st.getTracks().forEach((t) => t.stop());
+      toast("Hãy chọn thẻ (Tab) Chrome rồi chọn đúng tab Google Vids, đừng chọn cả màn hình hoặc cửa sổ.");
+      return;
+    }
+    bgStream = st; $("bgVideo").srcObject = st; await $("bgVideo").play().catch(() => {});
+    tr.onended = stopBg;                                    // người dùng bấm "Dừng chia sẻ"
+    setBgUi(); updateGate();
+  } catch (e) { if (e.name !== "NotAllowedError") toast("Không bật được chạy nền: " + e.message); }
+}
+$("bBg").onclick = toggleBg;
+
+async function ping() {
+  await updateGate();
+  try { await send("ping"); connected = true; } catch (_) { connected = false; }
+  const c = $("conn");
+  c.className = "pill " + (connected ? "ok" : "warn");
+  c.querySelector("span").textContent = connected ? (bgStream ? "Chạy nền · Đã kết nối" : "Đã kết nối Vids") : "Mở trang Google Vids";
+  render();
+}
+
+// ------------------------------------------------------------------ ảnh khung đầu theo cỡ cảnh
+const SLOTS = [
+  { g: "Toàn cảnh", h: "Thấy cả bàn và cả 2 nhân vật.", items: [{ k: "wide", t: "Toàn cảnh (cả 2 nhân vật)" }] },
+  { g: "Cận cảnh", h: "Sát mặt và vai, chỉ 1 nhân vật trong khung.", items: [
+    { k: "closeA", t: "Người A (1 người)" }, { k: "closeB", t: "Người B (1 người)" }] },
+];
+const SLOT_NAME = { wide: "Toàn cảnh", closeA: "Cận cảnh · người A", closeB: "Cận cảnh · người B" };
+const SHOT_OPT = [["wide", "Toàn cảnh (cả 2 người)"], ["close", "Cận cảnh (người nói)"]];
+const SHOT_SHORT = { wide: "Toàn", close: "Cận" };
+let imgs = {};
+
+function renderSlots() {
+  $("slots").innerHTML = SLOTS.map((g) => `<div class="grp">${g.g}<span class="gh">${g.h}</span></div>` + g.items.map((x) => {
+    const im = imgs[x.k];
+    return `<div class="slot"><${im ? `img class="prev" src="${im.url}"` : `div class="prev empty"`}${im ? ' alt=""' : ""}>${im ? "" : "trống</div>"}` +
+      `<div class="sl"><b>${x.t}</b><span>${im ? esc(im.name) : "(chưa có)"}</span></div>` +
+      `<div class="act"><label class="btn sm file"><input type="file" accept="image/*" hidden data-slot="${x.k}">${im ? "Đổi" : "Chọn ảnh"}</label>` +
+      (im ? `<button class="btn sm" data-del="${x.k}" type="button">Xóa</button>` : "") + `</div></div>`;
+  }).join("")).join("");
+}
+function shrink(url) {         // ảnh quá lớn thì thu nhỏ (cạnh dài <= 1920px, JPEG) để vừa bộ nhớ extension; ảnh vừa thì giữ nguyên
+  return new Promise((ok) => {
+    if (url.length < 1.4e6) return ok(url);
+    const im = new Image();
+    im.onload = () => {
+      const k = Math.min(1, 1920 / Math.max(im.width, im.height)), c = document.createElement("canvas");
+      c.width = Math.round(im.width * k); c.height = Math.round(im.height * k);
+      c.getContext("2d").drawImage(im, 0, 0, c.width, c.height); ok(c.toDataURL("image/jpeg", 0.92));
+    };
+    im.onerror = () => ok(url); im.src = url;
+  });
+}
+async function setSlot(slot, url, name) {
+  if (url) imgs[slot] = { url, name }; else delete imgs[slot];
+  try {
+    await chrome.storage.local.set({ ps_imgs: imgs });
+    if (slot === "wide") { if (url) await chrome.storage.local.set({ ps_img: { url, name } }); else await chrome.storage.local.remove("ps_img"); }   // khóa cũ ps_img = ảnh toàn cảnh (giữ tương thích)
+  }
+  catch (e) { toast("Không lưu được ảnh (bộ nhớ extension đầy). Hãy dùng ảnh nhỏ hơn."); return; }
+  renderSlots();
+  run("image", { slot, url: url || "", name: name || "" });
+}
+$("slots").onchange = (e) => {
+  const inp = e.target.closest("input[type=file]"); if (!inp || !inp.files[0]) return;
+  const f = inp.files[0], slot = inp.dataset.slot, rd = new FileReader();
+  rd.onload = async () => setSlot(slot, await shrink(rd.result), f.name);
+  rd.readAsDataURL(f); inp.value = "";
+};
+$("slots").onclick = (e) => { const b = e.target.closest("[data-del]"); if (b) setSlot(b.dataset.del, "", ""); };
+
+// ------------------------------------------------------------------ hiển thị
+const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const ICON = { pending: "", running: "⏳", qc: "🔍", done: "✔", cond: "✔", below: "⚠", error: "✖", skipped: "–" };
+const PL = window.__psPolicy;
+let flt = "all"; try { flt = localStorage.getItem("ps_flt") || "all"; } catch (_) {}
+// v2.0: trạng thái hiển thị tách rõ: đã lưu / đạt chuẩn / đạt có điều kiện / chưa đạt (cam) / đang tạo / lỗi
+function view(x) {
+  const ap = PL.isApproved(x.grade);
+  if (x.status === "review") return { cls: "cond", cat: "rv", tag: "Chờ bạn chọn · " + ((x.cands || []).length) + " bản", tc: "cond" };
+  if (x.status === "running") return { cls: "running", cat: "run", tag: "Đang tạo" + (x.takeInfo ? " · bản " + x.takeInfo.done + "/" + x.takeInfo.total : x.runTries ? " · lần " + (x.runTries + 1) : ""), tc: "run" };
+  if (x.status === "qc") return { cls: "qc", cat: "run", tag: "Đang kiểm duyệt", tc: "run" };
+  if (x.status === "done" && ap) return x.grade === "cond" ? { cls: "cond", cat: "cond", tag: "Đạt có điều kiện · đã lưu", tc: "cond" }
+    : { cls: "done", cat: "pass", tag: (x.grade === "manual" ? "Duyệt tay" : "Đạt chuẩn") + " · đã lưu", tc: "pass" };
+  if (x.status === "done") return { cls: "below", cat: "fail", tag: x.grade === "unverified" ? "Đã lưu · CHƯA kiểm duyệt" : "Đã lưu · DƯỚI NGƯỠNG", tc: "below" };
+  if (x.status === "fail") return { cls: "below", cat: "fail", tag: "Chưa đạt · " + ((x.versions || []).some((v) => v.saved) ? "bản thử trong kho" : "chưa lưu"), tc: "below" };
+  if (x.status === "error") return { cls: "error", cat: "err", tag: "Lỗi", tc: "err" };
+  if (x.status === "skipped") return { cls: "skipped", cat: "other", tag: "Bỏ qua", tc: "" };
+  return { cls: "pending", cat: "other", tag: "", tc: "" };
+}
+const FLT = [["all", "Tất cả"], ["pass", "Đạt chuẩn"], ["cond", "Đạt có điều kiện"], ["rv", "Chờ chọn"], ["fail", "Chưa đạt"], ["run", "Đang tạo"], ["err", "Lỗi"]];
+
+function shotRow(x, k, running) {
+  const pl = x.plan;
+  if (x.kind === "EVIDENCE") return `<div class="shotrow"><span class="ws">Dẫn chứng · tạo từ chữ, không dùng ảnh</span></div>`;
+  if (!pl) return "";
+  const sel = x.shotSel || "";
+  const opts = (sel ? "" : `<option value="" selected>⚠ Chưa có cỡ cảnh</option>`) + SHOT_OPT.map(([v, t]) => `<option value="${v}"${v === sel ? " selected" : ""}>${t}</option>`).join("");
+  const miss = pl.want && pl.slot !== pl.want;
+  const ws = !pl.slot ? `<span class="ws warn">⚠ chưa có ảnh ${esc(SLOT_NAME[pl.want] || "")}</span>`
+    : miss ? `<span class="ws warn" title="${esc(pl.why)}">⚠ thiếu ảnh ${esc(SLOT_NAME[pl.want])} → dùng ${esc(SLOT_NAME[pl.slot])}</span>`
+    : `<span class="ws" title="${esc(pl.why)}">ảnh: ${esc(SLOT_NAME[pl.slot])}</span>`;
+  const sw = "";
+  return `<div class="shotrow"><select class="shotsel" data-k="${k}"${running ? " disabled" : ""}>${opts}</select>${ws}${sw}</div>`;
+}
+
+function render() {
+  const items = (live && live.items) || [];
+  const running = !!(live && live.running), i = live ? live.i : 0;
+  const done = items.filter((x) => x.status === "done" && PL.isApproved(x.grade)).length;
+  $("pDone").textContent = done; $("pTotal").textContent = items.length;
+  document.querySelector(".pr-head .mut").lastChild.textContent = " câu đạt kiểm duyệt";
+  $("pBar").style.width = items.length ? (done / items.length) * 100 + "%" : "0%";
+  const st = $("pState");
+  const all = items.length && items.every((x) => (x.status === "done" && PL.isApproved(x.grade)) || x.status === "skipped");
+  st.className = "chip " + (running ? "run" : all ? "done" : "idle");
+  st.textContent = running ? "Đang chạy" : all ? "Hoàn tất" : "Đang rảnh";
+  const cur = items[i];
+  $("pNow").textContent = !items.length ? "Chưa nạp prompts.json" : (running ? "Đang làm câu " : "Câu đang chọn: ") + (cur ? cur.n + " · " + cur.text : "—");
+  $("jsonInfo").textContent = items.length ? "Đã nạp " + items.length + " câu · bấm để nạp file khác" : "Chọn hoặc kéo file từ Podcast Studio";
+
+  const rv = live && live.review, gateOk = !!(rv && rv.ok && (rv.warnings.length === 0 || live.reviewAck));
+  renderReview(rv, running);
+  $("bGo").disabled = running || !items.length || !connected || !gateOk;
+  $("bGo").title = gateOk ? "" : "prompts.json chưa qua rà soát: xem khung rà soát phía trên";
+  const below = items.filter((x) => (x.status === "fail" || x.status === "done") && !PL.isApproved(x.grade)).length;
+  $("bRedo").disabled = running || !below || !connected || !gateOk; $("bRedoTxt").textContent = "Làm lại câu dưới ngưỡng" + (below ? " (" + below + ")" : "");
+  $("bVers").disabled = !cur || !(cur.versions || []).length;
+  $("bFinal").disabled = running || !all || !connected;
+  $("bFinal").title = all ? "Ghi _final_manifest.json để Podcast Studio dựng video" : "Chỉ bật khi MỌI câu đã đạt kiểm duyệt (đạt chuẩn / đạt có điều kiện / duyệt tay)";
+  $("bRetry").disabled = running || !items.length || !connected || !gateOk;
+  $("bStop").disabled = !running;
+  $("bSkip").disabled = running || !items.length || !connected;
+  $("bAudit").disabled = running || !items.length || !connected || !gateOk;
+  $("bRegen").disabled = running || !items.length || !connected || !gateOk;
+  $("bOne").disabled = running || !items.length || !connected || !gateOk;
+  $("bGrab").disabled = running || !items.length || !connected;
+  $("bCheck").disabled = running || !items.length || !connected;
+  $("bQcNow").disabled = running || !items.length || !connected;
+
+  const cnt = { all: items.length, rv: 0, pass: 0, cond: 0, fail: 0, run: 0, err: 0, other: 0 };
+  const vs = items.map(view); vs.forEach((v) => cnt[v.cat]++);
+  const fsig = JSON.stringify([cnt, flt]);
+  if ($("filters").dataset.sig !== fsig) {
+    $("filters").dataset.sig = fsig;
+    $("filters").innerHTML = items.length ? FLT.map(([k, t]) => `<button class="fchip${flt === k ? " on" : ""}" data-f="${k}" role="tab" aria-selected="${flt === k}">${t}<b>${cnt[k]}</b></button>`).join("") : "";
+  }
+  const sig = JSON.stringify([items.map((x) => [x.status, x.err, x.n, x.qc && x.qc.s, x.attempt, x.runTries, x.grade, x.codes, (x.versions || []).length, x.takeInfo && x.takeInfo.done, (x.cands || []).length, x.shotSel, x.plan && x.plan.shot, x.plan && x.plan.slot]), i, running, flt]);
+  if (sig !== lastList) {
+    lastList = sig;
+    const shown = items.map((x, k) => [x, k, vs[k]]).filter(([, , v]) => flt === "all" || v.cat === flt);
+    $("list").innerHTML = !items.length ? '<div class="empty">Chưa có câu nào.</div>' : !shown.length ? '<div class="empty">Không có câu nào ở mục lọc này.</div>' : shown.map(([x, k, v]) => {
+      const nv = (x.versions || []).length, codes = (x.codes || []).filter((c) => c !== "noqc" || x.grade === "unverified");
+      const rpt = (c) => (x.versions || []).filter((q) => (q.c || []).includes(c)).length;
+      const isWarnOnly = PL.isApproved(x.grade);
+      const tags = (v.tag ? `<span class="gt ${v.tc}">${esc(v.tag)}</span>` : "") +
+        codes.map((c) => { const r = rpt(c); return `<span class="code${isWarnOnly ? " w" : ""}" title="${esc(PL.LABEL[c] || c)}${r > 1 ? " · gặp " + r + " lần" : ""}">${esc(c)}${r > 1 ? "×" + r : ""}</span>`; }).join("") +
+        (nv ? `<button class="vbtn" data-vers="${x.n}" title="Xem / so sánh / chọn phiên bản">🎞 ${x.status === "review" ? "Chọn trong " + (x.cands || []).length + " bản" : nv + " bản"}</button>` : "");
+      return `<div class="row ${v.cls} ${k === i ? "cur" : ""}" data-k="${k}" title="${esc(x.file || "")}">` +
+        `<span class="st">${ICON[v.cls] || ""}</span><span class="rn">${x.n}</span>` +
+        `<div class="rt"><div class="t">${esc(x.text)}</div>${tags ? `<div class="tags">${tags}</div>` : ""}${x.err ? `<div class="e">${esc(x.err)}</div>` : ""}${shotRow(x, k, running)}</div>` +
+        (x.qc ? `<span class="qc ${x.grade === "pass" || x.grade === "manual" ? "ok" : x.grade === "cond" ? "warn" : "fail"}" title="Điểm kiểm duyệt: ${x.qc.s}/100">${x.qc.s}${x.attempt > 1 ? " ·" + x.attempt + "x" : ""}</span>` : "") +
+        (x.seconds ? `<span class="sec">${x.seconds}s</span>` : "") + `</div>`;
+    }).join("");
+    const c = $("list").querySelector(".cur"); if (c && running) c.scrollIntoView({ block: "nearest" });
+  }
+  const qb = $("qcBox"), q = cur && cur.qc;
+  qb.hidden = !q;
+  if (q) qb.innerHTML = `<h4>Kiểm duyệt câu ${cur.n} (bản mới nhất): ${esc(PL.GRADE_TEXT[q.g] || (q.v === "fail" ? "Còn lỗi" : ""))} · ${q.s}/100${q.a > 1 ? " · bản #" + q.a : ""}</h4>` +
+    (cur.stopReason ? `<div class="is fail">⛔ ${esc(cur.stopReason)}</div>` : "") +
+    (q.issues.length ? q.issues.map((x) => `<div class="is ${x.l}">${x.l === "fail" ? "✖" : "⚠"} ${esc(x.m)}</div>`).join("") : '<div class="is">Không phát hiện vấn đề.</div>') +
+    (q.checks && q.checks.length ? '<div class="is mut"><b>Đối chiếu prompt ↔ clip</b></div>' + q.checks.map((c) => `<div class="is ${c.ok === false ? "fail" : ""}">${c.ok === true ? "✔" : c.ok === false ? "✖" : "?"} ${esc(c.k)}${c.d ? " · " + esc(c.d) : ""}</div>`).join("") : "") +
+    (q.notes || []).map((n) => `<div class="is mut">ℹ ${esc(n)}</div>`).join("") +
+    `<div class="met">${esc(JSON.stringify(q.M || {}))}</div>`;
+
+  if (live && live.cfg) {
+    const g = live.cfg, act = document.activeElement;
+    if (act !== $("nQcRetry")) $("nQcRetry").value = g.qcRetries == null ? 3 : g.qcRetries;
+    if (act !== $("nQcMin")) $("nQcMin").value = g.qcMin == null ? 95 : g.qcMin;
+    if (act !== $("nQcCond")) $("nQcCond").value = g.qcCond == null ? 85 : g.qcCond;
+    $("cQc").checked = g.qc !== false; $("cQcVideo").checked = g.qcVideo !== false; $("cQcStrict").checked = !!g.qcStrict; $("cQcForever").checked = g.qcForever !== false; $("cQcKeep").checked = g.qcKeep === true;
+    $("sSide").value = g.aSide || "L";
+    $("sImg").value = g.imageMode; $("sDur").value = g.durMode;
+    $("sChain").value = g.chain || "same"; $("sAdopt").value = g.adopt === false ? "off" : "on"; if (act !== $("tEpisode")) $("tEpisode").value = g.episode || ""; $("sSess").value = String(g.sessionHours == null ? 8 : g.sessionHours);
+    $("sOri").value = g.orient || "keep"; $("sRes").value = g.res || "keep";
+    if (act !== $("nTakes")) $("nTakes").value = g.takes == null ? 5 : g.takes;
+    if (act !== $("nMax")) $("nMax").value = g.concurrency == null ? 5 : g.concurrency;
+    if (act !== $("nTo")) $("nTo").value = g.timeoutSec;
+    if (act !== $("nGap")) $("nGap").value = g.gapMs / 1000;
+    $("tFolder").value = "PodcastVideo";
+  }
+  const logs = (live && live.logs) || [];
+  if (logs.length !== lastLog) {
+    const el = $("log"), near = el.scrollHeight - el.scrollTop - el.clientHeight < 60;
+    el.innerHTML = logs.map((l) => `<div class="${l.m.startsWith("✖") ? "bad" : l.m.startsWith("⚠") ? "warn" : ""}"><span class="tm">${esc(l.t)}</span>  ${esc(l.m)}</div>`).join("");
+    lastLog = logs.length; if (near) el.scrollTop = el.scrollHeight;
+  }
+}
+
+// ------------------------------------------------------------------ sự kiện
+document.querySelectorAll(".tab").forEach((b) => (b.onclick = () => {
+  document.querySelectorAll(".tab").forEach((x) => x.classList.toggle("on", x === b));
+  document.querySelectorAll(".pane").forEach((p) => p.classList.toggle("on", p.id === "pane-" + b.dataset.t));
+}));
+$("list").onclick = (e) => {
+  if (e.target.closest(".shotsel")) return;
+  const vb = e.target.closest("[data-vers]"); if (vb) { openVers(+vb.dataset.vers); return; }
+  const r = e.target.closest(".row"); if (r) run("select", { k: +r.dataset.k });
+};
+$("filters").onclick = (e) => { const b = e.target.closest("[data-f]"); if (!b) return; flt = b.dataset.f; try { localStorage.setItem("ps_flt", flt); } catch (_) {} render(); };
+$("bRedo").onclick = () => run("redo");
+$("bVers").onclick = () => { const it = live && live.items[live.i]; if (it) openVers(it.n); };
+$("bFinal").onclick = () => run("finalize");
+$("reviewBox").onclick = (e) => {
+  if (e.target.closest("#bFix")) run("fixjson");
+  if (e.target.closest("#bAck")) run("ackreview");
+};
+$("list").onchange = (e) => { const s = e.target.closest(".shotsel"); if (s) run("shot", { k: +s.dataset.k, v: s.value }); };
+$("bGo").onclick = () => run("start");
+$("bStop").onclick = () => run("stop");
+$("bRetry").onclick = () => run("retry");
+$("bSkip").onclick = () => run("skip");
+$("bOne").onclick = () => run("one");
+$("bRegen").onclick = () => run("regen");
+$("bAudit").onclick = () => run("audit");
+$("bGrab").onclick = () => run("grab");
+$("bCheck").onclick = () => run("check");
+$("bQcNow").onclick = () => run("qcnow");
+$("cQc").onchange = () => run("cfg", { patch: { qc: $("cQc").checked } });
+$("cQcVideo").onchange = () => run("cfg", { patch: { qcVideo: $("cQcVideo").checked } });
+$("cQcStrict").onchange = () => run("cfg", { patch: { qcStrict: $("cQcStrict").checked } });
+$("cQcForever").onchange = () => run("cfg", { patch: { qcForever: $("cQcForever").checked } });
+$("cQcKeep").onchange = () => run("cfg", { patch: { qcKeep: $("cQcKeep").checked } });
+$("nQcRetry").onchange = () => run("cfg", { patch: { qcRetries: Math.max(0, Math.min(4, +$("nQcRetry").value || 0)) } });
+$("nQcMin").onchange = () => run("cfg", { patch: { qcMin: Math.max(0, Math.min(100, +$("nQcMin").value || 0)) } });
+$("nQcCond").onchange = () => run("cfg", { patch: { qcCond: Math.max(0, Math.min(100, +$("nQcCond").value || 0)) } });
+$("sSide").onchange = () => run("cfg", { patch: { aSide: $("sSide").value } });
+$("bClear").onclick = () => { lastLog = -1; run("clearlog"); };
+
+async function loadJson(file) {
+  if (!file) return;
+  try {
+    const d = JSON.parse(await file.text());
+    const items = Array.isArray(d) ? d : d && d.items;
+    // v2.2.0: prompts.json có thể nhúng sẵn ảnh khung đầu: "images": { "wide": {name,url}, "closeA": {...}, "closeB": {...} } (url = data:image/...;base64,...)
+    const im = d && !Array.isArray(d) && d.images, got = [];
+    if (im && typeof im === "object") {
+      for (const k of ["wide", "closeA", "closeB"]) {
+        const v = im[k], url = typeof v === "string" ? v : v && v.url;
+        if (typeof url === "string" && /^data:image\//.test(url)) { await setSlot(k, await shrink(url), (v && v.name) || k + ".jpg"); got.push(SLOT_NAME[k]); }
+      }
+    }
+    await send("load", { items });
+    if (got.length) toast("Đã nạp ảnh khung đầu từ JSON: " + got.join(", ") + ".");
+    document.querySelector('[data-t="run"]').click();
+  } catch (e) { toast(e.message.includes("JSON") ? "File không phải JSON hợp lệ." : e.message); }
+}
+$("fJson").onchange = (e) => { loadJson(e.target.files[0]); e.target.value = ""; };
+const dz = $("dropJson");
+dz.ondragover = (e) => { e.preventDefault(); dz.classList.add("over"); };
+dz.ondragleave = () => dz.classList.remove("over");
+dz.ondrop = (e) => { e.preventDefault(); dz.classList.remove("over"); loadJson(e.dataTransfer.files[0]); };
+
+$("sImg").onchange = () => run("cfg", { patch: { imageMode: $("sImg").value } });
+$("sSess").onchange = () => run("cfg", { patch: { sessionHours: +$("sSess").value } });
+$("bNewSess").onclick = () => { if (confirm("Bắt đầu phiên mới? Danh sách câu hiện tại sẽ bị xoá khỏi extension (clip đã tải không bị xoá).")) run("newsession"); };
+$("tEpisode").onchange = () => run("cfg", { patch: { episode: $("tEpisode").value } });
+$("sAdopt").onchange = () => run("cfg", { patch: { adopt: $("sAdopt").value !== "off" } });
+$("bResetAll").onclick = () => { if (confirm("Đặt lại mọi câu về 'chưa tạo'? (file trong thư mục không bị xoá)")) run("resetall"); };
+$("sChain").onchange = () => run("cfg", { patch: { chain: $("sChain").value } });
+$("sDur").onchange = () => run("cfg", { patch: { durMode: $("sDur").value } });
+$("sOri").onchange = () => run("cfg", { patch: { orient: $("sOri").value } });
+$("sRes").onchange = () => run("cfg", { patch: { res: $("sRes").value } });
+$("nTakes").onchange = () => run("cfg", { patch: { takes: Math.max(1, Math.min(5, +$("nTakes").value || 5)) } });
+$("nMax").onchange = () => run("cfg", { patch: { concurrency: Math.max(1, Math.min(5, +$("nMax").value || 5)) } });
+$("nTo").onchange = () => run("cfg", { patch: { timeoutSec: Math.max(30, +$("nTo").value || 300) } });
+$("nGap").onchange = () => run("cfg", { patch: { gapMs: Math.max(0, (+$("nGap").value || 0) * 1000) } });
+$("tFolder").value = "PodcastVideo"; run("cfg", { patch: { folder: "PodcastVideo" } });
+
+async function diag(cmd) {
+  try {
+    const r = await send(cmd);
+    $("diagOut").value = r.text;
+    try { await navigator.clipboard.writeText(r.text); } catch (_) { $("diagOut").select(); }
+  } catch (e) { toast(e.message); }
+}
+$("bDiag").onclick = () => diag("diag");
+$("bDur").onclick = () => diag("diagdur");
+$("bTest").onclick = () => { $("diagOut").value = "Đang tự kiểm tra, vui lòng chờ ~20 giây (đừng bấm gì trên trang Vids)..."; diag("selftest"); };
+
+// ------------------------------------------------------------------ v2.0: khung rà soát JSON
+function renderReview(rv, running) {
+  const box = $("reviewBox");
+  if (!rv) { box.hidden = true; return; }
+  const sig = JSON.stringify([rv.ts, rv.ok, live.reviewAck, running]);
+  if (box.dataset.sig === sig) return; box.dataset.sig = sig; box.hidden = false;
+  const inf = rv.info || {}, cast = inf.cast || {};
+  const st = !rv.ok ? "bad" : rv.warnings.length && !live.reviewAck ? "wn" : "ok";
+  box.className = "card review " + st;
+  const li = (x, c) => `<li class="${c}">${x.n != null ? "Câu " + esc(x.n) + ": " : ""}${esc(x.m)}${x.fix ? '<span class="fx">tự sửa được</span>' : ""}</li>`;
+  box.innerHTML = `<h4>${st === "bad" ? "✖ prompts.json còn " + rv.errors.length + " lỗi: chưa thể tạo video" : st === "wn" ? "⚠ prompts.json hợp lệ, có " + rv.warnings.length + " cảnh báo cần xem" : "✔ prompts.json đã qua rà soát" + (rv.warnings.length ? " (đã xác nhận " + rv.warnings.length + " cảnh báo)" : "")}</h4>` +
+    `<div class="sum">${inf.count || 0} câu · ~${inf.totalSec || 0}s · ${inf.evidence || 0} cảnh dẫn chứng${Object.keys(cast).length ? " · " + Object.keys(cast).map((k) => k + " = " + (cast[k] === "F" ? "nữ" : "nam")).join(", ") : ""}</div>` +
+    (rv.errors.length ? `<ul>${rv.errors.map((x) => li(x, "e")).join("")}</ul>` : "") +
+    (rv.warnings.length ? `<details${st === "wn" ? " open" : ""}><summary class="small">${rv.warnings.length} cảnh báo</summary><ul>${rv.warnings.map((x) => li(x, "w")).join("")}</ul></details>` : "") +
+    `<div class="btnrow">` + (rv.fixable ? `<button id="bFix" class="btn sm"${running ? " disabled" : ""}>Tự sửa lỗi an toàn (${rv.fixable})</button>` : "") +
+    (rv.ok && rv.warnings.length && !live.reviewAck ? `<button id="bAck" class="btn sm"${running ? " disabled" : ""}>Đã xem cảnh báo, cho phép tạo</button>` : "") + `</div>`;
+}
+
+// ------------------------------------------------------------------ v2.0: xem / so sánh / chọn phiên bản (đọc thẳng kho IndexedDB)
+let verN = null, verUrls = [];
+function closeVers() { verUrls.forEach((u) => URL.revokeObjectURL(u)); verUrls = []; $("verModal").hidden = true; $("verGrid").innerHTML = ""; verN = null; }
+$("verClose").onclick = closeVers;
+$("verModal").onclick = (e) => { if (e.target === $("verModal")) closeVers(); };
+document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !$("verModal").hidden) closeVers(); });
+$("verAll").onchange = () => { if (verN != null) openVers(verN); };
+async function openVers(n) {
+  const it = live && live.items.find((x) => x.n === n); if (!it) return;
+  verUrls.forEach((u) => URL.revokeObjectURL(u)); verUrls = [];
+  verN = n; $("verModal").hidden = false;
+  $("verTitle").textContent = "Câu " + n + " · " + (it.versions || []).length + " phiên bản" + (it.pickedVid ? "" : " · chưa có bản nào được dùng");
+  let rows = [];
+  try { rows = await PSVault.list(live.proj, n); } catch (e) { toast("Không đọc được kho: " + e.message); }
+  const byId = {}; rows.forEach((r) => { byId[r.id] = r; });
+  const vers = (it.versions || []).slice().sort((a, b) => b.ts - a.ts);
+  $("verHist").innerHTML = `<table><tr><th>#</th><th>Lúc</th><th>Chiến lược</th><th>Cỡ cảnh</th><th>Điểm</th><th>Xếp loại</th><th>Mã lỗi</th></tr>` +
+    vers.map((v) => `<tr><td>${v.a}${it.pickedVid === v.id ? " ✔" : ""}</td><td>${new Date(v.ts).toLocaleTimeString("vi-VN")}</td><td>${esc(PL.STRAT_TEXT[v.st] || v.st || "")}</td><td>${esc(v.slot || v.shot || "")}</td>` +
+      `<td>${v.s == null ? "–" : v.s}</td><td>${esc(PL.GRADE_TEXT[v.g] || v.g || "")}</td><td>${esc((v.c || []).join(", "))}</td></tr>`).join("") + `</table>`;
+  const cset = it.cands && it.cands.length && !it.pickedVid ? it.cands : null;
+  const list = $("verAll").checked ? vers : cset ? vers.filter((v) => cset.includes(v.id)).sort((a, b) => (b.s || 0) - (a.s || 0)) : vers.slice(0, 5);
+  const gcls = (g) => (g === "pass" || g === "manual" ? "pass" : g === "cond" ? "cond" : g === "qc" ? "run" : "below");
+  $("verGrid").innerHTML = list.map((v) => {
+    const m = byId[v.id] || {}, sel = it.pickedVid === v.id;
+    const iss = (m.issues || []).map((x) => `<li class="${x.l}">${x.l === "fail" ? "✖" : "⚠"} ${esc(x.m)}</li>`).join("");
+    const chk = (m.checks || []).map((c) => `<li class="${c.ok === false ? "fail" : ""}">${c.ok === true ? "✔" : c.ok === false ? "✖" : "?"} ${esc(c.k)}${c.d ? " · " + esc(c.d) : ""}</li>`).join("");
+    return `<div class="vcard${sel ? " sel" : ""}">` +
+      (v.saved ? `<video controls preload="metadata" playsinline data-vid="${esc(v.id)}"></video>` : `<div class="nov">Bản này không lưu được dữ liệu video (chỉ còn thông tin).</div>`) +
+      `<div class="vh"><b>#${v.a}</b><span class="gt ${gcls(v.g)}">${esc(PL.GRADE_TEXT[v.g] || v.g)}</span>${v.s != null ? `<b>${v.s}/100</b>` : ""}` +
+      (v.c || []).map((c) => `<span class="code" title="${esc(PL.LABEL[c] || c)}">${esc(c)}</span>`).join("") + `</div>` +
+      `<div class="mut small">${new Date(v.ts).toLocaleString("vi-VN")} · ${esc(PL.STRAT_TEXT[v.st] || v.st || "")} · ${esc(v.slot || v.shot || "–")}${m.sec ? " · " + m.sec + "s" : ""}${m.size ? " · " + Math.round(m.size / 1024) + " KB" : ""}</div>` +
+      (iss ? `<ul class="vi">${iss}</ul>` : v.g !== "qc" && v.g !== "unverified" ? `<div class="small" style="color:var(--ok)">Không phát hiện lỗi.</div>` : "") +
+      (chk ? `<details><summary>Đối chiếu prompt ↔ clip</summary><ul class="vi">${chk}</ul></details>` : "") +
+      `<details><summary>Prompt đã gửi (lịch sử prompt)</summary><pre>${esc(m.prompt || "(không có)")}</pre>${m.hint ? `<div class="mut small">Yêu cầu bổ sung lần này:</div><pre>${esc(m.hint)}</pre>` : ""}</details>` +
+      `<div class="btnrow">${v.saved ? `<button class="btn sm" data-full="${esc(v.id)}" title="Mở clip trong tab riêng để xem toàn màn hình">⛶ Xem lớn</button>` : ""}<button class="btn sm" data-pick="${esc(v.id)}"${!v.saved || sel ? " disabled" : ""}>${sel ? "✔ Đang dùng bản này" : "Chọn bản này"}</button></div></div>`;
+  }).join("") || '<div class="empty">Chưa có phiên bản nào.</div>';
+  for (const el of $("verGrid").querySelectorAll("video[data-vid]")) {
+    try { const b = await PSVault.blob(el.dataset.vid); if (b) { const u = URL.createObjectURL(b); verUrls.push(u); el.src = u; } else el.outerHTML = '<div class="nov">Không còn dữ liệu trong kho.</div>'; } catch (_) {}
+  }
+}
+$("verGrid").onclick = async (e) => {
+  const fb = e.target.closest("[data-full]"); if (fb) { window.open(chrome.runtime.getURL("viewer.html?id=" + encodeURIComponent(fb.dataset.full)), "_blank"); return; }
+  const b = e.target.closest("[data-pick]"); if (!b || verN == null) return;
+  const n = verN; b.disabled = true; b.textContent = "Đang ghi ra thư mục…";
+  try { await send("pick", { n, vid: b.dataset.pick }); setTimeout(() => openVers(n), 400); } catch (er) { toast(er.message); b.disabled = false; b.textContent = "Chọn bản này"; }
+};
+
+// ------------------------------------------------------------------ v2.0: kho lưu trữ tạm
+async function vaultInfo() {
+  try {
+    const u = await PSVault.usage(), mine = live && live.proj ? (await PSVault.list(live.proj)).length : 0;
+    $("vaultInfo").textContent = u.count + " phiên bản · " + (u.bytes / 1048576).toFixed(1) + " MB" + (live && live.proj ? " · dự án hiện tại: " + mine + " bản" : "") + (u.quota ? " · dung lượng trống của trình duyệt ~" + (u.quota / 1073741824).toFixed(0) + " GB" : "");
+  } catch (e) { $("vaultInfo").textContent = "Không đọc được kho: " + e.message; }
+}
+$("bVaultRefresh").onclick = vaultInfo;
+$("bVaultClear").onclick = async () => {
+  if (!confirm("Xóa TOÀN BỘ phiên bản trong kho tạm (mọi dự án)? Clip đã ghi ra thư mục Downloads không bị ảnh hưởng. Không hoàn tác được.")) return;
+  try { await PSVault.clearAll(); vaultInfo(); } catch (e) { toast(e.message); }
+};
+document.querySelector('[data-t="set"]').addEventListener("click", vaultInfo);
+try { navigator.storage && navigator.storage.persist && navigator.storage.persist(); } catch (_) {}
+
+// ------------------------------------------------------------------ khởi động
+(async () => {
+  const d = await chrome.storage.local.get(["ps_live", "ps_img", "ps_imgs"]);
+  live = d.ps_live || null;
+  imgs = d.ps_imgs || (d.ps_img ? { wide: { url: d.ps_img.url, name: d.ps_img.name } } : {});    // bản cũ: 1 ảnh = Toàn cảnh
+  renderSlots(); render(); ping();
+})();
+chrome.storage.onChanged.addListener((ch) => {
+  if (ch.ps_live) { live = ch.ps_live.newValue; render(); }
+  if (ch.ps_imgs) { imgs = ch.ps_imgs.newValue || {}; renderSlots(); }
+});
+chrome.tabs.onActivated.addListener(ping);
+chrome.tabs.onUpdated.addListener((_id, info) => { if (info.status === "complete") ping(); });
+setInterval(ping, 3000);
