@@ -294,6 +294,7 @@ def main():
     N = S['episode']
     items = build_items(S)
     meta = dict(schema_version='1.0', title=f"{CFG['brand']} – Tập {N}: {S['title']} – bộ cảnh Google Vids",
+                project_title=f"{CFG['brand']} – Tập {N}: {S['title']}",
                 note='Sinh tự động từ ' + os.path.basename(a.script) + '. KHÔNG sửa chữ khi tạo clip.' + (' BẢN NHÁP, còn lỗi.' if E else ''),
                 speaker_map={k: v['identity'] for k, v in CFG['speakers'].items()},
                 images=dict(wide=img(CFG['refs']['wide'], 'toan_canh.png'), closeA=img(CFG['refs']['A'], 'bach_can_canh.png'),
