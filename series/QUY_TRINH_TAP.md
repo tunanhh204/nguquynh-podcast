@@ -36,7 +36,7 @@ Anh duyệt kịch bản trước khi tạo clip. Mọi chỉnh sửa lời tho�
 Clip đặt trong `TAPn/clips/` (không đưa lên git). Ba lệnh, chạy theo thứ tự:
 
 1. `python3 tools/post/intake.py TAPn`: kiểm tra từng clip mới (1920×1080, 24 fps, viền đen, khung đen, cắt cảnh trong clip, watermark), nghe lại lời bằng ASR và so với kịch bản (thiếu chữ, thừa chữ, lặp chữ, câu bị cắt cuối). Điền cột "đã nhận / đạt / ghi chú lỗi" trong `theo_doi_tapn.csv` và viết `TAPn/post/intake/BAO_CAO.md` liệt kê clip cần tạo lại.
-2. `python3 tools/post/assemble.py TAPn`: xóa watermark ngôi sao từng clip (tự hiệu chỉnh độ phủ và vị trí), cắt mỗi câu từ 0,10 s trước chữ đầu đến 0,17 s sau chữ cuối (bỏ 0,4 s quay đầu ở đầu clip), chèn B-roll đúng cụm chèn (nhiều cảnh trong một câu thì nối tiếp, cảnh sau cắt cảnh trước), đặt **hook trước, thẻ logo sau hook**, ghép, thêm **khung đề xuất 10 giây cuối** (video thu nhỏ sang trái, ô "Tập tiếp theo" bên phải, thanh đếm ngược), trộn nhạc nền thấp hơn giọng 10 dB có né giọng, chuẩn −16 LUFS / −2 dBTP, sinh phụ đề SRT theo chữ kịch bản. Kết quả trong `TAPn/post/render/`.
+2. `python3 tools/post/assemble.py TAPn`: xóa watermark ngôi sao từng clip (tự hiệu chỉnh độ phủ và vị trí), cắt mỗi câu từ 0,10 s trước chữ đầu đến 0,17 s sau chữ cuối (bỏ 0,4 s quay đầu ở đầu clip), chèn B-roll đúng cụm chèn (nhiều cảnh trong một câu thì nối tiếp, cảnh sau cắt cảnh trước), đặt **hook trước, thẻ logo sau hook**, ghép, thêm **khung đề xuất 10 giây cuối** (video thu nhỏ sang trái, ô "Tập tiếp theo" bên phải, nút Đăng ký có con trỏ bấm, mạng xã hội, thanh đếm ngược), trộn nhạc nền thấp hơn giọng 10 dB có né giọng, chuẩn −16 LUFS / −2 dBTP, sinh phụ đề SRT theo chữ kịch bản. Kết quả trong `TAPn/post/render/`.
 3. `python3 tools/post/qc.py TAPn --asr`: kiểm tra bản dựng (kích thước, giải mã, khung đen, viền đen, đứng hình, watermark còn sót, độ to, đỉnh, khoảng lặng, khoảng trống giữa hai lượt lời, phụ đề, lời từng câu) và viết `QC_TAPn.md`. Chỉ bàn giao khi kết luận ĐẠT.
 
 Mọi thông số (mức nhạc, độ to, ngưỡng khớp lời, vị trí watermark, thẻ logo, khung 10 giây cuối) nằm trong mục `post` và `limits` của `series/config.json`. Danh sách tập (để biết "tập tiếp theo" là gì) ở `series_episodes`.
@@ -45,9 +45,9 @@ Mọi thông số (mức nhạc, độ to, ngưỡng khớp lời, vị trí wat
 
 Khung 10 giây cuối chỉ là hình. Sau khi dựng, `post/render/HUONG_DAN_DANG_TAPn.md` ghi từng bước gắn nút thật khi đăng (YouTube: Màn hình kết thúc → yếu tố Video, đúng giây bắt đầu và đúng vị trí ô vàng; Facebook, TikTok: ghim bình luận có link), kèm `end_screen_tapn.json` có tọa độ ô theo pixel và phần trăm.
 
-### Logo
+### Logo và thiết kế intro/outro
 
-Chưa có file logo trong repo nên thẻ mở đầu đang dùng chữ "NGƯ QUỲNH FOODS". Có file PNG nền trong suốt thì đặt vào `series/refs/logo.png`, thẻ sẽ tự dùng.
+Logo nằm ở `series/refs/logo.png` (bản trắng nền trong suốt, tách từ intro gốc của anh, chỉ dùng trên nền đỏ). Thiết kế thẻ logo và khung 10 giây cuối, kèm phân tích intro/outro cũ, ở `series/THIET_KE_INTRO_OUTRO.md`.
 
 ### Thêm khung đề xuất vào video đã dựng (Tập 1, 2)
 

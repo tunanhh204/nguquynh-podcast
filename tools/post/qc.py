@@ -84,10 +84,10 @@ def main():
             run(['ffmpeg', '-v', 'error', '-y', '-ss', f"{o['start'] + 4:.2f}", '-i', video, '-frames:v', '1', png])
             from PIL import Image
             im = Image.open(png).convert('RGB')
-            px = im.getpixel((sl['x'] + 2, sl['y'] + sl['h'] // 2))
-            okpix = px[0] > 180 and px[1] > 140 and px[2] < 150        # viền vàng của ô đề xuất
+            px = [im.getpixel((sl['x'] + dx, sl['y'] + sl['h'] // 2)) for dx in (0, 1, 2)]
+            okpix = any(min(p_) > 200 for p_ in px)                    # viền trắng của ô đề xuất
             os.remove(png)
-        row('Khung đề xuất ở 10 giây cuối', ok_o and okpix, f"{o['start']:.1f}–{o['end']:.1f} s, ô đề xuất {'thấy' if okpix else 'KHÔNG thấy'}" if o else 'thiếu', f"{POST['outro']['sec']} s cuối, ô viền vàng")
+        row('Khung đề xuất ở 10 giây cuối', ok_o and okpix, f"{o['start']:.1f}–{o['end']:.1f} s, ô đề xuất {'thấy' if okpix else 'KHÔNG thấy'}" if o else 'thiếu', f"{POST['outro']['sec']} s cuối, ô viền trắng")
     # B-roll phủ đoạn kiến thức dài
     byfile = {x['filename']: x for x in ep.items}
     prev_claims = []

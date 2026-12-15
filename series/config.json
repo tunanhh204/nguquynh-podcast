@@ -79,7 +79,7 @@
     },
     "intro": {
       "mode": "hook_then_logo",
-      "sting_sec": 3.5,
+      "sting_sec": 3.6,
       "logo": "series/refs/logo.png"
     },
     "outro": {
@@ -187,5 +187,6 @@
       "eyes follow the speaker, a faint closed-mouth smile"
     ]
   },
-  "negative_podcast_cam": "NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, zoom, flicker, frozen-person effect."
+  "negative_podcast_cam": "NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, zoom, flicker, frozen-person effect.",
+  "website": "nguquynh.com.vn"
 }
