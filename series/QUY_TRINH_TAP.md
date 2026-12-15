@@ -26,6 +26,14 @@ Anh duyệt kịch bản trước khi tạo clip. Mọi chỉnh sửa lời tho�
 - [ ] Clip lỗi thì tạo lại bằng biến thể prompt khác, không gửi lại prompt y hệt.
 - [ ] Đánh dấu cột "đã tạo" trong bảng theo dõi; gửi mỗi đợt tối đa 5 clip, không nén ZIP.
 
-## Sau khi Claude nhận clip
+## Sau khi Claude nhận clip (bộ hậu kỳ `tools/post/`)
 
-Đối chiếu từng clip với kịch bản (ASR), đánh dấu cột "đã nhận / đạt" và ghi lỗi vào bảng theo dõi, rồi dựng theo bộ công cụ hậu kỳ dùng chung (bước 3 của kế hoạch). Khi tập hoàn thành, bổ sung lỗi mới vào `series/bai_hoc.md` và đánh dấu tập là đã làm.
+Clip đặt trong `TAPn/clips/` (không đưa lên git). Ba lệnh, chạy theo thứ tự:
+
+1. `python3 tools/post/intake.py TAPn`: kiểm tra từng clip mới (1920×1080, 24 fps, viền đen, khung đen, cắt cảnh trong clip, watermark), nghe lại lời bằng ASR và so với kịch bản (thiếu chữ, thừa chữ, lặp chữ, câu bị cắt cuối). Điền cột "đã nhận / đạt / ghi chú lỗi" trong `theo_doi_tapn.csv` và viết `TAPn/post/intake/BAO_CAO.md` liệt kê clip cần tạo lại.
+2. `python3 tools/post/assemble.py TAPn`: xóa watermark ngôi sao từng clip (tự hiệu chỉnh độ phủ và vị trí), cắt mỗi câu từ 0,10 s trước chữ đầu đến 0,17 s sau chữ cuối (bỏ 0,4 s quay đầu ở đầu clip), chèn B-roll đúng cụm chèn, ghép, trộn nhạc nền thấp hơn giọng 10 dB có né giọng, chuẩn −16 LUFS / −2 dBTP, sinh phụ đề SRT theo chữ kịch bản. Kết quả trong `TAPn/post/render/`.
+3. `python3 tools/post/qc.py TAPn --asr`: kiểm tra bản dựng (kích thước, giải mã, khung đen, viền đen, đứng hình, watermark còn sót, độ to, đỉnh, khoảng lặng, khoảng trống giữa hai lượt lời, phụ đề, lời từng câu) và viết `QC_TAPn.md`. Chỉ bàn giao khi kết luận ĐẠT.
+
+Mọi thông số (mức nhạc, độ to, ngưỡng khớp lời, vị trí watermark, intro/outro) nằm trong mục `post` của `series/config.json`.
+
+Khi tập hoàn thành, bổ sung lỗi mới vào `series/bai_hoc.md` và đánh dấu tập là đã làm.

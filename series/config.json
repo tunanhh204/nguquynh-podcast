@@ -1,7 +1,12 @@
 {
   "series": "Chuyện kể từ vị ngọt quê hương",
   "brand": "Ngư Quỳnh Foods",
-  "video": {"width": 1920, "height": 1080, "aspect": "16:9", "fps": 24},
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "aspect": "16:9",
+    "fps": 24
+  },
   "limits": {
     "max_words_per_clip": 32,
     "max_seconds_per_clip": 10,
@@ -16,15 +21,53 @@
   },
   "speakers": {
     "A": {
-      "name": "Bách", "gender": "male", "seat": "left", "ref": "bach_can_canh.png",
+      "name": "Bách",
+      "gender": "male",
+      "seat": "left",
+      "ref": "bach_can_canh.png",
       "identity": "Bách (bach_can_canh.png): adult Vietnamese man, short neat side-parted black hair, red uniform polo with white trim and 'Ngư Quỳnh Foods' chest logo, seated on the left."
     },
     "B": {
-      "name": "Lan", "gender": "female", "seat": "right", "ref": "lan_can_canh.png",
+      "name": "Lan",
+      "gender": "female",
+      "seat": "right",
+      "ref": "lan_can_canh.png",
       "identity": "Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, light sky-blue pussy-bow blouse with a soft bow at the collar and puffed sleeves (NOT white), seated on the right."
     }
   },
   "studio": "Fixed Ngư Quỳnh Foods podcast studio from toan_canh.png: glossy white podcast table, two black desktop microphones on round stands, three-bay warm-LED white shelving with the central red-and-white 'Ngư Quỳnh FOODS' wall logo, white-and-green floral centerpiece, two gold trophies, product boxes/bottles, green bonsai on the left. Do not add, remove, or alter any prop, outfit or facial feature.",
   "negative_podcast": "NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, zoom, flicker, frozen-person effect, looking into the camera at the start.",
-  "negative_broll": "STRICT NEGATIVES: no people speaking, no voice, no narration, no music, no black bars, no letterbox, no fade, no dissolve, no double exposure, no cut, no split-screen, no title card, no subtitles, no captions, no readable text, no labels, no logos, no watermark, no flicker, no warping, no morphing."
+  "negative_broll": "STRICT NEGATIVES: no people speaking, no voice, no narration, no music, no black bars, no letterbox, no fade, no dissolve, no double exposure, no cut, no split-screen, no title card, no subtitles, no captions, no readable text, no labels, no logos, no watermark, no flicker, no warping, no morphing.",
+  "post": {
+    "asr_model": "medium",
+    "pass_score": 0.92,
+    "head_skip": 0.4,
+    "pad_in": 0.1,
+    "pad_out": 0.17,
+    "watermark": {
+      "cx": 1740.0,
+      "cy": 899.5,
+      "r": 42,
+      "p": 0.6,
+      "w": 0.08,
+      "a0": 0.33,
+      "detect_threshold": 0.15
+    },
+    "music": "OUTPUT/MUSIC/NHAC_NEN_SERIES_The_Color_of_the_Barrel_4m35s.mp3",
+    "music_db": -10,
+    "duck": {
+      "threshold": 0.03,
+      "ratio": 2.5,
+      "attack": 60,
+      "release": 700
+    },
+    "loudness": {
+      "I": -16,
+      "TP": -2.0,
+      "LRA": 11
+    },
+    "intro": null,
+    "outro": null,
+    "subtitle_max_chars": 42
+  }
 }

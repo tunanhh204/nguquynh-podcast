@@ -54,3 +54,7 @@ work/lipsync/
 OUTPUT/XOA_NGOI_SAO/
 OUTPUT/ASSETS/processed/v12/
 work/star/
+
+# Từ Tập 3: clip nguồn và file hậu kỳ của mỗi tập không đưa lên git (dựng lại được bằng tools/post/)
+TAP*/clips/
+TAP*/post/
