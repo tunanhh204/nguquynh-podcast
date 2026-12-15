@@ -1,20 +1,53 @@
 {
  "episode": 3,
  "title": "Nghề nấu mật và bí quyết xưa",
- "summary": "Một câu tóm tắt nội dung tập.",
+ "summary": "Một câu tóm tắt nội dung tập. (Mẫu: mọi chữ trong file này là chỗ giữ chỗ, thay bằng nội dung đã xác minh.)",
  "sources": [
   {"id": 1, "publisher": "Tên báo / tổ chức", "title": "Tên bài", "url": "https://...", "accessed": "2026-12-15",
    "supports": "Nguồn này xác nhận điều gì, càng cụ thể càng tốt"},
   {"id": 2, "publisher": "Ngư Quỳnh Foods", "title": "Hồ sơ quy trình sản xuất", "doc": "Tài liệu nội bộ do anh Tuấn Anh cung cấp", "accessed": "2026-12-15",
    "supports": "Dùng cho các câu nói về quy trình của thương hiệu"}
  ],
+ "_huong_dan": [
+  "hook: 1-2 câu đầu, tổng 3-5 giây (khoảng 10-16 từ), là CÂU HỎI hoặc câu bỏ lửng gây tò mò, KHÔNG chào hỏi. Chạy trước logo. Cần 'tone'. Có thể nhìn ống kính (gaze: camera, cận cảnh).",
+  "tone: cảm xúc + cách nói của câu, ví dụ 'tò mò, nhấn từ \"bí quyết\"' hoặc 'ngạc nhiên, cười nhẹ'. Bắt buộc ở mọi câu.",
+  "Lời thoại nói như người thật: câu ngắn, có lời đệm (à, nhỉ, nhé, thế, ơi), có câu đáp ngắn ('Ừ, đúng rồi!'), dấu … và dấu phẩy là chỗ ngắt nghỉ. Tránh từ văn viết (tuy nhiên, do đó, bên cạnh đó...).",
+  "gaze: mặc định 'partner' (nhìn người đối diện). 'camera' chỉ cho hook hoặc câu outro, cận cảnh, tối đa 2 câu/tập.",
+  "outro: true ở câu cuối, hẹn sang tập sau; khung đề xuất sẽ hiện trong 10 giây cuối.",
+  "Đoạn kiến thức (claim: true) từ 3 câu liền trở lên: B-roll phải phủ >= 60% thời lượng, nhiều cảnh (view: wide / closeup / action / detail): ruộng, cận cảnh thân mía, thu hoạch, công đoạn...",
+  "Xóa mục _huong_dan này khi viết kịch bản thật."
+ ],
  "lines": [
+  {"part": "HOOK – trước logo", "e": "0.1", "spk": "B", "shot": "close", "claim": false, "hook": true, "gaze": "camera",
+   "tone": "tò mò, hạ giọng như kể chuyện bí mật",
+   "text": "Một giọt mật sánh vàng… mà phải nấu cả ngày trời. Bạn có tin không?", "note": "Câu hỏi gây tò mò, không nêu số liệu."},
   {"part": "PHẦN 1 – MỞ ĐẦU", "e": "1.1", "spk": "A", "shot": "wide", "claim": false,
-   "text": "Lời thoại nguyên văn, tối đa 32 từ.", "note": "Lời chào mở đầu."},
+   "tone": "ấm áp, vui vẻ chào khán giả",
+   "text": "Xin chào quý vị và các bạn, đã quay trở lại với podcast của Ngư Quỳnh Foods!", "note": "Lời chào mở đầu."},
   {"e": "1.2", "spk": "B", "shot": "close", "claim": false,
-   "text": "Câu hỏi của Lan.", "note": "Câu hỏi dẫn vào chủ đề."},
-  {"part": "PHẦN 2 – ...", "e": "2.1", "spk": "A", "shot": "close", "claim": true, "src": [1],
-   "text": "Câu có nêu kiến thức thì bắt buộc có nguồn.", "note": "Nguồn [1] xác nhận ...",
-   "broll": [{"trigger": "nêu kiến thức", "subject": "English description of ONE continuous documentary shot that shows exactly the spoken fact.", "seconds": 8}]}
+   "tone": "háo hức, hỏi thật",
+   "text": "Anh Bách ơi, hôm nay mình nói chuyện gì thế?", "note": "Câu hỏi dẫn vào chủ đề."},
+  {"part": "PHẦN 2 – KIẾN THỨC (mẫu đoạn dài, phủ B-roll dày)", "e": "2.1", "spk": "A", "shot": "close", "claim": true, "src": [1],
+   "tone": "kể chuyện, chậm rãi, nhấn từ khóa",
+   "text": "Mẫu câu kiến thức dài, có nguồn: ngày xưa người ta ra ruộng từ sáng sớm, chặt từng cây mía chín rồi gánh về lò.", "note": "Nguồn [1] xác nhận ...",
+   "broll": [
+    {"trigger": "ra ruộng từ sáng sớm", "view": "wide", "subject": "English description of ONE continuous documentary shot: a sugarcane field at sunrise, workers walking between rows.", "seconds": 6},
+    {"trigger": "chặt từng cây mía", "view": "action", "subject": "English description of ONE continuous shot: a worker cutting a ripe sugarcane stalk with a machete.", "seconds": 5},
+    {"trigger": "gánh về lò", "view": "closeup", "subject": "English description of ONE continuous shot: close-up of freshly cut sugarcane stalks being carried on shoulders.", "seconds": 5}]},
+  {"e": "2.2", "spk": "B", "shot": "close", "claim": false,
+   "tone": "ngạc nhiên, xen cười nhẹ",
+   "text": "Ồ, vất vả vậy cơ à?", "note": "Câu đáp ngắn, không chứa dữ kiện."},
+  {"e": "2.3", "spk": "A", "shot": "close", "claim": true, "src": [1],
+   "tone": "giải thích dễ hiểu, gật gù",
+   "text": "Mẫu câu kiến thức khác: nước mía được ép ra rồi đổ vào chảo lớn, đun liu riu cho đến khi sánh lại.", "note": "Nguồn [1] xác nhận ...",
+   "broll": [
+    {"trigger": "ép ra", "view": "detail", "subject": "English description of ONE continuous shot: macro of sugarcane juice flowing from a press.", "seconds": 5},
+    {"trigger": "đun liu riu", "view": "action", "subject": "English description of ONE continuous shot: a cook stirring a wide pan of simmering cane juice, steam rising.", "seconds": 6}]},
+  {"e": "2.4", "spk": "B", "shot": "wide", "claim": false,
+   "tone": "thích thú, nghiêng đầu",
+   "text": "Nghe thôi đã thấy thơm rồi nhỉ!", "note": "Cảm xúc, không dữ kiện."},
+  {"part": "PHẦN 3 – KẾT", "e": "3.1", "spk": "A", "shot": "close", "claim": false, "outro": true, "gaze": "camera",
+   "tone": "gần gũi, hẹn gặp lại, mỉm cười",
+   "text": "Tập sau, mình sẽ cùng xem mật mía đi vào gian bếp của người Việt thế nào nhé. Hẹn gặp lại bạn!", "note": "Lời hẹn tập kế tiếp."}
  ]
 }

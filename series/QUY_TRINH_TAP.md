@@ -8,7 +8,12 @@ Claude tự lấy tập chưa làm kế tiếp trong đề cương, rồi làm 4
 
 1. **Phân tích chủ đề.** Đọc mô tả tập và các câu hỏi khai thác trong đề cương; liệt kê ý chính cần nói và những khẳng định cần nguồn.
 2. **Tra và chốt nguồn.** Mỗi khẳng định kiến thức có ít nhất một nguồn ghi rõ url, ngày tra và nguồn đó xác nhận điều gì. Câu có con số cần 2 nguồn độc lập. Không tìm được nguồn thì viết lại cho chung hơn hoặc bỏ câu. Nội dung về quy trình của Ngư Quỳnh Foods chỉ dựa trên hồ sơ thương hiệu cung cấp.
-3. **Viết kịch bản** vào `TAPn/script_tapn.json` theo mẫu `series/MAU_KICH_BAN.json`: hai nhân vật Bách (A) và Lan (B), 5–8 phút, mỗi câu ≤ 32 từ, chỉ toàn cảnh (`wide`) hoặc cận cảnh (`close`), B-roll gắn vào câu cần dẫn chứng.
+3. **Viết kịch bản** vào `TAPn/script_tapn.json` theo mẫu `series/MAU_KICH_BAN.json`: hai nhân vật Bách (A) và Lan (B), 5–8 phút, mỗi câu ≤ 32 từ, chỉ toàn cảnh (`wide`) hoặc cận cảnh (`close`). Năm quy tắc từ góp ý 15/12/2026 (công cụ tự kiểm tra, vi phạm nặng thì không sinh prompt):
+   - **Hook 3–5 giây đầu video** (`"hook": true`, 10–16 từ, có `tone`): câu hỏi hoặc câu bỏ lửng gây tò mò, không chào hỏi, đứng **trước logo**. Được nhìn ống kính. Ngay sau hook là thẻ logo ~3,5 giây, cả hai xong trước giây 10.
+   - **Lời thoại như nói chuyện**: câu ngắn, ≥ 25% câu ≤ 8 từ (câu đáp kiểu "Ồ, vậy cơ à?"), có lời đệm (à, nhỉ, nhé, thế, ơi), dùng dấu … và dấu phẩy làm chỗ ngắt, không dùng từ văn viết (tuy nhiên, do đó, bên cạnh đó...). **Mọi câu có `tone`** (cảm xúc và cách nói); prompt sinh thêm cử chỉ, nét mặt, ngắt nghỉ và phản ứng của người nghe (khép môi).
+   - **Giảm nhìn ống kính**: mặc định `gaze: partner` (nhìn người đối diện; cận cảnh quay mặt hơi nghiêng 15–20° về phía người kia). `gaze: camera` chỉ cho hook và câu outro, cận cảnh, tối đa 2 câu/tập.
+   - **Outro**: câu cuối `"outro": true` hẹn sang tập kế. 10 giây cuối khung hình thu nhỏ sang trái, bên phải hiện ô đề xuất "Tập tiếp theo" (xem phần hậu kỳ).
+   - **Đoạn kiến thức dài** (≥ 3 câu `claim` liền) phải có B-roll thực tế phủ ≥ 60% thời lượng, nhiều cảnh liền nhau trong một câu (mỗi cảnh có `view`: `wide` ruộng/toàn cảnh, `closeup` cận cảnh thân mía, `action` thu hoạch/công đoạn, `detail` chi tiết). Câu kiến thức dài (> 18 từ) nên có ≥ 2 cảnh.
 4. **Sinh prompt**: `python3 tools/build_episode.py TAPn/script_tapn.json`. Công cụ từ chối sinh nếu còn lỗi (câu khẳng định thiếu nguồn, câu quá dài, cỡ cảnh sai, cụm chèn B-roll không có trong lời). Kết quả:
    - `prompts_tapn.json`: nạp vào extension Google Vids.
    - `kich_ban_tapn.docx`: để anh đọc và duyệt.
@@ -31,9 +36,21 @@ Anh duyệt kịch bản trước khi tạo clip. Mọi chỉnh sửa lời tho�
 Clip đặt trong `TAPn/clips/` (không đưa lên git). Ba lệnh, chạy theo thứ tự:
 
 1. `python3 tools/post/intake.py TAPn`: kiểm tra từng clip mới (1920×1080, 24 fps, viền đen, khung đen, cắt cảnh trong clip, watermark), nghe lại lời bằng ASR và so với kịch bản (thiếu chữ, thừa chữ, lặp chữ, câu bị cắt cuối). Điền cột "đã nhận / đạt / ghi chú lỗi" trong `theo_doi_tapn.csv` và viết `TAPn/post/intake/BAO_CAO.md` liệt kê clip cần tạo lại.
-2. `python3 tools/post/assemble.py TAPn`: xóa watermark ngôi sao từng clip (tự hiệu chỉnh độ phủ và vị trí), cắt mỗi câu từ 0,10 s trước chữ đầu đến 0,17 s sau chữ cuối (bỏ 0,4 s quay đầu ở đầu clip), chèn B-roll đúng cụm chèn, ghép, trộn nhạc nền thấp hơn giọng 10 dB có né giọng, chuẩn −16 LUFS / −2 dBTP, sinh phụ đề SRT theo chữ kịch bản. Kết quả trong `TAPn/post/render/`.
+2. `python3 tools/post/assemble.py TAPn`: xóa watermark ngôi sao từng clip (tự hiệu chỉnh độ phủ và vị trí), cắt mỗi câu từ 0,10 s trước chữ đầu đến 0,17 s sau chữ cuối (bỏ 0,4 s quay đầu ở đầu clip), chèn B-roll đúng cụm chèn (nhiều cảnh trong một câu thì nối tiếp, cảnh sau cắt cảnh trước), đặt **hook trước, thẻ logo sau hook**, ghép, thêm **khung đề xuất 10 giây cuối** (video thu nhỏ sang trái, ô "Tập tiếp theo" bên phải, thanh đếm ngược), trộn nhạc nền thấp hơn giọng 10 dB có né giọng, chuẩn −16 LUFS / −2 dBTP, sinh phụ đề SRT theo chữ kịch bản. Kết quả trong `TAPn/post/render/`.
 3. `python3 tools/post/qc.py TAPn --asr`: kiểm tra bản dựng (kích thước, giải mã, khung đen, viền đen, đứng hình, watermark còn sót, độ to, đỉnh, khoảng lặng, khoảng trống giữa hai lượt lời, phụ đề, lời từng câu) và viết `QC_TAPn.md`. Chỉ bàn giao khi kết luận ĐẠT.
 
-Mọi thông số (mức nhạc, độ to, ngưỡng khớp lời, vị trí watermark, intro/outro) nằm trong mục `post` của `series/config.json`.
+Mọi thông số (mức nhạc, độ to, ngưỡng khớp lời, vị trí watermark, thẻ logo, khung 10 giây cuối) nằm trong mục `post` và `limits` của `series/config.json`. Danh sách tập (để biết "tập tiếp theo" là gì) ở `series_episodes`.
+
+### Nút bấm sang tập kế
+
+Khung 10 giây cuối chỉ là hình. Sau khi dựng, `post/render/HUONG_DAN_DANG_TAPn.md` ghi từng bước gắn nút thật khi đăng (YouTube: Màn hình kết thúc → yếu tố Video, đúng giây bắt đầu và đúng vị trí ô vàng; Facebook, TikTok: ghim bình luận có link), kèm `end_screen_tapn.json` có tọa độ ô theo pixel và phần trăm.
+
+### Logo
+
+Chưa có file logo trong repo nên thẻ mở đầu đang dùng chữ "NGƯ QUỲNH FOODS". Có file PNG nền trong suốt thì đặt vào `series/refs/logo.png`, thẻ sẽ tự dùng.
+
+### Thêm khung đề xuất vào video đã dựng (Tập 1, 2)
+
+`python3 tools/post/endcard.py outro VIDEO.mp4 --episode 1 --out VIDEO_moi.mp4` thêm đúng khung 10 giây cuối (kéo dài kết thúc bằng cách thu nhỏ hình, không cắt nội dung) mà không cần clip gốc.
 
 Khi tập hoàn thành, bổ sung lỗi mới vào `series/bai_hoc.md` và đánh dấu tập là đã làm.

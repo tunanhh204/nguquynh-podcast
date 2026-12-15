@@ -3,12 +3,14 @@
     python3 tools/post/assemble.py TAP3            # dựng bản đầy đủ
     python3 tools/post/assemble.py TAP3 --allow-missing   # dựng thử khi còn thiếu clip (bỏ qua câu thiếu)
 
+Cấu trúc: HOOK (câu gây tò mò, 3–5 giây) → thẻ logo → nội dung → 10 giây cuối có khung đề xuất sang tập kế (xem endcard.py).
 Cần chạy tools/post/intake.py trước. Clip có lỗi vẫn được dựng nhưng được liệt kê trong báo cáo.
 Đầu ra trong TAP3/post/render/: NGU_QUYNH_TAPn.mp4, NGU_QUYNH_TAPn.srt, timeline_tapn.json.
 """
 import argparse, json, os, re, subprocess, sys
 import numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from endcard import intro_clip, apply_outro
 from common import ROOT, CFG, POST, W, H, FPS, Episode, probe, read_frames, star_score, remove_star, speech_span, toks, norm
 
 ENC = ['-c:v', 'libx264', '-preset', 'medium', '-crf', '16', '-pix_fmt', 'yuv420p', '-r', str(FPS)]
@@ -92,16 +94,23 @@ def plan(ep, allow_missing):
             a = max(a, POST['head_skip'])
         b = min(vdur - 1 / FPS, last + POST['pad_out'])
         seg = dict(item=it, words=words, a=round(a, 3), b=round(b, 3), first=first, last=last, broll=[])
+        cand = []
         for ev in ep.items:
             if ev['kind'] == 'EVIDENCE' and ev.get('parent_entry') == it['entry']:
                 er = ep.intake(ev)
                 if not er:
                     notes.append(f"Thiếu B-roll {ev['filename']} cho câu {it['entry']}: giữ hình phòng thu.")
                     continue
-                t0 = max(a, trigger_time(words, it['text'], ev.get('trigger_phrase') or '', first, last))
-                d = min(er['probe']['vdur'] - 0.1, b - t0)
-                if d >= 1.0:
-                    seg['broll'].append(dict(item=ev, t=round(t0 - a, 3), d=round(d, 3)))
+                cand.append((max(a, trigger_time(words, it['text'], ev.get('trigger_phrase') or '', first, last)), ev, er))
+        # nhiều cảnh B-roll trong một câu: xếp theo cụm chèn, cảnh sau cắt cảnh trước, không chồng nhau
+        cand.sort(key=lambda c: c[0])
+        for k, (t0, ev, er) in enumerate(cand):
+            nxt = cand[k + 1][0] if k + 1 < len(cand) else b
+            d = min(er['probe']['vdur'] - 0.1, nxt - t0)
+            if d >= 1.0:
+                seg['broll'].append(dict(item=ev, t=round(t0 - a, 3), d=round(d, 3)))
+            else:
+                notes.append(f"B-roll {ev['filename']} (câu {it['entry']}) chỉ còn {d:.1f} s trước cảnh kế: bỏ, nên dời cụm chèn hoặc rút lời.")
         segs.append(seg)
     return segs, notes
 
@@ -122,14 +131,6 @@ def render_seg(ep, k, seg):
     fc.append(f'[0:a]asetpts=PTS-STARTPTS,afade=t=in:d=0.015,afade=t=out:st={max(0, dur - 0.03):.3f}:d=0.03[a]')
     sh(['ffmpeg', '-v', 'error', '-y', *inputs, '-filter_complex', ';'.join(fc), '-map', f'[{last}]', '-map', '[a]',
         *ENC, *AENC, '-t', f'{dur:.3f}', out])
-    return out
-
-
-def norm_extra(path, out):
-    """Intro/outro: đưa về cùng định dạng để ghép."""
-    sh(['ffmpeg', '-v', 'error', '-y', '-i', path, '-f', 'lavfi', '-i', 'anullsrc=r=48000:cl=stereo',
-        '-filter_complex', f'[0:v]scale={W}:{H}:force_original_aspect_ratio=decrease,pad={W}:{H}:(ow-iw)/2:(oh-ih)/2,fps={FPS},format=yuv420p[v]',
-        '-map', '[v]', '-map', '0:a?', '-map', '1:a', *ENC, *AENC, '-shortest', out])
     return out
 
 
@@ -203,11 +204,38 @@ def srt(timeline, path):
             f.write(f'{i}\n{ts(a)} --> {ts(b)}\n{t}\n\n')
 
 
+# ---------------------------------------------------------------- hướng dẫn gắn nút bấm khi đăng
+def write_publish_guide(ep, timeline, outro, total):
+    R = os.path.join(ep.work, 'render')
+    json.dump(dict(episode=ep.n, video_seconds=round(total, 3), end_screen_start=outro['start'], end_screen_end=outro['end'],
+                   slot_px=outro['slot'], slot_percent=outro['slot_pct'], link_to=outro['target'], is_next_episode=outro['is_next']),
+              open(os.path.join(R, f'end_screen_tap{ep.n}.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    tg = outro['target']
+    dest = f"Tập {tg['n']}: {tg['title']}" if outro['is_next'] else 'playlist cả series (hoặc Tập 1)'
+    hook_end = max([s_['end'] for s_ in timeline if s_.get('hook')] or [0])
+    logo_end = next((s_['end'] for s_ in timeline if s_.get('extra') == 'intro'), hook_end)
+    P = outro['slot_pct']
+    md = '\n'.join([
+        f"# Hướng dẫn đăng Tập {ep.n}: gắn nút bấm sang {dest}", '',
+        f"Khung đề xuất trong video (từ giây {outro['start']:.1f} đến {outro['end']:.1f}) chỉ là hình. Nút bấm thật gắn khi đăng:", '',
+        '**YouTube** (Studio → Nội dung → chọn video → Trình chỉnh sửa → Màn hình kết thúc):',
+        f"1. Thêm yếu tố **Video** → *Chọn video cụ thể* → {dest}.",
+        f"2. Cho yếu tố bắt đầu từ giây **{outro['start']:.0f}** (YouTube cho 5 đến 20 giây cuối).",
+        f"3. Kéo yếu tố trùng ô viền vàng bên phải: góc trên trái ở {P['x']}% ngang, {P['y']}% dọc; rộng {P['w']}%, cao {P['h']}% khung hình "
+        f"(= {outro['slot']['x']},{outro['slot']['y']} px, {outro['slot']['w']}×{outro['slot']['h']} px trên khung 1920×1080).",
+        '4. Thêm yếu tố **Đăng ký** dưới ô đó nếu muốn.', '',
+        '**Facebook, TikTok và nơi không có màn hình kết thúc**: ghim bình luận đầu tiên có đường dẫn tới ' + ('Tập ' + str(tg['n']) if outro['is_next'] else 'series') + ' và nhắc "bấm link ghim" trong mô tả.', '',
+        f"Mốc thời gian: hook kết thúc giây {hook_end:.1f}; thẻ logo đến giây {logo_end:.1f}.", ''])
+    open(os.path.join(R, f'HUONG_DAN_DANG_TAP{ep.n}.md'), 'w', encoding='utf-8').write(md)
+
+
 # ---------------------------------------------------------------- main
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('episode')
     ap.add_argument('--allow-missing', action='store_true')
+    ap.add_argument('--no-outro', action='store_true', help='bỏ khung đề xuất 10 giây cuối (chỉ để xem thử)')
+    ap.add_argument('--no-intro', action='store_true', help='bỏ thẻ logo (hook vẫn đứng đầu)')
     a = ap.parse_args()
     ep = Episode(a.episode)
     segs, notes = plan(ep, a.allow_missing)
@@ -220,36 +248,43 @@ def main():
             wm[it['filename']] = clean_clip(ep.clip(it), ep.clean(it))
     print('Dựng từng đoạn...', flush=True)
     files, timeline, t = [], [], 0.0
-    if POST.get('intro'):
-        f = norm_extra(os.path.join(ROOT, POST['intro']), os.path.join(ep.work, 'render', 'intro.mp4'))
+    nh = sum(1 for sg in segs if sg['item'].get('hook'))
+    if any(not sg['item'].get('hook') for sg in segs[:nh]):
+        raise SystemExit('Câu hook phải đứng đầu kịch bản.')
+    intro_cfg = POST.get('intro') or {}
+    for k, s_ in enumerate(segs, 1):
+        f = render_seg(ep, k, s_)
         d = probe(f)['vdur']
         files.append(f)
-        timeline.append(dict(extra='intro', start=0.0, end=d))
-        t = d
-    for k, s in enumerate(segs, 1):
-        f = render_seg(ep, k, s)
-        d = probe(f)['vdur']
-        files.append(f)
-        timeline.append(dict(entry=s['item']['entry'], file=s['item']['filename'], text=s['item']['text'], a=s['a'], b=s['b'],
-                             first=s['first'], last=s['last'], start=round(t, 3), end=round(t + d, 3),
-                             broll=[dict(file=b['item']['filename'], at=round(t + b['t'], 3), d=b['d']) for b in s['broll']]))
+        timeline.append(dict(entry=s_['item']['entry'], file=s_['item']['filename'], text=s_['item']['text'], a=s_['a'], b=s_['b'],
+                             first=s_['first'], last=s_['last'], start=round(t, 3), end=round(t + d, 3), hook=bool(s_['item'].get('hook')),
+                             broll=[dict(file=b_['item']['filename'], at=round(t + b_['t'], 3), d=b_['d'], view=b_['item'].get('view')) for b_ in s_['broll']]))
         t += d
-    if POST.get('outro'):
-        f = norm_extra(os.path.join(ROOT, POST['outro']), os.path.join(ep.work, 'render', 'outro.mp4'))
-        d = probe(f)['vdur']
-        files.append(f)
-        timeline.append(dict(extra='outro', start=round(t, 3), end=round(t + d, 3)))
-        t += d
+        if k == nh and intro_cfg.get('mode') and not a.no_intro:      # thẻ logo ngay sau hook
+            f = intro_clip(ep.n, ep.meta.get('episode_title') or '', os.path.join(ep.work, 'render', 'intro.mp4'), intro_cfg.get('sting_sec'))
+            d = probe(f)['vdur']
+            files.append(f)
+            timeline.append(dict(extra='intro', start=round(t, 3), end=round(t + d, 3)))
+            t += d
     lst = os.path.join(ep.work, 'render', 'concat.txt')
     open(lst, 'w').write(''.join(f"file '{f}'\n" for f in files))
     joined = os.path.join(ep.work, 'render', 'joined.mp4')
     sh(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', lst, '-c', 'copy', joined])
+    outro = None
+    if POST.get('outro') and not a.no_outro:
+        print('Ghép khung đề xuất 10 giây cuối...', flush=True)
+        j2 = os.path.join(ep.work, 'render', 'joined_outro.mp4')
+        outro = apply_outro(joined, j2, ep.n, os.path.join(ep.work, 'render'))
+        joined = j2
+        timeline.append(dict(extra='outro', start=outro['start'], end=round(t, 3)))
     print('Trộn nhạc và chuẩn âm lượng...', flush=True)
     name = f'NGU_QUYNH_TAP{ep.n}'
     final = os.path.join(ep.work, 'render', name + '.mp4')
     mix(ep, joined, t, final)
     srt(timeline, os.path.join(ep.work, 'render', name + '.srt'))
-    json.dump(dict(total=round(t, 3), notes=notes, watermark=wm, segments=timeline),
+    if outro:
+        write_publish_guide(ep, timeline, outro, t)
+    json.dump(dict(total=round(t, 3), notes=notes, watermark=wm, segments=timeline, outro=outro),
               open(os.path.join(ep.work, 'render', f'timeline_tap{ep.n}.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print(f'Xong: {final} ({t:.1f} s, {len(segs)} câu)')
     for n_ in notes:

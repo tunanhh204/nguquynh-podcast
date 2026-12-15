@@ -53,3 +53,15 @@ Nguồn tổng hợp: báo cáo QC Tập 1 (`OUTPUT/REPORT/`), tài liệu đố
 3. Mỗi clip ≤ 10 giây, chỉ 2 cỡ cảnh, ảnh tham chiếu và trang phục khóa cho cả series.
 4. B-roll là clip riêng, 1 shot liền, không viền đen; bảng theo dõi đủ mọi câu và cảnh.
 5. Hậu kỳ dùng chung một bộ công cụ, kèm QC tự động: đủ lời, khẩu hình, watermark, độ to −16 LUFS, xuất 1920×1080.
+
+## F. Góp ý sau khi xem Tập 1–2 (15/12/2026), áp dụng từ Tập 3
+
+| # | Góp ý | Cách công cụ xử lý |
+|---|---|---|
+| F1 | Intro 10 giây đầu dễ bị lướt qua | Hook 3–5 giây gây tò mò đứng trước, rồi thẻ logo ~3,5 giây (`hook: true`, bị chặn nếu thiếu hoặc không 3–5 giây hoặc là lời chào; QC đo lại trên bản dựng) |
+| F2 | Lời thoại như đọc kịch bản, thiếu biểu cảm và ngắt nghỉ | `tone` bắt buộc mỗi câu; prompt thêm cách nói, nét mặt, cử chỉ, ngắt nghỉ ở dấu phẩy và …, phản ứng người nghe; cảnh báo khi câu dài, ít câu đáp ngắn, ít lời đệm, có từ văn viết |
+| F3 | Góc máy không tự nhiên, nhìn ống kính nhiều | Mặc định nhìn người đối diện, cận cảnh nghiêng mặt 15–20°, phủ định "nhìn ống kính" trong prompt; chỉ hook và outro được nhìn ống kính (tối đa 2 câu). Chưa có công cụ tự đo hướng nhìn: anh kiểm bằng mắt khi nhận clip |
+| F4 | 10 giây cuối chưa dẫn sang tập sau | Khung đề xuất tự ghép vào 10 giây cuối, có hướng dẫn gắn nút bấm khi đăng; câu cuối bắt buộc là lời hẹn tập sau |
+| F5 | Đoạn giải thích kiến thức dài cần nhiều hình thực tế | Đoạn ≥ 3 câu kiến thức phải phủ B-roll ≥ 60%, nhiều cảnh nối nhau trong một câu, đa dạng `view` (ruộng, cận thân mía, thu hoạch, chi tiết); QC đo độ phủ |
+
+**Dựng lại Tập 1, 2**: khung đề xuất thêm được ngay bằng `tools/post/endcard.py outro`. Hook và thẻ logo cần clip mới hoặc chọn một câu hay có sẵn trong tập làm hook, nên chỉ làm khi anh muốn dựng lại bản đầy đủ.

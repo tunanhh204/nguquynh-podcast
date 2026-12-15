@@ -18,7 +18,8 @@ class Episode:
             raise SystemExit(f'Không thấy prompts_tapN.json trong {self.dir}. Chạy tools/build_episode.py trước.')
         self.prompts_path = os.path.join(self.dir, js[0])
         self.n = int(re.search(r'\d+', js[0]).group())
-        self.items = json.load(open(self.prompts_path, encoding='utf-8'))['items']
+        self.meta = json.load(open(self.prompts_path, encoding='utf-8'))
+        self.items = self.meta['items']
         self.clips = os.path.join(self.dir, 'clips')
         self.work = os.path.join(self.dir, 'post')
         for d in ('intake', 'clean', 'render'):

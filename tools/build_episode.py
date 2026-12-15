@@ -11,6 +11,10 @@
 
 Áp dụng bài học Tập 1–2: không quay câu khẳng định chưa có nguồn; mỗi clip <= 30 từ và <= 10 s; chỉ 2 cỡ cảnh;
 B-roll là clip riêng, một shot liền, không tiếng; kịch bản DOCX và prompt sinh từ cùng một file.
+
+Góp ý 15/12/2026 (áp dụng từ Tập 3): hook 3–5 giây mở đầu trước logo (`"hook": true`); lời thoại tự nhiên có biểu cảm (`tone`, câu ngắn,
+lời đệm); giảm nhìn vào ống kính (`gaze`, mặc định nhìn người đối diện); câu cuối là lời hẹn sang tập sau (`"outro": true`);
+đoạn kiến thức dài phải phủ B-roll thực tế dày (nhiều cảnh, `view` đa dạng).
 """
 import argparse, base64, csv, io, json, math, os, re, sys
 
@@ -18,10 +22,17 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CFG = json.load(open(os.path.join(ROOT, 'series', 'config.json'), encoding='utf-8'))
 LIM = CFG['limits']
 SHOTS = {'wide': 'Toàn cảnh (2 người)', 'close': 'Cận cảnh'}
+STY = CFG['style']
+NEXT = lambda n: next((e for e in CFG['series_episodes'] if e['n'] == n + 1), None)
 
 
 def words(t):
     return len([w for w in t.split() if re.search(r'\w', w)])
+
+
+def hook_secs(t):
+    """Thời lượng nói ước tính của câu hook (nói có biểu cảm, chậm hơn lời thường)."""
+    return words(t) / LIM['hook_wps']
 
 
 def secs(t):
@@ -29,6 +40,10 @@ def secs(t):
 
 
 # ---------------------------------------------------------------- kiểm tra
+def toks_(t):
+    return [w.strip('.,!?…;:"“”').lower() for w in t.split()]
+
+
 def check(S):
     E, W = [], []
     src_ids = {}
@@ -39,7 +54,84 @@ def check(S):
             W.append(f"Nguồn {s.get('id')}: chưa ghi nguồn này xác nhận điều gì ('supports').")
         src_ids[s.get('id')] = s
     seen, run, prev, brun = set(), 0, None, 0
-    for l in S['lines']:
+    L = S['lines']
+    hooks = [l for l in L if l.get('hook')]
+    # ---- hook: mở đầu 3–5 giây gây tò mò, đứng trước logo
+    if not hooks:
+        E.append("Thiếu câu hook: câu đầu tiên phải có \"hook\": true (3–5 giây, gây tò mò, đứng trước logo).")
+    else:
+        if L[:len(hooks)] != hooks:
+            E.append("Câu hook phải nằm ở đầu kịch bản, trước mọi câu khác.")
+        if len(hooks) > 2:
+            E.append("Hook tối đa 2 câu (tổng 3–5 giây).")
+        hs = sum(hook_secs(l.get('text', '')) for l in hooks)
+        if not LIM['hook_min_sec'] <= hs <= LIM['hook_max_sec']:
+            E.append(f"Hook ước tính {hs:.1f} giây; cần {LIM['hook_min_sec']:g}–{LIM['hook_max_sec']:g} giây "
+                     f"(khoảng {int(LIM['hook_min_sec'] * LIM['hook_wps'])}–{int(LIM['hook_max_sec'] * LIM['hook_wps'])} từ).")
+        if not any(re.search(r'[?!…]', l.get('text', '')) for l in hooks):
+            W.append("Hook nên là câu hỏi hoặc câu bỏ lửng gây tò mò (có ?, ! hoặc …), không phải lời chào.")
+        if any(re.search(r'xin chào|chào mừng|chào các bạn', l.get('text', ''), re.I) for l in hooks):
+            E.append("Hook không được là lời chào. Lời chào để sau logo.")
+    # ---- outro: câu cuối hẹn sang tập sau
+    if L and not L[-1].get('outro'):
+        E.append("Câu cuối phải có \"outro\": true (lời hẹn tập sau / lời cảm ơn, nói ngay trong 10 giây cuối khi khung đề xuất hiện).")
+    if sum(1 for l in L if l.get('outro')) > 1:
+        E.append("Chỉ một câu được đánh dấu outro, và phải là câu cuối.")
+    if L and L[-1].get('outro') and NEXT(S['episode']) and not re.search(r'tập|lần sau|kỳ sau|tiếp', L[-1].get('text', ''), re.I):
+        W.append("Câu outro nên nhắc tới tập kế tiếp để người xem bấm sang.")
+    # ---- góc máy: giảm nhìn ống kính
+    cam = [l for l in L if l.get('gaze') == 'camera']
+    if len(cam) > LIM['max_camera_lines']:
+        E.append(f"{len(cam)} câu nhìn thẳng ống kính; tối đa {LIM['max_camera_lines']} (chỉ hook và câu outro).")
+    for l in cam:
+        if not (l.get('hook') or l.get('outro')):
+            E.append(f"Câu {l.get('e')}: chỉ hook hoặc câu outro mới được nhìn thẳng ống kính (gaze = camera).")
+        if l.get('shot') != 'close':
+            E.append(f"Câu {l.get('e')}: nhìn ống kính chỉ dùng với cận cảnh.")
+    for l in L:
+        if l.get('gaze', 'partner') not in ('partner', 'camera'):
+            E.append(f"Câu {l.get('e')}: gaze phải là 'partner' (mặc định) hoặc 'camera'.")
+    # ---- lời thoại tự nhiên
+    texts = [l.get('text', '') for l in L if not l.get('hook')]
+    if texts:
+        short = sum(1 for t in texts if words(t) <= LIM['short_line_words']) / len(texts)
+        if short < LIM['min_short_line_ratio']:
+            W.append(f"Chỉ {short:.0%} câu ngắn (≤ {LIM['short_line_words']} từ); nên có câu đáp ngắn ('Ừ, đúng rồi!', 'Thật hả?') để giống nói chuyện, ≥ {LIM['min_short_line_ratio']:.0%}.")
+        avg = sum(words(t) for t in texts) / len(texts)
+        if avg > LIM['avg_words_warn']:
+            W.append(f"Trung bình {avg:.0f} từ/câu, dài như đọc văn; nên dưới {LIM['avg_words_warn']} từ.")
+        part = sum(1 for t in texts if set(toks_(t)) & set(STY['particles'])) / len(texts)
+        if part < LIM['min_particle_ratio']:
+            W.append(f"Chỉ {part:.0%} câu có lời đệm/ngữ khí (à, nhỉ, nhé, thế, ơi...); nên ≥ {LIM['min_particle_ratio']:.0%} cho tiếng nói tự nhiên.")
+    for l in L:
+        low = l.get('text', '').lower()
+        bad = [b for b in STY['bookish'] if b in low]
+        if bad:
+            W.append(f"Câu {l.get('e')}: từ văn viết ({', '.join(bad)}); đổi sang cách nói thường ngày.")
+    # ---- B-roll thực tế dày ở đoạn giải thích kiến thức dài
+    i = 0
+    while i < len(L):
+        if not L[i].get('claim') or L[i].get('hook'):
+            i += 1
+            continue
+        j = i
+        while j < len(L) and L[j].get('claim') and not L[j].get('hook'):
+            j += 1
+        run_ = L[i:j]
+        if len(run_) >= LIM['knowledge_run']:
+            tot = sum(secs(l.get('text', '')) for l in run_)
+            cov = sum(min(secs(l.get('text', '')), sum(b.get('seconds', 8) for b in l.get('broll', []))) for l in run_) / max(1, tot)
+            if cov < LIM['knowledge_broll_cover']:
+                E.append(f"Đoạn kiến thức {run_[0].get('e')}–{run_[-1].get('e')} ({len(run_)} câu, ~{tot} giây) mới phủ B-roll {cov:.0%}; cần ≥ {LIM['knowledge_broll_cover']:.0%} "
+                         f"bằng hình thực tế (ruộng, cận cảnh, thu hoạch, công đoạn...). Thêm B-roll hoặc thêm cảnh trong câu.")
+            views = [b.get('view') for l in run_ for b in l.get('broll', [])]
+            if len(set(views)) < min(3, max(1, len(views))):
+                W.append(f"Đoạn kiến thức {run_[0].get('e')}–{run_[-1].get('e')}: B-roll chưa đa dạng ('view' nên có wide, closeup, action, detail).")
+        i = j
+    for l in L:
+        if l.get('claim') and words(l.get('text', '')) > LIM['long_claim_words'] and len(l.get('broll', [])) < 2:
+            W.append(f"Câu {l.get('e')}: câu kiến thức dài ({words(l['text'])} từ) nên có ≥ 2 cảnh B-roll nối nhau.")
+    for l in L:
         e = l.get('e', '?')
         tag = f"Câu {e}"
         if e in seen:
@@ -70,24 +162,58 @@ def check(S):
                 E.append(f"{tag}: B-roll thiếu mô tả hình ('subject').")
             if b.get('trigger') and b['trigger'].lower() not in l.get('text', '').lower():
                 E.append(f"{tag}: cụm chèn B-roll '{b['trigger']}' không có trong lời thoại.")
+        if not l.get('tone') and not l.get('hook'):
+            W.append(f"{tag}: chưa có 'tone' (cảm xúc/cách nói, vd 'tò mò, nhấn \"bí quyết\"'); prompt sẽ nói phẳng.")
+        if l.get('hook') and not l.get('tone'):
+            E.append(f"{tag}: hook bắt buộc có 'tone'.")
+        for b in l.get('broll', []):
+            if b.get('view') not in STY['broll_views']:
+                E.append(f"{tag}: B-roll cần 'view' thuộc {STY['broll_views']}.")
         # nhịp
         run = run + 1 if l.get('spk') == prev else 1
         prev = l.get('spk')
         if run > LIM['max_same_speaker_run']:
             W.append(f"{tag}: một người nói {run} câu liền, nên chen câu đáp của người kia.")
-        brun = brun + 1 if l.get('broll') else 0
+        brun = brun + 1 if (l.get('broll') and not l.get('claim')) else 0
         if brun > LIM['max_broll_run']:
-            W.append(f"{tag}: {brun} câu liền có B-roll, dễ mất mạch podcast.")
-    if S['lines'] and S['lines'][0].get('shot') != 'wide':
-        W.append("Câu mở đầu nên là toàn cảnh để người xem định vị.")
+            W.append(f"{tag}: {brun} câu không-kiến-thức liền có B-roll, dễ mất mạch podcast (đoạn kiến thức thì không giới hạn).")
+    first_nonhook = next((l for l in S['lines'] if not l.get('hook')), None)
+    if first_nonhook and first_nonhook.get('shot') != 'wide':
+        W.append("Câu đầu sau logo (lời chào) nên là toàn cảnh để người xem định vị.")
     return E, W
 
 
 # ---------------------------------------------------------------- prompt
-def voice(sp):
+def voice(sp, tone=''):
+    t = f" Emotion and delivery: {tone}." if tone else ''
     return (f"VOICE: exactly ONE adult Vietnamese {sp['gender']} voice ({sp['name']}) ({sp['gender'].upper()} voice), natural Northern Vietnamese accent, "
-            "warm unhurried conversational podcast delivery, small natural breaths at punctuation only. Speak the line below exactly once, in full. "
+            "spontaneous and expressive, like talking to a friend: NOT reading a script, NOT a news-anchor or narration tone. Pitch and pace follow the emotion, "
+            "the key word is stressed, natural breaths and short pauses (about 0.3 to 0.5 seconds) at commas, dashes and ellipses." + t +
+            " Speak the line below exactly once, in full. "
             "Do not paraphrase, omit, add, repeat or reorder any word. No other voice, narrator, echo, music or background speech.")
+
+
+def perform(l, sp):
+    tone = l.get('tone') or 'natural, warm, curious'
+    return (f"PERFORMANCE: {tone}. Visible, believable emotion on the face (eyes and eyebrows engaged, small natural smile changes), "
+            "subtle head movement and one or two relaxed hand gestures that match the words; a tiny pause or breath before the key word. Never a stiff, still, recited look.")
+
+
+def eyeline(l, sp, other):
+    if l.get('gaze') == 'camera':
+        return (f"EYE LINE: for this line ONLY, {sp['name']} speaks warmly straight to the camera lens, as if to one viewer, with relaxed natural eye contact (no staring, soft blinks). "
+                "Face fully frontal.")
+    side = 'right' if sp['seat'] == 'left' else 'left'
+    if l['shot'] == 'wide':
+        return (f"EYE LINE: {sp['name']} looks at {other['name']} while speaking, with brief natural glances down at the table or notes at sentence breaks. "
+                f"{other['name']} watches {sp['name']}. NOBODY looks into the camera lens at any time.")
+    return (f"EYE LINE: {sp['name']}'s eyes are directed at {other['name']} just off-camera to the {side} of the lens, face turned about 15 to 20 degrees toward the {side}, "
+            "so the gaze falls clearly off the lens axis. Brief natural glances down at the table or notes are allowed. NEVER looks into the camera lens.")
+
+
+def listener(l, other):
+    r = l.get('listener') or STY['listener_reactions'][sum(map(ord, l.get('e', ''))) % len(STY['listener_reactions'])]
+    return f"LISTENER REACTION ({other['name']}): {r}."
 
 
 def line_block(e, t):
@@ -95,7 +221,10 @@ def line_block(e, t):
             f"Leave about 0.5 seconds of silence before the first word and after the last word. Finish the whole sentence naturally within {secs(t)} seconds; do not clip the ending.")
 
 
-def opening(single=False):
+def opening(single=False, cam=False):
+    if cam:
+        return ("OPENING: the clip starts with the speaker already in speaking posture, relaxed, about to speak to the camera. "
+                "No head turning at the start, no waiting stare into the lens before the first word.")
     who = 'the host already seated in speaking posture, looking slightly toward the other host just off-camera' if single \
         else 'both hosts already seated in conversation posture, looking at each other'
     return (f"OPENING: the clip starts with {who}, NOT at the camera. "
@@ -106,30 +235,36 @@ def podcast_prompt(l):
     sp = CFG['speakers'][l['spk']]
     other = CFG['speakers']['B' if l['spk'] == 'A' else 'A']
     V = CFG['video']
+    neg = CFG['negative_podcast_cam'] if l.get('gaze') == 'camera' else CFG['negative_podcast']
+    op = opening(single=l['shot'] != 'wide', cam=l.get('gaze') == 'camera')
     if l['shot'] == 'wide':
         return (f"GENERATE ONE PODCAST CLIP, landscape 16:9, {V['width']}×{V['height']}, {V['fps']} fps, one continuous take.\n\n"
                 f"{line_block(l['e'], l['text'])}\n\n"
                 f"COMPOSITION: Static eye-level WIDE STUDIO TWO-SHOT locked exactly to toan_canh.png (same framing, same distance, same angle). {CFG['studio']}\n"
-                f"LEFT: {CFG['speakers']['A']['identity']}\nRIGHT: {CFG['speakers']['B']['identity']}\n{opening()}\n"
+                f"LEFT: {CFG['speakers']['A']['identity']}\nRIGHT: {CFG['speakers']['B']['identity']}\n{op}\n{eyeline(l, sp, other)}\n{perform(l, sp)}\n"
                 f"SPEAKER LOCK: {sp['name']} is the ONLY person who speaks. {other['name']} is the LISTENER: lips stay fully closed and completely still for the ENTIRE clip including the last second, "
                 f"no lip movement, no mouthing along, no open-mouth laugh; only a soft closed-mouth smile, slow blinking and a small nod. "
-                f"Animate speech only on {sp['name']}'s mouth, accurate Vietnamese lip-sync. Camera locked on tripod.\n\n{voice(sp)}\n\n{CFG['negative_podcast']}")
+                f"{listener(l, other)} Animate speech only on {sp['name']}'s mouth, accurate Vietnamese lip-sync. Camera locked on tripod.\n\n{voice(sp, l.get('tone', ''))}\n\n{neg}")
     return (f"GENERATE ONE CONTINUOUS ONE-PERSON PODCAST CLIP. Landscape 16:9, {V['width']}×{V['height']}, {V['fps']} fps, full-bleed, one continuous take.\n\n"
             f"{line_block(l['e'], l['text'])}\n\n"
             f"IDENTITY LOCK — HIGHEST PRIORITY: the only visible person and only speaker is {sp['identity']} Use {sp['ref']} as the sole identity reference and match its framing. "
             "Never exchange identities, faces, hairstyles, seats or clothing.\n\n"
             f"COMPOSITION: TIGHT CLOSE-UP, head and shoulders, face dominant, matching {sp['ref']}. Seated in the original seat at the glossy white table, showing only the speaker's own black desktop microphone. "
             f"{CFG['studio']} The other host is completely absent from every frame, including reflections. Camera locked on tripod; no zoom, pan, dolly or reframing.\n"
-            f"{opening(single=True)}\n\n"
-            f"PERFORMANCE: restrained natural conversational gestures, natural blinking and breathing, subtle head movement.\n\n{voice(sp)}\n\n"
-            f"Lip-sync only the visible speaker's mouth. {CFG['negative_podcast']}")
+            f"{op}\n{eyeline(l, sp, other)}\n{perform(l, sp)}\n\n{voice(sp, l.get('tone', ''))}\n\n"
+            f"Lip-sync only the visible speaker's mouth. {neg}")
+
+
+VIEW_HINT = {'wide': 'wide establishing shot of the whole scene (field, landscape, workshop).', 'closeup': 'close-up on the subject itself (stalk, leaf, hands, liquid), shallow depth of field.',
+             'action': 'people performing the activity (harvesting, carrying, stirring, pouring), medium shot showing the motion.', 'detail': 'extreme detail / macro of texture, drops, steam, cut surface.'}
 
 
 def broll_prompt(b):
     V = CFG['video']
     return (f"CREATE ONE PHOTOREALISTIC DOCUMENTARY B-ROLL CLIP. Landscape 16:9, {V['width']}×{V['height']}, {V['fps']} fps, full-bleed. "
             f"Exactly {b.get('seconds', 8)} seconds, ONE continuous shot with no cuts.\n\n"
-            f"VISUAL SUBJECT — MUST MATCH THE SPOKEN FACT:\n{b['subject']}\n\n"
+            f"VISUAL SUBJECT — MUST MATCH THE SPOKEN FACT:\n{b['subject']}\n"
+            f"FRAMING: {VIEW_HINT.get(b.get('view'), '')}\nLook: real documentary footage of a real place and real people at work (natural daylight, real textures, handheld-free smooth movement), not an illustration or CGI.\n\n"
             "CAMERA: one slow, smooth, restrained camera move (gentle push-in, slide or tilt). Natural real-world motion in the scene (steam, flame flicker, liquid flow, breeze). Not a still image.\n"
             "AUDIO: natural ambient sound only, quiet. Nobody speaks.\n\n"
             "FACTUAL RESTRAINT: do not invent identities, artifacts, maps, labels, dates, statistics or readable text. Do not show the podcast hosts, the studio, microphones or branded products.\n\n"
@@ -144,14 +279,15 @@ def build_items(S):
         sp = CFG['speakers'][l['spk']]
         items.append(dict(n=n, scene_id=f'T{N}_SCENE_{n:02d}', shot_id=f"t{N}_{l['e']}", entry=l['e'], kind='PODCAST', shot=l['shot'], speaker=l['spk'], speaker_name=sp['name'],
                           speaker_gender=sp['gender'], text=l['text'], spoken=l['text'], words=words(l['text']), seconds=secs(l['text']),
-                          claim=bool(l.get('claim')), src=l.get('src', []), verification_note=l.get('note', ''),
+                          claim=bool(l.get('claim')), src=l.get('src', []), verification_note=l.get('note', ''), hook=bool(l.get('hook')), outro=bool(l.get('outro')),
+                          tone=l.get('tone', ''), gaze=l.get('gaze', 'partner'),
                           filename=f"line_{n:03d}.mp4", prompt=podcast_prompt(l)))
         for k, b in enumerate(l.get('broll', []), 1):
             n += 1
             items.append(dict(n=n, scene_id=f'T{N}_SCENE_{n:02d}', shot_id=f"t{N}_{l['e']}-B{k}", entry=f"{l['e']}-B{k}", kind='EVIDENCE', shot='', speaker='', speaker_name='',
                               text=(t := f"(B-roll, không lời) chèn từ cụm “{b.get('trigger', '')}” của câu {l['e']}"), spoken='', words=words(t),
                               seconds=b.get('seconds', 8), trigger_phrase=b.get('trigger'), parent_entry=l['e'], evidence_subject=b['subject'],
-                              src=l.get('src', []), filename=f"line_{n:03d}.mp4", prompt=broll_prompt(b)))
+                              src=l.get('src', []), view=b.get('view', ''), broll_k=k, filename=f"line_{n:03d}.mp4", prompt=broll_prompt(b)))
     return items
 
 
@@ -224,6 +360,9 @@ def write_docx(S, items, path, draft, errors):
     nb = len(items) - nclip
     P(f"{nclip} clip thoại + {nb} clip B-roll = {len(items)} clip · ước tính {sum(i['seconds'] for i in items if i['kind'] == 'PODCAST')} giây lời thoại. "
       f"Mỗi clip 16:9, {CFG['video']['width']}×{CFG['video']['height']}, ≤ {LIM['max_seconds_per_clip']} giây. Tên file: line_NNN.mp4 trong thư mục TAP{S['episode']}.")
+    nx = NEXT(S['episode'])
+    P('Cấu trúc video: HOOK 3–5 giây (câu gây tò mò) → logo ~3,5 giây → nội dung → OUTRO 10 giây cuối (khung đề xuất bấm sang ' + (f"Tập {nx['n']}: {nx['title']}" if nx else 'xem lại cả series') + '). '
+      'Đoạn kiến thức dài phủ B-roll thực tế ≥ 60%. Nhân vật nhìn nhau, không nhìn ống kính (trừ hook/outro nếu ghi).', True)
     P('Ảnh tham chiếu: toàn cảnh dùng toan_canh.png; cận Bách dùng bach_can_canh.png; cận Lan dùng lan_can_canh.png. B-roll không có nhân vật và không có lời: lời của câu đó nằm ở clip thoại, B-roll được chèn lên khi dựng từ cụm chèn.')
     rt = d.add_table(rows=2, cols=3)
     head(rt, ['Toàn cảnh – toan_canh.png', 'Cận Bách – bach_can_canh.png', 'Cận Lan – lan_can_canh.png'], [2900000] * 3)
@@ -244,7 +383,8 @@ def write_docx(S, items, path, draft, errors):
             head(tbl, ['Clip · lời thoại (giữ nguyên văn)', 'Cỡ cảnh · ảnh · thời lượng', 'Prompt (English – copy & paste)', 'Nguồn & xác minh'], W4)
         row = tbl.add_row().cells
         if it['kind'] == 'PODCAST':
-            row[0].text = f"{it['filename']}\n{it['entry']} – {it['speaker_name']}: {it['text']}"
+            tags = ('  [HOOK – trước logo]' if it.get('hook') else '') + ('  [OUTRO – 10 giây cuối]' if it.get('outro') else '') + ('  [nhìn ống kính]' if it.get('gaze') == 'camera' else '')
+            row[0].text = f"{it['filename']}{tags}\n{it['entry']} – {it['speaker_name']}: {it['text']}\nCách nói: {it['tone'] or '(chưa ghi)'}"
             ref = 'toan_canh.png' if it['shot'] == 'wide' else CFG['speakers'][it['speaker']]['ref']
             row[1].text = f"{SHOTS[it['shot']]}\n{ref}\n≈ {it['seconds']} giây · {it['words']} từ"
         else:
@@ -294,7 +434,7 @@ def main():
     N = S['episode']
     items = build_items(S)
     meta = dict(schema_version='1.0', title=f"{CFG['brand']} – Tập {N}: {S['title']} – bộ cảnh Google Vids",
-                project_title=f"{CFG['brand']} – Tập {N}: {S['title']}",
+                project_title=f"{CFG['brand']} – Tập {N}: {S['title']}", episode=N, episode_title=S['title'], next_episode=NEXT(N),
                 note='Sinh tự động từ ' + os.path.basename(a.script) + '. KHÔNG sửa chữ khi tạo clip.' + (' BẢN NHÁP, còn lỗi.' if E else ''),
                 speaker_map={k: v['identity'] for k, v in CFG['speakers'].items()},
                 images=dict(wide=img(CFG['refs']['wide'], 'toan_canh.png'), closeA=img(CFG['refs']['A'], 'bach_can_canh.png'),

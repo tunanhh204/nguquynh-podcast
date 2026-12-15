@@ -8,7 +8,7 @@ Kết quả: TAP3/post/render/QC_TAP3.md. Mã thoát 1 nếu có hạng mục KH
 import argparse, json, os, re, subprocess, sys, tempfile
 import numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from common import POST, W, H, FPS, Episode, probe, letterbox, black_frames, read_frames, star_score, asr, compare, run
+from common import CFG, POST, W, H, FPS, Episode, probe, letterbox, black_frames, read_frames, star_score, asr, compare, run
 
 
 def main():
@@ -60,6 +60,53 @@ def main():
     row('Khoảng trống giữa hai lượt lời', not long, ', '.join(f'{e}: {g}s' for e, g in long) or f'tối đa {max([g for _, g in gaps] or [0]):.2f} s', '≤ 0,9 s')
     srt = os.path.join(R, name + '.srt')
     row('Phụ đề', os.path.exists(srt) and os.path.getsize(srt) > 0, 'có' if os.path.exists(srt) else 'thiếu', 'có')
+    # ---- cấu trúc mở đầu / kết thúc / B-roll (góp ý 15/12/2026)
+    segs = tl['segments']
+    hk = [x for x in segs if x.get('hook')]
+    LIM = CFG['limits']
+    if hk:
+        hd = hk[-1]['end'] - hk[0]['start']
+        row('Hook mở đầu 3–5 giây (trước logo)', hk[0]['start'] == 0 and LIM['hook_min_sec'] - 0.2 <= hd <= LIM['hook_max_sec'] + 0.4,
+            f'{hd:.1f} s, bắt đầu giây {hk[0]["start"]:.1f}', f"{LIM['hook_min_sec']:g}–{LIM['hook_max_sec']:g} s ở giây 0")
+        st = next((x for x in segs if x.get('extra') == 'intro'), None)
+        if (POST.get('intro') or {}).get('mode'):
+            row('Thẻ logo ngay sau hook', bool(st) and abs(st['start'] - hk[-1]['end']) < 0.1 and st['end'] <= 10.5,
+                f"{st['start']:.1f}–{st['end']:.1f} s" if st else 'thiếu', 'sau hook, xong trước giây 10')
+    else:
+        row('Hook mở đầu 3–5 giây (trước logo)', False, 'không có câu hook', 'có')
+    if POST.get('outro'):
+        o = tl.get('outro')
+        ok_o = bool(o) and abs((o['end'] - o['start']) - POST['outro']['sec']) < 0.15 and abs(o['end'] - tl['total']) < 0.15
+        okpix = False
+        if ok_o:
+            sl = o['slot']
+            png = os.path.join(R, '_qc_outro.png')
+            run(['ffmpeg', '-v', 'error', '-y', '-ss', f"{o['start'] + 4:.2f}", '-i', video, '-frames:v', '1', png])
+            from PIL import Image
+            im = Image.open(png).convert('RGB')
+            px = im.getpixel((sl['x'] + 2, sl['y'] + sl['h'] // 2))
+            okpix = px[0] > 180 and px[1] > 140 and px[2] < 150        # viền vàng của ô đề xuất
+            os.remove(png)
+        row('Khung đề xuất ở 10 giây cuối', ok_o and okpix, f"{o['start']:.1f}–{o['end']:.1f} s, ô đề xuất {'thấy' if okpix else 'KHÔNG thấy'}" if o else 'thiếu', f"{POST['outro']['sec']} s cuối, ô viền vàng")
+    # B-roll phủ đoạn kiến thức dài
+    byfile = {x['filename']: x for x in ep.items}
+    prev_claims = []
+    runs, cur = [], []
+    for sg in segs:
+        it = next((x for x in ep.items if x['kind'] == 'PODCAST' and x['entry'] == sg.get('entry')), None)
+        if it and it.get('claim') and not it.get('hook'):
+            cur.append(sg)
+        else:
+            if len(cur) >= LIM['knowledge_run']:
+                runs.append(cur)
+            cur = []
+    if len(cur) >= LIM['knowledge_run']:
+        runs.append(cur)
+    for rn in runs:
+        dur = sum(x['end'] - x['start'] for x in rn)
+        cov = sum(min(b_['d'], x['end'] - x['start']) for x in rn for b_ in x['broll']) / max(0.1, dur)
+        row(f"B-roll thực tế phủ đoạn kiến thức {rn[0]['entry']}–{rn[-1]['entry']}", cov >= LIM['knowledge_broll_cover'] - 0.05,
+            f'{cov:.0%} của {dur:.0f} s', f"≥ {LIM['knowledge_broll_cover']:.0%}")
     words_rows = []
     if a.asr:
         with tempfile.TemporaryDirectory() as td:
