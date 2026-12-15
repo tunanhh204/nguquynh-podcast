@@ -114,7 +114,7 @@ def podcast_prompt(l):
                 f"SPEAKER LOCK: {sp['name']} is the ONLY person who speaks. {other['name']} is the LISTENER: lips stay fully closed and completely still for the ENTIRE clip including the last second, "
                 f"no lip movement, no mouthing along, no open-mouth laugh; only a soft closed-mouth smile, slow blinking and a small nod. "
                 f"Animate speech only on {sp['name']}'s mouth, accurate Vietnamese lip-sync. Camera locked on tripod.\n\n{voice(sp)}\n\n{CFG['negative_podcast']}")
-    return (f"GENERATE ONE CONTINUOUS SINGLE-SPEAKER PODCAST CLIP. Landscape 16:9, {V['width']}×{V['height']}, {V['fps']} fps, full-bleed, one continuous take.\n\n"
+    return (f"GENERATE ONE CONTINUOUS ONE-PERSON PODCAST CLIP. Landscape 16:9, {V['width']}×{V['height']}, {V['fps']} fps, full-bleed, one continuous take.\n\n"
             f"{line_block(l['e'], l['text'])}\n\n"
             f"IDENTITY LOCK — HIGHEST PRIORITY: the only visible person and only speaker is {sp['identity']} Use {sp['ref']} as the sole identity reference and match its framing. "
             "Never exchange identities, faces, hairstyles, seats or clothing.\n\n"
@@ -138,17 +138,17 @@ def broll_prompt(b):
 
 # ---------------------------------------------------------------- dựng danh sách clip
 def build_items(S):
-    items, n = [], 0
+    items, n, N = [], 0, S['episode']
     for l in S['lines']:
         n += 1
         sp = CFG['speakers'][l['spk']]
-        items.append(dict(n=n, entry=l['e'], kind='PODCAST', shot=l['shot'], speaker=l['spk'], speaker_name=sp['name'],
+        items.append(dict(n=n, scene_id=f'T{N}_SCENE_{n:02d}', shot_id=f"t{N}_{l['e']}", entry=l['e'], kind='PODCAST', shot=l['shot'], speaker=l['spk'], speaker_name=sp['name'],
                           speaker_gender=sp['gender'], text=l['text'], spoken=l['text'], words=words(l['text']), seconds=secs(l['text']),
                           claim=bool(l.get('claim')), src=l.get('src', []), verification_note=l.get('note', ''),
                           filename=f"line_{n:03d}.mp4", prompt=podcast_prompt(l)))
         for k, b in enumerate(l.get('broll', []), 1):
             n += 1
-            items.append(dict(n=n, entry=f"{l['e']}-B{k}", kind='EVIDENCE', shot='', speaker='', speaker_name='',
+            items.append(dict(n=n, scene_id=f'T{N}_SCENE_{n:02d}', shot_id=f"t{N}_{l['e']}-B{k}", entry=f"{l['e']}-B{k}", kind='EVIDENCE', shot='', speaker='', speaker_name='',
                               text=(t := f"(B-roll, không lời) chèn từ cụm “{b.get('trigger', '')}” của câu {l['e']}"), spoken='', words=words(t),
                               seconds=b.get('seconds', 8), trigger_phrase=b.get('trigger'), parent_entry=l['e'], evidence_subject=b['subject'],
                               src=l.get('src', []), filename=f"line_{n:03d}.mp4", prompt=broll_prompt(b)))
