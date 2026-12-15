@@ -147,14 +147,14 @@ function view(x) {
   if (x.status === "running") return { cls: "running", cat: "run", tag: "Đang tạo" + (x.takeInfo ? " · bản " + x.takeInfo.done + "/" + x.takeInfo.total : x.runTries ? " · lần " + (x.runTries + 1) : ""), tc: "run" };
   if (x.status === "qc") return { cls: "qc", cat: "run", tag: "Đang kiểm duyệt", tc: "run" };
   if (x.status === "done" && ap) return x.grade === "cond" ? { cls: "cond", cat: "cond", tag: "Đạt có điều kiện · đã lưu", tc: "cond" }
-    : { cls: "done", cat: "pass", tag: (x.grade === "manual" ? "Duyệt tay" : "Đạt chuẩn") + " · đã lưu", tc: "pass" };
+    : { cls: "done", cat: "pass", tag: "Đã chọn · đã lưu", tc: "pass" };
   if (x.status === "done") return { cls: "below", cat: "fail", tag: x.grade === "unverified" ? "Đã lưu · CHƯA kiểm duyệt" : "Đã lưu · DƯỚI NGƯỠNG", tc: "below" };
   if (x.status === "fail") return { cls: "below", cat: "fail", tag: "Chưa đạt · " + ((x.versions || []).some((v) => v.saved) ? "bản thử trong kho" : "chưa lưu"), tc: "below" };
   if (x.status === "error") return { cls: "error", cat: "err", tag: "Lỗi", tc: "err" };
   if (x.status === "skipped") return { cls: "skipped", cat: "other", tag: "Bỏ qua", tc: "" };
   return { cls: "pending", cat: "other", tag: "", tc: "" };
 }
-const FLT = [["all", "Tất cả"], ["pass", "Đạt chuẩn"], ["cond", "Đạt có điều kiện"], ["rv", "Chờ chọn"], ["fail", "Chưa đạt"], ["run", "Đang tạo"], ["err", "Lỗi"]];
+const FLT = [["all", "Tất cả"], ["rv", "Chờ chọn"], ["pass", "Đã có clip"], ["run", "Đang tạo"], ["fail", "Chưa xong"], ["err", "Lỗi"]];   // v2.3.21: bỏ "Đạt có điều kiện" (không còn chấm điểm từ v2.3.14)
 
 function shotRow(x, k, running) {
   const pl = x.plan;
@@ -175,7 +175,7 @@ function render() {
   const running = !!(live && live.running), i = live ? live.i : 0;
   const done = items.filter((x) => x.status === "done" && PL.isApproved(x.grade)).length;
   $("pDone").textContent = done; $("pTotal").textContent = items.length;
-  document.querySelector(".pr-head .mut").lastChild.textContent = " câu đạt kiểm duyệt";
+  document.querySelector(".pr-head .mut").lastChild.textContent = " câu đã có clip";
   $("pBar").style.width = items.length ? (done / items.length) * 100 + "%" : "0%";
   const st = $("pState");
   const all = items.length && items.every((x) => (x.status === "done" && PL.isApproved(x.grade)) || x.status === "skipped");
@@ -192,8 +192,12 @@ function render() {
   const below = items.filter((x) => (x.status === "fail" || x.status === "done") && !PL.isApproved(x.grade)).length;
   $("bRedo").disabled = running || !below || !connected || !gateOk; $("bRedoTxt").textContent = "Làm lại câu dưới ngưỡng" + (below ? " (" + below + ")" : "");
   $("bVers").disabled = !cur || !(cur.versions || []).length;
-  $("bFinal").disabled = running || !all || !connected;
-  $("bFinal").title = all ? "Ghi _final_manifest.json để Podcast Studio dựng video" : "Chỉ bật khi MỌI câu đã đạt kiểm duyệt (đạt chuẩn / đạt có điều kiện / duyệt tay)";
+  $("bFinal").disabled = running || !done || !connected;
+  // v2.3.21: ước tính lượt tạo (credit) cho các câu chưa có clip
+  { const left = items.filter((x) => x.status !== "done" && x.status !== "skipped"), tk = Math.max(1, +((live && live.cfg && live.cfg.takes) || 5));
+    const lp = left.filter((x) => x.kind !== "EVIDENCE").length, le = left.length - lp;
+    $("pCost").hidden = !items.length;
+    $("pCost").textContent = left.length ? "Còn " + left.length + " câu · ước tính " + (lp * tk + le) + " lượt tạo (" + lp + " câu thoại × " + tk + " bản" + (le ? " + " + le + " dẫn chứng" : "") + ")" : "Mọi câu đã có clip · bấm 'Ghi danh sách cho hậu kỳ'"; }
   $("bRetry").disabled = running || !items.length || !connected || !gateOk;
   $("bStop").disabled = !running;
   $("bSkip").disabled = running || !items.length || !connected;

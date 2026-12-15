@@ -1,3 +1,16 @@
+# Podcast Studio · Vids Helper — v2.3.21
+
+## Gọn giao diện, nối với bộ hậu kỳ
+- Mặc định khổ ngang 16:9, 1080p (bản cũ "giữ nguyên trên Vids"; cài đặt cũ được chuyển một lần).
+- Tab Điều khiển: các nút phụ (đối chiếu, tạo lại câu này, thử 1 câu, lấy clip đang hiện, kiểm tra clip, làm lại câu chưa xong) gom vào mục gập "Công cụ khác".
+- Bỏ chữ còn sót từ thời chấm điểm: "câu đạt kiểm duyệt" → "câu đã có clip"; bộ lọc còn Tất cả / Chờ chọn / Đã có clip / Đang tạo / Chưa xong / Lỗi.
+- Dòng ước tính credit dưới thanh tiến độ: số câu còn lại × số bản mỗi câu (+ câu dẫn chứng).
+- Ghi `_manifest.json` vào thư mục của tập mỗi lần bạn chọn bản (và khi bấm "Ghi danh sách cho hậu kỳ"): bản đã chọn, prompt thật đã gửi (sau biến thể, nối khung), thời lượng, câu nguồn nối khung. Bước tiếp nhận hậu kỳ đọc file này.
+- Cài đặt: "Khổ, độ phân giải & thời lượng" lên đầu; "Kho lưu trữ tạm" và "Công cụ chẩn đoán" gập lại.
+- Không đổi cách bấm nút, dán prompt, tải clip trên Google Vids.
+
+---
+
 # Podcast Studio · Vids Helper — v2.3.20
 
 ## Không còn dính phiên cũ sang ngày sau

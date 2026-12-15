@@ -239,3 +239,14 @@ input:focus,select:focus,textarea:focus{outline:0;border-color:var(--acc);box-sh
 .sn{border:1px solid var(--line);background:var(--card2);color:var(--mut);border-radius:99px;padding:5px 12px;font:600 var(--fs-sm)/1.3 var(--font);cursor:pointer}
 .sn:hover{color:var(--tx)}.sn.on{background:var(--soft);color:var(--acc2);border-color:var(--acc)}
 .sg[hidden]{display:none}
+
+/* v2.3.21: nút phụ gom vào "Công cụ khác", thẻ gập trong Cài đặt, dòng ước tính credit */
+.more{margin-top:10px;border-top:1px solid var(--line)}
+.more>summary,.fold>summary{list-style:none;cursor:pointer;user-select:none}
+.more>summary::-webkit-details-marker,.fold>summary::-webkit-details-marker{display:none}
+.more>summary{display:flex;align-items:center;gap:8px;padding:10px 2px 2px;font-size:var(--fs-sm);font-weight:600;color:var(--tx2)}
+.more>summary::before,.fold>summary h3::before{content:"▸";display:inline-block;transition:transform var(--t) var(--ease);color:var(--mut)}
+.more[open]>summary::before,.fold[open]>summary h3::before{transform:rotate(90deg)}
+.fold>summary h3{margin:0}
+.fold[open]>summary h3{margin-bottom:14px}
+.cost{margin-top:4px;color:var(--tx2)}

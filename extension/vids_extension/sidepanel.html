@@ -36,11 +36,12 @@
 
 <section class="card progress">
   <div class="pr-head">
-    <div><b id="pDone">0</b><span class="mut"> / <span id="pTotal">0</span> câu hoàn tất</span></div>
+    <div><b id="pDone">0</b><span class="mut"> / <span id="pTotal">0</span> câu đã có clip</span></div>
     <span id="pState" class="chip idle">Đang rảnh</span>
   </div>
   <div class="bar"><div id="pBar"></div></div>
   <div id="pNow" class="mut small">Chưa nạp prompts.json</div>
+  <div id="pCost" class="mut small cost" hidden></div>
 </section>
 
 <nav class="tabs">
@@ -68,6 +69,8 @@
     <button id="bRetry" class="btn"><svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>Tiếp tục / Thử lại</button>
     <button id="bSkip" class="btn"><svg viewBox="0 0 24 24"><polygon points="5 4 15 12 5 20 5 4"/><line x1="19" y1="5" x2="19" y2="19"/></svg>Bỏ qua</button>
   </div>
+  <details class="more" id="moreTools">
+    <summary>Công cụ khác</summary>
   <div class="btnrow">
     <button id="bAudit" class="btn sm" title="So clip có sẵn trong thư mục với kịch bản (cỡ cảnh, người nói, lời thoại): khớp thì giữ, kịch bản đã đổi thì đánh dấu tạo lại. Không phân tích nội dung video."><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Đối chiếu clip có sẵn với kịch bản</button>
     <button id="bRegen" class="btn sm" title="Tạo lại câu đang chọn dù đã có file; bản mới ghi đè file cũ"><svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>Tạo lại câu này</button>
@@ -75,24 +78,40 @@
     <button id="bGrab" class="btn sm"><svg viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>Lấy clip đang hiện</button>
     <button id="bCheck" class="btn sm"><svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>Kiểm tra clip</button>
   </div>
+    <div class="btnrow">
+    <button id="bRedo" class="btn sm" title="Tạo lại mọi câu chưa đạt / dưới ngưỡng, tự đổi chiến lược đã thất bại; bản cũ vẫn giữ trong kho"><svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg><span id="bRedoTxt">Làm lại câu dưới ngưỡng</span></button>
+    </div>
+  </details>
 
   <div class="bgwrap">
     <div class="tip" id="bgTip">Giúp Google Vids tiếp tục tạo khi bạn chuyển tab hoặc che cửa sổ của nó. Chrome sẽ hỏi chia sẻ tab Google Vids một lần - sau đó chỉ cần bấm Chạy.</div>
     <button id="bBg" class="btn bg"><svg viewBox="0 0 24 24"><path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19m-6.72-1.07a3 3 0 1 1-4.24-4.24"/><line x1="1" y1="1" x2="23" y2="23"/></svg><span id="bgTxt">Bật chạy nền</span></button>
   </div>
 
-  <div class="list-h"><span>Danh sách câu</span><span class="mut small" id="legend"><i class="lg pass"></i>đạt chuẩn <i class="lg cond"></i>đạt ĐK <i class="lg below"></i>chưa đạt <i class="lg err"></i>lỗi</span></div>
+  <div class="list-h"><span>Danh sách câu</span><span class="mut small" id="legend"><i class="lg pass"></i>đã có clip <i class="lg cond"></i>chờ chọn <i class="lg below"></i>chưa xong <i class="lg err"></i>lỗi</span></div>
   <div id="filters" class="filters" role="tablist" aria-label="Lọc câu"></div>
   <div class="btnrow acts">
-    <button id="bRedo" class="btn sm" title="Tạo lại mọi câu chưa đạt / dưới ngưỡng, tự đổi chiến lược đã thất bại; bản cũ vẫn giữ trong kho"><svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg><span id="bRedoTxt">Làm lại câu dưới ngưỡng</span></button>
     <button id="bVers" class="btn sm" title="So sánh các phiên bản đã tạo của câu đang chọn và chọn bản tốt nhất"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M10 9l5 3-5 3z"/></svg>Xem 5 bản đã tạo</button>
-    <button id="bFinal" class="btn sm" title="Chỉ bật khi mọi câu đã đạt kiểm duyệt"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>Chốt danh sách tổng hợp</button>
+    <button id="bFinal" class="btn sm" title="Ghi _manifest.json (bản đã chọn, prompt thật đã gửi) vào thư mục của tập cho bước hậu kỳ"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>Ghi danh sách cho hậu kỳ</button>
   </div>
   <div id="list" class="list"><div class="empty">Chưa có câu nào.</div></div>
 </div>
 
 <!-- ============ CÀI ĐẶT ============ -->
 <div class="pane" id="pane-set">
+  <section class="sg" data-g="1">
+  <div class="card">
+    <h3>Khổ, độ phân giải &amp; thời lượng clip</h3>
+    <div class="two">
+      <label class="fld">Khổ video
+        <select id="sOri"><option value="landscape">Khổ ngang (16:9)</option><option value="portrait">Khổ dọc (9:16)</option><option value="keep">Giữ nguyên trên Vids</option></select></label>
+      <label class="fld">Độ phân giải
+        <select id="sRes"><option value="720p">720p</option><option value="1080p">1080p</option><option value="keep">Giữ nguyên trên Vids</option></select></label>
+    </div>
+    <label class="fld">Thời lượng clip
+      <select id="sDur"><option value="auto">Tự chọn theo từng câu</option><option value="off">Giữ mặc định của Veo</option></select></label>
+  </div>
+  </section>
   <section class="sg" data-g="0">
   <div class="card">
     <h3>Ảnh khung đầu theo cỡ cảnh</h3>
@@ -137,19 +156,6 @@
     <p class="mut small">Extension <b>không tự chia cỡ cảnh</b>. Mỗi câu trong prompts.json phải ghi rõ <code>"shot": "wide"</code> (toàn cảnh) hoặc <code>"shot": "close"</code> (cận cảnh người nói); thiếu thì báo lỗi, không tạo. Muốn đổi một câu: tab <b>Điều khiển</b> → chọn cỡ cảnh ngay dưới câu đó. Câu dẫn chứng tạo từ chữ, không dùng ảnh.</p>
   </div>
   </section>
-  <section class="sg" data-g="1">
-  <div class="card">
-    <h3>Khổ, độ phân giải &amp; thời lượng clip</h3>
-    <div class="two">
-      <label class="fld">Khổ video
-        <select id="sOri"><option value="landscape">Khổ ngang (16:9)</option><option value="portrait">Khổ dọc (9:16)</option><option value="keep">Giữ nguyên trên Vids</option></select></label>
-      <label class="fld">Độ phân giải
-        <select id="sRes"><option value="720p">720p</option><option value="1080p">1080p</option><option value="keep">Giữ nguyên trên Vids</option></select></label>
-    </div>
-    <label class="fld">Thời lượng clip
-      <select id="sDur"><option value="auto">Tự chọn theo từng câu</option><option value="off">Giữ mặc định của Veo</option></select></label>
-  </div>
-  </section>
   <section class="sg" data-g="2">
   <div class="card">
     <h3>Chờ &amp; chạy song song</h3>
@@ -187,18 +193,18 @@
   <div class="card">
     <h3>Thư mục lưu clip</h3>
     <label class="fld">Thư mục con trong Downloads<input type="text" id="tFolder" value="PodcastVideo" readonly disabled title="Tên thư mục cố định: PodcastVideo"></label>
-    <p class="mut small">Clip lưu thành <code>line_001.mp4</code>, <code>line_002.mp4</code>... Trong Podcast Studio chọn đúng thư mục này rồi tích “Tự nhận clip mới”.</p>
+    <p class="mut small">Clip lưu thành <code>PodcastVideo/TAPn/line_001.mp4</code>, <code>line_002.mp4</code>... kèm <code>_manifest.json</code> (bản đã chọn, prompt thật đã gửi). Gửi nguyên thư mục <code>TAPn</code> cho bước hậu kỳ.</p>
   </div>
-  <div class="card">
-    <h3>Kho lưu trữ tạm</h3>
+  <details class="card fold"><summary><h3>Kho lưu trữ tạm</h3></summary>
+    
     <p class="mut small">Mọi phiên bản clip (kể cả bản thử, bản bị loại) được lưu trong extension, không mất khi chuyển tab, đóng panel hay khởi động lại Chrome. Chỉ bản được duyệt mới ghi ra thư mục Downloads.</p>
     <div id="vaultInfo" class="mut small">Đang đọc kho…</div>
     <div class="btnrow"><button id="bVaultRefresh" class="btn sm">Làm mới</button><button id="bVaultClear" class="btn sm danger">Xóa toàn bộ kho</button></div>
-  </div>
+  </details>
   </section>
   <section class="sg" data-g="5">
-  <div class="card">
-    <h3>Công cụ chẩn đoán</h3>
+  <details class="card fold"><summary><h3>Công cụ chẩn đoán</h3></summary>
+    
     <p class="mut small">Khi tool bấm sai nút, bấm một nút dưới rồi gửi kết quả để chỉnh lại. "Tự kiểm tra cài đặt" thử đổi thời lượng / khổ / độ phân giải rồi trả lại như cũ, chỉ cần bấm 1 lần (mất ~20 giây).</p>
     <div class="btnrow">
       <button id="bDiag" class="btn sm">Chẩn đoán trang</button>
@@ -206,7 +212,7 @@
       <button id="bTest" class="btn sm">Tự kiểm tra cài đặt</button>
     </div>
     <textarea id="diagOut" class="diag" readonly placeholder="Kết quả chẩn đoán sẽ hiện ở đây (tự copy)."></textarea>
-  </div>
+  </details>
   </section>
 </div>
 

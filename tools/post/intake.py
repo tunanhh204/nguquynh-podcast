@@ -102,6 +102,8 @@ def main():
     ap.add_argument('--only', type=int, nargs='*')
     a = ap.parse_args()
     ep = Episode(a.episode)
+    mpath = os.path.join(ep.clips, '_manifest.json')          # extension v2.3.21+: bản đã chọn, prompt thật đã gửi
+    man = {l['n']: l for l in json.load(open(mpath, encoding='utf-8')).get('lines', [])} if os.path.exists(mpath) else {}
     done, todo = {}, []
     for it in ep.items:
         if a.only and it['n'] not in a.only:
@@ -117,6 +119,12 @@ def main():
         print(f"→ {it['filename']} ({it['entry']})", flush=True)
         rec = check_clip(ep, it)
         rec['mtime'] = os.path.getmtime(ep.clip(it))
+        if it['n'] in man:
+            m = man[it['n']]
+            rec['take'] = {k: m.get(k) for k in ('version', 'attempt', 'takes', 'variant', 'chain_from', 'seconds', 'prompt_sent')}
+            if m.get('text') and m['text'].strip() != it['text'].strip():
+                rec['issues'].append('extension đã tạo clip theo lời khác với kịch bản hiện tại (kịch bản đã sửa sau khi tạo?)')
+                rec['pass'] = False
         json.dump(rec, open(os.path.join(ep.work, 'intake', it['filename'] + '.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
         done[it['filename']] = rec
         print({True: '   ĐẠT', False: '   LỖI: ', None: '   CHƯA RÕ: '}[rec['pass']] + '; '.join(rec['issues'] + rec.get('warnings', [])), flush=True)

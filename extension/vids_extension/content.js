@@ -23,7 +23,7 @@
     busy: /đang tạo|generating|creating|đang xử lý|processing|đang chuẩn bị|in progress/i,
   };
   const CLICKABLE = "button,[role=button],[role=tab],[role=menuitem],[role=option],[role=combobox],[role=listitem],[role=radio],a";
-  const DEF = { imageMode: "first", chain: "same", adopt: true, episode: "", sessionHours: 8, durMode: "auto", timeoutSec: 300, gapMs: 2000, folder: "PodcastVideo", concurrency: 5, orient: "keep", res: "keep", fmtV: 2,
+  const DEF = { imageMode: "first", chain: "same", adopt: true, episode: "", sessionHours: 8, durMode: "auto", timeoutSec: 300, gapMs: 2000, folder: "PodcastVideo", concurrency: 5, orient: "landscape", res: "1080p", fmtV: 3,
     qc: false, qcRetries: 3, qcForever: true, takes: 5, reviewRounds: 3, qcMin: 95, qcCond: 85, qcStrict: false, qcKeep: false, qcVideo: false, aSide: "L",
     };   // shot*: tự chia cỡ cảnh (toàn / trung / cận) cho từng câu   // qc*: rà soát chất lượng clip trước khi tải   // Google Vids: chạy tối đa 5 prompt cùng lúc
 
@@ -803,6 +803,20 @@
   }
 
   // Ghi clip ra đĩa và CHỈ trả về khi Chrome báo file đã nằm trên đĩa.
+  // v2.3.21: danh sách clip đã chọn cho bước hậu kỳ: bản nào, prompt thật đã gửi, biến thể, nối khung từ câu nào
+  async function writeManifest() {
+    const lines = S.items.map((x) => {
+      const v = (x.versions || []).find((q) => q.id === x.pickedVid) || null;
+      return { n: x.n, entry: x.entry || "", scene_id: x.scene_id || "", kind: x.kind, speaker: x.speaker || "", shot: x.kind === "EVIDENCE" ? "" : (x.shotSel || (x.plan && x.plan.shot) || ""),
+        status: x.status || "pending", file: x.file ? String(x.file).split(/[\\/]/).pop() : "", version: x.pickedVid || "", attempt: v ? v.a : 0,
+        takes: (x.versions || []).length, variant: v ? v.vn || 0 : 0, chain_from: v ? v.ch || 0 : 0, slot: v ? v.slot : "", seconds: v ? v.sec : (x.secUsed || x.seconds || 0),
+        prompt_sent: v ? v.p || "" : "", text: x.text };
+    });
+    const man = { ver: "2.3.21", proj: S.proj, episode: S.cfg.episode || "", at: new Date().toISOString(), cfg: { orient: S.cfg.orient, res: S.cfg.res, takes: S.cfg.takes, chain: S.cfg.chain }, lines };
+    const r = await bg({ type: "note", base: "_manifest", overwrite: true, text: JSON.stringify(man, null, 1) });
+    if (!r.ok) throw new Error(r.err);
+    return { have: lines.filter((l) => l.file).length, total: lines.length };
+  }
   async function commitClip(got, n) {
     const base = "line_" + String(n).padStart(3, "0");
     const since = new Date(Date.now() - 1500).toISOString();
@@ -849,7 +863,8 @@
     { const P0 = it._parent || it; P0.attempt = (P0.attempt || 0) + 1; it.attempt = P0.attempt; }
     const ts = Date.now(), id = (S.proj || "p") + "_" + String(it.n).padStart(3, "0") + "_" + it.attempt + "_" + ts.toString(36);
     const st = (it.strategy && it.strategy.id) || "base";
-    const v = { id, a: it.attempt, ts, st, shot: it.sentShot || (it.plan && it.plan.shot) || "", slot: it.sentSlot || it.imgSlot || "", saved: false, disk: false, g: "qc", s: null, c: [] };
+    const v = { id, a: it.attempt, ts, st, shot: it.sentShot || (it.plan && it.plan.shot) || "", slot: it.sentSlot || it.imgSlot || "", saved: false, disk: false, g: "qc", s: null, c: [],
+      p: it.sent || "", vn: it.varN || 0, ch: it.chainFrom || 0, sec: it.secUsed || it.seconds || 0 };   // v2.3.21: prompt thật đã gửi, biến thể, nối khung (cho manifest)
     (it.versions = it.versions || []).push(v);
     if (got && got.blob) {
       const meta = Object.assign({ id, proj: S.proj, n: it.n, attempt: it.attempt, ts, prompt: it.sent || "", hint: it.hint || "", strategy: st, shot: v.shot, slot: v.slot,
@@ -1319,7 +1334,7 @@
       const k = S.items.findIndex((x) => x.status !== "done" && x.status !== "skipped" && x.status !== "review");
       S.i = k < 0 ? Math.max(0, S.items.length - 1) : k; persist();
       const fin = finalState();
-      if (S.items.length && fin.ok) log("✔ Tất cả câu đã ĐẠT kiểm duyệt. Bấm 'Chốt danh sách tổng hợp' rồi sang Podcast Studio dựng video.");
+      if (S.items.length && fin.ok) log("✔ Tất cả câu đã ĐẠT kiểm duyệt. Bấm 'Ghi danh sách cho hậu kỳ' rồi gửi thư mục tập cho bước hậu kỳ.");
       else if (S.items.length) log("⚠ Chạy xong lượt này nhưng CHƯA thể tổng hợp: " + fin.why);
     } finally { S.running = false; render(); }
   }
@@ -1464,7 +1479,8 @@
             return restoreImgs(d);
           }
         }
-        if (!S.cfg.fmtV) { S.cfg.orient = "keep"; S.cfg.res = "keep"; S.cfg.fmtV = 2; }   // bản cũ ép 720p/ngang mỗi câu: chuyển về "giữ nguyên cài đặt trên Vids"
+        if (!S.cfg.fmtV) { S.cfg.orient = "keep"; S.cfg.res = "keep"; S.cfg.fmtV = 2; }
+        if (S.cfg.fmtV < 3) { S.cfg.orient = "landscape"; S.cfg.res = "1080p"; S.cfg.fmtV = 3; }   // v2.3.21: series podcast mặc định ngang 16:9, 1080p   // bản cũ ép 720p/ngang mỗi câu: chuyển về "giữ nguyên cài đặt trên Vids"
         // v2.0: dữ liệu từ bản 1.9 chưa có xếp loại -> suy từ điểm QC cũ; chưa có kết quả rà soát JSON -> rà soát lại ngay
         S.items.forEach((x) => { if (x.status === "done" && !x.grade) x.grade = x.qc ? (x.qc.v !== "fail" && x.qc.s >= qcMinScore() ? "pass" : "fail") : "unverified"; });
         if (!S.review && S.items.length) { S.review = PV.review(S.items.map(rawOf)); S.cast = (S.review.info && S.review.info.cast) || {}; S.reviewAck = S.review.ok && !S.review.warnings.length; }
@@ -1564,7 +1580,7 @@
         logReview();
         if (!arr.every((x) => x && typeof x === "object")) { S.items = []; persist(); render(); return {}; }
         S.items = arr.map((x) => ({ n: x.n, text: x.text, prompt: x.prompt, seconds: x.seconds, speaker: x.speaker, words: x.words, spoken: x.spoken, kind: x.kind || "PODCAST", status: "pending",
-          take_target: Math.min(4, Math.max(1, +x.take_target || 1)), is_peak: !!x.is_peak, shot_id: x.shot_id || "",   // v4: beat đỉnh nhiều take
+          take_target: Math.min(4, Math.max(1, +x.take_target || 1)), is_peak: !!x.is_peak, shot_id: x.shot_id || "", scene_id: x.scene_id || "", entry: x.entry || "", filename: x.filename || "",   // v4: beat đỉnh nhiều take
           intensity: +x.intensity || 0, shotSel: ({ wide: "wide", mcu: "close", cu: "close", mid: "close", close: "close" })[String(x.shot || "").toLowerCase()] || "" }));       // cường độ cảm xúc + cỡ cảnh app đã chọn (nếu có)
         S.items.forEach((x) => { if (!(+x.seconds > 0)) x.seconds = 0; x.speaker = x.kind === "EVIDENCE" ? x.speaker : (String(x.speaker || "").trim().toUpperCase() || x.speaker); });
         S.proj = projId(S.items);
@@ -1613,11 +1629,13 @@
         vaultPatch(msg.vid, { picked: true, disk: true, path: r.path });
         it.pickedVid = msg.vid; it.file = r.path; it.size = r.size; it.how = "vault"; it.status = "done"; it.grade = v && v.g === "pass" ? "pass" : "manual"; it.err = ""; it.stopReason = "";
         log("✔ Câu " + it.n + ": bạn đã chọn tay bản #" + (v ? v.a : "?") + (v && v.s != null ? " (" + v.s + "/100)" : "") + " → " + String(r.path).split(/[\\/]/).slice(-2).join("/"));
-        persist(); render(); return {};
+        persist(); render(); writeManifest().catch((e) => log("⚠ Chưa ghi được _manifest.json: " + e.message)); return {};
       }
-      case "finalize": {         // v2.0: chỉ khi MỌI câu đã đạt mới ghi danh sách tổng hợp cho Podcast Studio
+      case "finalize": {         // v2.3.21: ghi _manifest.json bất cứ lúc nào (bước tiếp nhận hậu kỳ đọc file này); _final_manifest.json chỉ khi mọi câu đã xong
+        const m = await writeManifest();
+        log("✔ Đã ghi " + dirShown() + "/_manifest.json: " + m.have + "/" + m.total + " câu đã có clip.");
         const f = finalState();
-        if (!f.ok) throw new Error("Chưa thể tổng hợp: " + f.why + ".");
+        if (!f.ok) { log("ℹ Chưa ghi _final_manifest.json: " + f.why + "."); return {}; }
         const man = { ver: "2.0.0", proj: S.proj, at: new Date().toISOString(), folder: S.cfg.folder,
           lines: S.items.map((x) => ({ n: x.n, status: x.status, grade: x.grade, score: x.qc ? x.qc.s : null, file: x.file ? x.file.split(/[\\/]/).pop() : "", version: x.pickedVid || "" })) };
         const r = await bg({ type: "note", base: "_final_manifest", text: JSON.stringify(man, null, 1) });

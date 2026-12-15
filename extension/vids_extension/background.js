@@ -22,7 +22,7 @@ const WANT = new Map();   // url -> tên file mong muốn cho lệnh 'dl'
 chrome.downloads.onDeterminingFilename.addListener((item, suggest) => {
   const base = (item.filename || "").split(/[\\/]/).pop();
   const want = WANT.get(item.url) || WANT.get(item.finalUrl);
-  if (want) { WANT.delete(item.url); suggest({ filename: want, conflictAction: /\.mp4$/i.test(want) ? "overwrite" : "uniquify" }); return; }   // lệnh 'dl': giữ đúng tên đã yêu cầu
+  if (want) { WANT.delete(item.url); suggest({ filename: want, conflictAction: /\.mp4$|\/_manifest\.json$/i.test(want) ? "overwrite" : "uniquify" }); return; }   // lệnh 'dl': giữ đúng tên đã yêu cầu
   const m = base.match(/PodcastStudio_(line_\d+)[^.\\/]*\.(mp4|webm|mov)$/i);   // v2.3.11: nhận mọi biến thể tên (có " (1)", dấu cách...), luôn đặt lại đúng line_NNN.ext và GHI ĐÈ nếu trùng
   if (!m) return false;                       // không phải file của mình -> không can thiệp
   getFolder().then((f) => suggest({ filename: f + "/" + m[1] + "." + m[2].toLowerCase(), conflictAction: "overwrite" }));
@@ -88,7 +88,7 @@ chrome.runtime.onMessage.addListener((msg, _s, sendResponse) => {
   if (msg.type === "note") {   // v4.3: ghi chú nhỏ cho Podcast Studio (vd. Vids từ chối do điều khoản) vào cùng thư mục clip
     const url = "data:application/json;base64," + btoa(unescape(encodeURIComponent(msg.text || "{}")));
     getFolder().then((f) => (WANT.set(url, f + "/" + msg.base + ".json"), chrome.downloads.download(
-      { url, filename: f + "/" + msg.base + ".json", conflictAction: "uniquify", saveAs: false },
+      { url, filename: f + "/" + msg.base + ".json", conflictAction: msg.overwrite ? "overwrite" : "uniquify", saveAs: false },
       (id) => sendResponse(chrome.runtime.lastError ? { ok: false, err: chrome.runtime.lastError.message } : { ok: true, id }))));
     return true;
   }

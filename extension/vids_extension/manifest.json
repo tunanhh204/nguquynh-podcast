@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Podcast Studio - Vids Helper",
-  "version": "2.3.20",
+  "version": "2.3.21",
   "description": "Side Panel tự động tạo hàng loạt clip Veo trong Google Vids, rà soát prompts.json trước khi tạo, kiểm duyệt từng clip (khẩu hình, giọng, người nghe, đứng hình, cỡ cảnh...), lưu mọi phiên bản vào kho tạm và tự đổi chiến lược khi lỗi lặp.",
   "icons": { "16": "icons/icon16.png", "32": "icons/icon32.png", "48": "icons/icon48.png", "128": "icons/icon128.png" },
   "action": {
