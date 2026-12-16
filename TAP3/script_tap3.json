@@ -1,0 +1,708 @@
+{
+ "episode": 3,
+ "title": "Nghề nấu mật và bí quyết xưa",
+ "summary": "Theo chân nghề nấu mật mía xứ Nghệ: các công đoạn, dấu hiệu mật đạt và kinh nghiệm của người thợ.",
+ "sources": [
+  {
+   "id": 1,
+   "publisher": "Báo Nghệ An (baonghean.vn)",
+   "title": "Thơm mật mía Thọ Sơn",
+   "url": "https://baonghean.vn/thom-mat-mia-tho-son-123675.html",
+   "accessed": "2026-12-16",
+   "supports": "Đăng 17/12/2016, xã Thọ Sơn, Anh Sơn, Nghệ An: ép mía (trước đây bằng tay và sức trâu bò, nay bằng máy); đun nước mía trong chảo lớn, giữ lửa ổn định (lửa to mật cháy, lửa nhỏ keo mật lâu), đảo đều tay, vớt bọt; thường mất 5–6 tiếng để cô đặc thành mật."
+  },
+  {
+   "id": 2,
+   "publisher": "Báo Nghệ An (baonghean.vn)",
+   "title": "Làng mật mía vào vụ Tết",
+   "url": "https://baonghean.vn/lang-mat-mia-vao-vu-tet-126521.html",
+   "accessed": "2026-12-16",
+   "supports": "Đăng 07/01/2017, làng Găng, Nghĩa Hưng, Nghĩa Đàn, Nghệ An: ép bằng máy rồi lọc 3 lần cho nước mía trong; lửa to mật trào và cháy đen, lửa nhỏ mất nhiều thời gian; vớt bọt; mật đạt là 'sánh mịn, đặc, thơm, màu vàng cánh dán'; người thợ hơn 30 năm nghề nhấn mạnh phải làm cẩn thận từ chọn giống đến nấu."
+  },
+  {
+   "id": 3,
+   "publisher": "Báo Nông nghiệp và Môi trường (nongnghiepmoitruong.vn)",
+   "title": "Mùa nấu mật mía cuối năm",
+   "url": "https://nongnghiepmoitruong.vn/mua-nau-mat-mia-cuoi-nam-d255510.html",
+   "accessed": "2026-12-16",
+   "supports": "Đăng 10/01/2020, xã Giang Sơn Đông, Đô Lương, Nghệ An: nghề có khoảng 70–80 năm, 150 hộ; nấu bằng chảo gang, mỗi chảo ít nhất 4 giờ, mỗi lò 3–4 chảo; 2 tấn mía nấu được 200 kg mật mỗi ngày; giữ lửa đều; vớt bọt đen bằng vợt lưới vải màn; mật 'đặc quẹo, sánh mịn', màu cánh gián; chỉ trồng giống Tân Đại Đường vì cây cứng, ít đổ, nhiều nước ngọt."
+  },
+  {
+   "id": 4,
+   "publisher": "Báo Hà Tĩnh (baohatinh.vn)",
+   "title": "Cận cảnh quy trình làm mật mía ở làng nghề nổi tiếng Hà Tĩnh",
+   "url": "https://baohatinh.vn/can-canh-quy-trinh-lam-mat-mia-o-lang-nghe-noi-tieng-ha-tinh-post203319.html",
+   "accessed": "2026-12-16",
+   "supports": "Đăng 11/12/2020, Hà Tĩnh (tỉnh liền kề, dùng đối chiếu): máy ép 3–4 tấn mía/ngày cho khoảng 300 lít mật; nước mía sền sệt chuyển nâu vàng thì xong; lắng cặn, nấu tiếp cho sánh; để nguội khoảng 3 giờ rồi đóng chai; mật cháy có màu đen và không thơm."
+  },
+  {
+   "id": 5,
+   "publisher": "MDPI – Foods (qua PubMed Central)",
+   "title": "Formation of Volatile and Aroma Compounds during the Dehydration of Membrane-Clarified Sugarcane Juice to Non-Centrifugal Sugar",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8303542",
+   "accessed": "2026-12-16",
+   "supports": "Công bố 05/07/2021: đường/mật không ly tâm được làm bằng cách cho nước mía bay hơi (evaporation/dehydration); độ Brix tăng dần theo quá trình (khoảng 45 °Bx rồi 65 °Bx dạng siro) — chỉ dùng ý chung 'nước bay hơi nên nước mía đặc dần', không dùng con số."
+  },
+  {
+   "id": 6,
+   "publisher": "VnExpress",
+   "title": "Vị ngọt đậm đà từ mật mía",
+   "url": "https://vnexpress.net/thoi-su/vi-ngot-dam-da-tu-mat-mia-3544063.html",
+   "accessed": "2026-12-16",
+   "supports": "Đăng 22/02/2017: mật mía từng phổ biến ở miền Trung, trong đó có Nghệ An; nấu nhiều giai đoạn, liên tục vớt bọt, lọc cặn; thành phẩm lỏng vừa phải, vàng nâu óng ánh."
+  }
+ ],
+ "lines": [
+  {
+   "part": "HOOK – trước logo",
+   "e": "0.1",
+   "spk": "B",
+   "shot": "close",
+   "claim": false,
+   "hook": true,
+   "gaze": "camera",
+   "tone": "tò mò, hạ giọng như kể chuyện bí mật",
+   "text": "Cả chảo nước mía… nấu xong chỉ còn một chút. Phần còn lại đi đâu?",
+   "note": "Câu hỏi gây tò mò, không nêu số liệu; được trả lời ở phần 3."
+  },
+  {
+   "part": "PHẦN 1 – MỞ ĐẦU",
+   "e": "1.1",
+   "spk": "A",
+   "shot": "wide",
+   "claim": false,
+   "tone": "ấm áp, tươi, như chào bạn bè",
+   "text": "Chào các bạn, mình là Bách. Đây là tập ba của Chuyện kể từ vị ngọt quê hương nhé!",
+   "note": "Lời chào mở đầu."
+  },
+  {
+   "e": "1.2",
+   "spk": "B",
+   "shot": "wide",
+   "claim": false,
+   "tone": "vui, nghiêng đầu về phía Bách",
+   "text": "Còn mình là Lan! Anh Bách ơi, câu hỏi lúc nãy là sao thế?",
+   "note": "Nối về hook."
+  },
+  {
+   "e": "1.3",
+   "spk": "A",
+   "shot": "close",
+   "claim": false,
+   "tone": "mỉm cười, úp mở",
+   "text": "Hôm nay mình vào tận gian bếp nấu mật xứ Nghệ để trả lời đấy.",
+   "note": "Dẫn vào chủ đề."
+  },
+  {
+   "e": "1.3b",
+   "spk": "B",
+   "shot": "close",
+   "claim": false,
+   "tone": "vui, bất ngờ",
+   "text": "Ồ, hấp dẫn đấy!",
+   "note": "Câu đáp ngắn, không chứa dữ kiện."
+  },
+  {
+   "e": "1.4",
+   "spk": "B",
+   "shot": "close",
+   "claim": false,
+   "tone": "háo hức",
+   "text": "Ôi, nghe thích quá! Đi thôi anh!",
+   "note": "Câu đáp ngắn."
+  },
+  {
+   "part": "PHẦN 2 – LÒ MẬT XỨ NGHỆ",
+   "e": "2.1",
+   "spk": "A",
+   "shot": "close",
+   "claim": true,
+   "src": [
+    3
+   ],
+   "tone": "kể chuyện, chậm rãi, nhấn 'bảy tám chục năm'",
+   "text": "Ở xã Giang Sơn Đông, huyện Đô Lương, nghề nấu mật đã có chừng bảy mươi, tám mươi năm rồi đấy.",
+   "note": "Nguồn [3]: nghề có khoảng 70–80 năm.",
+   "broll": [
+    {
+     "trigger": "Giang Sơn Đông",
+     "view": "wide",
+     "subject": "Cinematic documentary footage, natural light, handheld, authentic rural Vietnam, no people looking at camera, no text. Wide establishing shot of a rural village in central Vietnam in the cold morning, smoke rising from a brick furnace chimney beside a sugarcane field.",
+     "seconds": 5
+    },
+    {
+     "trigger": "nghề nấu mật",
+     "view": "action",
+     "subject": "Cinematic documentary footage, natural light, handheld, authentic rural Vietnam, no people looking at camera, no text. A worker feeding firewood into a traditional brick furnace under a wide iron pan, flames glowing.",
+     "seconds": 5
+    }
+   ]
+  },
+  {
+   "e": "2.1b",
+   "spk": "B",
+   "shot": "close",
+   "claim": false,
+   "tone": "ngạc nhiên",
+   "text": "Lâu thế cơ à?",
+   "note": "Câu đáp ngắn, không chứa dữ kiện."
+  },
+  {
+   "e": "2.2",
+   "spk": "B",
+   "shot": "close",
+   "claim": true,
+   "src": [
+    3
+   ],
+   "tone": "ngạc nhiên thích thú",
+   "text": "Em đọc thấy có tới một trăm năm mươi hộ làm nghề này luôn.",
+   "note": "Nguồn [3]: 150 hộ ở hai xóm Phương Đông và Nam Tân.",
+   "broll": [
+    {
+     "trigger": "một trăm năm mươi hộ",
+     "view": "wide",
+     "subject": "Cinematic documentary footage, natural light, handheld, authentic rural Vietnam, no people looking at camera, no text. Wide view of a village lane with several small sugarcane molasses sheds, thin smoke from each chimney, early morning.",
+     "seconds": 6
+    }
+   ]
+  },
+  {
+   "e": "2.3",
+   "spk": "A",
+   "shot": "close",
+   "claim": true,
+   "src": [
+    1,
+    3
+   ],
+   "tone": "giải thích dễ hiểu, gật gù",
+   "text": "Đúng rồi. Mía chặt về là ép lấy nước. Ngày xưa ép bằng sức trâu bò, giờ thì dùng máy.",
+   "note": "Nguồn [1]: trước đây ép tay và sức trâu bò, nay ép máy; [3]: ép bằng máy.",
+   "broll": [
+    {
+     "trigger": "Mía chặt về",
+     "view": "action",
+     "subject": "Cinematic documentary footage, natural light, handheld, authentic rural Vietnam, no people looking at camera, no text. A farmer cutting ripe sugarcane stalks with a machete in a field, leaves rustling, low morning sun.",
+     "seconds": 5
+    },
+    {
+     "trigger": "sức trâu bò",
+     "view": "wide",
+     "subject": "Cinematic documentary footage, natural light, handheld, authentic rural Vietnam, no people looking at camera, no text. A water buffalo walking in a circle turning a traditional wooden cane press in a rural yard.",
+     "seconds": 5
+    },
+    {
+     "trigger": "dùng máy",
+     "view": "detail",
+     "subject": "Cinematic documentary footage, natural light, handheld, authentic rural Vietnam, no people looking at camera, no text. Close-up of a motorized cane press crushing stalks, juice flowing into a bucket.",
+     "seconds": 5
+    }
+   ]
+  },
+  {
+   "e": "2.3b",
+   "spk": "B",
+   "shot": "close",
+   "claim": false,
+   "tone": "gật gù",
+   "text": "Ồ, vậy à!",
+   "note": "Câu đáp ngắn, không chứa dữ kiện."
+  },
+  {
+   "e": "2.4",
+   "spk": "B",
+   "shot": "close",
+   "claim": true,
+   "src": [
+    2
+   ],
+   "tone": "tò mò, hỏi lại cho chắc",
+   "text": "Nghe nói nước mía còn được lọc tới ba lần cho trong rồi mới đổ vào chảo nhỉ?",
+   "note": "Nguồn [2]: lọc 3 lần để có nước cốt mía trong, sạch.",
+   "broll": [
+    {
+     "trigger": "lọc tới ba lần",
+     "view": "detail",
+     "subject": "Cinematic documentary footage, natural light, handheld, authentic rural Vietnam, no people looking at camera, no text. Close-up of fresh sugarcane juice being poured through a cloth strainer into a large container.",
+     "seconds": 5
+    },
+    {
+     "trigger": "đổ vào chảo",
+     "view": "action",
+     "subject": "Cinematic documentary footage, natural light, handheld, authentic rural Vietnam, no people looking at camera, no text. Cane juice being poured from a bucket into a very large cast-iron pan on a brick stove.",
+     "seconds": 5
+    }
+   ]
+  },
+  {
+   "e": "2.5",
+   "spk": "A",
+   "shot": "close",
+   "claim": true,
+   "src": [
+    3
+   ],
+   "tone": "chậm lại, nhấn 'bốn tiếng'",
+   "text": "Chảo gang cả đấy. Một lò có ba bốn chảo, mỗi chảo nấu ít nhất bốn tiếng.",
+   "note": "Nguồn [3]: chảo gang, 3–4 chảo/lò, ít nhất 4 giờ/chảo.",
+   "broll": [
+    {
+     "trigger": "Chảo gang",
+     "view": "closeup",
+     "subject": "Cinematic documentary footage, natural light, handheld, authentic rural Vietnam, no people looking at camera, no text. Close-up of a large black cast-iron pan full of bubbling amber cane juice, steam drifting.",
+     "seconds": 5
+    },
+    {
+     "trigger": "ba bốn chảo",
+     "view": "wide",
+     "subject": "Cinematic documentary footage, natural light, handheld, authentic rural Vietnam, no people looking at camera, no text. Wide shot of a long brick furnace with several large pans in a row, smoke and steam in a dim shed.",
+     "seconds": 5
+    },
+    {
+     "trigger": "bốn tiếng",
+     "view": "detail",
+     "subject": "Cinematic documentary footage, natural light, handheld, authentic rural Vietnam, no people looking at camera, no text. Detail of embers glowing under the pan, a hand adding a piece of firewood.",
+     "seconds": 4
+    }
+   ]
+  },
+  {
+   "e": "2.6",
+   "spk": "B",
+   "shot": "close",
+   "claim": false,
+   "tone": "cảm thán, thương người thợ",
+   "text": "Bốn tiếng cạnh lò lửa… nóng lắm nhỉ!",
+   "note": "Cảm xúc, không dữ kiện."
+  },
+  {
+   "part": "PHẦN 3 – VÌ SAO PHẢI NẤU",
+   "e": "3.1",
+   "spk": "A",
+   "shot": "close",
+   "claim": true,
+   "src": [
+    1,
+    5
+   ],
+   "tone": "giải thích chậm rãi, ví von gần gũi",
+   "text": "Nước mía ép ra còn loãng lắm. Đun lên cho nước bay hơi dần, nó mới sánh lại thành mật.",
+   "note": "Nguồn [5]: mật/đường không ly tâm làm bằng cách cho nước mía bay hơi; [1]: đun cô đặc thành mật.",
+   "broll": [
+    {
+     "trigger": "Nước mía ép ra",
+     "view": "detail",
+     "subject": "Cinematic documentary footage, natural light, handheld, authentic rural Vietnam, no people looking at camera, no text. Macro of fresh pale-green sugarcane juice swirling in a glass jar in sunlight.",
+     "seconds": 5
+    },
+    {
+     "trigger": "bay hơi dần",
+     "view": "action",
+     "subject": "Cinematic documentary footage, natural light, handheld, authentic rural Vietnam, no people looking at camera, no text. Thick steam rising from a wide pan of boiling cane juice, a ladle stirring slowly.",
+     "seconds": 5
+    },
+    {
+     "trigger": "sánh lại thành mật",
+     "view": "closeup",
+     "subject": "Cinematic documentary footage, natural light, handheld, authentic rural Vietnam, no people looking at camera, no text. Close-up of golden-brown syrup thickening in the pan, slow large bubbles.",
+     "seconds": 5
+    }
+   ]
+  },
+  {
+   "e": "3.1b",
+   "spk": "B",
+   "shot": "close",
+   "claim": false,
+   "tone": "thích thú",
+   "text": "Ừm, dễ hình dung ghê.",
+   "note": "Câu đáp ngắn, không chứa dữ kiện."
+  },
+  {
+   "e": "3.2",
+   "spk": "B",
+   "shot": "close",
+   "claim": false,
+   "tone": "à ra thế, gật đầu",
+   "text": "À, ra là vậy! Nấu để nước bay bớt đi.",
+   "note": "Nhắc lại ý, không thêm dữ kiện."
+  },
+  {
+   "e": "3.3",
+   "spk": "A",
+   "shot": "close",
+   "claim": true,
+   "src": [
+    3,
+    4
+   ],
+   "tone": "hơi nghiêm, nhấn con số",
+   "text": "Còn đây mới bất ngờ: cứ cỡ mười phần mía thì mới ra một phần mật thôi.",
+   "note": "Nguồn [3]: 2 tấn mía → 200 kg mật; [4]: 3–4 tấn mía → ~300 lít mật. Hai nguồn độc lập cùng cỡ 10:1; nói 'cỡ'.",
+   "broll": [
+    {
+     "trigger": "mười phần mía",
+     "view": "wide",
+     "subject": "Cinematic documentary footage, natural light, handheld, authentic rural Vietnam, no people looking at camera, no text. A tractor-trailer or cart piled high with cut sugarcane stalks in a rural yard.",
+     "seconds": 5
+    },
+    {
+     "trigger": "một phần mật",
+     "view": "detail",
+     "subject": "Cinematic documentary footage, natural light, handheld, authentic rural Vietnam, no people looking at camera, no text. A few glass bottles of dark golden molasses lined up on a wooden table, backlit.",
+     "seconds": 5
+    }
+   ]
+  },
+  {
+   "e": "3.4",
+   "spk": "B",
+   "shot": "close",
+   "claim": false,
+   "tone": "ngạc nhiên, mắt tròn",
+   "text": "Trời ơi, chỉ một phần mười thôi sao?",
+   "note": "Phản ứng."
+  },
+  {
+   "e": "3.5",
+   "spk": "A",
+   "shot": "close",
+   "claim": true,
+   "src": [
+    1,
+    3,
+    5
+   ],
+   "tone": "trả lời câu hỏi mở đầu, mỉm cười",
+   "text": "Bã ở lại sau khi ép, bọt thì được vớt bỏ, còn nước thì bay hơi dần lúc nấu đấy.",
+   "note": "Trả lời hook. [1],[3]: vớt bọt; [5]: nước bay hơi.",
+   "broll": [
+    {
+     "trigger": "Bã ở lại",
+     "view": "detail",
+     "subject": "Cinematic documentary footage, natural light, handheld, authentic rural Vietnam, no people looking at camera, no text. Pile of pressed sugarcane bagasse beside a press, fibrous texture.",
+     "seconds": 5
+    },
+    {
+     "trigger": "vớt bỏ",
+     "view": "action",
+     "subject": "Cinematic documentary footage, natural light, handheld, authentic rural Vietnam, no people looking at camera, no text. A worker skimming dark foam off the surface of a pan with a mesh scoop.",
+     "seconds": 5
+    }
+   ]
+  },
+  {
+   "part": "PHẦN 4 – DẤU HIỆU VÀ KINH NGHIỆM",
+   "e": "4.1",
+   "spk": "B",
+   "shot": "close",
+   "claim": false,
+   "tone": "tò mò, hỏi thật",
+   "text": "Thế người thợ biết mật chín bằng cách nào ạ?",
+   "note": "Câu hỏi dẫn."
+  },
+  {
+   "e": "4.2",
+   "spk": "A",
+   "shot": "close",
+   "claim": true,
+   "src": [
+    2,
+    3
+   ],
+   "tone": "chậm, như đang nhìn chảo mật",
+   "text": "Họ nhìn màu và độ sánh. Mật đạt thì đặc mịn, màu vàng sáng như cánh gián.",
+   "note": "Nguồn [2],[3]: sánh mịn, đặc, màu cánh gián. Nguồn không nêu cách thử nhỏ giọt, nên không nói.",
+   "broll": [
+    {
+     "trigger": "nhìn màu",
+     "view": "closeup",
+     "subject": "Cinematic documentary footage, natural light, handheld, authentic rural Vietnam, no people looking at camera, no text. Extreme close-up of amber syrup slowly dripping from a wooden ladle back into the pan.",
+     "seconds": 5
+    },
+    {
+     "trigger": "vàng sáng như cánh gián",
+     "view": "detail",
+     "subject": "Cinematic documentary footage, natural light, handheld, authentic rural Vietnam, no people looking at camera, no text. Macro of finished molasses in a clear jar, glowing golden-brown against window light.",
+     "seconds": 5
+    }
+   ]
+  },
+  {
+   "e": "4.3",
+   "spk": "A",
+   "shot": "close",
+   "claim": true,
+   "src": [
+    4
+   ],
+   "tone": "dặn dò, nghiêm hơn một chút",
+   "text": "Còn mật mà cháy thì đen lại, không còn thơm nữa.",
+   "note": "Nguồn [4]: mật cháy màu đen, không thơm; [2]: lửa to mật cháy đen.",
+   "broll": [
+    {
+     "trigger": "mật mà cháy",
+     "view": "closeup",
+     "subject": "Cinematic documentary footage, natural light, handheld, authentic rural Vietnam, no people looking at camera, no text. Close-up of a pan where syrup has darkened and burnt at the edge, wisp of smoke.",
+     "seconds": 6
+    }
+   ]
+  },
+  {
+   "e": "4.3b",
+   "spk": "B",
+   "shot": "close",
+   "claim": false,
+   "tone": "tiếc nuối nhẹ",
+   "text": "Tiếc thật nhỉ!",
+   "note": "Câu đáp ngắn, không chứa dữ kiện."
+  },
+  {
+   "e": "4.4",
+   "spk": "B",
+   "shot": "close",
+   "claim": false,
+   "tone": "thích thú",
+   "text": "Mắt với mũi cũng là dụng cụ luôn nhỉ!",
+   "note": "Cảm xúc."
+  },
+  {
+   "e": "4.5",
+   "spk": "A",
+   "shot": "close",
+   "claim": true,
+   "src": [
+    1,
+    2,
+    3
+   ],
+   "tone": "nhấn 'giữ lửa', như người trong nghề",
+   "text": "Nhưng khó nhất là giữ lửa. Lửa to quá thì mật cháy đen, nhỏ quá thì mất rất nhiều thời gian.",
+   "note": "Nguồn [1],[2],[3]: lửa to cháy, lửa nhỏ lâu.",
+   "broll": [
+    {
+     "trigger": "giữ lửa",
+     "view": "action",
+     "subject": "Cinematic documentary footage, natural light, handheld, authentic rural Vietnam, no people looking at camera, no text. A worker crouching at a furnace mouth adjusting burning firewood, orange glow on the face.",
+     "seconds": 5
+    },
+    {
+     "trigger": "mật cháy đen",
+     "view": "detail",
+     "subject": "Cinematic documentary footage, natural light, handheld, authentic rural Vietnam, no people looking at camera, no text. Close-up of syrup foaming up over the edge of a pan near the flame.",
+     "seconds": 5
+    },
+    {
+     "trigger": "mất rất nhiều thời gian",
+     "view": "wide",
+     "subject": "Cinematic documentary footage, natural light, handheld, authentic rural Vietnam, no people looking at camera, no text. Wide shot of a worker sitting by a long furnace in a smoky shed, waiting and watching the pans.",
+     "seconds": 5
+    }
+   ]
+  },
+  {
+   "e": "4.6",
+   "spk": "A",
+   "shot": "close",
+   "claim": true,
+   "src": [
+    1,
+    3,
+    6
+   ],
+   "tone": "nhịp đều, như đang đảo chảo",
+   "text": "Suốt buổi phải đảo đều tay, vớt bọt liên tục nữa. Người ta dùng cả vợt làm bằng lưới vải màn.",
+   "note": "Nguồn [1],[6]: đảo đều, vớt bọt; [3]: vợt lưới vải màn.",
+   "broll": [
+    {
+     "trigger": "đảo đều tay",
+     "view": "action",
+     "subject": "Cinematic documentary footage, natural light, handheld, authentic rural Vietnam, no people looking at camera, no text. A worker stirring a big pan of molasses with a long wooden paddle, steam rising.",
+     "seconds": 5
+    },
+    {
+     "trigger": "vớt bọt",
+     "view": "closeup",
+     "subject": "Cinematic documentary footage, natural light, handheld, authentic rural Vietnam, no people looking at camera, no text. Close-up of a mesh scoop lifting dark foam from golden syrup.",
+     "seconds": 5
+    },
+    {
+     "trigger": "lưới vải màn",
+     "view": "detail",
+     "subject": "Cinematic documentary footage, natural light, handheld, authentic rural Vietnam, no people looking at camera, no text. Detail of a hand-made scoop with fine mesh net on a bamboo handle.",
+     "seconds": 4
+    }
+   ]
+  },
+  {
+   "e": "4.7",
+   "spk": "B",
+   "shot": "close",
+   "claim": false,
+   "tone": "khâm phục",
+   "text": "Toàn là kinh nghiệm của đôi tay thôi anh nhỉ.",
+   "note": "Cảm xúc."
+  },
+  {
+   "e": "4.8",
+   "spk": "A",
+   "shot": "close",
+   "claim": true,
+   "src": [
+    2
+   ],
+   "tone": "trân trọng",
+   "text": "Ông thợ ở Nghĩa Đàn làm nghề hơn ba mươi năm, ông dặn phải cẩn thận từ lúc chọn giống đến lúc nấu.",
+   "note": "Nguồn [2]: làm nghề hơn 30 năm, cẩn thận từ chọn giống đến nấu.",
+   "broll": [
+    {
+     "trigger": "hơn ba mươi năm",
+     "view": "closeup",
+     "subject": "Cinematic documentary footage, natural light, handheld, authentic rural Vietnam, no people looking at camera, no text. Close-up of an elderly man's weathered hands stirring a pan of molasses.",
+     "seconds": 5
+    },
+    {
+     "trigger": "chọn giống",
+     "view": "wide",
+     "subject": "Cinematic documentary footage, natural light, handheld, authentic rural Vietnam, no people looking at camera, no text. A man walking along rows of tall sugarcane inspecting the stalks.",
+     "seconds": 5
+    },
+    {
+     "trigger": "lúc nấu",
+     "view": "action",
+     "subject": "Cinematic documentary footage, natural light, handheld, authentic rural Vietnam, no people looking at camera, no text. A craftsman tasting-checking by lifting a ladle of hot syrup above the pan.",
+     "seconds": 5
+    }
+   ]
+  },
+  {
+   "e": "4.8b",
+   "spk": "B",
+   "shot": "close",
+   "claim": false,
+   "tone": "trân trọng",
+   "text": "Thật là tâm huyết!",
+   "note": "Câu đáp ngắn, không chứa dữ kiện."
+  },
+  {
+   "e": "4.9",
+   "spk": "B",
+   "shot": "close",
+   "claim": true,
+   "src": [
+    3
+   ],
+   "tone": "bổ sung, hào hứng khoe điều đọc được",
+   "text": "Đô Lương thì chỉ trồng giống Tân Đại Đường, vì cây cứng, ít đổ, lại nhiều nước ngọt.",
+   "note": "Nguồn [3].",
+   "broll": [
+    {
+     "trigger": "Tân Đại Đường",
+     "view": "wide",
+     "subject": "Cinematic documentary footage, natural light, handheld, authentic rural Vietnam, no people looking at camera, no text. Dense field of tall sugarcane swaying in wind under a clear sky.",
+     "seconds": 5
+    },
+    {
+     "trigger": "cây cứng",
+     "view": "detail",
+     "subject": "Cinematic documentary footage, natural light, handheld, authentic rural Vietnam, no people looking at camera, no text. Close-up of thick sturdy sugarcane stalk joints, hand resting on it.",
+     "seconds": 5
+    }
+   ]
+  },
+  {
+   "e": "4.10",
+   "spk": "A",
+   "shot": "close",
+   "claim": true,
+   "src": [
+    4
+   ],
+   "tone": "kể thêm, nhẹ nhàng",
+   "text": "Bên Hà Tĩnh còn để mật nguội chừng ba tiếng rồi mới đóng chai.",
+   "note": "Nguồn [4]: để nguội ~3 giờ rồi đóng chai (Hà Tĩnh).",
+   "broll": [
+    {
+     "trigger": "để mật nguội",
+     "view": "detail",
+     "subject": "Cinematic documentary footage, natural light, handheld, authentic rural Vietnam, no people looking at camera, no text. Large basin of freshly cooked molasses cooling, faint steam on the surface.",
+     "seconds": 5
+    },
+    {
+     "trigger": "đóng chai",
+     "view": "action",
+     "subject": "Cinematic documentary footage, natural light, handheld, authentic rural Vietnam, no people looking at camera, no text. Hands filling glass bottles with golden molasses using a funnel.",
+     "seconds": 5
+    }
+   ]
+  },
+  {
+   "e": "4.10b",
+   "spk": "B",
+   "shot": "close",
+   "claim": false,
+   "tone": "tò mò",
+   "text": "À, thế à!",
+   "note": "Câu đáp ngắn, không chứa dữ kiện."
+  },
+  {
+   "part": "PHẦN 5 – GIỮ LẠI ĐIỀU GÌ",
+   "e": "5.1",
+   "spk": "B",
+   "shot": "close",
+   "claim": false,
+   "tone": "suy tư, hỏi chân thành",
+   "text": "Anh thấy điều gì của các cụ đáng giữ nhất?",
+   "note": "Câu hỏi mở."
+  },
+  {
+   "e": "5.2",
+   "spk": "A",
+   "shot": "close",
+   "claim": false,
+   "tone": "chậm, tâm tình",
+   "text": "Theo anh thì là sự kiên nhẫn. Không vội, không để cháy, mật mới đẹp.",
+   "note": "Ý kiến người dẫn, dựa trên các nguồn [1]–[4] (lửa, cháy đen); không phải số liệu."
+  },
+  {
+   "e": "5.3",
+   "spk": "B",
+   "shot": "close",
+   "claim": false,
+   "tone": "tò mò",
+   "text": "Còn chuyện kiểm soát chất lượng hiện đại thì sao ạ?",
+   "note": "Dẫn sang tập 7."
+  },
+  {
+   "e": "5.4",
+   "spk": "A",
+   "shot": "close",
+   "claim": false,
+   "tone": "vui, hẹn trước",
+   "text": "Để dành tập bảy, khi truyền thống gặp hiện đại nhé!",
+   "note": "Tập 7 trong danh sách series: Khi truyền thống gặp hiện đại."
+  },
+  {
+   "part": "PHẦN 6 – KẾT",
+   "e": "6.1",
+   "spk": "B",
+   "shot": "close",
+   "claim": false,
+   "tone": "vui, mong chờ",
+   "text": "Vậy mình chờ tập sau nhé!",
+   "note": "Chuyển sang outro."
+  },
+  {
+   "e": "6.2",
+   "spk": "A",
+   "shot": "close",
+   "claim": false,
+   "outro": true,
+   "gaze": "camera",
+   "tone": "gần gũi, mỉm cười, hẹn gặp lại",
+   "text": "Tập sau, mình sẽ xem mật mía đi vào gian bếp của người Việt thế nào. Hẹn gặp lại bạn!",
+   "note": "Lời hẹn Tập 4: Mật mía trong gian bếp Việt."
+  }
+ ]
+}
