@@ -1,0 +1,3340 @@
+{
+ "episode": 3,
+ "version": "V2.1-CHOT",
+ "status": "BẢN CHỐT KỊCH BẢN – CHO PHÉP PROMPT THỬ 4.1–4.4 + B-ROLL, CHƯA SINH PROMPT TOÀN TẬP",
+ "title": "Nghề nấu mật và bí quyết xưa",
+ "next_episode": 4,
+ "summary": "Câu chuyện về con người và kinh nghiệm của nghề nấu mật xứ Nghệ; không lặp quy trình Tập 2.",
+ "principles": {
+  "wps_estimate": 2.8,
+  "note": "2,8 từ/giây chỉ để ước tính timeline; không được dùng để bắt nhân vật nói nhanh hay đúng tốc độ.",
+  "context_read_aloud": false
+ },
+ "sources": [
+  {
+   "id": 1,
+   "group": "BNA-AnhSơn",
+   "publisher": "Báo Nghệ An",
+   "title": "Thơm mật mía Thọ Sơn",
+   "url": "https://baonghean.vn/thom-mat-mia-tho-son-123675.html",
+   "published": "2016-12-17",
+   "accessed": "2026-12-16",
+   "supports": "Anh Sơn: rửa mía, chuốt vỏ dao lưỡi cong; ép (trước bằng trâu bò, nay máy) là khâu vất vả nhất; lửa to mật cháy, lửa nhỏ lâu; đảo đều, vớt bọt; 5–6 tiếng cô đặc."
+  },
+  {
+   "id": 2,
+   "group": "BNA-Găng",
+   "publisher": "Báo Nghệ An",
+   "title": "Làng mật mía vào vụ Tết",
+   "url": "https://baonghean.vn/lang-mat-mia-vao-vu-tet-126521.html",
+   "published": "2017-01-07",
+   "accessed": "2026-12-16",
+   "supports": "Làng Găng: thu hoạch khoảng tháng 11 âm lịch; lọc 3 lần; lửa to cháy đen; mật sánh mịn, thơm, vàng cánh dán; người thợ 30+ năm dặn cẩn thận từ chọn giống đến nấu."
+  },
+  {
+   "id": 3,
+   "group": "NNMT-ĐôLương",
+   "publisher": "Báo Nông nghiệp và Môi trường",
+   "title": "Mùa nấu mật mía cuối năm",
+   "url": "https://nongnghiepmoitruong.vn/mua-nau-mat-mia-cuoi-nam-d255510.html",
+   "published": "2020-01-10",
+   "accessed": "2026-12-16",
+   "supports": "Giang Sơn Đông, Đô Lương: nghề 70–80 năm, 150 hộ ở hai xóm; chảo gang ≥4 giờ/chảo; vợt lưới vải màn; người ép mía thuê; giống Tân Đại Đường cây cứng, ít đổ, nhiều nước ngọt."
+  },
+  {
+   "id": 4,
+   "group": "BHT-HàTĩnh",
+   "publisher": "Báo Hà Tĩnh",
+   "title": "Cận cảnh quy trình làm mật mía ở làng nghề nổi tiếng Hà Tĩnh",
+   "url": "https://baohatinh.vn/can-canh-quy-trinh-lam-mat-mia-o-lang-nghe-noi-tieng-ha-tinh-post203319.html",
+   "published": "2020-12-11",
+   "accessed": "2026-12-16",
+   "supports": "Hà Tĩnh (đối chiếu): mật cháy màu đen, không thơm; nâu vàng sền sệt thì xong."
+  },
+  {
+   "id": 5,
+   "group": "PMC",
+   "publisher": "MDPI Foods (PubMed Central)",
+   "title": "Formation of Volatile and Aroma Compounds during the Dehydration of Membrane-Clarified Sugarcane Juice to Non-Centrifugal Sugar",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8303542",
+   "published": "2021-07-05",
+   "accessed": "2026-12-16",
+   "supports": "Khái niệm: đường/mật không ly tâm làm bằng cách cho nước mía bay hơi. V2.1 không còn dùng."
+  },
+  {
+   "id": 6,
+   "group": "VNE-2017",
+   "publisher": "VnExpress",
+   "title": "Vị ngọt đậm đà từ mật mía",
+   "url": "https://vnexpress.net/thoi-su/vi-ngot-dam-da-tu-mat-mia-3544063.html",
+   "published": "2017-02-22",
+   "accessed": "2026-12-16",
+   "supports": "Mật mía từng phổ biến ở miền Trung (Quảng Nam, Quảng Ngãi, Nghệ An); một vùng ở Nghệ An còn giữ cách làm truyền thống."
+  },
+  {
+   "id": 7,
+   "group": "DDK",
+   "publisher": "Báo Đại Đoàn Kết",
+   "title": "Những người giữ lửa nghề làm đường phên ở Nghĩa Hưng",
+   "url": "https://daidoanket.vn/nhung-nguoi-giu-lua-nghe-lam-duong-phen-o-nghia-hung.html",
+   "published": "2025-11-12",
+   "accessed": "2026-12-17",
+   "supports": "Nghĩa Hưng: làng nghề mật mía/đường vài chục năm tuổi, hàng trăm hộ, khoảng 150 cơ sở lớn; sản phẩm đường phên, đường phèn (mật là sản phẩm trung gian); anh Phạm Quang Yên (43) và vợ bỏ nghề thầu xây dựng và y tá để về nghề nấu mật; mật cháy thì đen và mất thơm; nấu chừng hơn một tiếng."
+  },
+  {
+   "id": 8,
+   "group": "BNA-Găng",
+   "publisher": "Báo Nghệ An (bản tiếng Anh)",
+   "title": "Ngọt thơm mật mía làng Găng",
+   "url": "https://baonghean.vn/en/ngot-thom-mat-mia-lang-gang-10089471.html",
+   "published": "2016-01-09",
+   "accessed": "2026-12-17",
+   "supports": "Làng Găng: nước mía lọc qua ba lớp; chừng 2 tiếng nấu thì mật xong; mùa rộ trước Tết; mật sánh mịn, thơm, vàng nâu; lửa to mật cháy đen."
+  },
+  {
+   "id": 9,
+   "group": "BNA-Găng",
+   "publisher": "Báo Nghệ An (bản tiếng Anh)",
+   "title": "Hương vị Tết trong mật mía làng Găng",
+   "url": "https://baonghean.vn/en/huong-vi-tet-trong-mat-mia-lang-gang-10290412.html",
+   "published": "2025-02-01",
+   "accessed": "2026-12-17",
+   "supports": "Làng Găng: nghề có từ thập niên 1960; thu hoạch từ giữa tháng 11 âm lịch, từ giữa tháng chạp lò gần như cháy liên tục; một mẻ khoảng 1,5 tiếng (hệ thống 5 chảo), có chỗ nói nấu thường kéo dài 4 đến 20 tiếng; mật trong, mịn, vàng hổ phách, thơm; lửa quá lớn thì mật xấu."
+  },
+  {
+   "id": 10,
+   "group": "BNA-ĐôLương",
+   "publisher": "Báo Nghệ An (bản tiếng Anh)",
+   "title": "The fragrant smell of sugarcane season for making molasses for Tet in Nghe An",
+   "url": "https://baonghean.vn/en/print/10208731.html",
+   "published": "2020-01-08",
+   "accessed": "2026-12-17",
+   "supports": "Nam Tân, Giang Sơn Đông, Đô Lương: khoảng 100 hộ trong xóm; mỗi chảo 3–4 tiếng; vớt bọt bằng vợt vải màn/vải tuyn; mía bẩn thì nhiều bọt; ép và nấu trong ngày vì qua hôm sau nước mía lên men; chỉnh lửa để mật đặc hay loãng; nghề ép mía thuê tính theo nồi; mùa ép từ tháng 11 âm đến Tết, rộ giữa tháng chạp."
+  },
+  {
+   "id": 11,
+   "group": "VNE-2025",
+   "publisher": "VnExpress",
+   "title": "Nghề làm đường phên",
+   "url": "https://vnexpress.net/nghe-lam-duong-phen-4955985.html",
+   "published": "2025-10-27",
+   "accessed": "2026-12-17",
+   "supports": "Nghĩa Hưng: hàng trăm hộ, khoảng 150 cơ sở lớn; nấu mật khoảng 1 tiếng rồi đánh thành đường phên; gia đình anh Yên nấu khoảng 300 kg mật/ngày."
+  }
+ ],
+ "verification": [
+  {
+   "item": "150 hộ",
+   "v2": "\"chừng một trăm năm mươi hộ\" ở Giang Sơn Đông",
+   "evidence": "[3] NN&MT 01/2020: 150 hộ ở hai xóm Phương Đông và Nam Tân. [10] BNA 01/2020: xóm Nam Tân khoảng 100 hộ. Hai báo cùng năm, cùng khu vực, số khác nhau (150 cho hai xóm, 100 cho một xóm).",
+   "verdict": "ĐỊNH TÍNH",
+   "v21": "\"cả trăm hộ\" + \"Báo từng ghi\" + chú thích báo 01/2020",
+   "sources": [
+    3,
+    10
+   ]
+  },
+  {
+   "item": "70–80 năm",
+   "v2": "\"chừng bảy mươi, tám mươi năm\"",
+   "evidence": "Chỉ [3] nêu 70–80 năm. [9] nói nghề làng Găng có từ thập niên 1960; [7] nói làng nghề Nghĩa Hưng vài chục năm; [11] nói nghề đường phên Nghĩa Hưng hơn 10 năm. Không có nguồn thứ hai cho đúng Giang Sơn Đông.",
+   "verdict": "BỎ SỐ, ĐỊNH TÍNH",
+   "v21": "\"có từ mấy chục năm nay\" (không nêu địa điểm)",
+   "sources": [
+    3,
+    9
+   ]
+  },
+  {
+   "item": "Hai tháng trước Tết",
+   "v2": "\"khoảng hai tháng trước Tết\"",
+   "evidence": "[3]: vụ nấu khoảng 2 tháng trước Tết. [10]: ép từ tháng 11 âm đến Tết, rộ giữa tháng chạp. [2], [9]: thu hoạch từ tháng 11 âm / giữa tháng 11 âm; lò gần như cháy liên tục từ giữa tháng chạp.",
+   "verdict": "ĐẠT (đổi cách nói)",
+   "v21": "\"từ khoảng tháng mười một âm lịch là vào vụ, rộ nhất giữa tháng chạp\"",
+   "sources": [
+    2,
+    9,
+    10
+   ]
+  },
+  {
+   "item": "Lọc ba lần",
+   "v2": "\"có nhà lọc tới ba lần\"",
+   "evidence": "[2] (Găng, 2017): lọc 3 lần. [8] (Găng, 2016): lọc qua ba lớp. Cùng một làng, cùng một báo, và \"lần\" khác \"lớp\". [10] chỉ nêu có bước lọc, không nêu số.",
+   "verdict": "ĐỊNH TÍNH",
+   "v21": "\"lọc kỹ\", \"có nơi cho qua nhiều lớp lọc\"",
+   "sources": [
+    2,
+    8,
+    10
+   ]
+  },
+  {
+   "item": "Bốn tiếng",
+   "v2": "\"mỗi chảo nấu ít nhất bốn tiếng\" ở Giang Sơn Đông",
+   "evidence": "[3]: ít nhất 4 giờ/chảo. [10]: 3–4 giờ/chảo, cùng khu vực, cùng năm, hơi mâu thuẫn. [9]: 1,5 giờ/mẻ, và chỗ khác nói thường 4–20 giờ. [11]/[7]: khoảng 1 giờ.",
+   "verdict": "BỎ SỐ CỤ THỂ",
+   "v21": "\"mỗi nơi một kiểu\"; khoảng giá trị \"một, hai tiếng\" và \"bốn tiếng trở lên\"",
+   "sources": [
+    1,
+    3,
+    7,
+    9,
+    11
+   ]
+  },
+  {
+   "item": "Năm, sáu tiếng",
+   "v2": "\"Anh Sơn người ta kể phải năm, sáu tiếng\"",
+   "evidence": "Chỉ [1] (Anh Sơn, 2016).",
+   "verdict": "BỎ (gộp vào \"bốn tiếng trở lên\")",
+   "v21": "không đọc riêng",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "item": "Hơn ba mươi năm",
+   "v2": "\"ông thợ ở làng Găng làm hơn ba mươi năm\"",
+   "evidence": "Chỉ [2] nói về một người. Là số liệu cá nhân, không thể có nguồn thứ hai độc lập.",
+   "verdict": "ĐỊNH TÍNH",
+   "v21": "\"làm nghề lâu năm\", chú thích Báo Nghệ An 01/2017",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "item": "Giống Tân Đại Đường",
+   "v2": "\"giống Tân Đại Đường vì cây cứng, ít đổ, nhiều nước ngọt\"",
+   "evidence": "Chỉ [3]. Tìm thêm (Giang Sơn Đông, Tân Đại Đường, Nghệ An) không ra nguồn thứ hai.",
+   "verdict": "BỎ TÊN GIỐNG; ĐỂ ĐẶC ĐIỂM, GẮN NƠI",
+   "v21": "\"Ở Giang Sơn Đông người ta chọn giống mía cây cứng, ít đổ, nhiều nước ngọt\" + chú thích. Tên giống chỉ đưa vào chú thích nếu anh duyệt ngoại lệ.",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "item": "Hàng trăm hộ làm đường",
+   "v2": "\"xã Nghĩa Hưng làm đường từ nước mía, vẫn hàng trăm hộ\"",
+   "evidence": "[7] Đại Đoàn Kết 12/11/2025: hàng trăm hộ, khoảng 150 cơ sở quy mô lớn, chế biến nước mía thành mật mía và đường. [11] VnExpress 27/10/2025: hàng trăm hộ, khoảng 150 cơ sở lớn. Hai báo khác nhau, cùng thời điểm, có thể cùng một nguồn số liệu địa phương.",
+   "verdict": "ĐẠT (có lưu ý)",
+   "v21": "\"Gần đây báo còn ghi, ở xã Nghĩa Hưng vẫn có hàng trăm hộ làm mật và làm đường\"",
+   "sources": [
+    7,
+    11
+   ]
+  },
+  {
+   "item": "Câu chuyện anh Yên (bài Đại Đoàn Kết 2025)",
+   "v2": "\"Có anh Yên bỏ nghề thầu xây dựng, cùng vợ trở về với cái lò\"",
+   "evidence": "Đã đọc lại [7]: anh Phạm Quang Yên (43) trước là thầu xây dựng; vợ là y tá; hai vợ chồng bỏ việc về quê tiếp nối nghề nấu mật; xưởng nấu khoảng 300 kg mật/ngày rồi đánh thành đường phên. [11] nhắc gia đình anh Yên với sản lượng mật tương tự nhưng không nói chuyện bỏ nghề thầu. Bài không nêu thời điểm trở về. Sản phẩm bán ra là ĐƯỜNG PHÊN, mật chỉ là bán thành phẩm.",
+   "verdict": "CÓ ĐIỀU KIỆN (một nguồn)",
+   "v21": "Không nêu tên. \"bỏ nghề thầu xây dựng, cùng vợ về nấu mật làm đường phên\". Đoạn đánh dấu conditional; bỏ đi thì kịch bản vẫn liền mạch.",
+   "sources": [
+    7,
+    11
+   ]
+  },
+  {
+   "item": "Phân biệt đường phên và mật",
+   "v2": "V2 nói \"làm đường\" chung chung",
+   "evidence": "[7]: sản phẩm là đường phên và đường phèn; mật mía là chất trung gian. [11]: mật nấu khoảng 1 giờ rồi đánh thành đường phên.",
+   "verdict": "ĐÃ PHÂN BIỆT",
+   "v21": "Câu 5.1 nói \"làm mật và làm đường\"; câu 5.5 nói \"nấu mật làm đường phên\"; chú thích ghi sản phẩm là đường phên.",
+   "sources": [
+    7,
+    11
+   ]
+  },
+  {
+   "item": "Ép mía thuê",
+   "v2": "\"có anh chuyên ép mía thuê\"",
+   "evidence": "[3]: có người chuyên ép mía thuê cho các hộ. [10]: dịch vụ ép tính tiền theo nồi nước mía.",
+   "verdict": "ĐẠT",
+   "v21": "\"Có người chuyên ép mía thuê cho cả xóm, tính tiền theo từng nồi nước mía\" (không nêu giá)",
+   "sources": [
+    3,
+    10
+   ]
+  },
+  {
+   "item": "Vợt lưới vải màn",
+   "v2": "\"vợt làm từ lưới vải màn\" ở Đô Lương",
+   "evidence": "[3]: vợt lưới vải màn. [10]: vợt vải/vải tuyn mỏng, cùng khu vực.",
+   "verdict": "ĐẠT",
+   "v21": "giữ, gắn \"Ở Đô Lương\"",
+   "sources": [
+    3,
+    10
+   ]
+  },
+  {
+   "item": "Dấu hiệu mật đạt",
+   "v2": "\"đặc mịn, thơm, vàng như màu cánh gián\"",
+   "evidence": "[2], [3], [8], [9], [10] cùng mô tả sánh/đặc mịn, màu vàng nâu hoặc hổ phách, thơm. Không nguồn nào mô tả cách thử nhỏ giọt.",
+   "verdict": "ĐẠT",
+   "v21": "\"đặc mịn, nâu vàng, và phải thơm\"",
+   "sources": [
+    2,
+    3,
+    8,
+    9,
+    10
+   ]
+  },
+  {
+   "item": "Lửa to cháy, lửa nhỏ lâu; vớt bọt",
+   "v2": "giữ",
+   "evidence": "[1], [2], [3], [8], [9] nói về lửa; [1], [2], [3], [6], [10] nói về vớt bọt.",
+   "verdict": "ĐẠT",
+   "v21": "giữ",
+   "sources": [
+    1,
+    2,
+    3,
+    8,
+    9
+   ]
+  },
+  {
+   "item": "Nấu trong ngày; chỉnh lửa tùy ý; mía bẩn nhiều bọt; em học sinh phụ nhà; mật từng phổ biến miền Trung",
+   "v2": "một số là câu mới ở V2.1",
+   "evidence": "Mỗi chi tiết chỉ có một nguồn ([10], [10], [10], [8], [6]), không có số liệu.",
+   "verdict": "ĐỊNH TÍNH, MỘT NGUỒN",
+   "v21": "Câu nêu rõ \"báo kể\"/\"em đọc thấy\", có chú thích nguồn. Không đọc số.",
+   "sources": [
+    6,
+    8,
+    10
+   ]
+  },
+  {
+   "item": "Đối chiếu Tập 1",
+   "v2": "chưa làm ở V2",
+   "evidence": "Đối chiếu 24 câu thoại Tập 1 (file input/prompts_nguon_goc_cay_mia…v4.json): chỉ 1 câu nhắc \"mật sánh đặc\" ở dạng câu hỏi dẫn sang Tập 2; không có nội dung về nấu mật, lọc, lửa, thợ. File DOCX Tập 1 chưa đối chiếu riêng.",
+   "verdict": "KHÔNG TRÙNG",
+   "v21": "—",
+   "sources": []
+  }
+ ],
+ "lines": [
+  {
+   "e": "0.1",
+   "spk": "B",
+   "spk_name": "Lan",
+   "shot": "close",
+   "gaze": "partner",
+   "purpose": "tò mò",
+   "text": "Một mẻ mật ngon, người thợ phải để ý những gì?",
+   "stress": [
+    "mật ngon",
+    "để ý"
+   ],
+   "why": "Lan thật sự tò mò về bí quyết; chưa biết câu trả lời; hỏi cả Bách lẫn người xem.",
+   "v2_id": "0.1",
+   "claim": false,
+   "src": [],
+   "numbers": [],
+   "named": false,
+   "pace": "chậm vừa",
+   "gesture": null,
+   "listener": null,
+   "end_state": "giữ tư thế, nhìn người đối diện",
+   "caption": null,
+   "conditional": false,
+   "note": "Hook theo định hướng của anh; không nhìn camera.",
+   "broll": [
+    {
+     "shot_id": "C01",
+     "group": "C",
+     "trigger": "Một mẻ mật ngon",
+     "view": "detail",
+     "move": "máy cầm tay",
+     "subject": "Bọt mật sôi lăn tăn trong chảo, ánh lửa hắt lên mặt mật",
+     "classes": [
+      "REAL",
+      "LICENSED",
+      "AI_RECONSTRUCTION"
+     ],
+     "w": 1,
+     "motif": "chảo sôi",
+     "sourcing": "REAL tại lò mật; stock: Shutterstock (chưa mua): 20579389, 14406547; đây chỉ là bản xem trước, địa điểm quay chưa phải Nghệ An, chỉ dùng minh họa, không kèm câu nêu địa danh",
+     "status": "CHƯA TÌM",
+     "rights": "Chưa xác định",
+     "priority": "REAL > LICENSED > AI_RECONSTRUCTION",
+     "ai_note": "Chỉ dùng khi không có REAL/LICENSED phù hợp; phải có chú thích 'Hình ảnh minh họa'; không dùng gương mặt người.",
+     "used_sec": 2.0,
+     "source_sec": 3.5
+    }
+   ],
+   "cover": 0.5,
+   "hook": true,
+   "words": 11,
+   "pauses": [
+    {
+     "after": "mẻ mật ngon,",
+     "mark": ",",
+     "sec": 0.22
+    }
+   ],
+   "speech_sec": 4.1,
+   "gap_sec": 0.2,
+   "timeline_sec": 4.3,
+   "source_clip_sec": 4.9,
+   "start": 0.0,
+   "end": 4.3,
+   "context": {
+    "before": "(đầu tập)",
+    "after": "Bách: Chào các bạn, Bách đây. Mình vào tập ba của Chuyện kể từ vị ngọt quê hương nhé.",
+    "why": "Lan thật sự tò mò về bí quyết; chưa biết câu trả lời; hỏi cả Bách lẫn người xem.",
+    "read_aloud": false
+   },
+   "broll_used_sec": 2.0,
+   "studio_sec": 2.3
+  },
+  {
+   "e": "1.1",
+   "spk": "A",
+   "spk_name": "Bách",
+   "shot": "wide",
+   "gaze": "partner",
+   "purpose": "chuyển chủ đề",
+   "text": "Chào các bạn, Bách đây. Mình vào tập ba của Chuyện kể từ vị ngọt quê hương nhé.",
+   "stress": [
+    "tập ba"
+   ],
+   "why": "Bách mở chương trình, giọng tự nhiên như chào bạn bè.",
+   "v2_id": "1.1",
+   "claim": false,
+   "src": [],
+   "numbers": [],
+   "named": false,
+   "pace": "vừa",
+   "gesture": "gật nhẹ khi nói tên mình",
+   "listener": null,
+   "end_state": "giữ tư thế, nhìn người đối diện",
+   "caption": null,
+   "conditional": false,
+   "note": "Bỏ \"Đây là\" và \"nhé!\" kiểu đọc, rút gọn lời chào.",
+   "broll": [],
+   "words": 18,
+   "pauses": [
+    {
+     "after": "Chào các bạn,",
+     "mark": ",",
+     "sec": 0.22
+    },
+    {
+     "after": "ạn, Bách đây.",
+     "mark": ".",
+     "sec": 0.35
+    }
+   ],
+   "speech_sec": 7.0,
+   "gap_sec": 0.3,
+   "timeline_sec": 7.3,
+   "source_clip_sec": 7.8,
+   "start": 4.3,
+   "end": 11.6,
+   "context": {
+    "before": "Lan: Một mẻ mật ngon, người thợ phải để ý những gì?",
+    "after": "Lan: Mình là Lan. Câu hỏi lúc nãy hay đấy anh, nhưng em chưa trả lời được.",
+    "why": "Bách mở chương trình, giọng tự nhiên như chào bạn bè.",
+    "read_aloud": false
+   },
+   "broll_used_sec": 0,
+   "studio_sec": 7.3
+  },
+  {
+   "e": "1.2",
+   "spk": "B",
+   "spk_name": "Lan",
+   "shot": "wide",
+   "gaze": "partner",
+   "purpose": "phản ứng",
+   "text": "Mình là Lan. Câu hỏi lúc nãy hay đấy anh, nhưng em chưa trả lời được.",
+   "stress": [
+    "chưa trả lời được"
+   ],
+   "why": "Lan nối lại câu hỏi hook; hơi bối rối vui vì mình là người vừa hỏi.",
+   "v2_id": "1.2",
+   "claim": false,
+   "src": [],
+   "numbers": [],
+   "named": false,
+   "pace": "vừa",
+   "gesture": null,
+   "listener": "Bách khép môi, mỉm cười vì Lan tự đố mình",
+   "end_state": "giữ tư thế, nhìn người đối diện",
+   "caption": null,
+   "conditional": false,
+   "note": "Thay \"câu hỏi lúc nãy… em chưa trả lời được đâu\" bằng cách nói trực tiếp hơn.",
+   "broll": [],
+   "words": 16,
+   "pauses": [
+    {
+     "after": "Mình là Lan.",
+     "mark": ".",
+     "sec": 0.25
+    },
+    {
+     "after": "hay đấy anh,",
+     "mark": ",",
+     "sec": 0.18
+    }
+   ],
+   "speech_sec": 6.1,
+   "gap_sec": 0.2,
+   "timeline_sec": 6.3,
+   "source_clip_sec": 6.9,
+   "start": 11.6,
+   "end": 17.9,
+   "context": {
+    "before": "Bách: Chào các bạn, Bách đây. Mình vào tập ba của Chuyện kể từ vị ngọt quê hương nhé.",
+    "after": "Bách: Thì hôm nay mình đi tìm. Tập này mình kể chuyện những người nấu mật xứ Nghệ.",
+    "why": "Lan nối lại câu hỏi hook; hơi bối rối vui vì mình là người vừa hỏi.",
+    "read_aloud": false
+   },
+   "broll_used_sec": 0,
+   "studio_sec": 6.3
+  },
+  {
+   "e": "1.3",
+   "spk": "A",
+   "spk_name": "Bách",
+   "shot": "wide",
+   "gaze": "partner",
+   "purpose": "chuyển chủ đề",
+   "text": "Thì hôm nay mình đi tìm. Tập này mình kể chuyện những người nấu mật xứ Nghệ.",
+   "stress": [
+    "những người nấu mật"
+   ],
+   "why": "Bách định hướng cả tập: nói về con người, không giải thích quy trình.",
+   "v2_id": "1.3",
+   "claim": false,
+   "src": [],
+   "numbers": [],
+   "named": false,
+   "pace": "vừa",
+   "gesture": null,
+   "listener": null,
+   "end_state": "giữ tư thế, nhìn người đối diện",
+   "caption": null,
+   "conditional": false,
+   "note": "Cắt sang cảnh xóm nghề chung chung, không nêu địa danh.",
+   "broll": [
+    {
+     "shot_id": "B01",
+     "group": "B",
+     "trigger": "những người nấu mật",
+     "view": "wide",
+     "move": "pan chậm",
+     "subject": "Xóm làm nghề buổi sáng, mái lò và sân ép (cảnh chung, không nêu tên nơi)",
+     "classes": [
+      "REAL",
+      "LICENSED",
+      "AI_RECONSTRUCTION"
+     ],
+     "w": 1,
+     "motif": null,
+     "sourcing": "REAL tại làng nghề; AI nếu thiếu",
+     "status": "CHƯA TÌM",
+     "rights": "Chưa xác định",
+     "priority": "REAL > LICENSED > AI_RECONSTRUCTION",
+     "ai_note": "Chỉ dùng khi không có REAL/LICENSED phù hợp; phải có chú thích 'Hình ảnh minh họa'; không dùng gương mặt người.",
+     "caption": "Hình ảnh minh họa",
+     "used_sec": 3.4,
+     "source_sec": 4.9
+    }
+   ],
+   "cover": 0.5,
+   "cutaway": true,
+   "words": 17,
+   "pauses": [
+    {
+     "after": "mình đi tìm.",
+     "mark": ".",
+     "sec": 0.35
+    }
+   ],
+   "speech_sec": 6.4,
+   "gap_sec": 0.3,
+   "timeline_sec": 6.7,
+   "source_clip_sec": 7.2,
+   "start": 17.9,
+   "end": 24.6,
+   "context": {
+    "before": "Lan: Mình là Lan. Câu hỏi lúc nãy hay đấy anh, nhưng em chưa trả lời được.",
+    "after": "Lan: Em ngửi thấy mùi khói bếp rồi đấy.",
+    "why": "Bách định hướng cả tập: nói về con người, không giải thích quy trình.",
+    "read_aloud": false
+   },
+   "broll_used_sec": 3.4,
+   "studio_sec": 3.3
+  },
+  {
+   "e": "1.4",
+   "spk": "B",
+   "spk_name": "Lan",
+   "shot": "close",
+   "gaze": "partner",
+   "purpose": "phản ứng",
+   "text": "Em ngửi thấy mùi khói bếp rồi đấy.",
+   "stress": [
+    "mùi khói bếp"
+   ],
+   "why": "Lan tưởng tượng không khí lò mật khi nghe \"người nấu mật\".",
+   "v2_id": "1.4",
+   "claim": false,
+   "src": [],
+   "numbers": [],
+   "named": false,
+   "pace": "nhanh vừa",
+   "gesture": null,
+   "listener": null,
+   "end_state": "giữ tư thế, nhìn người đối diện",
+   "caption": null,
+   "conditional": false,
+   "note": "",
+   "broll": [],
+   "words": 8,
+   "pauses": [],
+   "speech_sec": 2.9,
+   "gap_sec": 0.2,
+   "timeline_sec": 3.1,
+   "source_clip_sec": 3.7,
+   "start": 24.6,
+   "end": 27.7,
+   "context": {
+    "before": "Bách: Thì hôm nay mình đi tìm. Tập này mình kể chuyện những người nấu mật xứ Nghệ.",
+    "after": "Bách: Mật mía từng phổ biến khắp miền Trung. Nghệ An là một nơi còn giữ nghề.",
+    "why": "Lan tưởng tượng không khí lò mật khi nghe \"người nấu mật\".",
+    "read_aloud": false
+   },
+   "broll_used_sec": 0,
+   "studio_sec": 3.1
+  },
+  {
+   "e": "2.1",
+   "spk": "A",
+   "spk_name": "Bách",
+   "shot": "close",
+   "gaze": "partner",
+   "purpose": "kể chuyện",
+   "text": "Mật mía từng phổ biến khắp miền Trung. Nghệ An là một nơi còn giữ nghề.",
+   "stress": [
+    "khắp miền Trung",
+    "còn giữ nghề"
+   ],
+   "why": "Bách đặt bối cảnh vùng trước khi vào chi tiết.",
+   "v2_id": "2.0",
+   "claim": true,
+   "src": [
+    6
+   ],
+   "numbers": [],
+   "named": false,
+   "pace": "vừa",
+   "gesture": null,
+   "listener": null,
+   "end_state": "giữ tư thế, nhìn người đối diện",
+   "caption": "Theo VnExpress (02/2017)",
+   "conditional": false,
+   "note": "",
+   "broll": [
+    {
+     "shot_id": "A01",
+     "group": "A",
+     "trigger": "khắp miền Trung",
+     "view": "wide",
+     "move": "pan chậm",
+     "subject": "Ruộng mía chín buổi sáng, lá mía đung đưa trong gió",
+     "classes": [
+      "REAL",
+      "LICENSED",
+      "AI_RECONSTRUCTION"
+     ],
+     "w": 1,
+     "motif": null,
+     "sourcing": "REAL ruộng mía; stock: Shutterstock (chưa mua): 3877553323, 1104132423; đây chỉ là bản xem trước, địa điểm quay chưa phải Nghệ An, chỉ dùng minh họa, không kèm câu nêu địa danh",
+     "status": "CHƯA TÌM",
+     "rights": "Chưa xác định",
+     "priority": "REAL > LICENSED > AI_RECONSTRUCTION",
+     "ai_note": "Chỉ dùng khi không có REAL/LICENSED phù hợp; phải có chú thích 'Hình ảnh minh họa'; không dùng gương mặt người.",
+     "used_sec": 5.1,
+     "source_sec": 6.6
+    }
+   ],
+   "cover": 0.8,
+   "words": 16,
+   "pauses": [
+    {
+     "after": "p miền Trung.",
+     "mark": ".",
+     "sec": 0.42
+    }
+   ],
+   "speech_sec": 6.1,
+   "gap_sec": 0.3,
+   "timeline_sec": 6.4,
+   "source_clip_sec": 6.9,
+   "start": 27.7,
+   "end": 34.1,
+   "context": {
+    "before": "Lan: Em ngửi thấy mùi khói bếp rồi đấy.",
+    "after": "Lan: Báo từng ghi ở Giang Sơn Đông, Đô Lương, có cả trăm hộ cùng nấu mật.",
+    "why": "Bách đặt bối cảnh vùng trước khi vào chi tiết.",
+    "read_aloud": false
+   },
+   "broll_used_sec": 5.1,
+   "studio_sec": 1.3
+  },
+  {
+   "e": "2.2",
+   "spk": "B",
+   "spk_name": "Lan",
+   "shot": "close",
+   "gaze": "partner",
+   "purpose": "giải thích",
+   "text": "Báo từng ghi ở Giang Sơn Đông, Đô Lương, có cả trăm hộ cùng nấu mật.",
+   "stress": [
+    "cả trăm hộ",
+    "Giang Sơn Đông"
+   ],
+   "why": "Lan kể điều vừa đọc, dùng \"từng ghi\" để người nghe hiểu đây là số liệu quá khứ.",
+   "v2_id": "2.1",
+   "claim": true,
+   "src": [
+    3,
+    10
+   ],
+   "numbers": [
+    {
+     "value": "cả trăm hộ",
+     "sources": [
+      3,
+      10
+     ]
+    }
+   ],
+   "named": true,
+   "pace": "vừa",
+   "gesture": null,
+   "listener": null,
+   "end_state": "giữ tư thế, nhìn người đối diện",
+   "caption": "Giang Sơn Đông, Đô Lương – theo Báo NN&MT (01/2020), Báo Nghệ An (01/2020)",
+   "conditional": false,
+   "note": "",
+   "broll": [
+    {
+     "shot_id": "B11",
+     "group": "B",
+     "trigger": "Giang Sơn Đông",
+     "view": "wide",
+     "move": "tĩnh",
+     "subject": "Bản đồ Nghệ An, đánh dấu huyện Đô Lương (đồ họa)",
+     "classes": [
+      "GRAPHIC"
+     ],
+     "w": 1,
+     "motif": null,
+     "sourcing": "Tự dựng đồ họa từ bản đồ hành chính có bản quyền hợp lệ",
+     "status": "CHƯA TÌM",
+     "rights": "Chưa xác định",
+     "priority": "REAL > LICENSED > AI_RECONSTRUCTION",
+     "caption": "Giang Sơn Đông, Đô Lương – theo Báo NN&MT (01/2020), Báo Nghệ An (01/2020)",
+     "used_sec": 2.4,
+     "source_sec": 3.9
+    },
+    {
+     "shot_id": "B16",
+     "group": "B",
+     "trigger": "cùng nấu mật",
+     "view": "wide",
+     "move": "tĩnh",
+     "subject": "Xóm nghề ở Giang Sơn Đông, Đô Lương: mái lò, sân ép (cảnh quay thật tại địa điểm)",
+     "classes": [
+      "REAL"
+     ],
+     "w": 1.5,
+     "motif": null,
+     "sourcing": "CHỈ REAL: xin tư liệu quay tại Giang Sơn Đông hoặc nguồn báo có quyền sử dụng",
+     "status": "CHƯA TÌM",
+     "rights": "Chưa xác định",
+     "priority": "REAL > LICENSED > AI_RECONSTRUCTION",
+     "used_sec": 3.6,
+     "source_sec": 5.1
+    }
+   ],
+   "words": 16,
+   "pauses": [
+    {
+     "after": "ang Sơn Đông,",
+     "mark": ",",
+     "sec": 0.28
+    },
+    {
+     "after": "ng, Đô Lương,",
+     "mark": ",",
+     "sec": 0.28
+    }
+   ],
+   "speech_sec": 6.3,
+   "gap_sec": 0.3,
+   "timeline_sec": 6.6,
+   "source_clip_sec": 7.1,
+   "start": 34.1,
+   "end": 40.7,
+   "context": {
+    "before": "Bách: Mật mía từng phổ biến khắp miền Trung. Nghệ An là một nơi còn giữ nghề.",
+    "after": "Bách: Cả xóm làm nghề, chắc lâu đời lắm.",
+    "why": "Lan kể điều vừa đọc, dùng \"từng ghi\" để người nghe hiểu đây là số liệu quá khứ.",
+    "read_aloud": false
+   },
+   "broll_used_sec": 6.0,
+   "studio_sec": 0.6
+  },
+  {
+   "e": "2.3",
+   "spk": "A",
+   "spk_name": "Bách",
+   "shot": "close",
+   "gaze": "partner",
+   "purpose": "suy ngẫm",
+   "text": "Cả xóm làm nghề, chắc lâu đời lắm.",
+   "stress": [
+    "lâu đời"
+   ],
+   "why": "Bách suy ra từ con số Lan vừa nêu, không phải kiến thức mới.",
+   "v2_id": "2.2",
+   "claim": false,
+   "src": [],
+   "numbers": [],
+   "named": false,
+   "pace": "chậm vừa",
+   "gesture": null,
+   "listener": null,
+   "end_state": "giữ tư thế, nhìn người đối diện",
+   "caption": null,
+   "conditional": false,
+   "note": "",
+   "broll": [],
+   "words": 8,
+   "pauses": [
+    {
+     "after": "xóm làm nghề,",
+     "mark": ",",
+     "sec": 0.3
+    }
+   ],
+   "speech_sec": 3.2,
+   "gap_sec": 0.5,
+   "timeline_sec": 3.7,
+   "source_clip_sec": 4.0,
+   "start": 40.7,
+   "end": 44.4,
+   "context": {
+    "before": "Lan: Báo từng ghi ở Giang Sơn Đông, Đô Lương, có cả trăm hộ cùng nấu mật.",
+    "after": "Lan: Có từ mấy chục năm nay anh ạ.",
+    "why": "Bách suy ra từ con số Lan vừa nêu, không phải kiến thức mới.",
+    "read_aloud": false
+   },
+   "broll_used_sec": 0,
+   "studio_sec": 3.7
+  },
+  {
+   "e": "2.4",
+   "spk": "B",
+   "spk_name": "Lan",
+   "shot": "close",
+   "gaze": "partner",
+   "purpose": "giải thích",
+   "text": "Có từ mấy chục năm nay anh ạ.",
+   "stress": [
+    "mấy chục năm"
+   ],
+   "why": "Lan trả lời gọn, đúng với những gì báo ghi.",
+   "v2_id": "2.3",
+   "claim": true,
+   "src": [
+    3,
+    9
+   ],
+   "numbers": [
+    {
+     "value": "mấy chục năm",
+     "sources": [
+      3,
+      9
+     ]
+    }
+   ],
+   "named": false,
+   "pace": "vừa",
+   "gesture": null,
+   "listener": null,
+   "end_state": "giữ tư thế, nhìn người đối diện",
+   "caption": null,
+   "conditional": false,
+   "note": "Bỏ \"70–80 năm\" vì chỉ có một nguồn; dùng định tính.",
+   "broll": [],
+   "cover": 0.0,
+   "words": 8,
+   "pauses": [],
+   "speech_sec": 2.9,
+   "gap_sec": 0.3,
+   "timeline_sec": 3.2,
+   "source_clip_sec": 3.7,
+   "start": 44.4,
+   "end": 47.6,
+   "context": {
+    "before": "Bách: Cả xóm làm nghề, chắc lâu đời lắm.",
+    "after": "Bách: Họ nấu theo mùa. Từ khoảng tháng mười một âm lịch là vào vụ, rộ nhất giữa tháng chạp, sát Tết.",
+    "why": "Lan trả lời gọn, đúng với những gì báo ghi.",
+    "read_aloud": false
+   },
+   "broll_used_sec": 0,
+   "studio_sec": 3.2
+  },
+  {
+   "e": "2.5",
+   "spk": "A",
+   "spk_name": "Bách",
+   "shot": "close",
+   "gaze": "partner",
+   "purpose": "kể chuyện",
+   "text": "Họ nấu theo mùa. Từ khoảng tháng mười một âm lịch là vào vụ, rộ nhất giữa tháng chạp, sát Tết.",
+   "stress": [
+    "theo mùa",
+    "giữa tháng chạp"
+   ],
+   "why": "Bách kể nhịp mùa vụ để người xem hình dung không khí làng nghề trước Tết.",
+   "v2_id": "2.4",
+   "claim": true,
+   "src": [
+    2,
+    9,
+    10
+   ],
+   "numbers": [
+    {
+     "value": "tháng mười một âm lịch",
+     "sources": [
+      2,
+      10
+     ]
+    },
+    {
+     "value": "giữa tháng chạp",
+     "sources": [
+      9,
+      10
+     ]
+    }
+   ],
+   "named": false,
+   "pace": "vừa",
+   "gesture": "ngón tay chỉ nhẹ lịch tưởng tượng",
+   "listener": null,
+   "end_state": "giữ tư thế, nhìn người đối diện",
+   "caption": "Theo Báo Nghệ An (2016–2025) và Báo NN&MT (2020)",
+   "conditional": false,
+   "note": "",
+   "broll": [
+    {
+     "shot_id": "A02",
+     "group": "A",
+     "trigger": "tháng mười một",
+     "view": "closeup",
+     "move": "tilt xuống",
+     "subject": "Cận cảnh thân mía chín, đốt mía và lớp phấn trắng ngoài vỏ",
+     "classes": [
+      "REAL",
+      "LICENSED",
+      "AI_RECONSTRUCTION"
+     ],
+     "w": 1,
+     "motif": null,
+     "sourcing": "REAL; stock",
+     "status": "CHƯA TÌM",
+     "rights": "Chưa xác định",
+     "priority": "REAL > LICENSED > AI_RECONSTRUCTION",
+     "ai_note": "Chỉ dùng khi không có REAL/LICENSED phù hợp; phải có chú thích 'Hình ảnh minh họa'; không dùng gương mặt người.",
+     "used_sec": 2.3,
+     "source_sec": 3.8
+    },
+    {
+     "shot_id": "A03",
+     "group": "A",
+     "trigger": "vào vụ",
+     "view": "action",
+     "move": "máy cầm tay",
+     "subject": "Người nông dân chặt mía bằng dao, từng cây đổ xuống",
+     "classes": [
+      "REAL",
+      "LICENSED",
+      "AI_RECONSTRUCTION"
+     ],
+     "w": 1.5,
+     "motif": null,
+     "sourcing": "REAL; stock: Shutterstock (chưa mua): 1046288929, 3877553323, 1104132423; đây chỉ là bản xem trước, địa điểm quay chưa phải Nghệ An, chỉ dùng minh họa, không kèm câu nêu địa danh",
+     "status": "CHƯA TÌM",
+     "rights": "Chưa xác định",
+     "priority": "REAL > LICENSED > AI_RECONSTRUCTION",
+     "ai_note": "Chỉ dùng khi không có REAL/LICENSED phù hợp; phải có chú thích 'Hình ảnh minh họa'; không dùng gương mặt người.",
+     "used_sec": 3.4,
+     "source_sec": 4.9
+    },
+    {
+     "shot_id": "A05",
+     "group": "A",
+     "trigger": "sát Tết",
+     "view": "wide",
+     "move": "tĩnh",
+     "subject": "Mía bó thành từng bó được gánh và chở ra khỏi ruộng",
+     "classes": [
+      "REAL",
+      "LICENSED",
+      "AI_RECONSTRUCTION"
+     ],
+     "w": 1,
+     "motif": null,
+     "sourcing": "REAL; stock",
+     "status": "CHƯA TÌM",
+     "rights": "Chưa xác định",
+     "priority": "REAL > LICENSED > AI_RECONSTRUCTION",
+     "ai_note": "Chỉ dùng khi không có REAL/LICENSED phù hợp; phải có chú thích 'Hình ảnh minh họa'; không dùng gương mặt người.",
+     "used_sec": 2.3,
+     "source_sec": 3.8
+    }
+   ],
+   "words": 21,
+   "pauses": [
+    {
+     "after": "nấu theo mùa.",
+     "mark": ".",
+     "sec": 0.42
+    },
+    {
+     "after": "ch là vào vụ,",
+     "mark": ",",
+     "sec": 0.3
+    },
+    {
+     "after": "a tháng chạp,",
+     "mark": ",",
+     "sec": 0.3
+    }
+   ],
+   "speech_sec": 8.5,
+   "gap_sec": 0.3,
+   "timeline_sec": 8.8,
+   "source_clip_sec": 9.3,
+   "start": 47.6,
+   "end": 56.4,
+   "context": {
+    "before": "Lan: Có từ mấy chục năm nay anh ạ.",
+    "after": "Lan: Mùa bận nhất lại sát Tết.",
+    "why": "Bách kể nhịp mùa vụ để người xem hình dung không khí làng nghề trước Tết.",
+    "read_aloud": false
+   },
+   "broll_used_sec": 8.0,
+   "studio_sec": 0.8
+  },
+  {
+   "e": "2.6",
+   "spk": "B",
+   "spk_name": "Lan",
+   "shot": "wide",
+   "gaze": "partner",
+   "purpose": "đồng cảm",
+   "text": "Mùa bận nhất lại sát Tết.",
+   "stress": [
+    "bận nhất",
+    "sát Tết"
+   ],
+   "why": "Lan chạnh nghĩ đến những gia đình bận bịu đúng lúc người ta nghỉ ngơi.",
+   "v2_id": "2.5",
+   "claim": false,
+   "src": [],
+   "numbers": [],
+   "named": false,
+   "pace": "chậm vừa",
+   "gesture": null,
+   "listener": null,
+   "end_state": "giữ tư thế, nhìn người đối diện",
+   "caption": null,
+   "conditional": false,
+   "note": "",
+   "broll": [],
+   "words": 6,
+   "pauses": [],
+   "speech_sec": 2.1,
+   "gap_sec": 0.5,
+   "timeline_sec": 2.6,
+   "source_clip_sec": 2.9,
+   "start": 56.4,
+   "end": 59.0,
+   "context": {
+    "before": "Bách: Họ nấu theo mùa. Từ khoảng tháng mười một âm lịch là vào vụ, rộ nhất giữa tháng chạp, sát Tết.",
+    "after": "Bách: Mía chặt về phải rửa sạch, chuốt vỏ rồi mới đem ép.",
+    "why": "Lan chạnh nghĩ đến những gia đình bận bịu đúng lúc người ta nghỉ ngơi.",
+    "read_aloud": false
+   },
+   "broll_used_sec": 0,
+   "studio_sec": 2.6
+  },
+  {
+   "e": "3.1",
+   "spk": "A",
+   "spk_name": "Bách",
+   "shot": "close",
+   "gaze": "partner",
+   "purpose": "kể chuyện",
+   "text": "Mía chặt về phải rửa sạch, chuốt vỏ rồi mới đem ép.",
+   "stress": [
+    "chuốt vỏ"
+   ],
+   "why": "Bách chuyển từ ruộng sang xóm nghề, kể theo thứ tự công việc.",
+   "v2_id": "3.0",
+   "claim": true,
+   "src": [
+    1
+   ],
+   "numbers": [],
+   "named": false,
+   "pace": "vừa",
+   "gesture": null,
+   "listener": null,
+   "end_state": "giữ tư thế, nhìn người đối diện",
+   "caption": "Theo Báo Nghệ An (12/2016), Anh Sơn",
+   "conditional": false,
+   "note": "",
+   "broll": [
+    {
+     "shot_id": "A04",
+     "group": "A",
+     "trigger": "Mía chặt về",
+     "view": "action",
+     "move": "máy cầm tay",
+     "subject": "Tước lá mía và bó mía thành từng bó",
+     "classes": [
+      "REAL",
+      "LICENSED",
+      "AI_RECONSTRUCTION"
+     ],
+     "w": 1,
+     "motif": null,
+     "sourcing": "REAL; stock: Shutterstock (chưa mua): 1095911343; đây chỉ là bản xem trước, địa điểm quay chưa phải Nghệ An, chỉ dùng minh họa, không kèm câu nêu địa danh",
+     "status": "CHƯA TÌM",
+     "rights": "Chưa xác định",
+     "priority": "REAL > LICENSED > AI_RECONSTRUCTION",
+     "ai_note": "Chỉ dùng khi không có REAL/LICENSED phù hợp; phải có chú thích 'Hình ảnh minh họa'; không dùng gương mặt người.",
+     "used_sec": 1.3,
+     "source_sec": 2.8
+    },
+    {
+     "shot_id": "B02",
+     "group": "B",
+     "trigger": "rửa sạch",
+     "view": "detail",
+     "move": "tĩnh",
+     "subject": "Nước chảy rửa thân mía, giọt nước đọng trên vỏ",
+     "classes": [
+      "REAL",
+      "LICENSED",
+      "AI_RECONSTRUCTION"
+     ],
+     "w": 1,
+     "motif": null,
+     "sourcing": "REAL; AI",
+     "status": "CHƯA TÌM",
+     "rights": "Chưa xác định",
+     "priority": "REAL > LICENSED > AI_RECONSTRUCTION",
+     "ai_note": "Chỉ dùng khi không có REAL/LICENSED phù hợp; phải có chú thích 'Hình ảnh minh họa'; không dùng gương mặt người.",
+     "used_sec": 1.3,
+     "source_sec": 2.8
+    },
+    {
+     "shot_id": "B03",
+     "group": "B",
+     "trigger": "chuốt vỏ",
+     "view": "action",
+     "move": "máy cầm tay",
+     "subject": "Chuốt vỏ mía bằng dao lưỡi cong, mảnh vỏ rơi xuống",
+     "classes": [
+      "REAL",
+      "LICENSED",
+      "AI_RECONSTRUCTION"
+     ],
+     "w": 1.5,
+     "motif": null,
+     "sourcing": "REAL; stock: Shutterstock (chưa mua): 1018664413; đây chỉ là bản xem trước, địa điểm quay chưa phải Nghệ An, chỉ dùng minh họa, không kèm câu nêu địa danh",
+     "status": "CHƯA TÌM",
+     "rights": "Chưa xác định",
+     "priority": "REAL > LICENSED > AI_RECONSTRUCTION",
+     "ai_note": "Chỉ dùng khi không có REAL/LICENSED phù hợp; phải có chú thích 'Hình ảnh minh họa'; không dùng gương mặt người.",
+     "used_sec": 1.9,
+     "source_sec": 3.4
+    }
+   ],
+   "words": 12,
+   "pauses": [
+    {
+     "after": "hải rửa sạch,",
+     "mark": ",",
+     "sec": 0.3
+    }
+   ],
+   "speech_sec": 4.6,
+   "gap_sec": 0.3,
+   "timeline_sec": 4.9,
+   "source_clip_sec": 5.4,
+   "start": 59.0,
+   "end": 63.9,
+   "context": {
+    "before": "Lan: Mùa bận nhất lại sát Tết.",
+    "after": "Lan: Em đọc một bài về Anh Sơn, người ta bảo ép mía là khâu cực nhất.",
+    "why": "Bách chuyển từ ruộng sang xóm nghề, kể theo thứ tự công việc.",
+    "read_aloud": false
+   },
+   "broll_used_sec": 4.5,
+   "studio_sec": 0.4
+  },
+  {
+   "e": "3.2",
+   "spk": "B",
+   "spk_name": "Lan",
+   "shot": "close",
+   "gaze": "partner",
+   "purpose": "kể chuyện",
+   "text": "Em đọc một bài về Anh Sơn, người ta bảo ép mía là khâu cực nhất.",
+   "stress": [
+    "cực nhất"
+   ],
+   "why": "Lan nêu một nhận định của bài báo; thương người làm.",
+   "v2_id": "3.1",
+   "claim": true,
+   "src": [
+    1
+   ],
+   "numbers": [],
+   "named": true,
+   "pace": "vừa",
+   "gesture": null,
+   "listener": null,
+   "end_state": "giữ tư thế, nhìn người đối diện",
+   "caption": "Báo Nghệ An (12/2016), Anh Sơn",
+   "conditional": false,
+   "note": "",
+   "broll": [
+    {
+     "shot_id": "B12",
+     "group": "B",
+     "trigger": "Anh Sơn",
+     "view": "wide",
+     "move": "tĩnh",
+     "subject": "Bản đồ Nghệ An, đánh dấu huyện Anh Sơn (đồ họa)",
+     "classes": [
+      "GRAPHIC"
+     ],
+     "w": 1,
+     "motif": null,
+     "sourcing": "Tự dựng đồ họa",
+     "status": "CHƯA TÌM",
+     "rights": "Chưa xác định",
+     "priority": "REAL > LICENSED > AI_RECONSTRUCTION",
+     "caption": "Báo Nghệ An (12/2016)",
+     "used_sec": 2.3,
+     "source_sec": 3.8
+    },
+    {
+     "shot_id": "B04",
+     "group": "B",
+     "trigger": "ép mía",
+     "view": "action",
+     "move": "máy cầm tay",
+     "subject": "Đưa từng cây mía vào máy ép, nước mía chảy ra",
+     "classes": [
+      "REAL",
+      "LICENSED"
+     ],
+     "w": 1.5,
+     "motif": null,
+     "sourcing": "REAL; stock: Shutterstock (chưa mua): 4234674857, 3893164965, 1104440855; đây chỉ là bản xem trước, địa điểm quay chưa phải Nghệ An, chỉ dùng minh họa, không kèm câu nêu địa danh",
+     "status": "CHƯA TÌM",
+     "rights": "Chưa xác định",
+     "priority": "REAL > LICENSED > AI_RECONSTRUCTION",
+     "ai_note": "Chỉ dùng khi không có REAL/LICENSED phù hợp; phải có chú thích 'Hình ảnh minh họa'; không dùng gương mặt người.",
+     "caption": "Hình ảnh minh họa",
+     "used_sec": 3.4,
+     "source_sec": 4.9
+    }
+   ],
+   "words": 16,
+   "pauses": [
+    {
+     "after": "i về Anh Sơn,",
+     "mark": ",",
+     "sec": 0.3
+    }
+   ],
+   "speech_sec": 6.0,
+   "gap_sec": 0.3,
+   "timeline_sec": 6.3,
+   "source_clip_sec": 6.8,
+   "start": 63.9,
+   "end": 70.2,
+   "context": {
+    "before": "Bách: Mía chặt về phải rửa sạch, chuốt vỏ rồi mới đem ép.",
+    "after": "Bách: Nghe thôi đã thấy nặng nhọc.",
+    "why": "Lan nêu một nhận định của bài báo; thương người làm.",
+    "read_aloud": false
+   },
+   "broll_used_sec": 5.7,
+   "studio_sec": 0.6
+  },
+  {
+   "e": "3.3",
+   "spk": "A",
+   "spk_name": "Bách",
+   "shot": "wide",
+   "gaze": "partner",
+   "purpose": "đồng cảm",
+   "text": "Nghe thôi đã thấy nặng nhọc.",
+   "stress": [
+    "nặng nhọc"
+   ],
+   "why": "Bách đồng cảm với câu vừa nghe.",
+   "v2_id": "3.2",
+   "claim": false,
+   "src": [],
+   "numbers": [],
+   "named": false,
+   "pace": "vừa",
+   "gesture": null,
+   "listener": null,
+   "end_state": "giữ tư thế, nhìn người đối diện",
+   "caption": null,
+   "conditional": false,
+   "note": "",
+   "broll": [],
+   "pause_after": {
+    "phrase": "nặng nhọc",
+    "sec": 0.5
+   },
+   "words": 6,
+   "pauses": [
+    {
+     "after": "nặng nhọc",
+     "mark": "đặc biệt",
+     "sec": 0.5
+    }
+   ],
+   "speech_sec": 2.6,
+   "gap_sec": 0.5,
+   "timeline_sec": 3.1,
+   "source_clip_sec": 3.4,
+   "start": 70.2,
+   "end": 73.3,
+   "context": {
+    "before": "Lan: Em đọc một bài về Anh Sơn, người ta bảo ép mía là khâu cực nhất.",
+    "after": "Lan: Có người chuyên ép mía thuê cho cả xóm, tính tiền theo từng nồi nước mía.",
+    "why": "Bách đồng cảm với câu vừa nghe.",
+    "read_aloud": false
+   },
+   "broll_used_sec": 0,
+   "studio_sec": 3.1
+  },
+  {
+   "e": "3.4",
+   "spk": "B",
+   "spk_name": "Lan",
+   "shot": "close",
+   "gaze": "partner",
+   "purpose": "giải thích",
+   "text": "Có người chuyên ép mía thuê cho cả xóm, tính tiền theo từng nồi nước mía.",
+   "stress": [
+    "ép mía thuê",
+    "từng nồi"
+   ],
+   "why": "Lan thêm một nhân vật lao động: người ép thuê.",
+   "v2_id": "3.4",
+   "claim": true,
+   "src": [
+    3,
+    10
+   ],
+   "numbers": [],
+   "named": false,
+   "pace": "vừa",
+   "gesture": null,
+   "listener": null,
+   "end_state": "giữ tư thế, nhìn người đối diện",
+   "caption": null,
+   "conditional": false,
+   "note": "",
+   "broll": [
+    {
+     "shot_id": "B06",
+     "group": "B",
+     "trigger": "cả xóm",
+     "view": "wide",
+     "move": "tĩnh",
+     "subject": "Sân ép mía: nhiều bó mía của các nhà xếp chờ đến lượt ép",
+     "classes": [
+      "REAL",
+      "LICENSED",
+      "AI_RECONSTRUCTION"
+     ],
+     "w": 1,
+     "motif": null,
+     "sourcing": "REAL; AI",
+     "status": "CHƯA TÌM",
+     "rights": "Chưa xác định",
+     "priority": "REAL > LICENSED > AI_RECONSTRUCTION",
+     "ai_note": "Chỉ dùng khi không có REAL/LICENSED phù hợp; phải có chú thích 'Hình ảnh minh họa'; không dùng gương mặt người.",
+     "used_sec": 2.3,
+     "source_sec": 3.8
+    },
+    {
+     "shot_id": "B05",
+     "group": "B",
+     "trigger": "từng nồi nước mía",
+     "view": "detail",
+     "move": "tĩnh",
+     "subject": "Dòng nước mía chảy xuống thùng, bọt nhỏ nổi lên",
+     "classes": [
+      "REAL",
+      "LICENSED",
+      "AI_RECONSTRUCTION"
+     ],
+     "w": 1.5,
+     "motif": null,
+     "sourcing": "REAL; stock: Shutterstock (chưa mua): 3972005111, 4117609293; đây chỉ là bản xem trước, địa điểm quay chưa phải Nghệ An, chỉ dùng minh họa, không kèm câu nêu địa danh",
+     "status": "CHƯA TÌM",
+     "rights": "Chưa xác định",
+     "priority": "REAL > LICENSED > AI_RECONSTRUCTION",
+     "ai_note": "Chỉ dùng khi không có REAL/LICENSED phù hợp; phải có chú thích 'Hình ảnh minh họa'; không dùng gương mặt người.",
+     "used_sec": 3.4,
+     "source_sec": 4.9
+    }
+   ],
+   "words": 16,
+   "pauses": [
+    {
+     "after": "ê cho cả xóm,",
+     "mark": ",",
+     "sec": 0.28
+    }
+   ],
+   "speech_sec": 6.0,
+   "gap_sec": 0.3,
+   "timeline_sec": 6.3,
+   "source_clip_sec": 6.8,
+   "start": 73.3,
+   "end": 79.6,
+   "context": {
+    "before": "Bách: Nghe thôi đã thấy nặng nhọc.",
+    "after": "Bách: Nước mía ép xong còn phải lọc kỹ. Có nơi cho qua nhiều lớp lọc mới đem nấu.",
+    "why": "Lan thêm một nhân vật lao động: người ép thuê.",
+    "read_aloud": false
+   },
+   "broll_used_sec": 5.7,
+   "studio_sec": 0.6
+  },
+  {
+   "e": "3.5",
+   "spk": "A",
+   "spk_name": "Bách",
+   "shot": "close",
+   "gaze": "partner",
+   "purpose": "giải thích",
+   "text": "Nước mía ép xong còn phải lọc kỹ. Có nơi cho qua nhiều lớp lọc mới đem nấu.",
+   "stress": [
+    "lọc kỹ",
+    "nhiều lớp lọc"
+   ],
+   "why": "Bách nói chi tiết mới về lọc, không giải thích lại lý do (Tập 2 đã làm).",
+   "v2_id": "3.5",
+   "claim": true,
+   "src": [
+    2,
+    8,
+    10
+   ],
+   "numbers": [],
+   "named": false,
+   "pace": "vừa",
+   "gesture": null,
+   "listener": null,
+   "end_state": "giữ tư thế, nhìn người đối diện",
+   "caption": "Theo Báo Nghệ An (2016, 2017, 2020)",
+   "conditional": false,
+   "note": "",
+   "broll": [
+    {
+     "shot_id": "B07",
+     "group": "B",
+     "trigger": "lọc kỹ",
+     "view": "detail",
+     "move": "tĩnh",
+     "subject": "Nước mía chảy qua tấm vải lọc xuống thùng",
+     "classes": [
+      "REAL",
+      "LICENSED",
+      "AI_RECONSTRUCTION"
+     ],
+     "w": 1,
+     "motif": null,
+     "sourcing": "REAL; AI",
+     "status": "CHƯA TÌM",
+     "rights": "Chưa xác định",
+     "priority": "REAL > LICENSED > AI_RECONSTRUCTION",
+     "ai_note": "Chỉ dùng khi không có REAL/LICENSED phù hợp; phải có chú thích 'Hình ảnh minh họa'; không dùng gương mặt người.",
+     "used_sec": 3.2,
+     "source_sec": 4.7
+    },
+    {
+     "shot_id": "B08",
+     "group": "B",
+     "trigger": "nhiều lớp lọc",
+     "view": "closeup",
+     "move": "tĩnh",
+     "subject": "Cận cảnh nước mía trong dần sau khi lọc, ánh sáng xuyên qua ca",
+     "classes": [
+      "REAL",
+      "LICENSED",
+      "AI_RECONSTRUCTION"
+     ],
+     "w": 1,
+     "motif": null,
+     "sourcing": "REAL; AI",
+     "status": "CHƯA TÌM",
+     "rights": "Chưa xác định",
+     "priority": "REAL > LICENSED > AI_RECONSTRUCTION",
+     "ai_note": "Chỉ dùng khi không có REAL/LICENSED phù hợp; phải có chú thích 'Hình ảnh minh họa'; không dùng gương mặt người.",
+     "used_sec": 3.2,
+     "source_sec": 4.7
+    }
+   ],
+   "words": 18,
+   "pauses": [
+    {
+     "after": "phải lọc kỹ.",
+     "mark": ".",
+     "sec": 0.4
+    }
+   ],
+   "speech_sec": 6.8,
+   "gap_sec": 0.3,
+   "timeline_sec": 7.1,
+   "source_clip_sec": 7.6,
+   "start": 79.6,
+   "end": 86.7,
+   "context": {
+    "before": "Lan: Có người chuyên ép mía thuê cho cả xóm, tính tiền theo từng nồi nước mía.",
+    "after": "Lan: Mà nước mía ép xong phải nấu ngay trong ngày, để qua hôm sau là lên men.",
+    "why": "Bách nói chi tiết mới về lọc, không giải thích lại lý do (Tập 2 đã làm).",
+    "read_aloud": false
+   },
+   "broll_used_sec": 6.4,
+   "studio_sec": 0.7
+  },
+  {
+   "e": "3.6",
+   "spk": "B",
+   "spk_name": "Lan",
+   "shot": "close",
+   "gaze": "partner",
+   "purpose": "giải thích",
+   "text": "Mà nước mía ép xong phải nấu ngay trong ngày, để qua hôm sau là lên men.",
+   "stress": [
+    "nấu ngay trong ngày",
+    "lên men"
+   ],
+   "why": "Lan chia sẻ điều thú vị đọc được: nhịp làm việc gấp của người thợ.",
+   "v2_id": "3.6",
+   "claim": true,
+   "src": [
+    10
+   ],
+   "numbers": [],
+   "named": false,
+   "pace": "vừa",
+   "gesture": null,
+   "listener": null,
+   "end_state": "giữ tư thế, nhìn người đối diện",
+   "caption": "Theo Báo Nghệ An (01/2020), Đô Lương",
+   "conditional": false,
+   "note": "Nguồn đơn, không có số liệu; chỉ diễn đạt định tính, nêu rõ ở chú thích.",
+   "broll": [
+    {
+     "shot_id": "B14",
+     "group": "B",
+     "trigger": "nấu ngay trong ngày",
+     "view": "detail",
+     "move": "tĩnh",
+     "subject": "Nước mía vừa lọc được đổ vào chảo lớn, mặt chảo còn lặng",
+     "classes": [
+      "REAL",
+      "LICENSED",
+      "AI_RECONSTRUCTION"
+     ],
+     "w": 1.5,
+     "motif": null,
+     "sourcing": "REAL; AI",
+     "status": "CHƯA TÌM",
+     "rights": "Chưa xác định",
+     "priority": "REAL > LICENSED > AI_RECONSTRUCTION",
+     "ai_note": "Chỉ dùng khi không có REAL/LICENSED phù hợp; phải có chú thích 'Hình ảnh minh họa'; không dùng gương mặt người.",
+     "used_sec": 3.9,
+     "source_sec": 5.4
+    },
+    {
+     "shot_id": "B09",
+     "group": "B",
+     "trigger": "lên men",
+     "view": "detail",
+     "move": "tĩnh",
+     "subject": "Thùng nước mía để lâu, mặt nước nổi bọt khí",
+     "classes": [
+      "REAL",
+      "LICENSED",
+      "AI_RECONSTRUCTION"
+     ],
+     "w": 0.8,
+     "motif": null,
+     "sourcing": "REAL; AI",
+     "status": "CHƯA TÌM",
+     "rights": "Chưa xác định",
+     "priority": "REAL > LICENSED > AI_RECONSTRUCTION",
+     "ai_note": "Chỉ dùng khi không có REAL/LICENSED phù hợp; phải có chú thích 'Hình ảnh minh họa'; không dùng gương mặt người.",
+     "used_sec": 2.1,
+     "source_sec": 3.6
+    }
+   ],
+   "words": 17,
+   "pauses": [
+    {
+     "after": "y trong ngày,",
+     "mark": ",",
+     "sec": 0.28
+    }
+   ],
+   "speech_sec": 6.4,
+   "gap_sec": 0.3,
+   "timeline_sec": 6.7,
+   "source_clip_sec": 7.2,
+   "start": 86.7,
+   "end": 93.4,
+   "context": {
+    "before": "Bách: Nước mía ép xong còn phải lọc kỹ. Có nơi cho qua nhiều lớp lọc mới đem nấu.",
+    "after": "Bách: Còn nấu bao lâu thì mỗi nơi một kiểu, không có mốc chung.",
+    "why": "Lan chia sẻ điều thú vị đọc được: nhịp làm việc gấp của người thợ.",
+    "read_aloud": false
+   },
+   "broll_used_sec": 6.0,
+   "studio_sec": 0.7
+  },
+  {
+   "e": "3.7",
+   "spk": "A",
+   "spk_name": "Bách",
+   "shot": "close",
+   "gaze": "partner",
+   "purpose": "giải thích",
+   "text": "Còn nấu bao lâu thì mỗi nơi một kiểu, không có mốc chung.",
+   "stress": [
+    "mỗi nơi một kiểu",
+    "không có mốc chung"
+   ],
+   "why": "Bách nói không có mốc giờ chung cho cả nghề; dẫn sang chuyện nhận biết mật tới độ.",
+   "v2_id": "3.7",
+   "claim": true,
+   "src": [
+    1,
+    3,
+    9
+   ],
+   "numbers": [],
+   "named": false,
+   "pace": "vừa",
+   "gesture": null,
+   "listener": null,
+   "end_state": "giữ tư thế, nhìn người đối diện",
+   "caption": "Thời gian nấu khác nhau tùy nơi (các bài báo Nghệ An, 2016–2020); không so sánh giờ giữa các nguồn",
+   "conditional": false,
+   "note": "",
+   "broll": [
+    {
+     "shot_id": "G01",
+     "group": "B",
+     "trigger": "mỗi nơi một kiểu",
+     "view": "wide",
+     "move": "tĩnh",
+     "subject": "Đồ họa định tính: ba chảo nấu cạnh nhau, mỗi chảo một nhịp nấu riêng, không số giờ",
+     "classes": [
+      "GRAPHIC"
+     ],
+     "w": 2,
+     "motif": null,
+     "sourcing": "Tự dựng đồ họa định tính, không số liệu",
+     "status": "CHƯA TÌM",
+     "rights": "Chưa xác định",
+     "priority": "REAL > LICENSED > AI_RECONSTRUCTION",
+     "used_sec": 4.7,
+     "source_sec": 6.2
+    }
+   ],
+   "words": 13,
+   "pauses": [
+    {
+     "after": "nơi một kiểu,",
+     "mark": ",",
+     "sec": 0.28
+    }
+   ],
+   "speech_sec": 4.9,
+   "gap_sec": 0.3,
+   "timeline_sec": 5.2,
+   "source_clip_sec": 5.7,
+   "start": 93.4,
+   "end": 98.6,
+   "context": {
+    "before": "Lan: Mà nước mía ép xong phải nấu ngay trong ngày, để qua hôm sau là lên men.",
+    "after": "Lan: Mỗi mẻ một khác thôi.",
+    "why": "Bách nói không có mốc giờ chung cho cả nghề; dẫn sang chuyện nhận biết mật tới độ.",
+    "read_aloud": false
+   },
+   "broll_used_sec": 4.7,
+   "studio_sec": 0.5
+  },
+  {
+   "e": "3.8",
+   "spk": "B",
+   "spk_name": "Lan",
+   "shot": "close",
+   "gaze": "partner",
+   "purpose": "suy ngẫm",
+   "text": "Mỗi mẻ một khác thôi.",
+   "stress": [
+    "một khác"
+   ],
+   "why": "Lan suy luận từ chuyện mỗi nơi một kiểu; không phải kiến thức mới.",
+   "v2_id": "3.7",
+   "claim": false,
+   "src": [],
+   "numbers": [],
+   "named": false,
+   "pace": "vừa",
+   "gesture": null,
+   "listener": null,
+   "end_state": "giữ tư thế, nhìn người đối diện",
+   "caption": null,
+   "conditional": false,
+   "note": "Diễn giải, nguồn [9][10] nói số chảo và hệ thống nấu khác nhau.",
+   "broll": [],
+   "words": 5,
+   "pauses": [],
+   "speech_sec": 1.8,
+   "gap_sec": 0.5,
+   "timeline_sec": 2.3,
+   "source_clip_sec": 2.6,
+   "start": 98.6,
+   "end": 100.9,
+   "context": {
+    "before": "Bách: Còn nấu bao lâu thì mỗi nơi một kiểu, không có mốc chung.",
+    "after": "Bách: Thế theo em, người thợ nhìn vào đâu để biết mật đã tới độ?",
+    "why": "Lan suy luận từ chuyện mỗi nơi một kiểu; không phải kiến thức mới.",
+    "read_aloud": false
+   },
+   "broll_used_sec": 0,
+   "studio_sec": 2.3
+  },
+  {
+   "e": "4.1",
+   "spk": "A",
+   "spk_name": "Bách",
+   "shot": "wide",
+   "gaze": "partner",
+   "purpose": "tò mò",
+   "text": "Thế theo em, người thợ nhìn vào đâu để biết mật đã tới độ?",
+   "stress": [
+    "nhìn vào đâu",
+    "tới độ"
+   ],
+   "why": "Bách hỏi Lan để chuyển sang phần dấu hiệu; hỏi thật, muốn nghe Lan nghĩ gì.",
+   "v2_id": "4.1",
+   "claim": false,
+   "src": [],
+   "numbers": [],
+   "named": false,
+   "pace": "chậm vừa",
+   "gesture": null,
+   "listener": null,
+   "end_state": "giữ tư thế, nhìn người đối diện",
+   "caption": null,
+   "conditional": false,
+   "note": "",
+   "broll": [],
+   "words": 14,
+   "pauses": [
+    {
+     "after": "Thế theo em,",
+     "mark": ",",
+     "sec": 0.22
+    }
+   ],
+   "speech_sec": 5.2,
+   "gap_sec": 0.2,
+   "timeline_sec": 5.4,
+   "source_clip_sec": 6.0,
+   "start": 100.9,
+   "end": 106.3,
+   "context": {
+    "before": "Lan: Mỗi mẻ một khác thôi.",
+    "after": "Lan: Em đoán là canh giờ. Nhưng mỗi nơi nấu một kiểu thế thì chắc không phải.",
+    "why": "Bách hỏi Lan để chuyển sang phần dấu hiệu; hỏi thật, muốn nghe Lan nghĩ gì.",
+    "read_aloud": false
+   },
+   "broll_used_sec": 0,
+   "studio_sec": 5.4
+  },
+  {
+   "e": "4.2",
+   "spk": "B",
+   "spk_name": "Lan",
+   "shot": "close",
+   "gaze": "partner",
+   "purpose": "phản ứng",
+   "text": "Em đoán là canh giờ. Nhưng mỗi nơi nấu một kiểu thế thì chắc không phải.",
+   "stress": [
+    "canh giờ",
+    "không phải"
+   ],
+   "why": "Lan vừa nghe chuyện thời gian mỗi nơi một kiểu nên tự bác ý đoán của mình.",
+   "v2_id": "4.2",
+   "claim": false,
+   "src": [],
+   "numbers": [],
+   "named": false,
+   "pace": "vừa",
+   "gesture": "mỉm cười nghiêng đầu",
+   "listener": null,
+   "end_state": "giữ tư thế, nhìn người đối diện",
+   "caption": null,
+   "conditional": false,
+   "note": "",
+   "broll": [],
+   "words": 16,
+   "pauses": [
+    {
+     "after": "là canh giờ.",
+     "mark": ".",
+     "sec": 0.25
+    }
+   ],
+   "speech_sec": 6.0,
+   "gap_sec": 0.2,
+   "timeline_sec": 6.2,
+   "source_clip_sec": 6.8,
+   "start": 106.3,
+   "end": 112.5,
+   "context": {
+    "before": "Bách: Thế theo em, người thợ nhìn vào đâu để biết mật đã tới độ?",
+    "after": "Bách: Họ nhìn màu, nhìn độ sánh. Mật tới độ thì đặc mịn, nâu vàng, mà còn phải thơm nữa.",
+    "why": "Lan vừa nghe chuyện thời gian mỗi nơi một kiểu nên tự bác ý đoán của mình.",
+    "read_aloud": false
+   },
+   "broll_used_sec": 0,
+   "studio_sec": 6.2
+  },
+  {
+   "e": "4.3",
+   "spk": "A",
+   "spk_name": "Bách",
+   "shot": "close",
+   "gaze": "partner",
+   "purpose": "giải thích",
+   "text": "Họ nhìn màu, nhìn độ sánh. Mật tới độ thì đặc mịn, nâu vàng, mà còn phải thơm nữa.",
+   "stress": [
+    "màu",
+    "độ sánh",
+    "thơm"
+   ],
+   "why": "Bách trả lời bằng điều nhiều bài báo cùng mô tả.",
+   "v2_id": "4.3",
+   "claim": true,
+   "src": [
+    2,
+    3,
+    8,
+    9,
+    10
+   ],
+   "numbers": [],
+   "named": false,
+   "pace": "vừa",
+   "gesture": null,
+   "listener": null,
+   "end_state": "giữ tư thế, nhìn người đối diện",
+   "caption": "Theo Báo Nghệ An, Báo NN&MT (2016–2025)",
+   "conditional": false,
+   "note": "",
+   "broll": [
+    {
+     "shot_id": "C02",
+     "group": "C",
+     "trigger": "màu",
+     "view": "closeup",
+     "move": "dolly vào chậm",
+     "subject": "Mật nâu vàng chảy thành dòng từ chiếc muôi gỗ",
+     "classes": [
+      "REAL",
+      "LICENSED",
+      "AI_RECONSTRUCTION"
+     ],
+     "w": 1,
+     "motif": null,
+     "sourcing": "REAL; AI",
+     "status": "CHƯA TÌM",
+     "rights": "Chưa xác định",
+     "priority": "REAL > LICENSED > AI_RECONSTRUCTION",
+     "ai_note": "Chỉ dùng khi không có REAL/LICENSED phù hợp; phải có chú thích 'Hình ảnh minh họa'; không dùng gương mặt người.",
+     "used_sec": 2.5,
+     "source_sec": 4.0,
+     "subject_en": "Close-up of golden-brown cane syrup pouring in a slow thick ribbon from a wooden ladle back into a wide cast-iron pan, warm side light, a little steam."
+    },
+    {
+     "shot_id": "C03",
+     "group": "C",
+     "trigger": "độ sánh",
+     "view": "detail",
+     "move": "tĩnh",
+     "subject": "Độ sánh của mật bám trên muôi, từng giọt kéo dài",
+     "classes": [
+      "REAL",
+      "LICENSED",
+      "AI_RECONSTRUCTION"
+     ],
+     "w": 1,
+     "motif": null,
+     "sourcing": "REAL; AI",
+     "status": "CHƯA TÌM",
+     "rights": "Chưa xác định",
+     "priority": "REAL > LICENSED > AI_RECONSTRUCTION",
+     "ai_note": "Chỉ dùng khi không có REAL/LICENSED phù hợp; phải có chú thích 'Hình ảnh minh họa'; không dùng gương mặt người.",
+     "used_sec": 2.5,
+     "source_sec": 4.0,
+     "subject_en": "Macro close-up of a wooden ladle lifted from thick cane syrup: the syrup clings to the ladle and stretches into slow long drops, glossy amber-brown, shallow depth of field."
+    },
+    {
+     "shot_id": "C04",
+     "group": "C",
+     "trigger": "thơm",
+     "view": "closeup",
+     "move": "tĩnh",
+     "subject": "Mật thành phẩm trong lọ thủy tinh, màu cánh gián dưới ánh cửa sổ",
+     "classes": [
+      "REAL",
+      "LICENSED",
+      "AI_RECONSTRUCTION"
+     ],
+     "w": 1,
+     "motif": null,
+     "sourcing": "REAL (tốt nhất là mật Ngư Quỳnh); AI",
+     "status": "CHƯA TÌM",
+     "rights": "Chưa xác định",
+     "priority": "REAL > LICENSED > AI_RECONSTRUCTION",
+     "ai_note": "Chỉ dùng khi không có REAL/LICENSED phù hợp; phải có chú thích 'Hình ảnh minh họa'; không dùng gương mặt người.",
+     "used_sec": 2.5,
+     "source_sec": 4.0,
+     "subject_en": "Finished cane syrup in a clear glass jar on a rustic wooden table by a window, amber color glowing in soft daylight, a wooden spoon lifting a slow thick drip, faint steam."
+    }
+   ],
+   "words": 19,
+   "pauses": [
+    {
+     "after": "Họ nhìn màu,",
+     "mark": ",",
+     "sec": 0.28
+    },
+    {
+     "after": "nhìn độ sánh.",
+     "mark": ".",
+     "sec": 0.4
+    },
+    {
+     "after": "thì đặc mịn,",
+     "mark": ",",
+     "sec": 0.28
+    },
+    {
+     "after": "ịn, nâu vàng,",
+     "mark": ",",
+     "sec": 0.28
+    }
+   ],
+   "speech_sec": 8.0,
+   "gap_sec": 0.3,
+   "timeline_sec": 8.3,
+   "source_clip_sec": 8.8,
+   "start": 112.5,
+   "end": 120.8,
+   "context": {
+    "before": "Lan: Em đoán là canh giờ. Nhưng mỗi nơi nấu một kiểu thế thì chắc không phải.",
+    "after": "Lan: Vậy là dùng mắt, dùng cả mũi nữa.",
+    "why": "Bách trả lời bằng điều nhiều bài báo cùng mô tả.",
+    "read_aloud": false
+   },
+   "broll_used_sec": 7.5,
+   "studio_sec": 0.8
+  },
+  {
+   "e": "4.4",
+   "spk": "B",
+   "spk_name": "Lan",
+   "shot": "wide",
+   "gaze": "partner",
+   "purpose": "phản ứng",
+   "text": "Vậy là dùng mắt, dùng cả mũi nữa.",
+   "stress": [
+    "mắt",
+    "mũi"
+   ],
+   "why": "Lan tóm tắt lại, thích thú vì dấu hiệu rất đời thường.",
+   "v2_id": "4.3b",
+   "claim": false,
+   "src": [],
+   "numbers": [],
+   "named": false,
+   "pace": "vừa",
+   "gesture": null,
+   "listener": null,
+   "end_state": "giữ tư thế, nhìn người đối diện",
+   "caption": null,
+   "conditional": false,
+   "note": "",
+   "broll": [],
+   "words": 8,
+   "pauses": [
+    {
+     "after": "là dùng mắt,",
+     "mark": ",",
+     "sec": 0.18
+    }
+   ],
+   "speech_sec": 3.0,
+   "gap_sec": 0.2,
+   "timeline_sec": 3.2,
+   "source_clip_sec": 3.8,
+   "start": 120.8,
+   "end": 124.0,
+   "context": {
+    "before": "Bách: Họ nhìn màu, nhìn độ sánh. Mật tới độ thì đặc mịn, nâu vàng, mà còn phải thơm nữa.",
+    "after": "Bách: Lửa to thì mật cháy, đen, hết thơm.",
+    "why": "Lan tóm tắt lại, thích thú vì dấu hiệu rất đời thường.",
+    "read_aloud": false
+   },
+   "broll_used_sec": 0,
+   "studio_sec": 3.2
+  },
+  {
+   "e": "4.5",
+   "spk": "A",
+   "spk_name": "Bách",
+   "shot": "close",
+   "gaze": "partner",
+   "purpose": "giải thích",
+   "text": "Lửa to thì mật cháy, đen, hết thơm.",
+   "stress": [
+    "cháy",
+    "hết thơm"
+   ],
+   "why": "Bách nói về lỗi hay gặp nhất.",
+   "v2_id": "4.4",
+   "claim": true,
+   "src": [
+    1,
+    2,
+    4,
+    7
+   ],
+   "numbers": [],
+   "named": false,
+   "pace": "vừa",
+   "gesture": null,
+   "listener": null,
+   "end_state": "giữ tư thế, nhìn người đối diện",
+   "caption": "Theo Báo Nghệ An, Báo Hà Tĩnh, Đại Đoàn Kết",
+   "conditional": false,
+   "note": "",
+   "broll": [
+    {
+     "shot_id": "C05",
+     "group": "C",
+     "trigger": "mật cháy",
+     "view": "closeup",
+     "move": "tĩnh",
+     "subject": "Mép chảo mật cháy sém, màu đen, khói mỏng",
+     "classes": [
+      "REAL",
+      "LICENSED",
+      "AI_RECONSTRUCTION"
+     ],
+     "w": 1,
+     "motif": null,
+     "sourcing": "REAL; AI",
+     "status": "CHƯA TÌM",
+     "rights": "Chưa xác định",
+     "priority": "REAL > LICENSED > AI_RECONSTRUCTION",
+     "ai_note": "Chỉ dùng khi không có REAL/LICENSED phù hợp; phải có chú thích 'Hình ảnh minh họa'; không dùng gương mặt người.",
+     "used_sec": 3.3,
+     "source_sec": 4.8
+    }
+   ],
+   "words": 8,
+   "pauses": [
+    {
+     "after": "thì mật cháy,",
+     "mark": ",",
+     "sec": 0.28
+    },
+    {
+     "after": "ật cháy, đen,",
+     "mark": ",",
+     "sec": 0.28
+    }
+   ],
+   "speech_sec": 3.4,
+   "gap_sec": 0.3,
+   "timeline_sec": 3.7,
+   "source_clip_sec": 4.2,
+   "start": 124.0,
+   "end": 127.7,
+   "context": {
+    "before": "Lan: Vậy là dùng mắt, dùng cả mũi nữa.",
+    "after": "Bách: Lửa nhỏ thì nấu mãi không xong, nên người thợ phải canh lửa suốt.",
+    "why": "Bách nói về lỗi hay gặp nhất.",
+    "read_aloud": false
+   },
+   "broll_used_sec": 3.3,
+   "studio_sec": 0.4
+  },
+  {
+   "e": "4.6",
+   "spk": "A",
+   "spk_name": "Bách",
+   "shot": "close",
+   "gaze": "partner",
+   "purpose": "giải thích",
+   "text": "Lửa nhỏ thì nấu mãi không xong, nên người thợ phải canh lửa suốt.",
+   "stress": [
+    "nấu mãi",
+    "canh lửa suốt"
+   ],
+   "why": "Bách nói tiếp vế còn lại, nối với câu trước nên giọng liền mạch.",
+   "v2_id": "4.5",
+   "claim": true,
+   "src": [
+    1,
+    2,
+    3
+   ],
+   "numbers": [],
+   "named": false,
+   "pace": "vừa",
+   "gesture": null,
+   "listener": null,
+   "end_state": "giữ tư thế, nhìn người đối diện",
+   "caption": null,
+   "conditional": false,
+   "note": "",
+   "broll": [
+    {
+     "shot_id": "C06",
+     "group": "C",
+     "trigger": "canh lửa",
+     "view": "action",
+     "move": "máy cầm tay",
+     "subject": "Người thợ chỉnh lửa ở miệng lò (chỉ thấy tay và thân, không mặt)",
+     "classes": [
+      "REAL",
+      "LICENSED",
+      "AI_RECONSTRUCTION"
+     ],
+     "w": 1.5,
+     "motif": "lửa",
+     "sourcing": "REAL; AI",
+     "status": "CHƯA TÌM",
+     "rights": "Chưa xác định",
+     "priority": "REAL > LICENSED > AI_RECONSTRUCTION",
+     "ai_note": "Chỉ dùng khi không có REAL/LICENSED phù hợp; phải có chú thích 'Hình ảnh minh họa'; không dùng gương mặt người.",
+     "used_sec": 3.0,
+     "source_sec": 4.5
+    },
+    {
+     "shot_id": "C07",
+     "group": "C",
+     "trigger": "nấu mãi",
+     "view": "detail",
+     "move": "tĩnh",
+     "subject": "Mật sôi dâng cao sát mép chảo",
+     "classes": [
+      "REAL",
+      "LICENSED",
+      "AI_RECONSTRUCTION"
+     ],
+     "w": 1,
+     "motif": "chảo sôi",
+     "sourcing": "REAL; AI",
+     "status": "CHƯA TÌM",
+     "rights": "Chưa xác định",
+     "priority": "REAL > LICENSED > AI_RECONSTRUCTION",
+     "ai_note": "Chỉ dùng khi không có REAL/LICENSED phù hợp; phải có chú thích 'Hình ảnh minh họa'; không dùng gương mặt người.",
+     "used_sec": 2.0,
+     "source_sec": 3.5
+    }
+   ],
+   "words": 14,
+   "pauses": [
+    {
+     "after": "i không xong,",
+     "mark": ",",
+     "sec": 0.28
+    }
+   ],
+   "speech_sec": 5.3,
+   "gap_sec": 0.3,
+   "timeline_sec": 5.6,
+   "source_clip_sec": 6.1,
+   "start": 127.7,
+   "end": 133.3,
+   "context": {
+    "before": "Bách: Lửa to thì mật cháy, đen, hết thơm.",
+    "after": "Lan: Có nơi thợ còn chỉnh lửa để mật đặc hay loãng tùy ý mình.",
+    "why": "Bách nói tiếp vế còn lại, nối với câu trước nên giọng liền mạch.",
+    "read_aloud": false
+   },
+   "broll_used_sec": 5.0,
+   "studio_sec": 0.6
+  },
+  {
+   "e": "4.7",
+   "spk": "B",
+   "spk_name": "Lan",
+   "shot": "close",
+   "gaze": "partner",
+   "purpose": "kể chuyện",
+   "text": "Có nơi thợ còn chỉnh lửa để mật đặc hay loãng tùy ý mình.",
+   "stress": [
+    "chỉnh lửa",
+    "đặc hay loãng"
+   ],
+   "why": "Lan thêm một chi tiết nghề: thợ chủ động điều chỉnh, không chỉ canh.",
+   "v2_id": "4.5b",
+   "claim": true,
+   "src": [
+    10
+   ],
+   "numbers": [],
+   "named": false,
+   "pace": "vừa",
+   "gesture": null,
+   "listener": null,
+   "end_state": "giữ tư thế, nhìn người đối diện",
+   "caption": "Theo Báo Nghệ An (01/2020), Đô Lương",
+   "conditional": false,
+   "note": "Nguồn đơn, không số liệu.",
+   "broll": [
+    {
+     "shot_id": "C11",
+     "group": "C",
+     "trigger": "đặc hay loãng",
+     "view": "detail",
+     "move": "tĩnh",
+     "subject": "Mật được chỉnh lửa để đặc hơn hoặc loãng hơn, so hai muôi mật",
+     "classes": [
+      "REAL",
+      "LICENSED",
+      "AI_RECONSTRUCTION"
+     ],
+     "w": 1,
+     "motif": null,
+     "sourcing": "REAL; AI",
+     "status": "CHƯA TÌM",
+     "rights": "Chưa xác định",
+     "priority": "REAL > LICENSED > AI_RECONSTRUCTION",
+     "ai_note": "Chỉ dùng khi không có REAL/LICENSED phù hợp; phải có chú thích 'Hình ảnh minh họa'; không dùng gương mặt người.",
+     "used_sec": 4.8,
+     "source_sec": 6.3
+    }
+   ],
+   "words": 14,
+   "pauses": [],
+   "speech_sec": 5.0,
+   "gap_sec": 0.3,
+   "timeline_sec": 5.3,
+   "source_clip_sec": 5.8,
+   "start": 133.3,
+   "end": 138.6,
+   "context": {
+    "before": "Bách: Lửa nhỏ thì nấu mãi không xong, nên người thợ phải canh lửa suốt.",
+    "after": "Bách: Vớt bọt thì tập trước mình nói rồi. Ở Đô Lương họ còn vớt bằng vợt làm từ lưới vải màn.",
+    "why": "Lan thêm một chi tiết nghề: thợ chủ động điều chỉnh, không chỉ canh.",
+    "read_aloud": false
+   },
+   "broll_used_sec": 4.8,
+   "studio_sec": 0.5
+  },
+  {
+   "e": "4.8",
+   "spk": "A",
+   "spk_name": "Bách",
+   "shot": "close",
+   "gaze": "partner",
+   "purpose": "kể chuyện",
+   "text": "Vớt bọt thì tập trước mình nói rồi. Ở Đô Lương họ còn vớt bằng vợt làm từ lưới vải màn.",
+   "stress": [
+    "lưới vải màn",
+    "Đô Lương"
+   ],
+   "why": "Bách nhắc lại Tập 2 một nhịp rồi thêm chi tiết mới.",
+   "v2_id": "4.6",
+   "claim": true,
+   "src": [
+    3,
+    10
+   ],
+   "numbers": [],
+   "named": true,
+   "pace": "vừa",
+   "gesture": "tay mô tả cái vợt",
+   "listener": null,
+   "end_state": "giữ tư thế, nhìn người đối diện",
+   "caption": "Báo NN&MT (01/2020) và Báo Nghệ An (01/2020), Đô Lương",
+   "conditional": false,
+   "note": "",
+   "broll": [
+    {
+     "shot_id": "C09",
+     "group": "C",
+     "trigger": "Vớt bọt",
+     "view": "closeup",
+     "move": "tĩnh",
+     "subject": "Vợt lưới nhấc lớp bọt đen khỏi mặt mật vàng",
+     "classes": [
+      "REAL",
+      "LICENSED"
+     ],
+     "w": 1,
+     "motif": null,
+     "sourcing": "REAL; AI",
+     "status": "CHƯA TÌM",
+     "rights": "Chưa xác định",
+     "priority": "REAL > LICENSED > AI_RECONSTRUCTION",
+     "ai_note": "Chỉ dùng khi không có REAL/LICENSED phù hợp; phải có chú thích 'Hình ảnh minh họa'; không dùng gương mặt người.",
+     "caption": "Hình ảnh minh họa",
+     "used_sec": 3.0,
+     "source_sec": 4.5
+    },
+    {
+     "shot_id": "C10",
+     "group": "C",
+     "trigger": "lưới vải màn",
+     "view": "detail",
+     "move": "tĩnh",
+     "subject": "Cái vợt thủ công lưới mịn gắn cán tre (đồ vật)",
+     "classes": [
+      "REAL",
+      "LICENSED",
+      "GRAPHIC"
+     ],
+     "w": 1.5,
+     "motif": null,
+     "sourcing": "REAL hoặc LICENSED: chỉ dùng khi đúng dụng cụ vợt lưới vải màn",
+     "status": "CHƯA TÌM",
+     "rights": "Chưa xác định",
+     "priority": "REAL > LICENSED > AI_RECONSTRUCTION",
+     "used_sec": 4.4,
+     "source_sec": 5.9
+    }
+   ],
+   "words": 21,
+   "pauses": [
+    {
+     "after": "mình nói rồi.",
+     "mark": ".",
+     "sec": 0.42
+    }
+   ],
+   "speech_sec": 7.9,
+   "gap_sec": 0.3,
+   "timeline_sec": 8.2,
+   "source_clip_sec": 8.7,
+   "start": 138.6,
+   "end": 146.8,
+   "context": {
+    "before": "Lan: Có nơi thợ còn chỉnh lửa để mật đặc hay loãng tùy ý mình.",
+    "after": "Lan: Em đọc thấy mía bẩn thì bọt nhiều.",
+    "why": "Bách nhắc lại Tập 2 một nhịp rồi thêm chi tiết mới.",
+    "read_aloud": false
+   },
+   "broll_used_sec": 7.4,
+   "studio_sec": 0.8
+  },
+  {
+   "e": "4.9",
+   "spk": "B",
+   "spk_name": "Lan",
+   "shot": "close",
+   "gaze": "partner",
+   "purpose": "giải thích",
+   "text": "Em đọc thấy mía bẩn thì bọt nhiều.",
+   "stress": [
+    "bẩn",
+    "bọt nhiều"
+   ],
+   "why": "Lan thêm lý do vì sao người thợ phải vớt bọt liên tục, nói tiếp ngay câu của Bách.",
+   "v2_id": "mới",
+   "claim": true,
+   "src": [
+    10
+   ],
+   "numbers": [],
+   "named": false,
+   "pace": "vừa",
+   "gesture": null,
+   "listener": null,
+   "end_state": "giữ tư thế, nhìn người đối diện",
+   "caption": "Theo Báo Nghệ An (01/2020), Đô Lương",
+   "conditional": false,
+   "note": "Nguồn đơn, không có số liệu.",
+   "broll": [
+    {
+     "shot_id": "C12",
+     "group": "C",
+     "trigger": "bọt nhiều",
+     "view": "detail",
+     "move": "tĩnh",
+     "subject": "Bọt đen nổi dày trên mặt chảo nước mía lẫn tạp chất",
+     "classes": [
+      "REAL",
+      "LICENSED",
+      "AI_RECONSTRUCTION"
+     ],
+     "w": 1,
+     "motif": null,
+     "sourcing": "REAL; AI",
+     "status": "CHƯA TÌM",
+     "rights": "Chưa xác định",
+     "priority": "REAL > LICENSED > AI_RECONSTRUCTION",
+     "ai_note": "Chỉ dùng khi không có REAL/LICENSED phù hợp; phải có chú thích 'Hình ảnh minh họa'; không dùng gương mặt người.",
+     "used_sec": 2.9,
+     "source_sec": 4.4
+    }
+   ],
+   "words": 8,
+   "pauses": [],
+   "speech_sec": 2.9,
+   "gap_sec": 0.3,
+   "timeline_sec": 3.2,
+   "source_clip_sec": 3.7,
+   "start": 146.8,
+   "end": 150.0,
+   "context": {
+    "before": "Bách: Vớt bọt thì tập trước mình nói rồi. Ở Đô Lương họ còn vớt bằng vợt làm từ lưới vải màn.",
+    "after": "Bách: Toàn việc làm bằng mắt, bằng tay.",
+    "why": "Lan thêm lý do vì sao người thợ phải vớt bọt liên tục, nói tiếp ngay câu của Bách.",
+    "read_aloud": false
+   },
+   "broll_used_sec": 2.9,
+   "studio_sec": 0.3
+  },
+  {
+   "e": "4.10",
+   "spk": "A",
+   "spk_name": "Bách",
+   "shot": "wide",
+   "gaze": "partner",
+   "purpose": "suy ngẫm",
+   "text": "Toàn việc làm bằng mắt, bằng tay.",
+   "stress": [
+    "bằng mắt",
+    "bằng tay"
+   ],
+   "why": "Lan tổng kết cảm nhận, giọng chậm lại.",
+   "v2_id": "4.7",
+   "claim": false,
+   "src": [],
+   "numbers": [],
+   "named": false,
+   "pace": "chậm vừa",
+   "gesture": null,
+   "listener": null,
+   "end_state": "giữ tư thế, nhìn người đối diện",
+   "caption": null,
+   "conditional": false,
+   "note": "",
+   "broll": [],
+   "words": 7,
+   "pauses": [
+    {
+     "after": "làm bằng mắt,",
+     "mark": ",",
+     "sec": 0.3
+    }
+   ],
+   "speech_sec": 2.8,
+   "gap_sec": 0.5,
+   "timeline_sec": 3.3,
+   "source_clip_sec": 3.6,
+   "start": 150.0,
+   "end": 153.3,
+   "context": {
+    "before": "Lan: Em đọc thấy mía bẩn thì bọt nhiều.",
+    "after": "Lan: Báo kể có ông thợ làng Găng làm nghề lâu năm, vẫn dặn phải cẩn thận từ lúc chọn giống đến lúc nấu.",
+    "why": "Lan tổng kết cảm nhận, giọng chậm lại.",
+    "read_aloud": false
+   },
+   "broll_used_sec": 0,
+   "studio_sec": 3.3
+  },
+  {
+   "e": "4.11",
+   "spk": "B",
+   "spk_name": "Lan",
+   "shot": "close",
+   "gaze": "partner",
+   "purpose": "kể chuyện",
+   "text": "Báo kể có ông thợ làng Găng làm nghề lâu năm, vẫn dặn phải cẩn thận từ lúc chọn giống đến lúc nấu.",
+   "stress": [
+    "lâu năm",
+    "chọn giống"
+   ],
+   "why": "Bách kể lời dặn của một người thợ để nối sang chuyện giống mía.",
+   "v2_id": "4.9",
+   "claim": true,
+   "src": [
+    2
+   ],
+   "numbers": [],
+   "named": true,
+   "pace": "vừa",
+   "gesture": null,
+   "listener": "Lan khép môi, nhìn Bách chăm chú",
+   "end_state": "giữ tư thế, nhìn người đối diện",
+   "caption": "Báo Nghệ An (01/2017), làng Găng",
+   "conditional": false,
+   "note": "",
+   "broll": [
+    {
+     "shot_id": "D01",
+     "group": "D",
+     "trigger": "lâu năm",
+     "view": "closeup",
+     "move": "tĩnh",
+     "subject": "Đôi bàn tay chai sạn của người thợ lớn tuổi trên cán chảo (không thấy mặt)",
+     "classes": [
+      "REAL",
+      "LICENSED",
+      "GRAPHIC"
+     ],
+     "w": 1.5,
+     "motif": null,
+     "sourcing": "REAL (xin phép người thợ) hoặc LICENSED",
+     "status": "CHƯA TÌM",
+     "rights": "Chưa xác định",
+     "priority": "REAL > LICENSED > AI_RECONSTRUCTION",
+     "used_sec": 4.8,
+     "source_sec": 6.3
+    },
+    {
+     "shot_id": "A07",
+     "group": "A",
+     "trigger": "chọn giống",
+     "view": "detail",
+     "move": "tĩnh",
+     "subject": "Bàn tay người nông dân đặt lên thân mía kiểm tra độ cứng",
+     "classes": [
+      "REAL",
+      "LICENSED"
+     ],
+     "w": 1,
+     "motif": null,
+     "sourcing": "REAL; AI",
+     "status": "CHƯA TÌM",
+     "rights": "Chưa xác định",
+     "priority": "REAL > LICENSED > AI_RECONSTRUCTION",
+     "ai_note": "Chỉ dùng khi không có REAL/LICENSED phù hợp; phải có chú thích 'Hình ảnh minh họa'; không dùng gương mặt người.",
+     "caption": "Hình ảnh minh họa",
+     "used_sec": 3.2,
+     "source_sec": 4.7
+    }
+   ],
+   "words": 23,
+   "pauses": [
+    {
+     "after": "nghề lâu năm,",
+     "mark": ",",
+     "sec": 0.3
+    }
+   ],
+   "speech_sec": 8.5,
+   "gap_sec": 0.3,
+   "timeline_sec": 8.8,
+   "source_clip_sec": 9.3,
+   "start": 153.3,
+   "end": 162.1,
+   "context": {
+    "before": "Bách: Toàn việc làm bằng mắt, bằng tay.",
+    "after": "Bách: Ở Giang Sơn Đông người ta chọn giống mía cây cứng, ít đổ, nhiều nước ngọt.",
+    "why": "Bách kể lời dặn của một người thợ để nối sang chuyện giống mía.",
+    "read_aloud": false
+   },
+   "broll_used_sec": 8.0,
+   "studio_sec": 0.8
+  },
+  {
+   "e": "4.12",
+   "spk": "A",
+   "spk_name": "Bách",
+   "shot": "close",
+   "gaze": "partner",
+   "purpose": "giải thích",
+   "text": "Ở Giang Sơn Đông người ta chọn giống mía cây cứng, ít đổ, nhiều nước ngọt.",
+   "stress": [
+    "cây cứng",
+    "nhiều nước ngọt"
+   ],
+   "why": "Lan bổ sung điều cụ thể về chọn giống, đúng ở một nơi.",
+   "v2_id": "4.12",
+   "claim": true,
+   "src": [
+    3
+   ],
+   "numbers": [],
+   "named": true,
+   "pace": "vừa",
+   "gesture": null,
+   "listener": null,
+   "end_state": "giữ tư thế, nhìn người đối diện",
+   "caption": "Báo NN&MT (01/2020), Giang Sơn Đông",
+   "conditional": false,
+   "note": "Không đọc tên giống Tân Đại Đường vì chỉ có một nguồn; có thể đưa vào chú thích nếu anh duyệt ngoại lệ.",
+   "broll": [
+    {
+     "shot_id": "A08",
+     "group": "A",
+     "trigger": "cây cứng",
+     "view": "closeup",
+     "move": "tĩnh",
+     "subject": "Cận cảnh đốt mía dày, gốc mía đứng vững trong gió",
+     "classes": [
+      "REAL",
+      "LICENSED"
+     ],
+     "w": 1,
+     "motif": null,
+     "sourcing": "REAL; AI",
+     "status": "CHƯA TÌM",
+     "rights": "Chưa xác định",
+     "priority": "REAL > LICENSED > AI_RECONSTRUCTION",
+     "ai_note": "Chỉ dùng khi không có REAL/LICENSED phù hợp; phải có chú thích 'Hình ảnh minh họa'; không dùng gương mặt người.",
+     "caption": "Hình ảnh minh họa",
+     "used_sec": 2.4,
+     "source_sec": 3.9
+    },
+    {
+     "shot_id": "A06",
+     "group": "A",
+     "trigger": "nhiều nước ngọt",
+     "view": "detail",
+     "move": "tĩnh",
+     "subject": "Mặt cắt thân mía, nước mía ứa ra lấp lánh",
+     "classes": [
+      "REAL",
+      "LICENSED"
+     ],
+     "w": 1.5,
+     "motif": null,
+     "sourcing": "REAL; AI",
+     "status": "CHƯA TÌM",
+     "rights": "Chưa xác định",
+     "priority": "REAL > LICENSED > AI_RECONSTRUCTION",
+     "ai_note": "Chỉ dùng khi không có REAL/LICENSED phù hợp; phải có chú thích 'Hình ảnh minh họa'; không dùng gương mặt người.",
+     "caption": "Hình ảnh minh họa",
+     "used_sec": 3.6,
+     "source_sec": 5.1
+    }
+   ],
+   "words": 16,
+   "pauses": [
+    {
+     "after": "mía cây cứng,",
+     "mark": ",",
+     "sec": 0.28
+    },
+    {
+     "after": "cứng, ít đổ,",
+     "mark": ",",
+     "sec": 0.28
+    }
+   ],
+   "speech_sec": 6.3,
+   "gap_sec": 0.3,
+   "timeline_sec": 6.6,
+   "source_clip_sec": 7.1,
+   "start": 162.1,
+   "end": 168.7,
+   "context": {
+    "before": "Lan: Báo kể có ông thợ làng Găng làm nghề lâu năm, vẫn dặn phải cẩn thận từ lúc chọn giống đến lúc nấu.",
+    "after": "Lan: Mía tốt, lửa đều, tay quen. Nghe đơn giản mà làm hoài mới thạo.",
+    "why": "Lan bổ sung điều cụ thể về chọn giống, đúng ở một nơi.",
+    "read_aloud": false
+   },
+   "broll_used_sec": 6.0,
+   "studio_sec": 0.6
+  },
+  {
+   "e": "4.13",
+   "spk": "B",
+   "spk_name": "Lan",
+   "shot": "close",
+   "gaze": "partner",
+   "purpose": "suy ngẫm",
+   "text": "Mía tốt, lửa đều, tay quen. Nghe đơn giản mà làm hoài mới thạo.",
+   "stress": [
+    "lửa đều",
+    "làm hoài mới thạo"
+   ],
+   "why": "Bách tổng kết phần kinh nghiệm bằng cảm nhận của mình.",
+   "v2_id": "4.13",
+   "claim": false,
+   "src": [],
+   "numbers": [],
+   "named": false,
+   "pace": "vừa",
+   "gesture": null,
+   "listener": null,
+   "end_state": "giữ tư thế, nhìn người đối diện",
+   "caption": null,
+   "conditional": false,
+   "note": "",
+   "broll": [
+    {
+     "shot_id": "D06",
+     "group": "D",
+     "trigger": "tay quen",
+     "view": "detail",
+     "move": "tĩnh",
+     "subject": "Bàn tay người thợ cầm cán gỗ đã sờn màu",
+     "classes": [
+      "REAL",
+      "LICENSED",
+      "AI_RECONSTRUCTION"
+     ],
+     "w": 1,
+     "motif": null,
+     "sourcing": "REAL; AI",
+     "status": "CHƯA TÌM",
+     "rights": "Chưa xác định",
+     "priority": "REAL > LICENSED > AI_RECONSTRUCTION",
+     "ai_note": "Chỉ dùng khi không có REAL/LICENSED phù hợp; phải có chú thích 'Hình ảnh minh họa'; không dùng gương mặt người.",
+     "used_sec": 4.3,
+     "source_sec": 5.8
+    }
+   ],
+   "pause_after": {
+    "phrase": "tay quen",
+    "sec": 0.5
+   },
+   "cover": 0.6,
+   "cutaway": true,
+   "words": 14,
+   "pauses": [
+    {
+     "after": "Mía tốt,",
+     "mark": ",",
+     "sec": 0.3
+    },
+    {
+     "after": "tốt, lửa đều,",
+     "mark": ",",
+     "sec": 0.3
+    },
+    {
+     "after": "ều, tay quen.",
+     "mark": ".",
+     "sec": 0.5
+    },
+    {
+     "after": "tay quen",
+     "mark": "đặc biệt",
+     "sec": 0.5
+    }
+   ],
+   "speech_sec": 6.6,
+   "gap_sec": 0.5,
+   "timeline_sec": 7.1,
+   "source_clip_sec": 7.4,
+   "start": 168.7,
+   "end": 175.8,
+   "context": {
+    "before": "Bách: Ở Giang Sơn Đông người ta chọn giống mía cây cứng, ít đổ, nhiều nước ngọt.",
+    "after": "Bách: Gần đây báo còn ghi, ở xã Nghĩa Hưng vẫn còn nhiều hộ nấu mật, làm đường phên.",
+    "why": "Bách tổng kết phần kinh nghiệm bằng cảm nhận của mình.",
+    "read_aloud": false
+   },
+   "broll_used_sec": 4.3,
+   "studio_sec": 2.8
+  },
+  {
+   "e": "5.1",
+   "spk": "A",
+   "spk_name": "Bách",
+   "shot": "close",
+   "gaze": "partner",
+   "purpose": "kể chuyện",
+   "text": "Gần đây báo còn ghi, ở xã Nghĩa Hưng vẫn còn nhiều hộ nấu mật, làm đường phên.",
+   "stress": [
+    "vẫn còn",
+    "nhiều hộ"
+   ],
+   "why": "Đưa nghề về hiện tại: vẫn còn người theo, không nêu số hộ.",
+   "v2_id": "5.0",
+   "claim": true,
+   "src": [
+    7,
+    11
+   ],
+   "numbers": [],
+   "named": true,
+   "pace": "vừa",
+   "gesture": null,
+   "listener": null,
+   "end_state": "giữ tư thế, nhìn người đối diện",
+   "caption": "Báo Đại Đoàn Kết và VnExpress (2025): nhiều hộ ở Nghĩa Hưng theo nghề. Số hộ chưa xác định độc lập nên không nêu",
+   "conditional": false,
+   "note": "",
+   "broll": [
+    {
+     "shot_id": "B13",
+     "group": "B",
+     "trigger": "xã Nghĩa Hưng",
+     "view": "wide",
+     "move": "tĩnh",
+     "subject": "Bản đồ Nghệ An, đánh dấu xã Nghĩa Hưng (đồ họa)",
+     "classes": [
+      "GRAPHIC"
+     ],
+     "w": 1,
+     "motif": null,
+     "sourcing": "Tự dựng đồ họa",
+     "status": "CHƯA TÌM",
+     "rights": "Chưa xác định",
+     "priority": "REAL > LICENSED > AI_RECONSTRUCTION",
+     "used_sec": 2.6,
+     "source_sec": 4.1
+    },
+    {
+     "shot_id": "D05",
+     "group": "D",
+     "trigger": "làm đường phên",
+     "view": "wide",
+     "move": "tĩnh",
+     "subject": "Xóm nghề Nghĩa Hưng buổi chiều, nhiều mái lò (cảnh quay thật tại địa điểm)",
+     "classes": [
+      "REAL"
+     ],
+     "w": 1.5,
+     "motif": "khói",
+     "sourcing": "CHỈ REAL: xin tư liệu tại Nghĩa Hưng hoặc nguồn báo có quyền sử dụng",
+     "status": "CHƯA TÌM",
+     "rights": "Chưa xác định",
+     "priority": "REAL > LICENSED > AI_RECONSTRUCTION",
+     "used_sec": 3.9,
+     "source_sec": 5.4
+    }
+   ],
+   "words": 18,
+   "pauses": [
+    {
+     "after": "báo còn ghi,",
+     "mark": ",",
+     "sec": 0.3
+    },
+    {
+     "after": "u hộ nấu mật,",
+     "mark": ",",
+     "sec": 0.3
+    }
+   ],
+   "speech_sec": 7.0,
+   "gap_sec": 0.3,
+   "timeline_sec": 7.3,
+   "source_clip_sec": 7.8,
+   "start": 175.8,
+   "end": 183.1,
+   "context": {
+    "before": "Lan: Mía tốt, lửa đều, tay quen. Nghe đơn giản mà làm hoài mới thạo.",
+    "after": "Lan: Vậy là nghề vẫn còn người theo.",
+    "why": "Đưa nghề về hiện tại: vẫn còn người theo, không nêu số hộ.",
+    "read_aloud": false
+   },
+   "broll_used_sec": 6.5,
+   "studio_sec": 0.8
+  },
+  {
+   "e": "5.2",
+   "spk": "B",
+   "spk_name": "Lan",
+   "shot": "close",
+   "gaze": "partner",
+   "purpose": "phản ứng",
+   "text": "Vậy là nghề vẫn còn người theo.",
+   "stress": [
+    "vẫn còn"
+   ],
+   "why": "Bách vui khi nghe nghề vẫn tiếp nối.",
+   "v2_id": "5.1a",
+   "claim": false,
+   "src": [],
+   "numbers": [],
+   "named": false,
+   "pace": "vừa",
+   "gesture": null,
+   "listener": null,
+   "end_state": "giữ tư thế, nhìn người đối diện",
+   "caption": null,
+   "conditional": false,
+   "note": "",
+   "broll": [],
+   "words": 7,
+   "pauses": [],
+   "speech_sec": 2.5,
+   "gap_sec": 0.2,
+   "timeline_sec": 2.7,
+   "source_clip_sec": 3.3,
+   "start": 183.1,
+   "end": 185.8,
+   "context": {
+    "before": "Bách: Gần đây báo còn ghi, ở xã Nghĩa Hưng vẫn còn nhiều hộ nấu mật, làm đường phên.",
+    "after": "Bách: Báo cũng kể có em học sinh nghỉ học là phụ nhà nấu mật.",
+    "why": "Bách vui khi nghe nghề vẫn tiếp nối.",
+    "read_aloud": false
+   },
+   "broll_used_sec": 0,
+   "studio_sec": 2.7
+  },
+  {
+   "e": "5.3",
+   "spk": "A",
+   "spk_name": "Bách",
+   "shot": "close",
+   "gaze": "partner",
+   "purpose": "kể chuyện",
+   "text": "Báo cũng kể có em học sinh nghỉ học là phụ nhà nấu mật.",
+   "stress": [
+    "học sinh",
+    "phụ nhà"
+   ],
+   "why": "Bách kể một chi tiết đời thường cho thấy nghề được nối tiếp ngay trong gia đình.",
+   "v2_id": "mới",
+   "claim": true,
+   "src": [
+    8
+   ],
+   "numbers": [],
+   "named": false,
+   "pace": "vừa",
+   "gesture": null,
+   "listener": null,
+   "end_state": "giữ tư thế, nhìn người đối diện",
+   "caption": "Theo Báo Nghệ An (01/2016), làng Găng",
+   "conditional": false,
+   "note": "Một hộ, không nêu tên em học sinh.",
+   "broll": [
+    {
+     "shot_id": "D07",
+     "group": "D",
+     "trigger": "phụ nhà nấu mật",
+     "view": "detail",
+     "move": "tĩnh",
+     "subject": "Đôi tay trẻ cầm muôi phụ gia đình nấu mật (không thấy mặt)",
+     "classes": [
+      "REAL",
+      "LICENSED"
+     ],
+     "w": 1,
+     "motif": null,
+     "sourcing": "REAL (xin phép gia đình); LICENSED. Cảnh có trẻ em: không dùng AI",
+     "status": "CHƯA TÌM",
+     "rights": "Chưa xác định",
+     "priority": "REAL > LICENSED > AI_RECONSTRUCTION",
+     "used_sec": 4.8,
+     "source_sec": 6.3
+    }
+   ],
+   "words": 14,
+   "pauses": [],
+   "speech_sec": 5.0,
+   "gap_sec": 0.3,
+   "timeline_sec": 5.3,
+   "source_clip_sec": 5.8,
+   "start": 185.8,
+   "end": 191.1,
+   "context": {
+    "before": "Lan: Vậy là nghề vẫn còn người theo.",
+    "after": "Lan: Nghề nối tiếp từ những việc nhỏ.",
+    "why": "Bách kể một chi tiết đời thường cho thấy nghề được nối tiếp ngay trong gia đình.",
+    "read_aloud": false
+   },
+   "broll_used_sec": 4.8,
+   "studio_sec": 0.5
+  },
+  {
+   "e": "5.4",
+   "spk": "B",
+   "spk_name": "Lan",
+   "shot": "close",
+   "gaze": "partner",
+   "purpose": "suy ngẫm",
+   "text": "Nghề nối tiếp từ những việc nhỏ.",
+   "stress": [
+    "việc nhỏ"
+   ],
+   "why": "Lan rút ra ý nghĩa từ chi tiết vừa nghe; giọng chậm, ấm.",
+   "v2_id": "mới",
+   "claim": false,
+   "src": [],
+   "numbers": [],
+   "named": false,
+   "pace": "chậm vừa",
+   "gesture": null,
+   "listener": null,
+   "end_state": "giữ tư thế, nhìn người đối diện",
+   "caption": null,
+   "conditional": false,
+   "note": "",
+   "broll": [],
+   "words": 7,
+   "pauses": [],
+   "speech_sec": 2.5,
+   "gap_sec": 0.5,
+   "timeline_sec": 3.0,
+   "source_clip_sec": 3.3,
+   "start": 191.1,
+   "end": 194.1,
+   "context": {
+    "before": "Bách: Báo cũng kể có em học sinh nghỉ học là phụ nhà nấu mật.",
+    "after": "Bách: Với anh, quý nhất là cả một xóm cùng giữ nghề mấy chục năm.",
+    "why": "Lan rút ra ý nghĩa từ chi tiết vừa nghe; giọng chậm, ấm.",
+    "read_aloud": false
+   },
+   "broll_used_sec": 0,
+   "studio_sec": 3.0
+  },
+  {
+   "e": "5.7",
+   "spk": "A",
+   "spk_name": "Bách",
+   "shot": "wide",
+   "gaze": "partner",
+   "purpose": "suy ngẫm",
+   "text": "Với anh, quý nhất là cả một xóm cùng giữ nghề mấy chục năm.",
+   "stress": [
+    "quý nhất",
+    "cả một xóm"
+   ],
+   "why": "Bách nói cảm nhận riêng, dựa trên số liệu đã nêu ở phần đầu.",
+   "v2_id": "5.3",
+   "claim": true,
+   "src": [
+    3,
+    9
+   ],
+   "numbers": [
+    {
+     "value": "mấy chục năm",
+     "sources": [
+      3,
+      9
+     ]
+    }
+   ],
+   "named": false,
+   "pace": "chậm vừa",
+   "gesture": null,
+   "listener": null,
+   "end_state": "giữ tư thế, nhìn người đối diện",
+   "caption": null,
+   "conditional": false,
+   "note": "",
+   "broll": [],
+   "words": 14,
+   "pauses": [
+    {
+     "after": "Với anh,",
+     "mark": ",",
+     "sec": 0.3
+    }
+   ],
+   "speech_sec": 5.3,
+   "gap_sec": 0.5,
+   "timeline_sec": 5.8,
+   "source_clip_sec": 6.1,
+   "start": 194.1,
+   "end": 199.9,
+   "context": {
+    "before": "Lan: Nghề nối tiếp từ những việc nhỏ.",
+    "after": "Lan: Với em là sự kiên nhẫn. Không vội, không để cháy, mới có mẻ mật đẹp.",
+    "why": "Bách nói cảm nhận riêng, dựa trên số liệu đã nêu ở phần đầu.",
+    "read_aloud": false
+   },
+   "broll_used_sec": 0,
+   "studio_sec": 5.8
+  },
+  {
+   "e": "5.8",
+   "spk": "B",
+   "spk_name": "Lan",
+   "shot": "wide",
+   "gaze": "partner",
+   "purpose": "suy ngẫm",
+   "text": "Với em là sự kiên nhẫn. Không vội, không để cháy, mới có mẻ mật đẹp.",
+   "stress": [
+    "sự kiên nhẫn",
+    "không để cháy"
+   ],
+   "why": "Lan trả lời bằng cảm nhận của riêng mình; kết lại cả phần kinh nghiệm.",
+   "v2_id": "5.2",
+   "claim": false,
+   "src": [],
+   "numbers": [],
+   "named": false,
+   "pace": "chậm",
+   "gesture": null,
+   "listener": null,
+   "end_state": "giữ tư thế, nhìn người đối diện",
+   "caption": null,
+   "conditional": false,
+   "note": "",
+   "broll": [
+    {
+     "shot_id": "D03",
+     "group": "D",
+     "trigger": "mẻ mật đẹp",
+     "view": "detail",
+     "move": "tĩnh",
+     "subject": "Bàn tay rót mật vào chai thủy tinh bằng phễu",
+     "classes": [
+      "REAL",
+      "LICENSED",
+      "AI_RECONSTRUCTION"
+     ],
+     "w": 1,
+     "motif": null,
+     "sourcing": "REAL (Ngư Quỳnh nếu có); AI",
+     "status": "CHƯA TÌM",
+     "rights": "Chưa xác định",
+     "priority": "REAL > LICENSED > AI_RECONSTRUCTION",
+     "ai_note": "Chỉ dùng khi không có REAL/LICENSED phù hợp; phải có chú thích 'Hình ảnh minh họa'; không dùng gương mặt người.",
+     "used_sec": 4.8,
+     "source_sec": 6.3
+    }
+   ],
+   "pause_after": {
+    "phrase": "sự kiên nhẫn",
+    "sec": 0.7
+   },
+   "cover": 0.6,
+   "cutaway": true,
+   "words": 16,
+   "pauses": [
+    {
+     "after": "sự kiên nhẫn.",
+     "mark": ".",
+     "sec": 0.5
+    },
+    {
+     "after": "n. Không vội,",
+     "mark": ",",
+     "sec": 0.3
+    },
+    {
+     "after": "hông để cháy,",
+     "mark": ",",
+     "sec": 0.3
+    },
+    {
+     "after": "sự kiên nhẫn",
+     "mark": "đặc biệt",
+     "sec": 0.7
+    }
+   ],
+   "speech_sec": 7.5,
+   "gap_sec": 0.5,
+   "timeline_sec": 8.0,
+   "source_clip_sec": 8.3,
+   "start": 199.9,
+   "end": 207.9,
+   "context": {
+    "before": "Bách: Với anh, quý nhất là cả một xóm cùng giữ nghề mấy chục năm.",
+    "after": "Bách: Nghề còn là nhờ những đôi tay ấy.",
+    "why": "Lan trả lời bằng cảm nhận của riêng mình; kết lại cả phần kinh nghiệm.",
+    "read_aloud": false
+   },
+   "broll_used_sec": 4.8,
+   "studio_sec": 3.2
+  },
+  {
+   "e": "5.9",
+   "spk": "A",
+   "spk_name": "Bách",
+   "shot": "wide",
+   "gaze": "partner",
+   "purpose": "suy ngẫm",
+   "text": "Nghề còn là nhờ những đôi tay ấy.",
+   "stress": [
+    "những đôi tay"
+   ],
+   "why": "Lan khép lại bằng một câu ngắn, ấm, nối sang lời hẹn.",
+   "v2_id": "5.4",
+   "claim": false,
+   "src": [],
+   "numbers": [],
+   "named": false,
+   "pace": "chậm",
+   "gesture": null,
+   "listener": null,
+   "end_state": "giữ tư thế, nhìn người đối diện",
+   "caption": null,
+   "conditional": false,
+   "note": "",
+   "broll": [
+    {
+     "shot_id": "D04",
+     "group": "D",
+     "trigger": "đôi tay ấy",
+     "view": "closeup",
+     "move": "tĩnh",
+     "subject": "Mật chảy chậm từ muôi vào lọ, ánh sáng ấm",
+     "classes": [
+      "REAL",
+      "LICENSED",
+      "AI_RECONSTRUCTION"
+     ],
+     "w": 1,
+     "motif": null,
+     "sourcing": "REAL (Ngư Quỳnh nếu có); AI",
+     "status": "CHƯA TÌM",
+     "rights": "Chưa xác định",
+     "priority": "REAL > LICENSED > AI_RECONSTRUCTION",
+     "ai_note": "Chỉ dùng khi không có REAL/LICENSED phù hợp; phải có chú thích 'Hình ảnh minh họa'; không dùng gương mặt người.",
+     "used_sec": 2.0,
+     "source_sec": 3.5
+    }
+   ],
+   "cover": 0.6,
+   "cutaway": true,
+   "words": 8,
+   "pauses": [],
+   "speech_sec": 2.9,
+   "gap_sec": 0.5,
+   "timeline_sec": 3.4,
+   "source_clip_sec": 3.7,
+   "start": 207.9,
+   "end": 211.3,
+   "context": {
+    "before": "Lan: Với em là sự kiên nhẫn. Không vội, không để cháy, mới có mẻ mật đẹp.",
+    "after": "Lan: Tập sau, mình sẽ xem mật mía đi vào gian bếp của người Việt thế nào. Hẹn gặp lại các bạn!",
+    "why": "Lan khép lại bằng một câu ngắn, ấm, nối sang lời hẹn.",
+    "read_aloud": false
+   },
+   "broll_used_sec": 2.0,
+   "studio_sec": 1.4
+  },
+  {
+   "e": "6.1",
+   "spk": "B",
+   "spk_name": "Lan",
+   "shot": "close",
+   "gaze": "camera",
+   "purpose": "chuyển chủ đề",
+   "text": "Tập sau, mình sẽ xem mật mía đi vào gian bếp của người Việt thế nào. Hẹn gặp lại các bạn!",
+   "stress": [
+    "gian bếp của người Việt",
+    "hẹn gặp lại"
+   ],
+   "why": "Lan chuyển sang tập sau và chào kết, nhìn thẳng vào camera (câu duy nhất).",
+   "v2_id": "6.1",
+   "claim": false,
+   "src": [],
+   "numbers": [],
+   "named": false,
+   "pace": "vừa",
+   "gesture": "gật chào nhẹ",
+   "listener": null,
+   "end_state": "giữ tư thế, nhìn người đối diện",
+   "caption": null,
+   "conditional": false,
+   "note": "",
+   "broll": [],
+   "outro": true,
+   "words": 21,
+   "pauses": [
+    {
+     "after": "Tập sau,",
+     "mark": ",",
+     "sec": 0.22
+    },
+    {
+     "after": "Việt thế nào.",
+     "mark": ".",
+     "sec": 0.35
+    }
+   ],
+   "speech_sec": 8.1,
+   "gap_sec": 0.0,
+   "timeline_sec": 8.1,
+   "source_clip_sec": 8.9,
+   "start": 211.3,
+   "end": 219.4,
+   "context": {
+    "before": "Bách: Nghề còn là nhờ những đôi tay ấy.",
+    "after": "(hết tập)",
+    "why": "Lan chuyển sang tập sau và chào kết, nhìn thẳng vào camera (câu duy nhất).",
+    "read_aloud": false
+   },
+   "broll_used_sec": 0,
+   "studio_sec": 8.1
+  }
+ ],
+ "derived": {
+  "scope": "Phần nội dung chính = hook + toàn bộ lời thoại + khoảng đáp giữa các câu. KHÔNG gồm logo 3,6 giây và màn hình kết thúc. B-roll chèn lên đúng lúc lời thoại đang chạy nên KHÔNG cộng thêm thời gian.",
+  "wps_estimate": 2.8,
+  "lines": 40,
+  "words": 535,
+  "speech_sec": 206.4,
+  "gap_sec": 13.0,
+  "main_timeline_sec": 219.4,
+  "broll_sec": 124.8,
+  "close_sec": 49.7,
+  "wide_sec": 44.9,
+  "pct": {
+   "broll": 56.9,
+   "close": 22.7,
+   "wide": 20.5
+  },
+  "wide_lines": 11,
+  "close_lines": 29,
+  "source_clip_sec_dialogue": 238.4,
+  "source_clip_sec_broll": 184.8,
+  "total_with_logo_sec": 223.0,
+  "total_if_endscreen_overlays_last_10s": 223.0,
+  "total_if_endscreen_is_extra_tail": 233.0,
+  "note_endscreen": "Pipeline hiện tại: màn hình kết thúc 10 giây PHỦ LÊN 10 giây cuối của video (video thu nhỏ sang trái), không kéo dài thêm. Nếu muốn 10 giây đuôi độc lập thì tổng là số 'extra_tail'."
+ }
+}

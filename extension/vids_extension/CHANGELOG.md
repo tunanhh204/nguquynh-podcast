@@ -1,0 +1,273 @@
+# Podcast Studio · Vids Helper — v2.3.21
+
+## Gọn giao diện, nối với bộ hậu kỳ
+- Mặc định khổ ngang 16:9, 1080p (bản cũ "giữ nguyên trên Vids"; cài đặt cũ được chuyển một lần).
+- Tab Điều khiển: các nút phụ (đối chiếu, tạo lại câu này, thử 1 câu, lấy clip đang hiện, kiểm tra clip, làm lại câu chưa xong) gom vào mục gập "Công cụ khác".
+- Bỏ chữ còn sót từ thời chấm điểm: "câu đạt kiểm duyệt" → "câu đã có clip"; bộ lọc còn Tất cả / Chờ chọn / Đã có clip / Đang tạo / Chưa xong / Lỗi.
+- Dòng ước tính credit dưới thanh tiến độ: số câu còn lại × số bản mỗi câu (+ câu dẫn chứng).
+- Ghi `_manifest.json` vào thư mục của tập mỗi lần bạn chọn bản (và khi bấm "Ghi danh sách cho hậu kỳ"): bản đã chọn, prompt thật đã gửi (sau biến thể, nối khung), thời lượng, câu nguồn nối khung. Bước tiếp nhận hậu kỳ đọc file này.
+- Cài đặt: "Khổ, độ phân giải & thời lượng" lên đầu; "Kho lưu trữ tạm" và "Công cụ chẩn đoán" gập lại.
+- Không đổi cách bấm nút, dán prompt, tải clip trên Google Vids.
+
+---
+
+# Podcast Studio · Vids Helper — v2.3.20
+
+## Không còn dính phiên cũ sang ngày sau
+- Mở lại Vids: nếu phiên đã lưu quá 8 giờ (chỉnh được: 8/3/1 giờ/không bao giờ) hoặc đã xong hết quá 1 giờ thì tự bắt đầu phiên mới, danh sách trống.
+- Nút "Phiên mới" ở Cài đặt để làm mới ngay. Ảnh tham chiếu và cài đặt được giữ; clip trong Downloads và kho tạm không bị xoá.
+
+---
+
+# Podcast Studio · Vids Helper — v2.3.19
+
+## Mỗi tập một thư mục con
+- Clip lưu vào Downloads/PodcastVideo/TAP3/line_NNN.mp4 (tập khác tương tự), không còn trùng/đè clip tập cũ. Tên tập tự nhận từ scene_id của kịch bản (T3_… → TAP3), có thể gõ tay ở Cài đặt → "Thư mục của tập". Đối chiếu clip có sẵn cũng chỉ nhìn trong thư mục của tập.
+
+---
+
+# Podcast Studio · Vids Helper — v2.3.18
+
+## Tập mới không bị "đã xong" vì clip tập cũ
+- Thư mục cố định PodcastVideo nên line_001… của tập cũ trùng số câu với tập mới, khiến extension coi câu mới là "Duyệt tay · đã lưu" và Bắt đầu chỉ báo "Tất cả câu đã ĐẠT".
+- Cài đặt → "Clip có sẵn": chọn "Bỏ qua clip có sẵn" để tạo mới tất cả. Nút "Đặt lại mọi câu về chưa tạo" (không xoá file).
+
+---
+
+# Podcast Studio · Vids Helper — v2.3.17
+
+## Nối khung: cảnh sau lấy frame cuối của cảnh trước
+- Cài đặt → "Nối khung giữa các cảnh": mặc định lấy frame cuối của clip ĐÃ CHỌN gần nhất cùng ô ảnh (cùng cỡ cảnh + cùng người) làm ảnh khung đầu của cảnh sau; có chế độ "câu liền trước" và "không nối".
+- Cảnh đầu tiên (hoặc cảnh chưa có cảnh cùng loại trước đó) vẫn bám ảnh tham chiếu. Cảnh dẫn chứng không nối.
+- Câu cần nối sẽ chờ bạn chọn bản của cảnh nguồn rồi mới gửi; các câu khác vẫn chạy song song.
+- Frame cuối được lấy từ kho tạm, bỏ qua khung đen ở đuôi (lùi dần 0,05 → 0,5 s), gắn như ảnh khung đầu, prompt thêm câu CONTINUATION.
+
+---
+
+# Podcast Studio · Vids Helper — v2.3.16
+
+## Xem clip toàn màn hình
+- Side Panel của Chrome không cho video chuyển sang toàn màn hình. Mỗi bản trong danh sách chọn có nút "⛶ Xem lớn": mở clip trong tab riêng (viewer.html), bấm F hoặc nút để toàn màn hình, phím cách để phát/dừng.
+
+---
+
+# Podcast Studio · Vids Helper — v2.3.15
+
+## Chọn bản ngay khi câu tạo xong, kể cả khi đang chạy
+- Nút "Chọn bản này" trước đây bị khoá khi extension còn đang chạy (và lệnh chọn cũng bị chặn). Nay chọn được bất cứ lúc nào, không cần Dừng.
+- Câu tạo đủ N bản là chuyển ngay sang "Chờ bạn chọn" (trước đó phải chờ hết lượt của mọi câu).
+
+---
+
+# Podcast Studio · Vids Helper — v2.3.14
+
+## Bỏ kiểm tra nội dung video; chỉ đối chiếu với kịch bản
+- Tắt hẳn việc phân tích tiếng/hình của clip (kiểm duyệt, chấm điểm, rà soát file). Ẩn mục "Rà soát trước khi tải" khỏi Cài đặt. Bạn tự duyệt nội dung clip.
+- Việc extension vẫn làm: đối chiếu cảnh đã có với KỊCH BẢN (JSON): loại cảnh (toàn/cận/dẫn chứng), người nói (nam/nữ), lời thoại. Câu đã tạo đúng kịch bản thì giữ; câu có file nhưng kịch bản đã đổi (cỡ cảnh, người nói, lời thoại) thì báo rõ khác chỗ nào và tạo lại, bản mới ghi đè.
+- File có sẵn mà extension chưa từng ghi nhận: tạm coi là đã có (duyệt tay) và liệt kê để bạn tự xem; câu nào sai thì "Tạo lại câu này".
+- Nút "Đối chiếu clip có sẵn với kịch bản" thay cho nút rà soát cũ (không phân tích video).
+
+---
+
+# Podcast Studio · Vids Helper — v2.3.13
+
+## Bỏ lọc theo điểm, bạn tự chọn
+- Tạo đủ N bản mỗi câu thì hiện TẤT CẢ các bản (sắp theo điểm cao xuống thấp, kèm lỗi) để bạn tự chọn; không còn lọc theo ngưỡng điểm. Bỏ ô "điểm tối thiểu" và "số vòng" khỏi Cài đặt.
+
+---
+
+# Podcast Studio · Vids Helper — v2.3.12
+
+## Cách duyệt mới: 5 bản mỗi câu, bạn chọn
+- Mỗi câu tạo cùng lúc N bản (mặc định 5, mỗi bản một prompt khác nhau) thay vì 5 câu mỗi câu 1 lượt. Tạo xong cả N bản, extension chấm điểm từng bản và lọc các bản đạt từ điểm tối thiểu (mặc định 80) trở lên. Câu hiện trạng thái "Chờ bạn chọn"; bấm nút để xem video, điểm, lỗi và chọn bản dùng. Chỉ bản bạn chọn mới ghi ra Downloads/PodcastVideo/line_NNN.mp4.
+- Nếu một vòng chưa có bản nào đạt thì tự tạo vòng mới (tối đa 3 vòng, chỉnh được).
+- Cài đặt → Chất lượng → "Cách duyệt": số bản mỗi câu (1 = kiểu cũ tự lọc), điểm tối thiểu, số vòng tối đa.
+- Câu dẫn chứng vẫn tạo 1 bản như cũ.
+
+---
+
+# Podcast Studio · Vids Helper — v2.3.11
+
+## Luôn đặt tên line_NNN, trùng thì ghi đè
+- Bộ đổi tên nhận mọi biến thể tên PodcastStudio_line_NNN (kể cả có "(1)"), luôn lưu thành Downloads/PodcastVideo/line_NNN.mp4 và ghi đè file cũ nếu trùng.
+
+---
+
+# Podcast Studio · Vids Helper — v2.3.10
+
+## Sửa clip bị lưu ngoài thư mục với tên PodcastStudio_line_NNN
+- Nguyên nhân khả dĩ: khi Downloads đã có file trùng tên, Chrome đặt tên thành "PodcastStudio_line_006 (1).mp4"; bộ đổi tên cũ chỉ nhận đúng "PodcastStudio_line_006.mp4" nên bỏ qua, file nằm lại ngoài thư mục.
+- Sửa: nhận cả tên có " (n)". Nếu file vẫn rơi ra ngoài, bước xác nhận tải lại ngay vào Downloads/PodcastVideo/line_NNN.mp4 (ghi đè); không được thì báo rõ đường dẫn thay vì chờ hết giờ.
+
+---
+
+# Podcast Studio · Vids Helper — v2.3.9
+
+## Không gửi lại prompt cũ khi tạo lại
+- Extension nhớ mọi prompt (kèm thời lượng + cỡ cảnh) đã gửi cho từng câu. Trước khi gửi, nếu prompt trùng một prompt đã gửi thì TỰ thêm biến thể mới theo đúng loại lỗi (người nghe mấp máy, nói lặp, lệch thời lượng, camera trôi...): đổi cách diễn đạt, nhịp nói, độ trễ bắt đầu, tư thế cuối. Mỗi lần tạo lại là một prompt chưa từng gửi, nhật ký ghi "biến thể N". Ít nhất 60 biến thể khác nhau cho mỗi nhóm lỗi.
+- Nội dung lời thoại và cỡ cảnh không bị đổi, chỉ phần chỉ dẫn diễn xuất/máy quay.
+
+---
+
+# Podcast Studio · Vids Helper — v2.3.8
+
+## Tạo lại đến khi ĐẠT
+- Mới: công tắc "Tạo lại đến khi ĐẠT, không giới hạn số lần" (mặc định BẬT, trong Cài đặt → Rà soát chất lượng). Khi bật, câu chưa đạt (vd lỗi listen lặp lại) KHÔNG còn bị dừng vì "sợ tốn credit": extension tiếp tục tạo lại, xoay vòng các cách khác nhau (khoá máy toàn cảnh, chỉnh thời lượng, yêu cầu chặt hơn) cho tới khi đạt. Cỡ cảnh vẫn giữ đúng như JSON, không tự đổi. Bấm Dừng để thôi.
+- Vẫn dừng nếu clip không thể kiểm duyệt (không đọc được tiếng/hình), vì tạo lại cũng không biết đạt hay chưa.
+
+---
+
+# Podcast Studio · Vids Helper — v2.3.7
+
+## Rà soát clip có sẵn TRƯỚC khi tạo
+- Bấm Bắt đầu: trước hết extension đọc từng file line_NNN trong Downloads/PodcastVideo và chạy bộ kiểm duyệt (cỡ cảnh so với ảnh khung đầu của câu, lời thoại, giọng, khẩu hình, thời lượng). Đạt thì GIỮ; sai thì đưa về chờ tạo, bản mới GHI ĐÈ file cũ. Rà soát xong mới tạo các câu còn lại.
+- Nút mới "Rà soát clip có sẵn" (tab Điều khiển) để chỉ rà soát, chưa tạo.
+- Cần bật Chi tiết tiện ích → "Cho phép truy cập URL tệp" để đọc file; nếu chưa bật, extension báo và KHÔNG tạo gì.
+- Bỏ bước "dừng 1 lần" của v2.3.6.
+
+---
+
+# Podcast Studio · Vids Helper — v2.3.6
+
+## Không tin file có sẵn nếu chưa biết đúng cỡ cảnh; tạo lại thì ghi đè
+- File line_NNN chưa có ghi nhận (extension không biết đúng cỡ cảnh/lời chưa) KHÔNG còn bị tự coi là đạt. Trước lần chạy đầu tiên extension dừng 1 lần để chọn: bấm "Kiểm tra clip" để giữ các file có sẵn, hoặc Bắt đầu lần nữa để tạo lại và ghi đè.
+- Nút mới "Tạo lại câu này" (tab Điều khiển): tạo lại đúng câu đang chọn dù đã có file, ví dụ câu 4 đang là cận cảnh nhưng kịch bản là toàn cảnh.
+- Clip tải về nay GHI ĐÈ file cùng tên (trước đây tạo thêm line_004 (1).mp4).
+
+---
+
+# Podcast Studio · Vids Helper — v2.3.5
+
+## Kiểm tra clip có sẵn TRƯỚC khi tạo
+- Lỗi cũ: chỉ dùng lại câu nếu có ghi nhận "đã đạt" trong bộ nhớ extension; clip có sẵn nhưng chưa ghi nhận (làm từ bản cũ, nạp extension từ thư mục khác) vẫn bị tạo lại.
+- Nay: khi nạp JSON VÀ ngay trước khi bấm Bắt đầu, extension quét Downloads/PodcastVideo. Câu nào đã có file line_NNN đúng số câu thì coi là đã tạo (đánh dấu duyệt tay), không tạo lại. Nhật ký ghi rõ câu nào được dùng lại.
+
+---
+
+# Podcast Studio · Vids Helper — v2.3.4
+
+## Cài đặt trở lại một trang cuộn dài
+- Bỏ thanh nút chuyển nhóm; mọi mục hiện liền nhau theo thứ tự đã sắp (hình ảnh → video → tốc độ → chất lượng → lưu trữ → chẩn đoán).
+
+---
+
+# Podcast Studio · Vids Helper — v2.3.3
+
+## Cài đặt chia thành thanh menu nhóm
+- Cài đặt có thanh nút: Hình ảnh · Video · Tốc độ · Chất lượng · Lưu trữ · Chẩn đoán. Bấm nhóm nào chỉ hiện đúng các mục của nhóm đó.
+
+---
+
+# Podcast Studio · Vids Helper — v2.3.2
+
+## Sắp xếp lại mục Cài đặt theo nhóm
+1. Hình ảnh & cỡ cảnh (cách gắn ảnh, 3 ô ảnh, vị trí nhân vật A, quy tắc cỡ cảnh)
+2. Video đầu ra (khổ video, độ phân giải, thời lượng clip)
+3. Tốc độ chạy (chờ tối đa, nghỉ giữa câu, số prompt chạy cùng lúc)
+4. Rà soát chất lượng (công tắc, ngưỡng điểm, rà soát clip đang hiện)
+5. Lưu trữ (thư mục lưu clip, kho lưu trữ tạm)
+6. Chẩn đoán
+- "Nhân vật A đứng bên" chuyển khỏi nhóm Rà soát sang Hình ảnh. Xoá phần HTML thừa cũ ở "Cỡ cảnh từng câu".
+
+---
+
+# Podcast Studio · Vids Helper — v2.3.1
+
+## Gom phần rà soát chất lượng vào Cài đặt
+- Nút "Rà soát clip đang hiện" và khung kết quả kiểm duyệt clip chuyển từ tab Điều khiển sang mục Cài đặt, ngay dưới phần "Rà soát chất lượng trước khi tải". Tab Điều khiển chỉ còn điều khiển + danh sách câu + khung rà soát prompts.json.
+
+---
+
+# Podcast Studio · Vids Helper — v2.3.0
+
+## Không tạo lại câu đã đạt
+- Extension ghi nhớ mọi câu đã đạt (khoá theo nội dung: loại + người nói + cỡ cảnh + lời thoại, không theo số thứ tự). Nạp lại JSON (kể cả đã đánh lại số, sửa prompt) thì câu nào đã đạt và file còn trong Downloads/PodcastVideo được **dùng lại**, đánh dấu đã xong, KHÔNG tạo lại.
+- Câu đổi lời thoại / người nói / cỡ cảnh thì tự coi là câu mới và tạo lại.
+- Sửa: tên thư mục luôn là PodcastVideo kể cả khi mở phiên cũ.
+- Lưu ý: sổ ghi nhớ nằm trong bộ nhớ extension; cập nhật phiên bản bằng cách thay file trong CÙNG thư mục rồi bấm Tải lại ở chrome://extensions (nạp từ thư mục khác sẽ mất sổ).
+
+---
+
+# Podcast Studio · Vids Helper — v2.2.4
+
+## Bỏ tính năng tự chia cỡ cảnh
+- Không còn "Tự chia cỡ cảnh", ngưỡng cường độ, "cứ N câu quay lại toàn cảnh", lựa chọn "Tự động".
+- Mỗi câu trong prompts.json bắt buộc ghi `shot` = `wide` hoặc `close` (câu EVIDENCE không cần); thiếu/sai thì rà soát báo LỖI và không cho tạo.
+
+---
+
+# Podcast Studio · Vids Helper — v2.2.3
+
+## Tên thư mục lưu clip cố định = PodcastVideo
+- Clip lưu vào Downloads/PodcastVideo; ô tên thư mục bị khoá, không sửa được (kể cả phiên đã lưu từ bản cũ).
+
+---
+
+# Podcast Studio · Vids Helper — v2.2.2
+
+## Bỏ hẳn tính năng tự đổi cỡ cảnh khi tạo lại
+- Trước đây câu Toàn cảnh lỗi lặp 2 lần sẽ bị tự chuyển sang Cận cảnh người nói (và dùng ảnh Cận cảnh). Đã bỏ hoàn toàn: cỡ cảnh luôn đúng như kịch bản/JSON hoặc bạn chọn.
+- Lỗi lặp thì extension dừng và báo lý do (không đốt credit), bạn tạo lại thủ công.
+
+---
+
+# Podcast Studio · Vids Helper — v2.2.0
+
+## Ảnh khung đầu nhúng trong prompts.json
+- Khi nạp prompts.json có khóa `images` (`wide`, `closeA`, `closeB`; mỗi ô `{ "name": ..., "url": "data:image/...;base64,..." }`), extension tự điền ba ô ảnh trong Cài đặt → Ảnh khung đầu theo cỡ cảnh, không cần chọn ảnh tay. JSON không có `images` thì hoạt động như cũ.
+
+---
+
+# Podcast Studio · Vids Helper — v2.1.0
+
+## Thiết kế lại giao diện side panel (theo skill gemini-frontend-design)
+- Hướng thiết kế: **mực đêm + xanh cobalt** (cùng màu icon), có giao diện sáng/tối. Mở thẳng vào nội dung, không hero.
+- Chữ: **Be Vietnam Pro** (đóng gói sẵn trong `fonts/`, giấy phép OFL, chạy offline), chỉ 1 họ font; 3 cỡ chữ thân 13 / 14 / 16 px, không còn chữ nhỏ hơn 13 px. Nhật ký giữ chữ đơn cách.
+- Con số tiến trình lớn làm tâm điểm; tên thương hiệu nổi hơn menu; header đổ viền khi cuộn.
+- Bỏ khung lồng khung: mục Cài đặt thành các phần phẳng ngăn bằng đường kẻ; nút phụ không viền; bộ lọc câu thành thanh chọn liền.
+- Bỏ nhãn "Vids" trang trí; điểm kiểm duyệt và xếp loại là chữ màu thay vì thẻ viền.
+- Chuyển động 140 đến 240 ms ease-out, chỉ đổi thuộc tính cụ thể, tôn trọng `prefers-reduced-motion`.
+- Không đổi logic: mọi ID và class mà `sidepanel.js` dùng giữ nguyên.
+
+---
+
+# Podcast Studio · Vids Helper — v2.0.1
+
+## Bỏ trung cảnh — chỉ còn Toàn cảnh + Cận cảnh từng nhân vật
+- Ô ảnh khung đầu còn 3 ô: **Toàn cảnh (cả 2 nhân vật)**, **Cận cảnh · người A**, **Cận cảnh · người B**.
+  Đã bỏ: Trung cảnh (A / B / cả 2 người) và Cận cảnh nhiều người.
+- Tự chia cỡ cảnh: câu mở đầu / sau dẫn chứng / mỗi `wideEvery` câu → Toàn cảnh; còn lại → Cận cảnh người đang nói
+  (beat đỉnh và cảm xúc ≥ ngưỡng luôn giữ Cận). Cùng người nói liên tiếp (câu thường) thì xen Cận / Toàn.
+- Thiếu ảnh Cận → lùi về Toàn cảnh. Chiến lược tạo lại `solo-mid` đã bỏ, các mã lỗi dùng `solo-close` hoặc `wide-lock`.
+- Tương thích ngược: cỡ cảnh cũ `mid`/`mcu`/`cu` → Cận; `mid2`/`close2` → Toàn (trong phiên đã lưu và trong prompts.json).
+
+---
+
+# Podcast Studio · Vids Helper — v2.0.0
+
+## Quy trình mới
+1. **Nạp JSON → rà soát toàn bộ** (`validate.js`): số thứ tự, lời thoại, nhân vật A/B + giới tính giọng (suy ra từ prompt, phát hiện mâu thuẫn),
+   loại cảnh, thời lượng so với số từ, prompt có chứa lời thoại, prompt trùng, cụm SINGLE-SPEAKER sai cỡ cảnh, cỡ cảnh/cường độ/take, liên kết cảnh.
+   Còn **lỗi** → không cho tạo (nút + lệnh trong content script đều chặn). Có **cảnh báo** → phải bấm "Đã xem cảnh báo". Nút **"Tự sửa lỗi an toàn"**.
+2. Tạo clip trên Google Vids (giữ nguyên cơ chế cũ).
+3. **Mọi clip vào kho tạm** (`vault.js`, IndexedDB của extension) ngay khi lấy được, trước khi kiểm duyệt — kể cả bản thử, bản bị loại.
+4. **Kiểm duyệt thật** (`qc.js`) → xếp loại (`policy.js`): Đạt chuẩn / Đạt có điều kiện (≥85, không lỗi nặng) / Chưa đạt / Chưa kiểm duyệt.
+   Có lỗi nghiêm trọng thì không bao giờ đạt. Không kiểm duyệt được → không coi là đạt, không tạo lại (cần duyệt tay).
+5. Chỉ bản **được duyệt** mới ghi ra `Downloads/<thư mục>/line_NNN.mp4`. "Chốt danh sách tổng hợp" (`_final_manifest.json`) chỉ mở khi mọi câu đã đạt.
+
+## Tạo lại thông minh
+- Lỗi mới → tạo lại với yêu cầu chặt hơn đúng chỗ lỗi.
+- **Cùng mã lỗi 2 lần liền** → không thêm chữ nữa mà **đổi chiến lược**: cận/trung cảnh người nói (listen, f0, speaker, lips),
+  chỉnh thời lượng + nói đúng 1 lần (rep, long, short, cut), toàn cảnh khoá máy (jump, drift, frame, tail).
+- Đã hết chiến lược khả thi (vd. không có ảnh 1 người) → **dừng**, không đốt credit.
+- Prompt theo cỡ cảnh: cảnh 2 người bỏ SINGLE-SPEAKER, thêm `ROLES:` (người nói trái/phải + giọng, người nghe khép miệng) **ngay lần đầu**;
+  cảnh 1 người dùng `SINGLE-SPEAKER:`.
+
+## Kiểm duyệt bổ sung
+đứng hình giữa clip (`freeze`), khung cuối đen (`black`), sai thời lượng (`dur`), người nói không có khẩu hình (`lips`),
+rà khẩu hình khung 1 người. Sửa lỗi cũ: bảng "Đối chiếu prompt ↔ clip" luôn hiện "?" do tính trước khi có kết quả tiếng/hình.
+
+## Giao diện
+Khung rà soát JSON · mã lỗi ngắn trên từng dòng (vd. `listen×2`) · màu: xanh đạt chuẩn, vàng đạt có điều kiện, cam chưa đạt/đã lưu dưới ngưỡng, đỏ lỗi ·
+bộ lọc Đạt chuẩn / Đạt có điều kiện / Chưa đạt / Đang tạo / Lỗi · "Làm lại câu dưới ngưỡng" (chỉ chạy các câu đó, tránh chiến lược đã thất bại) ·
+"Xem 5 bản đã tạo" (video từ kho, điểm, lỗi, đối chiếu, lịch sử prompt, "Chọn bản này") · thẻ Kho lưu trữ tạm trong Cài đặt.

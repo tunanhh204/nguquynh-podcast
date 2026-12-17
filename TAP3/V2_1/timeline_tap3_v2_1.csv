@@ -1,0 +1,55 @@
+﻿Mã,Bắt đầu (s),Kết thúc (s),Lời thoại ước tính (s),Khoảng đáp (s),Thời lượng timeline (s),Clip thoại nguồn (s),B-roll dùng (s),Studio (s),Góc studio,Nhân vật,Hướng nhìn,Mục đích,Có điều kiện
+0.1,0.0,4.4,4.1,0.2,4.4,4.9,2.0,2.4,Cận,Lan,partner,tò mò,
+1.1,4.4,12.1,7.4,0.3,7.7,8.2,0,7.7,Toàn,Bách,partner,chuyển chủ đề,
+1.2,12.1,18.4,6.1,0.2,6.3,6.9,0,6.3,Toàn,Lan,partner,phản ứng,
+1.3,18.4,25.1,6.4,0.3,6.7,7.2,3.4,3.3,Toàn,Bách,partner,chuyển chủ đề,
+1.4,25.1,28.2,2.9,0.2,3.1,3.7,0,3.1,Cận,Lan,partner,phản ứng,
+2.1,28.2,34.7,6.1,0.3,6.5,6.9,5.2,1.3,Cận,Bách,partner,kể chuyện,
+2.2,34.7,41.3,6.3,0.3,6.6,7.1,6.0,0.6,Cận,Lan,partner,giải thích,
+2.3,41.3,44.9,3.2,0.5,3.7,4.0,0,3.7,Cận,Bách,partner,suy ngẫm,
+2.4,44.9,48.1,2.9,0.3,3.2,3.7,0,3.2,Cận,Lan,partner,giải thích,
+2.5,48.1,57.0,8.5,0.3,8.9,9.3,8.0,0.9,Cận,Bách,partner,kể chuyện,
+2.6,57.0,59.6,2.1,0.5,2.6,2.9,0,2.6,Toàn,Lan,partner,đồng cảm,
+3.1,59.6,64.5,4.6,0.3,4.9,5.4,4.5,0.4,Cận,Bách,partner,kể chuyện,
+3.2,64.5,69.9,5.0,0.3,5.3,5.8,4.8,0.5,Cận,Lan,partner,kể chuyện,
+3.3,69.9,73.0,2.6,0.5,3.1,3.4,0,3.1,Toàn,Bách,partner,đồng cảm,
+3.4,73.0,79.3,6.0,0.3,6.3,6.8,5.7,0.6,Cận,Lan,partner,giải thích,
+3.5,79.3,86.5,6.8,0.3,7.2,7.6,6.4,0.8,Cận,Bách,partner,giải thích,
+3.6,86.5,93.2,6.4,0.3,6.7,7.2,6.0,0.7,Cận,Lan,partner,giải thích,
+3.7,93.2,102.7,9.2,0.3,9.5,10.0,8.6,0.9,Cận,Bách,partner,giải thích,
+3.8,102.7,106.7,3.5,0.5,4.0,4.3,0,4.0,Cận,Lan,partner,suy ngẫm,
+4.1,106.7,112.2,5.2,0.2,5.5,6.0,0,5.5,Toàn,Bách,partner,tò mò,
+4.2,112.2,118.3,6.0,0.2,6.2,6.8,0,6.2,Cận,Lan,partner,phản ứng,
+4.3,118.3,125.4,6.7,0.3,7.0,7.5,6.3,0.7,Cận,Bách,partner,giải thích,
+4.4,125.4,128.6,3.0,0.2,3.2,3.8,0,3.2,Toàn,Lan,partner,phản ứng,
+4.5,128.6,132.4,3.4,0.3,3.8,4.2,3.4,0.4,Cận,Bách,partner,giải thích,
+4.6,132.4,138.0,5.3,0.3,5.6,6.1,5.0,0.6,Cận,Bách,partner,giải thích,
+4.7,138.0,143.3,5.0,0.3,5.3,5.8,4.8,0.5,Cận,Lan,partner,kể chuyện,
+4.8,143.3,151.6,7.9,0.3,8.3,8.7,7.5,0.8,Cận,Bách,partner,kể chuyện,
+4.9,151.6,155.5,3.6,0.3,3.9,4.4,3.5,0.4,Cận,Lan,partner,giải thích,
+4.10,155.5,158.8,2.8,0.5,3.3,3.6,0,3.3,Toàn,Bách,partner,suy ngẫm,
+4.11,158.8,167.7,8.5,0.3,8.9,9.3,8.0,0.9,Cận,Lan,partner,kể chuyện,
+4.12,167.7,174.3,6.3,0.3,6.6,7.1,6.0,0.6,Cận,Bách,partner,giải thích,
+4.13,174.3,181.4,6.6,0.5,7.1,7.4,4.3,2.8,Cận,Lan,partner,suy ngẫm,
+5.1,181.4,188.9,7.1,0.3,7.4,7.9,6.7,0.7,Cận,Bách,partner,kể chuyện,
+5.2,188.9,190.8,1.8,0.2,2.0,2.6,0,2.0,Cận,Lan,partner,phản ứng,
+5.3,190.8,196.2,5.0,0.3,5.3,5.8,4.8,0.5,Cận,Bách,partner,kể chuyện,
+5.4,196.2,200.3,3.6,0.5,4.1,4.4,0,4.1,Cận,Lan,partner,suy ngẫm,
+5.5,200.3,207.3,6.7,0.3,7.1,7.5,6.4,0.7,Cận,Bách,partner,kể chuyện,x
+5.6,207.3,214.0,6.2,0.5,6.7,7.0,0,6.7,Toàn,Lan,partner,đồng cảm,x
+5.7,214.0,219.8,5.3,0.5,5.8,6.1,0,5.8,Toàn,Bách,partner,suy ngẫm,
+5.8,219.8,227.8,7.5,0.5,8.0,8.3,4.8,3.2,Toàn,Lan,partner,suy ngẫm,
+5.9,227.8,231.2,2.9,0.5,3.4,3.7,2.0,1.4,Toàn,Bách,partner,suy ngẫm,
+6.1,231.2,239.3,8.1,0.0,8.1,8.9,0,8.1,Cận,Lan,camera,chuyển chủ đề,
+
+"TỔNG (phạm vi: Phần nội dung chính = hook + toàn bộ lời thoại + khoảng đáp giữa các câu. KHÔNG gồm logo 3,6 giây và màn hình kết thúc. B-roll chèn lên đúng lúc lời thoại đang chạy nên KHÔNG cộng thêm thời gian.)"
+Timeline nội dung chính (s),239.3
+  trong đó lời thoại ước tính (s),224.6
+  khoảng đáp (s),13.8
+B-roll trên timeline (s) / %,134.1,56.0
+Cận cảnh studio (s) / %,53.1,22.2
+Toàn cảnh studio (s) / %,52.1,21.8
+"Tổng + logo 3,6s (màn hình kết thúc phủ 10s cuối) (s)",242.9
+Tổng + logo + 10s đuôi độc lập (s),252.9
+Tổng clip thoại nguồn (s),258.2
+Tổng clip B-roll nguồn (s),195.6

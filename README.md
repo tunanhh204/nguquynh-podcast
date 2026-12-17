@@ -17,3 +17,9 @@ Dựng lại: `cd OUTPUT/PROJECT && python3 build_edit.py && python3 qc.py`.
 ```bash
 cd OUTPUT/FINAL && cat parts/NGU_QUYNH_FOODS_PODCAST_FINAL.mp4.part* > NGU_QUYNH_FOODS_PODCAST_FINAL.mp4 && sha256sum -c parts/SHA256.txt
 ```
+
+## Quy trình chung cho các tập tiếp theo
+| Thư mục | Nội dung |
+|---|---|
+| `series/` | Đề cương 8 tập, bài học Tập 1–2, quy trình "Tập ?", mẫu kịch bản, cấu hình nhân vật và ảnh tham chiếu dùng chung |
+| `tools/build_episode.py` | Sinh prompt Google Vids, kịch bản DOCX và bảng theo dõi từ một file `TAPn/script_tapn.json` |

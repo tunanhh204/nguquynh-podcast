@@ -1,0 +1,1448 @@
+{
+ "episode": 3,
+ "version": 2,
+ "status": "DRAFT – CHỜ DUYỆT, CHƯA SINH PROMPT",
+ "title": "Nghề nấu mật và bí quyết xưa",
+ "summary": "Câu chuyện về con người và kinh nghiệm của nghề nấu mật xứ Nghệ.",
+ "sources": [
+  {
+   "id": 1,
+   "publisher": "Báo Nghệ An (baonghean.vn)",
+   "title": "Thơm mật mía Thọ Sơn",
+   "url": "https://baonghean.vn/thom-mat-mia-tho-son-123675.html",
+   "accessed": "2026-12-16",
+   "supports": "Đăng 17/12/2016, xã Thọ Sơn, Anh Sơn, Nghệ An: ép mía (trước đây bằng tay và sức trâu bò, nay bằng máy); đun nước mía trong chảo lớn, giữ lửa ổn định (lửa to mật cháy, lửa nhỏ keo mật lâu), đảo đều tay, vớt bọt; thường mất 5–6 tiếng để cô đặc thành mật.",
+   "published": "2016-12-17"
+  },
+  {
+   "id": 2,
+   "publisher": "Báo Nghệ An (baonghean.vn)",
+   "title": "Làng mật mía vào vụ Tết",
+   "url": "https://baonghean.vn/lang-mat-mia-vao-vu-tet-126521.html",
+   "accessed": "2026-12-16",
+   "supports": "Đăng 07/01/2017, làng Găng, Nghĩa Hưng, Nghĩa Đàn, Nghệ An: ép bằng máy rồi lọc 3 lần cho nước mía trong; lửa to mật trào và cháy đen, lửa nhỏ mất nhiều thời gian; vớt bọt; mật đạt là 'sánh mịn, đặc, thơm, màu vàng cánh dán'; người thợ hơn 30 năm nghề nhấn mạnh phải làm cẩn thận từ chọn giống đến nấu.",
+   "published": "2017-01-07"
+  },
+  {
+   "id": 3,
+   "publisher": "Báo Nông nghiệp và Môi trường (nongnghiepmoitruong.vn)",
+   "title": "Mùa nấu mật mía cuối năm",
+   "url": "https://nongnghiepmoitruong.vn/mua-nau-mat-mia-cuoi-nam-d255510.html",
+   "accessed": "2026-12-16",
+   "supports": "Đăng 10/01/2020, xã Giang Sơn Đông, Đô Lương, Nghệ An: nghề có khoảng 70–80 năm, 150 hộ; nấu bằng chảo gang, mỗi chảo ít nhất 4 giờ, mỗi lò 3–4 chảo; 2 tấn mía nấu được 200 kg mật mỗi ngày; giữ lửa đều; vớt bọt đen bằng vợt lưới vải màn; mật 'đặc quẹo, sánh mịn', màu cánh gián; chỉ trồng giống Tân Đại Đường vì cây cứng, ít đổ, nhiều nước ngọt.",
+   "published": "2020-01-10"
+  },
+  {
+   "id": 4,
+   "publisher": "Báo Hà Tĩnh (baohatinh.vn)",
+   "title": "Cận cảnh quy trình làm mật mía ở làng nghề nổi tiếng Hà Tĩnh",
+   "url": "https://baohatinh.vn/can-canh-quy-trinh-lam-mat-mia-o-lang-nghe-noi-tieng-ha-tinh-post203319.html",
+   "accessed": "2026-12-16",
+   "supports": "Đăng 11/12/2020, Hà Tĩnh (tỉnh liền kề, dùng đối chiếu): máy ép 3–4 tấn mía/ngày cho khoảng 300 lít mật; nước mía sền sệt chuyển nâu vàng thì xong; lắng cặn, nấu tiếp cho sánh; để nguội khoảng 3 giờ rồi đóng chai; mật cháy có màu đen và không thơm.",
+   "published": "2020-12-11"
+  },
+  {
+   "id": 5,
+   "publisher": "MDPI – Foods (qua PubMed Central)",
+   "title": "Formation of Volatile and Aroma Compounds during the Dehydration of Membrane-Clarified Sugarcane Juice to Non-Centrifugal Sugar",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8303542",
+   "accessed": "2026-12-16",
+   "supports": "Công bố 05/07/2021: đường/mật không ly tâm được làm bằng cách cho nước mía bay hơi (evaporation/dehydration); độ Brix tăng dần theo quá trình (khoảng 45 °Bx rồi 65 °Bx dạng siro) — chỉ dùng ý chung 'nước bay hơi nên nước mía đặc dần', không dùng con số.",
+   "published": "2021-07-05"
+  },
+  {
+   "id": 6,
+   "publisher": "VnExpress",
+   "title": "Vị ngọt đậm đà từ mật mía",
+   "url": "https://vnexpress.net/thoi-su/vi-ngot-dam-da-tu-mat-mia-3544063.html",
+   "accessed": "2026-12-16",
+   "supports": "Đăng 22/02/2017: mật mía từng phổ biến ở miền Trung, trong đó có Nghệ An; nấu nhiều giai đoạn, liên tục vớt bọt, lọc cặn; thành phẩm lỏng vừa phải, vàng nâu óng ánh.",
+   "published": "2017-02-22"
+  },
+  {
+   "id": 7,
+   "publisher": "Báo Đại Đoàn Kết",
+   "title": "Những người giữ lửa nghề làm đường phên ở Nghĩa Hưng",
+   "url": "https://daidoanket.vn/nhung-nguoi-giu-lua-nghe-lam-duong-phen-o-nghia-hung.html",
+   "accessed": "2026-12-17",
+   "published": "2025-11-12",
+   "supports": "Xã Nghĩa Hưng, Nghệ An: hàng trăm hộ vẫn làm nghề nấu nước mía làm đường (đường phên/đường khối); anh Phạm Quang Yên bỏ nghề thầu xây dựng, cùng vợ trở về nghề; mật/đường cháy thì đen và mất thơm. Lưu ý: nói về đường, không riêng mật."
+  }
+ ],
+ "lines": [
+  {
+   "e": "0.1",
+   "spk": "B",
+   "shot": "close",
+   "claim": false,
+   "tone": "tò mò thật, hạ giọng một nhịp ở '…'",
+   "text": "Một mẻ mật ngon… người thợ phải để ý những gì?",
+   "note": "Hook theo định hướng anh: hỏi về bí quyết người thợ; không còn nhìn camera; mở bằng cảnh chảo mật sôi rồi vào mặt Lan.",
+   "part": "HOOK – trước logo",
+   "hook": true,
+   "broll": [
+    {
+     "trigger": "Một mẻ mật ngon",
+     "view": "detail",
+     "subject": "[VN] Bọt mật sôi lăn tăn trong chảo, ánh lửa hắt lên mặt mật",
+     "camera_move": "máy cầm tay nhẹ",
+     "seconds": 2.0
+    }
+   ],
+   "v2": {
+    "stress": "mật ngon; để ý",
+    "pace": "chậm vừa, ngừng 0.5s sau '…'",
+    "pauses": "…0,55s; cuối câu 0,30s",
+    "gesture": "khẽ nghiêng đầu về phía Bách, tay đặt nhẹ trên bàn",
+    "listener": "(không có người nghe trong cận cảnh)",
+    "end_state": "mắt vẫn hướng Bách, môi khép, tay yên",
+    "speech_sec": 4.2,
+    "line_sec": 4.2,
+    "broll_used_sec": 2.0,
+    "named_place": false,
+    "source_class_target": "REAL/LICENSED; dự phòng AI_RECONSTRUCTION có chú thích"
+   }
+  },
+  {
+   "e": "1.1",
+   "spk": "A",
+   "shot": "wide",
+   "claim": false,
+   "tone": "ấm, tươi, như chào bạn bè",
+   "text": "Chào các bạn, mình là Bách. Đây là tập ba của Chuyện kể từ vị ngọt quê hương nhé!",
+   "note": "Giữ lời chào ngắn; cảnh toàn để người xem thấy hai người cùng bàn.",
+   "part": "PHẦN 1 – MỞ ĐẦU",
+   "v2": {
+    "stress": "tập ba; nhé",
+    "pace": "vừa, nhấn nhẹ 'tập ba'",
+    "pauses": ",0,25s; cuối câu 0,30s; cuối câu 0,30s",
+    "gesture": "nhìn Lan khi vào câu, sau đó hơi hướng về khán giả bằng cả thân (không nhìn lens), một tay mở nhẹ",
+    "listener": "Lan khép môi, mỉm cười, chớp mắt tự nhiên",
+    "end_state": "tay đặt lại lên bàn, nhìn Lan",
+    "speech_sec": 7.6,
+    "line_sec": 7.9,
+    "broll_used_sec": 0,
+    "named_place": false,
+    "source_class_target": null
+   }
+  },
+  {
+   "e": "1.2",
+   "spk": "B",
+   "shot": "wide",
+   "claim": false,
+   "tone": "vui, hơi bối rối dễ thương",
+   "text": "Mình là Lan! Anh Bách ơi, câu hỏi lúc nãy… em chưa trả lời được đâu.",
+   "note": "Nối vào hook bằng chính câu hỏi; Lan chủ động.",
+   "v2": {
+    "stress": "Lan; chưa trả lời được",
+    "pace": "nhanh nhẹ rồi chậm ở '…'",
+    "pauses": "cuối câu 0,30s; ,0,25s; …0,55s; cuối câu 0,30s",
+    "gesture": "cười nhẹ, nhún vai rất khẽ",
+    "listener": "Bách khép môi, nhướn mày mỉm cười",
+    "end_state": "đầu hơi nghiêng, nhìn Bách",
+    "speech_sec": 7.1,
+    "line_sec": 7.4,
+    "broll_used_sec": 0,
+    "named_place": false,
+    "source_class_target": null
+   }
+  },
+  {
+   "e": "1.3",
+   "spk": "A",
+   "shot": "wide",
+   "claim": false,
+   "tone": "điềm tĩnh, úp mở nhẹ",
+   "text": "Thì hôm nay mình cùng đi tìm. Mình kể chuyện những người nấu mật xứ Nghệ nhé.",
+   "note": "Định hướng tập vào con người, không vào quy trình sản xuất.",
+   "broll": [
+    {
+     "trigger": "những người nấu mật",
+     "view": "wide",
+     "subject": "[VN] Người thợ và gia đình quây quanh lò mật đầu mùa, khói mỏng",
+     "camera_move": "pan chậm",
+     "seconds": 3.9
+    }
+   ],
+   "v2": {
+    "stress": "đi tìm; người nấu mật",
+    "pace": "vừa",
+    "pauses": "cuối câu 0,30s; cuối câu 0,30s",
+    "gesture": "gật đầu nhỏ, một tay chỉ nhẹ ra giữa bàn",
+    "listener": "Lan gật nhẹ, ánh mắt tò mò",
+    "end_state": "tay trở về bàn",
+    "speech_sec": 6.7,
+    "line_sec": 7.0,
+    "broll_used_sec": 3.9,
+    "named_place": false,
+    "source_class_target": "REAL/LICENSED; dự phòng AI_RECONSTRUCTION có chú thích"
+   }
+  },
+  {
+   "e": "1.4",
+   "spk": "B",
+   "shot": "close",
+   "claim": false,
+   "tone": "háo hức vừa phải",
+   "text": "Hay quá! Thơm mùi khói bếp rồi.",
+   "note": "Phản ứng gắn với nội dung vừa nghe (khói bếp), không thêm số liệu.",
+   "v2": {
+    "stress": "khói bếp",
+    "pace": "nhanh, tươi",
+    "pauses": "cuối câu 0,30s; cuối câu 0,30s",
+    "gesture": "mắt sáng lên, cười mím",
+    "listener": "—",
+    "end_state": "vẫn nhìn Bách, nụ cười còn lại",
+    "speech_sec": 3.1,
+    "line_sec": 3.4,
+    "broll_used_sec": 0,
+    "named_place": false,
+    "source_class_target": null
+   }
+  },
+  {
+   "e": "2.0",
+   "spk": "A",
+   "shot": "close",
+   "claim": true,
+   "tone": "gợi nhớ, ấm",
+   "text": "Mật mía từng phổ biến khắp miền Trung, có cả Nghệ An đấy.",
+   "note": "Mở bối cảnh vùng bằng một câu ngắn có nguồn (định tính).",
+   "part": "PHẦN 2 – LÀNG NGHỀ VÀ MÙA MẬT",
+   "src": [
+    6
+   ],
+   "broll": [
+    {
+     "trigger": "khắp miền Trung",
+     "view": "wide",
+     "subject": "[VN] Làng quê miền Trung buổi sáng, mái ngói và khói bếp mỏng",
+     "camera_move": "pan chậm",
+     "seconds": 5.0
+    }
+   ],
+   "v2": {
+    "stress": "khắp miền Trung; Nghệ An",
+    "pace": "vừa",
+    "pauses": ",0,25s; cuối câu 0,30s",
+    "gesture": "gật nhẹ",
+    "listener": "Lan mỉm cười",
+    "end_state": "nhìn Lan",
+    "speech_sec": 5.2,
+    "line_sec": 5.5,
+    "broll_used_sec": 5.0,
+    "named_place": false,
+    "source_class_target": "REAL/LICENSED; dự phòng AI_RECONSTRUCTION có chú thích"
+   }
+  },
+  {
+   "e": "2.1",
+   "spk": "B",
+   "shot": "close",
+   "claim": true,
+   "tone": "kể lại điều vừa đọc, hơi hào hứng",
+   "text": "Báo năm hai nghìn không trăm hai mươi kể, ở Giang Sơn Đông có chừng một trăm năm mươi hộ nấu mật.",
+   "note": "Lan mở phần kiến thức (cân bằng vai); nêu rõ năm của số liệu.",
+   "src": [
+    3
+   ],
+   "broll": [
+    {
+     "trigger": "Giang Sơn Đông",
+     "view": "wide",
+     "subject": "[VN] Toàn cảnh làng quê miền Trung buổi sáng, khói bếp bay lên từ các mái lò",
+     "camera_move": "pan chậm",
+     "seconds": 4.2
+    },
+    {
+     "trigger": "hộ nấu mật",
+     "view": "action",
+     "subject": "[VN] Người thợ cho củi/lửa vào miệng lò dưới chảo lớn",
+     "camera_move": "máy cầm tay",
+     "seconds": 3.6
+    }
+   ],
+   "v2": {
+    "stress": "một trăm năm mươi hộ",
+    "pace": "vừa, ngừng 0.25 sau 'kể'",
+    "pauses": ",0,25s; cuối câu 0,30s",
+    "gesture": "tay như đang lật tờ báo vô hình, rồi đặt xuống",
+    "listener": "—",
+    "end_state": "nhìn Bách chờ phản ứng",
+    "speech_sec": 8.4,
+    "line_sec": 8.7,
+    "broll_used_sec": 7.8,
+    "named_place": true,
+    "source_class_target": "REAL/LICENSED; dự phòng AI_RECONSTRUCTION có chú thích"
+   }
+  },
+  {
+   "e": "2.2",
+   "spk": "A",
+   "shot": "close",
+   "claim": false,
+   "tone": "ngạc nhiên nhẹ, thích thú",
+   "text": "Cả xóm cùng làm à? Lâu đời lắm nhỉ.",
+   "note": "Câu hỏi xuất phát từ tò mò thật, dẫn sang tuổi nghề.",
+   "v2": {
+    "stress": "cả một xóm; lâu đời",
+    "pace": "vừa",
+    "pauses": "cuối câu 0,30s; cuối câu 0,30s",
+    "gesture": "hơi ngả người ra trước",
+    "listener": "Lan mỉm cười, gật",
+    "end_state": "tay đan lại trên bàn",
+    "speech_sec": 3.8,
+    "line_sec": 4.1,
+    "broll_used_sec": 0,
+    "named_place": false,
+    "source_class_target": null
+   }
+  },
+  {
+   "e": "2.3",
+   "spk": "B",
+   "shot": "close",
+   "claim": true,
+   "tone": "điềm tĩnh, hơi tự hào",
+   "text": "Chừng bảy mươi, tám mươi năm rồi anh ạ.",
+   "note": "Trả lời ngắn; tính đến thời điểm bài báo 2020.",
+   "src": [
+    3
+   ],
+   "broll": [
+    {
+     "trigger": "bảy mươi, tám mươi năm",
+     "view": "detail",
+     "subject": "[VN] Đôi bàn tay chai sạn của người thợ lớn tuổi đặt trên thành chảo",
+     "camera_move": "tĩnh",
+     "seconds": 3.7
+    }
+   ],
+   "v2": {
+    "stress": "bảy mươi, tám mươi năm",
+    "pace": "chậm, rõ từng số",
+    "pauses": ",0,25s; cuối câu 0,30s",
+    "gesture": "cười nhẹ, gật",
+    "listener": "—",
+    "end_state": "nhìn Bách",
+    "speech_sec": 3.8,
+    "line_sec": 4.1,
+    "broll_used_sec": 3.7,
+    "named_place": true,
+    "source_class_target": "REAL/LICENSED; dự phòng AI_RECONSTRUCTION có chú thích"
+   }
+  },
+  {
+   "e": "2.4",
+   "spk": "A",
+   "shot": "close",
+   "claim": true,
+   "tone": "gợi nhớ, ấm",
+   "text": "Anh nhớ họ nấu vào khoảng hai tháng trước Tết, lúc mía vừa chín.",
+   "note": "Đưa mùa vụ để người xem hình dung không khí làng nghề.",
+   "src": [
+    2,
+    3
+   ],
+   "broll": [
+    {
+     "trigger": "hai tháng trước Tết",
+     "view": "wide",
+     "subject": "[VN] Ruộng mía chín vàng buổi sớm, lá mía đung đưa trong gió",
+     "camera_move": "pan chậm",
+     "seconds": 2.8
+    },
+    {
+     "trigger": "mía vừa chín",
+     "view": "closeup",
+     "subject": "[VN] Cận cảnh thân mía chín, đốt mía và lớp phấn trắng ngoài vỏ",
+     "camera_move": "tilt xuống",
+     "seconds": 2.4
+    }
+   ],
+   "v2": {
+    "stress": "hai tháng trước Tết; vừa chín",
+    "pace": "chậm, hơi ngân ở 'Tết'",
+    "pauses": ",0,25s; cuối câu 0,30s",
+    "gesture": "mắt nhìn lên như nhớ lại rồi quay về Lan",
+    "listener": "Lan khép môi, nhìn Bách",
+    "end_state": "nhìn Lan",
+    "speech_sec": 5.5,
+    "line_sec": 5.8,
+    "broll_used_sec": 5.2,
+    "named_place": false,
+    "source_class_target": "REAL/LICENSED; dự phòng AI_RECONSTRUCTION có chú thích"
+   }
+  },
+  {
+   "e": "2.5",
+   "spk": "B",
+   "shot": "wide",
+   "claim": false,
+   "tone": "chợt hiểu ra, mềm",
+   "text": "Ồ, bận nhất lại là sát Tết nhỉ.",
+   "note": "Phản ứng cảm xúc nối từ câu trước, không thêm dữ kiện.",
+   "v2": {
+    "stress": "bận nhất; đón Tết",
+    "pace": "vừa",
+    "pauses": ",0,25s; cuối câu 0,30s",
+    "gesture": "gật chậm",
+    "listener": "Bách mỉm cười đồng tình",
+    "end_state": "đầu hơi nghiêng",
+    "speech_sec": 3.4,
+    "line_sec": 3.7,
+    "broll_used_sec": 0,
+    "named_place": false,
+    "source_class_target": null
+   }
+  },
+  {
+   "e": "3.0",
+   "spk": "A",
+   "shot": "close",
+   "claim": true,
+   "tone": "kể chuyện, chậm rãi",
+   "text": "Trước khi ép, mía phải rửa sạch, chuốt vỏ bằng con dao lưỡi cong.",
+   "note": "Chi tiết nghề cụ thể, gợi hình.",
+   "part": "PHẦN 3 – NGƯỜI NÔNG DÂN, NGƯỜI THỢ",
+   "src": [
+    1
+   ],
+   "broll": [
+    {
+     "trigger": "rửa sạch",
+     "view": "detail",
+     "subject": "[VN] Nước chảy qua thân mía vừa rửa, giọt nước đọng trên vỏ",
+     "camera_move": "tĩnh",
+     "seconds": 2.3
+    },
+    {
+     "trigger": "chuốt vỏ",
+     "view": "action",
+     "subject": "[VN] Người thợ chuốt vỏ mía bằng dao lưỡi cong, mảnh vỏ rơi xuống",
+     "camera_move": "máy cầm tay",
+     "seconds": 3.2
+    }
+   ],
+   "v2": {
+    "stress": "chuốt vỏ; dao lưỡi cong",
+    "pace": "chậm",
+    "pauses": ",0,25s; ,0,25s; cuối câu 0,30s",
+    "gesture": "tay làm động tác chuốt khẽ trên bàn",
+    "listener": "Lan khép môi, nhìn tay Bách",
+    "end_state": "tay về bàn",
+    "speech_sec": 5.8,
+    "line_sec": 6.1,
+    "broll_used_sec": 5.5,
+    "named_place": false,
+    "source_class_target": "REAL/LICENSED; dự phòng AI_RECONSTRUCTION có chú thích"
+   }
+  },
+  {
+   "e": "3.1",
+   "spk": "B",
+   "shot": "close",
+   "claim": true,
+   "tone": "thấy thương, trầm hơn",
+   "text": "Một bài báo ở Anh Sơn còn bảo khâu ép mía là vất vả nhất.",
+   "note": "Lan chia sẻ kiến thức; nêu rõ đó là nhận định của bài báo.",
+   "src": [
+    1
+   ],
+   "broll": [
+    {
+     "trigger": "khâu ép mía",
+     "view": "action",
+     "subject": "[VN] Người nông dân đẩy từng cây mía vào máy ép, nước mía chảy ra",
+     "camera_move": "máy cầm tay",
+     "seconds": 5.4
+    }
+   ],
+   "v2": {
+    "stress": "vất vả nhất",
+    "pace": "chậm",
+    "pauses": "cuối câu 0,30s",
+    "gesture": "khẽ lắc đầu",
+    "listener": "—",
+    "end_state": "nhìn Bách",
+    "speech_sec": 5.7,
+    "line_sec": 6.0,
+    "broll_used_sec": 5.4,
+    "named_place": true,
+    "source_class_target": "REAL/LICENSED; dự phòng AI_RECONSTRUCTION có chú thích"
+   }
+  },
+  {
+   "e": "3.2",
+   "spk": "A",
+   "shot": "close",
+   "claim": false,
+   "tone": "đồng cảm",
+   "text": "Ừ, nặng nhọc thật.",
+   "note": "Câu đáp ngắn đồng cảm.",
+   "v2": {
+    "stress": "nặng nhọc",
+    "pace": "chậm",
+    "pauses": ",0,25s; cuối câu 0,30s",
+    "gesture": "gật chậm",
+    "listener": "Lan khép môi, nhìn Bách",
+    "end_state": "nhìn xuống bàn một thoáng rồi lên",
+    "speech_sec": 2.0,
+    "line_sec": 2.3,
+    "broll_used_sec": 0,
+    "named_place": false,
+    "source_class_target": null
+   }
+  },
+  {
+   "e": "3.3",
+   "spk": "A",
+   "shot": "close",
+   "claim": true,
+   "tone": "kể, hơi mỉm cười",
+   "text": "Có anh còn chuyên ép mía thuê cho cả các hộ trong xóm nữa.",
+   "note": "Bỏ phần trâu bò→máy vì Tập 2 đã nói; giữ chi tiết con người (người ép thuê).",
+   "src": [
+    3
+   ],
+   "broll": [
+    {
+     "trigger": "ép mía thuê",
+     "view": "action",
+     "subject": "[VN] Người thợ ép thuê cho mía vào máy, bên cạnh chất đống mía của nhiều nhà",
+     "camera_move": "máy cầm tay",
+     "seconds": 2.7
+    },
+    {
+     "trigger": "cả các hộ",
+     "view": "wide",
+     "subject": "[VN] Sân ép mía với nhiều bó mía của các nhà xếp hàng chờ",
+     "camera_move": "tĩnh",
+     "seconds": 2.3
+    }
+   ],
+   "v2": {
+    "stress": "sức trâu bò; ép mía thuê",
+    "pace": "vừa",
+    "pauses": "cuối câu 0,30s",
+    "gesture": "tay mô tả vòng quay nhỏ",
+    "listener": "Lan chớp mắt, khép môi",
+    "end_state": "tay đặt bàn",
+    "speech_sec": 5.3,
+    "line_sec": 5.6,
+    "broll_used_sec": 5.0,
+    "named_place": false,
+    "source_class_target": "REAL/LICENSED; dự phòng AI_RECONSTRUCTION có chú thích"
+   }
+  },
+  {
+   "e": "3.4",
+   "spk": "B",
+   "shot": "close",
+   "claim": true,
+   "tone": "chợt nhớ, hào hứng",
+   "text": "Lọc cũng kỹ lắm. Có nhà lọc tới ba lần mới nấu.",
+   "note": "Tập 2 đã nói lọc cặn; chỉ giữ chi tiết mới 'ba lần' và nêu rõ 'có nhà'.",
+   "src": [
+    2
+   ],
+   "broll": [
+    {
+     "trigger": "lọc",
+     "view": "detail",
+     "subject": "[VN] Nước mía chảy qua tấm vải lọc xuống thùng, bọt nhỏ nổi lên",
+     "camera_move": "tĩnh",
+     "seconds": 2.6
+    },
+    {
+     "trigger": "ba lần",
+     "view": "closeup",
+     "subject": "[VN] Cận cảnh nước mía trong dần, ánh sáng xuyên qua chiếc ca",
+     "camera_move": "tĩnh",
+     "seconds": 2.1
+    }
+   ],
+   "v2": {
+    "stress": "lọc tới ba lần",
+    "pace": "vừa, nhanh dần rồi chậm ở 'thật trong'",
+    "pauses": "cuối câu 0,30s; cuối câu 0,30s",
+    "gesture": "đưa ba ngón tay nhẹ",
+    "listener": "—",
+    "end_state": "nhìn Bách",
+    "speech_sec": 4.9,
+    "line_sec": 5.2,
+    "broll_used_sec": 4.7,
+    "named_place": false,
+    "source_class_target": "REAL/LICENSED; dự phòng AI_RECONSTRUCTION có chú thích"
+   }
+  },
+  {
+   "e": "3.5",
+   "spk": "A",
+   "shot": "close",
+   "claim": true,
+   "tone": "giải thích, điềm tĩnh",
+   "text": "Rồi mới đổ vào chảo gang lớn. Ở Giang Sơn Đông, mỗi chảo nấu ít nhất bốn tiếng.",
+   "note": "Giữ số liệu một nguồn nhưng gắn rõ địa điểm và nguồn.",
+   "src": [
+    3
+   ],
+   "broll": [
+    {
+     "trigger": "chảo gang",
+     "view": "closeup",
+     "subject": "[VN] Chảo gang đen lớn đầy mật sôi lăn tăn, hơi nước bốc lên",
+     "camera_move": "dolly vào chậm",
+     "seconds": 3.4
+    },
+    {
+     "trigger": "bốn tiếng",
+     "view": "wide",
+     "subject": "[VN] Dãy chảo trên lò dài trong gian bếp mờ khói, người thợ ngồi canh",
+     "camera_move": "tĩnh",
+     "seconds": 3.4
+    }
+   ],
+   "v2": {
+    "stress": "chảo gang; bốn tiếng",
+    "pace": "chậm rõ",
+    "pauses": "cuối câu 0,30s; ,0,25s; cuối câu 0,30s",
+    "gesture": "tay vẽ vòng tròn chảo",
+    "listener": "Lan nghe, mắt mở",
+    "end_state": "nhìn Lan",
+    "speech_sec": 7.3,
+    "line_sec": 7.6,
+    "broll_used_sec": 6.8,
+    "named_place": true,
+    "source_class_target": "REAL/LICENSED; dự phòng AI_RECONSTRUCTION có chú thích"
+   }
+  },
+  {
+   "e": "3.6",
+   "spk": "B",
+   "shot": "wide",
+   "claim": false,
+   "tone": "ngạc nhiên, hơi xuýt xoa",
+   "text": "Bốn tiếng… đứng cạnh lò lửa luôn à?",
+   "note": "Phản ứng cảm xúc, cảnh toàn để người xem nhìn cả hai.",
+   "v2": {
+    "stress": "Bốn tiếng; lò lửa",
+    "pace": "chậm ở '…'",
+    "pauses": "…0,55s; cuối câu 0,30s",
+    "gesture": "tay đưa lên má",
+    "listener": "Bách mỉm cười gật",
+    "end_state": "tay hạ xuống",
+    "speech_sec": 3.7,
+    "line_sec": 4.0,
+    "broll_used_sec": 0,
+    "named_place": false,
+    "source_class_target": null
+   }
+  },
+  {
+   "e": "3.7",
+   "spk": "A",
+   "shot": "close",
+   "claim": true,
+   "tone": "giải thích điềm tĩnh, có ví von",
+   "text": "Còn ở Anh Sơn, người ta kể phải năm, sáu tiếng cơ.",
+   "note": "Bỏ giải thích bay hơi/cô đặc (Tập 2 đã làm); chỉ giữ so sánh thời gian giữa hai nơi.",
+   "src": [
+    1
+   ],
+   "broll": [
+    {
+     "trigger": "năm, sáu tiếng",
+     "view": "action",
+     "subject": "[VN] Người thợ đảo mật bằng cán dài, hơi nước cuộn lên",
+     "camera_move": "máy cầm tay",
+     "seconds": 2.6
+    },
+    {
+     "trigger": "Anh Sơn",
+     "view": "wide",
+     "subject": "[VN] Gian bếp lò quê, người thợ ngồi canh chảo, khói mờ",
+     "camera_move": "tĩnh",
+     "seconds": 2.3
+    }
+   ],
+   "v2": {
+    "stress": "năm, sáu tiếng; bay hơi",
+    "pace": "vừa",
+    "pauses": ",0,25s; ,0,25s; cuối câu 0,30s",
+    "gesture": "hai tay mở ra rồi khép lại như 'nước bay đi'",
+    "listener": "Lan chớp mắt, nhíu mày nghĩ",
+    "end_state": "tay trở về bàn",
+    "speech_sec": 5.1,
+    "line_sec": 5.4,
+    "broll_used_sec": 4.9,
+    "named_place": true,
+    "source_class_target": "REAL/LICENSED; dự phòng AI_RECONSTRUCTION có chú thích"
+   }
+  },
+  {
+   "e": "4.1",
+   "spk": "A",
+   "shot": "wide",
+   "claim": false,
+   "tone": "tò mò, thân mật",
+   "text": "Lan này, theo em người thợ làm sao biết mật đã tới độ?",
+   "note": "Chuyển chủ đề bằng câu hỏi tò mò; trở lại cảnh toàn.",
+   "part": "PHẦN 4 – DẤU HIỆU VÀ KINH NGHIỆM",
+   "v2": {
+    "stress": "làm sao; tới độ",
+    "pace": "vừa",
+    "pauses": ",0,25s; cuối câu 0,30s",
+    "gesture": "nghiêng người về Lan",
+    "listener": "Lan khép môi, nghĩ",
+    "end_state": "tay trên bàn",
+    "speech_sec": 5.2,
+    "line_sec": 5.5,
+    "broll_used_sec": 0,
+    "named_place": false,
+    "source_class_target": null
+   }
+  },
+  {
+   "e": "4.2",
+   "spk": "B",
+   "shot": "close",
+   "claim": false,
+   "tone": "ngây thơ, hơi cười",
+   "text": "Em tưởng đủ bốn, năm tiếng là xong?",
+   "note": "Lan đoán sai tự nhiên, tạo nhịp đối đáp.",
+   "v2": {
+    "stress": "bốn, năm tiếng",
+    "pace": "nhanh nhẹ",
+    "pauses": ",0,25s; cuối câu 0,30s",
+    "gesture": "nhún vai nhẹ",
+    "listener": "—",
+    "end_state": "hơi mím môi chờ đáp",
+    "speech_sec": 3.4,
+    "line_sec": 3.7,
+    "broll_used_sec": 0,
+    "named_place": false,
+    "source_class_target": null
+   }
+  },
+  {
+   "e": "4.3",
+   "spk": "A",
+   "shot": "close",
+   "claim": true,
+   "tone": "giải thích điềm tĩnh, chuyển sang trân trọng",
+   "text": "Đâu có. Họ nhìn màu, nhìn độ sánh. Mật đạt phải đặc mịn, thơm, vàng như màu cánh gián.",
+   "note": "Nhắc lại cánh gián như dấu hiệu nghề, không giải thích lại nguyên nhân màu (Tập 2 đã làm).",
+   "src": [
+    2,
+    3
+   ],
+   "broll": [
+    {
+     "trigger": "nhìn màu",
+     "view": "closeup",
+     "subject": "[VN] Mật vàng nâu chảy thành dòng từ chiếc muôi gỗ xuống chảo",
+     "camera_move": "dolly vào chậm",
+     "seconds": 2.9
+    },
+    {
+     "trigger": "độ sánh",
+     "view": "detail",
+     "subject": "[VN] Cận cảnh độ sánh của mật bám trên muôi, từng giọt kéo dài",
+     "camera_move": "tĩnh",
+     "seconds": 2.5
+    },
+    {
+     "trigger": "cánh gián",
+     "view": "detail",
+     "subject": "[VN] Mật thành phẩm trong lọ thủy tinh, màu vàng nâu óng dưới ánh cửa sổ",
+     "camera_move": "tĩnh",
+     "seconds": 2.5
+    }
+   ],
+   "v2": {
+    "stress": "màu; độ sánh; cánh gián",
+    "pace": "chậm ở 'cánh gián'",
+    "pauses": "cuối câu 0,30s; ,0,25s; cuối câu 0,30s; ,0,25s; ,0,25s; cuối câu 0,30s",
+    "gesture": "tay làm động tác nhìn chảo",
+    "listener": "Lan chớp mắt, lộ vẻ chợt hiểu",
+    "end_state": "tay về bàn",
+    "speech_sec": 8.4,
+    "line_sec": 8.7,
+    "broll_used_sec": 7.8,
+    "named_place": false,
+    "source_class_target": "REAL/LICENSED; dự phòng AI_RECONSTRUCTION có chú thích"
+   }
+  },
+  {
+   "e": "4.3b",
+   "spk": "B",
+   "shot": "close",
+   "claim": false,
+   "tone": "chợt hiểu ra",
+   "text": "Ra là vậy! Em chưa nghĩ tới.",
+   "note": "Phản ứng chợt hiểu, gắn với nội dung vừa nghe.",
+   "v2": {
+    "stress": "Ra là vậy",
+    "pace": "vừa",
+    "pauses": "cuối câu 0,30s; cuối câu 0,30s",
+    "gesture": "mắt mở to, gật",
+    "listener": "—",
+    "end_state": "nhìn Bách",
+    "speech_sec": 3.1,
+    "line_sec": 3.4,
+    "broll_used_sec": 0,
+    "named_place": false,
+    "source_class_target": null
+   }
+  },
+  {
+   "e": "4.4",
+   "spk": "B",
+   "shot": "close",
+   "claim": true,
+   "tone": "tiếc nhẹ",
+   "text": "Mật cháy thì đen, hết thơm luôn.",
+   "note": "Bỏ nhận xét ngoài nguồn.",
+   "src": [
+    2,
+    4,
+    7
+   ],
+   "broll": [
+    {
+     "trigger": "mật cháy",
+     "view": "closeup",
+     "subject": "[VN] Mép chảo mật cháy sém, màu đen, khói mỏng bốc lên",
+     "camera_move": "tĩnh",
+     "seconds": 3.0
+    }
+   ],
+   "v2": {
+    "stress": "đen; không còn thơm",
+    "pace": "chậm",
+    "pauses": ",0,25s; cuối câu 0,30s",
+    "gesture": "khẽ nhăn mũi",
+    "listener": "—",
+    "end_state": "nhìn Bách",
+    "speech_sec": 3.0,
+    "line_sec": 3.3,
+    "broll_used_sec": 3.0,
+    "named_place": false,
+    "source_class_target": "REAL/LICENSED; dự phòng AI_RECONSTRUCTION có chú thích"
+   }
+  },
+  {
+   "e": "4.5",
+   "spk": "A",
+   "shot": "close",
+   "claim": true,
+   "tone": "như người trong nghề, chậm",
+   "text": "Cho nên giữ lửa mới là cái khó. Lửa to thì mật cháy, lửa nhỏ thì nấu mãi chưa xong.",
+   "note": "Có 3 nguồn độc lập (Anh Sơn, Nghĩa Đàn, Đô Lương).",
+   "src": [
+    1,
+    2,
+    3
+   ],
+   "broll": [
+    {
+     "trigger": "giữ lửa",
+     "view": "action",
+     "subject": "[VN] Người thợ ngồi xổm trước miệng lò chỉnh lửa, ánh cam trên mặt",
+     "camera_move": "máy cầm tay",
+     "seconds": 2.8
+    },
+    {
+     "trigger": "lửa to",
+     "view": "detail",
+     "subject": "[VN] Mật sôi trào lên sát mép chảo gần ngọn lửa",
+     "camera_move": "tĩnh",
+     "seconds": 2.4
+    },
+    {
+     "trigger": "nấu mãi",
+     "view": "wide",
+     "subject": "[VN] Người thợ ngồi chờ bên dãy lò trong gian bếp khói mờ",
+     "camera_move": "tĩnh",
+     "seconds": 2.4
+    }
+   ],
+   "v2": {
+    "stress": "giữ lửa; to; nhỏ",
+    "pace": "chậm, nhấn tương phản to/nhỏ",
+    "pauses": "cuối câu 0,30s; ,0,25s; cuối câu 0,30s",
+    "gesture": "tay mở rộng (to) rồi thu nhỏ (nhỏ)",
+    "listener": "Lan gật",
+    "end_state": "tay về bàn",
+    "speech_sec": 8.0,
+    "line_sec": 8.3,
+    "broll_used_sec": 7.5,
+    "named_place": false,
+    "source_class_target": "REAL/LICENSED; dự phòng AI_RECONSTRUCTION có chú thích"
+   }
+  },
+  {
+   "e": "4.6",
+   "spk": "B",
+   "shot": "close",
+   "claim": true,
+   "tone": "hứng thú vì chi tiết lạ",
+   "text": "Lại còn đảo đều tay, vớt bọt suốt buổi. Ở Đô Lương họ vớt bằng vợt làm từ lưới vải màn.",
+   "note": "Vớt bọt Tập 2 đã nói; giữ chi tiết mới: vợt lưới vải màn (chỉ ở Đô Lương).",
+   "src": [
+    1,
+    3
+   ],
+   "broll": [
+    {
+     "trigger": "đảo đều tay",
+     "view": "action",
+     "subject": "[VN] Người thợ khuấy chảo mật bằng cán gỗ dài, hơi nước cuộn lên",
+     "camera_move": "máy cầm tay",
+     "seconds": 2.9
+    },
+    {
+     "trigger": "vớt bọt",
+     "view": "closeup",
+     "subject": "[VN] Vợt lưới nhấc lớp bọt đen khỏi mặt mật vàng",
+     "camera_move": "tĩnh",
+     "seconds": 2.5
+    },
+    {
+     "trigger": "lưới vải màn",
+     "view": "detail",
+     "subject": "[VN] Cái vợt thủ công lưới mịn gắn cán tre",
+     "camera_move": "tĩnh",
+     "seconds": 2.5
+    }
+   ],
+   "v2": {
+    "stress": "đảo đều tay; lưới vải màn",
+    "pace": "vừa",
+    "pauses": ",0,25s; cuối câu 0,30s; cuối câu 0,30s",
+    "gesture": "tay làm động tác đảo",
+    "listener": "—",
+    "end_state": "nhìn Bách",
+    "speech_sec": 8.4,
+    "line_sec": 8.7,
+    "broll_used_sec": 7.8,
+    "named_place": true,
+    "source_class_target": "REAL/LICENSED; dự phòng AI_RECONSTRUCTION có chú thích"
+   }
+  },
+  {
+   "e": "4.7",
+   "spk": "A",
+   "shot": "close",
+   "claim": false,
+   "tone": "trân trọng",
+   "text": "Toàn việc bằng mắt, bằng tay cả.",
+   "note": "Câu ngắn nhận xét, không dữ kiện.",
+   "v2": {
+    "stress": "mắt; tay",
+    "pace": "chậm",
+    "pauses": ",0,25s; cuối câu 0,30s",
+    "gesture": "nhìn tay mình rồi ngước lên",
+    "listener": "Lan gật",
+    "end_state": "nhìn Lan",
+    "speech_sec": 3.0,
+    "line_sec": 3.3,
+    "broll_used_sec": 0,
+    "named_place": false,
+    "source_class_target": null
+   }
+  },
+  {
+   "e": "4.8",
+   "spk": "B",
+   "shot": "wide",
+   "claim": false,
+   "tone": "suy ngẫm",
+   "text": "Phải lâu năm mới quen được… nhỉ?",
+   "note": "Khoảng lặng suy ngẫm 0.6s ở '…'.",
+   "v2": {
+    "stress": "lâu năm",
+    "pace": "chậm ở '…'",
+    "pauses": "…0,55s; cuối câu 0,30s",
+    "gesture": "tay đan nhẹ, nhìn xuống bàn một thoáng",
+    "listener": "Bách gật chậm",
+    "end_state": "nhìn Bách",
+    "speech_sec": 3.4,
+    "line_sec": 3.7,
+    "broll_used_sec": 0,
+    "named_place": false,
+    "source_class_target": null
+   }
+  },
+  {
+   "e": "4.9",
+   "spk": "A",
+   "shot": "close",
+   "claim": true,
+   "tone": "trân trọng",
+   "text": "Báo năm hai nghìn không trăm mười bảy kể ông thợ ở làng Găng làm hơn ba mươi năm.",
+   "note": "Nêu năm bài báo, tách từng người.",
+   "src": [
+    2
+   ],
+   "broll": [
+    {
+     "trigger": "làng Găng",
+     "view": "closeup",
+     "subject": "[VN] Gương mặt người thợ lớn tuổi nhìn vào chảo, ánh lửa hắt lên má",
+     "camera_move": "tĩnh",
+     "seconds": 3.6
+    },
+    {
+     "trigger": "ba mươi năm",
+     "view": "detail",
+     "subject": "[VN] Bàn tay người thợ cầm cán gỗ đã sờn màu",
+     "camera_move": "tĩnh",
+     "seconds": 3.1
+    }
+   ],
+   "v2": {
+    "stress": "ba mươi năm",
+    "pace": "chậm",
+    "pauses": "cuối câu 0,30s",
+    "gesture": "gật nhẹ theo từng số",
+    "listener": "Lan khép môi, nhìn Bách",
+    "end_state": "tay về bàn",
+    "speech_sec": 7.1,
+    "line_sec": 7.4,
+    "broll_used_sec": 6.7,
+    "named_place": true,
+    "source_class_target": "REAL/LICENSED; dự phòng AI_RECONSTRUCTION có chú thích"
+   }
+  },
+  {
+   "e": "4.10",
+   "spk": "B",
+   "shot": "wide",
+   "claim": false,
+   "tone": "đồng cảm, thấm",
+   "text": "Hơn ba mươi năm… bên một cái chảo.",
+   "note": "Cảm xúc đồng cảm, khoảng lặng 0.6s.",
+   "v2": {
+    "stress": "hai mươi năm; một cái chảo",
+    "pace": "rất chậm",
+    "pauses": "…0,55s; cuối câu 0,30s",
+    "gesture": "khẽ thở ra, cười buồn dịu",
+    "listener": "Bách gật, nhìn xuống bàn",
+    "end_state": "nhìn Bách",
+    "speech_sec": 3.7,
+    "line_sec": 4.0,
+    "broll_used_sec": 0,
+    "named_place": false,
+    "source_class_target": null
+   }
+  },
+  {
+   "e": "4.11",
+   "spk": "A",
+   "shot": "close",
+   "claim": true,
+   "tone": "trân trọng, như truyền lại",
+   "text": "Có ông còn dặn phải cẩn thận từ lúc chọn giống đến lúc nấu.",
+   "note": "Lời dặn của một người thợ (nguồn [2]).",
+   "src": [
+    2
+   ],
+   "broll": [
+    {
+     "trigger": "chọn giống",
+     "view": "wide",
+     "subject": "[VN] Người nông dân đi giữa hàng mía, đưa tay kiểm tra thân cây",
+     "camera_move": "tĩnh",
+     "seconds": 2.7
+    },
+    {
+     "trigger": "lúc nấu",
+     "view": "closeup",
+     "subject": "[VN] Cận cảnh mắt người thợ chăm chú vào mặt chảo mật",
+     "camera_move": "tĩnh",
+     "seconds": 2.3
+    }
+   ],
+   "v2": {
+    "stress": "cẩn thận; chọn giống",
+    "pace": "chậm",
+    "pauses": "cuối câu 0,30s",
+    "gesture": "gật chậm",
+    "listener": "Lan chớp mắt",
+    "end_state": "tay về bàn",
+    "speech_sec": 5.3,
+    "line_sec": 5.6,
+    "broll_used_sec": 5.0,
+    "named_place": false,
+    "source_class_target": "REAL/LICENSED; dự phòng AI_RECONSTRUCTION có chú thích"
+   }
+  },
+  {
+   "e": "4.12",
+   "spk": "B",
+   "shot": "close",
+   "claim": true,
+   "tone": "chia sẻ, hứng thú",
+   "text": "Ở Giang Sơn Đông người ta chỉ trồng giống Tân Đại Đường, vì cây cứng, ít đổ, nhiều nước ngọt.",
+   "note": "Nêu rõ phạm vi địa phương.",
+   "src": [
+    3
+   ],
+   "broll": [
+    {
+     "trigger": "Tân Đại Đường",
+     "view": "wide",
+     "subject": "[VN] Ruộng mía cao phủ kín đồi, lá bay trong gió",
+     "camera_move": "pan chậm",
+     "seconds": 2.8
+    },
+    {
+     "trigger": "cây cứng",
+     "view": "detail",
+     "subject": "[VN] Cận cảnh đốt mía dày, bàn tay đặt lên thân",
+     "camera_move": "tĩnh",
+     "seconds": 2.4
+    },
+    {
+     "trigger": "nhiều nước ngọt",
+     "view": "detail",
+     "subject": "[VN] Mặt cắt thân mía ướt nước, lấp lánh dưới nắng",
+     "camera_move": "tĩnh",
+     "seconds": 2.4
+    }
+   ],
+   "v2": {
+    "stress": "Tân Đại Đường; cây cứng",
+    "pace": "vừa",
+    "pauses": ",0,25s; ,0,25s; ,0,25s; cuối câu 0,30s",
+    "gesture": "tay nắm lại (cứng)",
+    "listener": "—",
+    "end_state": "nhìn Bách",
+    "speech_sec": 8.2,
+    "line_sec": 8.5,
+    "broll_used_sec": 7.7,
+    "named_place": true,
+    "source_class_target": "REAL/LICENSED; dự phòng AI_RECONSTRUCTION có chú thích"
+   }
+  },
+  {
+   "e": "4.12b",
+   "spk": "A",
+   "shot": "close",
+   "claim": false,
+   "tone": "thích thú",
+   "text": "Hay nhỉ!",
+   "note": "Câu đáp ngắn.",
+   "v2": {
+    "stress": "Hay",
+    "pace": "nhanh",
+    "pauses": "cuối câu 0,30s",
+    "gesture": "cười",
+    "listener": "Lan mỉm cười",
+    "end_state": "nhìn Lan",
+    "speech_sec": 1.0,
+    "line_sec": 1.3,
+    "broll_used_sec": 0,
+    "named_place": false,
+    "source_class_target": null
+   }
+  },
+  {
+   "e": "4.13",
+   "spk": "A",
+   "shot": "close",
+   "claim": false,
+   "tone": "suy ngẫm",
+   "text": "Chọn mía, giữ lửa, nhìn màu… toàn kinh nghiệm.",
+   "note": "Tổng kết nhẹ để chuyển sang giá trị nghề.",
+   "broll": [
+    {
+     "trigger": "nhìn màu",
+     "view": "detail",
+     "subject": "[VN] Cận cảnh muôi mật nâu vàng nghiêng nhẹ",
+     "camera_move": "tĩnh",
+     "seconds": 2.9
+    }
+   ],
+   "v2": {
+    "stress": "kinh nghiệm",
+    "pace": "chậm ở '…'",
+    "pauses": ",0,25s; ,0,25s; …0,55s; cuối câu 0,30s",
+    "gesture": "tay đếm ba ý",
+    "listener": "Lan gật",
+    "end_state": "nhìn Lan",
+    "speech_sec": 4.6,
+    "line_sec": 4.9,
+    "broll_used_sec": 2.9,
+    "named_place": false,
+    "source_class_target": "REAL/LICENSED; dự phòng AI_RECONSTRUCTION có chú thích"
+   }
+  },
+  {
+   "e": "5.0",
+   "spk": "B",
+   "shot": "close",
+   "claim": true,
+   "tone": "vui vì nghề còn đó",
+   "text": "Báo năm hai nghìn không trăm hai mươi lăm kể, xã Nghĩa Hưng làm đường từ nước mía, vẫn hàng trăm hộ theo nghề.",
+   "note": "Thêm tư liệu hiện tại (2025) để không chỉ nói quá khứ.",
+   "part": "PHẦN 5 – GIỮ NGHỀ",
+   "src": [
+    7
+   ],
+   "broll": [
+    {
+     "trigger": "Nghĩa Hưng",
+     "view": "wide",
+     "subject": "[VN] Làng nghề ven sông buổi sáng, nhiều mái lò nhả khói",
+     "camera_move": "pan chậm",
+     "seconds": 4.7
+    },
+    {
+     "trigger": "hàng trăm hộ",
+     "view": "action",
+     "subject": "[VN] Người thợ khuấy chảo lớn ở một xưởng, nhiều chảo cùng sôi phía sau",
+     "camera_move": "máy cầm tay",
+     "seconds": 4.0
+    }
+   ],
+   "v2": {
+    "stress": "vẫn; hàng trăm hộ",
+    "pace": "vừa",
+    "pauses": ",0,25s; ,0,25s; cuối câu 0,30s",
+    "gesture": "mỉm cười, gật",
+    "listener": "—",
+    "end_state": "nhìn Bách",
+    "speech_sec": 9.4,
+    "line_sec": 9.7,
+    "broll_used_sec": 8.7,
+    "named_place": true,
+    "source_class_target": "REAL/LICENSED; dự phòng AI_RECONSTRUCTION có chú thích"
+   }
+  },
+  {
+   "e": "5.1a",
+   "spk": "A",
+   "shot": "close",
+   "claim": false,
+   "tone": "vui, bất ngờ",
+   "text": "Hàng trăm hộ cơ à? Nghề còn khỏe nhỉ.",
+   "note": "Phản ứng gắn nội dung vừa nghe.",
+   "v2": {
+    "stress": "còn khỏe",
+    "pace": "nhanh",
+    "pauses": "cuối câu 0,30s; cuối câu 0,30s",
+    "gesture": "cười",
+    "listener": "Lan mỉm cười",
+    "end_state": "nhìn Lan",
+    "speech_sec": 3.8,
+    "line_sec": 4.1,
+    "broll_used_sec": 0,
+    "named_place": false,
+    "source_class_target": null
+   }
+  },
+  {
+   "e": "5.1b",
+   "spk": "B",
+   "shot": "close",
+   "claim": true,
+   "tone": "cảm động nhẹ",
+   "text": "Có anh Yên bỏ nghề thầu xây dựng, cùng vợ trở về với cái lò.",
+   "note": "Câu chuyện con người hiện tại, nguồn [7]; nêu tên một cá nhân, không khái quát.",
+   "src": [
+    7
+   ],
+   "broll": [
+    {
+     "trigger": "trở về với cái lò",
+     "view": "closeup",
+     "subject": "[VN] Hai vợ chồng cùng đứng bên chảo lớn, khuấy luân phiên, hơi nước mờ ánh sáng",
+     "camera_move": "tĩnh",
+     "seconds": 5.6
+    }
+   ],
+   "v2": {
+    "stress": "bỏ nghề thầu; trở về",
+    "pace": "chậm",
+    "pauses": ",0,25s; cuối câu 0,30s",
+    "gesture": "tay áp nhẹ lên ngực rồi thả",
+    "listener": "Bách khép môi, nhìn Lan",
+    "end_state": "nhìn Bách",
+    "speech_sec": 5.9,
+    "line_sec": 6.2,
+    "broll_used_sec": 5.6,
+    "named_place": true,
+    "source_class_target": "REAL/LICENSED; dự phòng AI_RECONSTRUCTION có chú thích"
+   }
+  },
+  {
+   "e": "5.1c",
+   "spk": "A",
+   "shot": "wide",
+   "claim": false,
+   "tone": "trân trọng, suy ngẫm",
+   "text": "Bỏ nghề thầu để về với lửa… chắc phải yêu nghề lắm.",
+   "note": "Ý kiến nhân vật, khoảng lặng suy ngẫm.",
+   "v2": {
+    "stress": "yêu nghề",
+    "pace": "chậm ở '…'",
+    "pauses": "…0,55s; cuối câu 0,30s",
+    "gesture": "gật chậm",
+    "listener": "Lan mỉm cười",
+    "end_state": "nhìn Lan",
+    "speech_sec": 5.1,
+    "line_sec": 5.4,
+    "broll_used_sec": 0,
+    "named_place": false,
+    "source_class_target": null
+   }
+  },
+  {
+   "e": "5.1",
+   "spk": "B",
+   "shot": "wide",
+   "claim": false,
+   "tone": "chân thành, tò mò",
+   "text": "Anh thấy nghề này quý nhất ở đâu?",
+   "note": "Câu hỏi mở thật lòng.",
+   "v2": {
+    "stress": "đáng quý nhất",
+    "pace": "vừa",
+    "pauses": "cuối câu 0,30s",
+    "gesture": "nghiêng người về phía Bách",
+    "listener": "Bách nhìn Lan, nghĩ",
+    "end_state": "nhìn Bách",
+    "speech_sec": 3.2,
+    "line_sec": 3.5,
+    "broll_used_sec": 0,
+    "named_place": false,
+    "source_class_target": null
+   }
+  },
+  {
+   "e": "5.2",
+   "spk": "A",
+   "shot": "wide",
+   "claim": false,
+   "tone": "tâm tình, chậm",
+   "text": "Với anh là sự kiên nhẫn. Không vội, không để cháy, mới có mẻ mật đẹp.",
+   "note": "Ý kiến cá nhân, nêu là 'với anh'.",
+   "broll": [
+    {
+     "trigger": "kiên nhẫn",
+     "view": "closeup",
+     "subject": "[VN] Người thợ ngồi lặng canh chảo mật, ánh lửa nhấp nháy trên mặt",
+     "camera_move": "tĩnh",
+     "seconds": 4.3
+    }
+   ],
+   "v2": {
+    "stress": "kiên nhẫn; không vội",
+    "pace": "chậm, ngừng 0.7s sau 'kiên nhẫn'",
+    "pauses": "cuối câu 0,30s; ,0,25s; ,0,25s; cuối câu 0,30s",
+    "gesture": "tay đặt phẳng trên bàn, thả lỏng",
+    "listener": "Lan khép môi, mỉm cười, gật",
+    "end_state": "tay thả lỏng",
+    "speech_sec": 6.8,
+    "line_sec": 7.1,
+    "broll_used_sec": 4.3,
+    "named_place": false,
+    "source_class_target": "REAL/LICENSED; dự phòng AI_RECONSTRUCTION có chú thích"
+   }
+  },
+  {
+   "e": "5.3",
+   "spk": "B",
+   "shot": "close",
+   "claim": true,
+   "tone": "cảm động nhẹ",
+   "text": "Còn em thì nghĩ tới cả một xóm cùng giữ nghề, chừng bảy tám chục năm rồi.",
+   "note": "Ý kiến cá nhân, dựa số liệu bài báo 2020 (nêu 'chừng').",
+   "src": [
+    3
+   ],
+   "broll": [
+    {
+     "trigger": "cả một xóm",
+     "view": "wide",
+     "subject": "[VN] Con đường làng buổi chiều, khói bếp từ nhiều mái nhà",
+     "camera_move": "pan chậm",
+     "seconds": 6.2
+    }
+   ],
+   "v2": {
+    "stress": "cả một xóm; giữ nghề",
+    "pace": "chậm",
+    "pauses": ",0,25s; cuối câu 0,30s",
+    "gesture": "mỉm cười",
+    "listener": "—",
+    "end_state": "nhìn Bách",
+    "speech_sec": 6.6,
+    "line_sec": 6.9,
+    "broll_used_sec": 6.2,
+    "named_place": true,
+    "source_class_target": "REAL/LICENSED; dự phòng AI_RECONSTRUCTION có chú thích"
+   }
+  },
+  {
+   "e": "5.4",
+   "spk": "A",
+   "shot": "wide",
+   "claim": false,
+   "tone": "ấm, trân trọng",
+   "text": "Ừ… nghề còn là nhờ đôi tay ấy.",
+   "note": "Kết giá trị nghề trước outro; chuẩn bị cho lời hẹn Tập 4.",
+   "broll": [
+    {
+     "trigger": "đôi tay",
+     "view": "detail",
+     "subject": "[VN] Bàn tay người thợ khuấy chảo mật, hơi nước bay qua",
+     "camera_move": "tĩnh",
+     "seconds": 2.0
+    }
+   ],
+   "v2": {
+    "stress": "đôi tay",
+    "pace": "chậm, ngừng 0.5s sau '…'",
+    "pauses": "…0,55s; cuối câu 0,30s",
+    "gesture": "nhìn Lan rồi nhìn bàn tay mình",
+    "listener": "Lan mỉm cười, gật",
+    "end_state": "tay đặt bàn",
+    "speech_sec": 3.7,
+    "line_sec": 4.0,
+    "broll_used_sec": 2.0,
+    "named_place": false,
+    "source_class_target": "REAL/LICENSED; dự phòng AI_RECONSTRUCTION có chú thích"
+   }
+  },
+  {
+   "e": "6.1",
+   "spk": "B",
+   "shot": "close",
+   "claim": false,
+   "tone": "ấm, mỉm cười, hẹn gặp",
+   "text": "Tập sau, mình sẽ xem mật mía đi vào gian bếp của người Việt thế nào. Hẹn gặp lại bạn nhé!",
+   "note": "Outro dẫn đúng Tập 4; bỏ lời nhắc Tập 7. Đây là câu duy nhất nhìn camera.",
+   "part": "PHẦN 6 – KẾT",
+   "outro": true,
+   "gaze": "camera",
+   "v2": {
+    "stress": "gian bếp của người Việt; hẹn gặp lại",
+    "pace": "vừa, chậm ở 'hẹn gặp lại'",
+    "pauses": ",0,25s; cuối câu 0,30s; cuối câu 0,30s",
+    "gesture": "vẫy tay nhẹ hoặc gật chào",
+    "listener": "(không có)",
+    "end_state": "nụ cười giữ đến hết clip",
+    "speech_sec": 8.4,
+    "line_sec": 8.7,
+    "broll_used_sec": 0,
+    "named_place": false,
+    "source_class_target": null
+   }
+  }
+ ]
+}
