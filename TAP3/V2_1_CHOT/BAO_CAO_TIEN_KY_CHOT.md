@@ -35,7 +35,7 @@ Lưu ý pipeline: `endcard.apply_outro` hiện PHỦ màn kết lên 10 s cuối
 - Schema extension giữ nguyên các khóa cũ; thêm khóa `performance`, `rights_class` (extension bỏ qua khóa lạ, theo đọc code). CHƯA thử trong Google Vids thật.
 
 ## 6. Prompt thử (`TAP3/THU_4_1_4_4/`)
-7 clip: 4.1 (toàn, Bách, 6 s) · 4.2 (cận Lan, 7 s) · 4.3 (cận Bách, 9 s) · 4.4 (toàn, Lan, 4 s) · 3 B-roll C02 (màu mật chảy), C03 (độ sánh trên muôi), C04 (mật trong lọ) cho trigger "màu", "độ sánh", "thơm" của 4.3. Cụm thoại ≈ 23,1 s trên timeline.
+6 clip: 4.1 (toàn, Bách, 6 s) · 4.2 (cận Lan, 7 s) · 4.3 (cận Bách, 9 s) · 4.4 (toàn, Lan, 4 s) · 2 B-roll C02 (màu mật chảy), C03 (độ sánh trên muôi) cho trigger "màu", "độ sánh" của 4.3. C04 ("thơm") bỏ khỏi cụm thử vì extension cảnh báo 3 cảnh dẫn chứng liền nhau làm mất mạch podcast; prompt C04 vẫn sinh được khi cần. Cụm thoại ≈ 23,1 s trên timeline.
 - Các B-roll này là AI_RECONSTRUCTION, minh họa chung, không địa điểm hay người thật. Anh ưu tiên quay thật nhóm C: anh có thể bỏ 3 clip này và thay bằng tư liệu thật ở bước dựng, hoặc dùng để thử khớp nhịp.
 - Ảnh tham chiếu: toan_canh.png, bach_can_canh.png (cũ), lan_can_canh.png.
 
@@ -56,4 +56,4 @@ A: chỉ hội thoại studio, không B-roll. B: có B-roll, âm môi trường,
 | Ảnh cận Bách cũ khớp toàn cảnh mới | Đã so mắt thường ảnh cắt, cùng người, tóc, áo; ảnh cắt quá mờ để đối chiếu chi tiết. Khóa chính thức sau khi xem clip thử |
 
 ## 9. Việc anh cần làm tiếp
-Tạo 7 clip theo `prompts_tap3_thu.json` (hoặc chỉ 4 clip thoại), bấm "Dùng" từng clip, gửi lại. Em sẽ intake, dựng hai bản A/B, làm bảng đối chiếu lời thoại thủ công và báo lỗi.
+Tạo 6 clip theo `prompts_tap3_thu.json` (hoặc chỉ 4 clip thoại), bấm "Dùng" từng clip, gửi lại. Em sẽ intake, dựng hai bản A/B, làm bảng đối chiếu lời thoại thủ công và báo lỗi.

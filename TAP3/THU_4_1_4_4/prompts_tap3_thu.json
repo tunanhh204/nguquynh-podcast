@@ -190,7 +190,7 @@
    "speaker_name": "",
    "text": "(B-roll C02, không lời) chèn từ cụm “màu” của câu 4.3",
    "spoken": "",
-   "words": 0,
+   "words": 11,
    "seconds": 4,
    "trigger_phrase": "màu",
    "parent_entry": "4.3",
@@ -223,7 +223,7 @@
    "speaker_name": "",
    "text": "(B-roll C03, không lời) chèn từ cụm “độ sánh” của câu 4.3",
    "spoken": "",
-   "words": 0,
+   "words": 12,
    "seconds": 4,
    "trigger_phrase": "độ sánh",
    "parent_entry": "4.3",
@@ -248,39 +248,6 @@
   {
    "n": 6,
    "scene_id": "T3_SCENE_06",
-   "shot_id": "t3_4.3-B3",
-   "entry": "4.3-B3",
-   "kind": "EVIDENCE",
-   "shot": "",
-   "speaker": "",
-   "speaker_name": "",
-   "text": "(B-roll C04, không lời) chèn từ cụm “thơm” của câu 4.3",
-   "spoken": "",
-   "words": 0,
-   "seconds": 4,
-   "trigger_phrase": "thơm",
-   "parent_entry": "4.3",
-   "evidence_subject": "Finished cane syrup in a clear glass jar on a rustic wooden table by a window, amber color glowing in soft daylight, a wooden spoon lifting a slow thick drip, faint steam.",
-   "src": [
-    2,
-    3,
-    8,
-    9,
-    10
-   ],
-   "view": "closeup",
-   "broll_k": 3,
-   "rights_class": [
-    "REAL",
-    "LICENSED",
-    "AI_RECONSTRUCTION"
-   ],
-   "filename": "line_006.mp4",
-   "prompt": "CREATE ONE PHOTOREALISTIC B-ROLL CLIP. Landscape 16:9, 1920×1080, 24 fps, full-bleed, ONE continuous shot with no cuts, about 4 seconds.\n\nVISUAL SUBJECT (must match the spoken moment “thơm”):\nFinished cane syrup in a clear glass jar on a rustic wooden table by a window, amber color glowing in soft daylight, a wooden spoon lifting a slow thick drip, faint steam.\nCAMERA: one slow, restrained move (locked-off static frame); natural real-world motion in the scene. Not a still image.\nAUDIO: quiet natural ambient sound only. Nobody speaks.\nILLUSTRATIVE RECONSTRUCTION: generic scene, not a specific real place, workshop, artisan or person; no recognizable face; no readable text.\n\nSTRICT NEGATIVES: no people speaking, no voice, no narration, no music, no black bars, no letterbox, no fade, no dissolve, no double exposure, no cut, no split-screen, no title card, no subtitles, no captions, no readable text, no labels, no logos, no watermark, no flicker, no warping, no morphing."
-  },
-  {
-   "n": 7,
-   "scene_id": "T3_SCENE_07",
    "shot_id": "t3_4.4",
    "entry": "4.4",
    "kind": "PODCAST",
@@ -319,7 +286,7 @@
      "read_aloud": false
     }
    },
-   "filename": "line_007.mp4",
+   "filename": "line_006.mp4",
    "prompt": "OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no zoom, no title, no subtitle.\n\nREFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.\nSTUDIO / WARDROBE LOCK: Fixed Ngư Quỳnh Foods podcast studio from toan_canh.png: glossy white podcast table, two black desktop microphones on round stands, three-bay warm-LED white shelving with the central red-and-white 'Ngư Quỳnh FOODS' wall logo, white-and-green floral centerpiece, two gold trophies, product boxes/bottles, two framed certificates and a row of red binders on the central shelf, green bonsai on the left. Do not add, remove, or alter any prop, outfit or facial feature.\nLEFT: Bách (bach_can_canh.png): adult Vietnamese man, short neat side-parted black hair, red uniform polo with white trim and 'Ngư Quỳnh Foods' chest logo, seated on the left.\nRIGHT: Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, light lavender-purple sheer pussy-bow blouse with a soft bow at the collar, pearl buttons and puffed sleeves (NOT white, NOT blue), seated on the right.\nSPEAKER LOCK: Lan is the ONLY person who speaks. Bách is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; quiet attentive face, eyes on the speaker. Accurate Vietnamese lip-sync on Lan's mouth only.\nEYE LINE: Lan looks at Bách, with brief natural glances down at sentence breaks; Bách looks at Lan. Nobody looks into the lens.\nCAMERA LOCK: camera locked on a tripod; no shake, zoom, pan or reframing.\nOPENING: the clip starts with the speaker already seated in conversation posture, relaxed, not turning toward the lens.\n\nSCRIPT LOCK: dialogue verbatim from script entry 4.4. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.\nVERBATIM LINE:\n“Vậy là dùng mắt, dùng cả mũi nữa.”\n\nCONVERSATION CONTEXT (for acting only. NEVER speak, show or caption these two lines):\n  before: Bách: Họ nhìn màu, nhìn độ sánh. Mật tới độ thì đặc mịn, nâu vàng, mà còn phải thơm nữa.\n  after: Bách: Lửa to thì mật cháy, đen, hết thơm.\n\nNATURAL CONVERSATION & EMOTIONAL DELIVERY: this is a real conversation between two colleagues, NOT a recital.\n- Communicative purpose: a spontaneous, light reaction: thinking aloud, voice a little lower in energy and softer than an explanation, not a performed \"wow\".\n- Why this line is said: Lan tóm tắt lại, thích thú vì dấu hiệu rất đời thường.\n- Stressed words (lightly, not shouted): “mắt”, “mũi”.\n- Beats (guides, not a stopwatch; breathe and let them happen naturally): after “là dùng mắt,” a natural beat of roughly 0.18 s.\n- Pace: vừa. Speak at whatever speed feels natural for the emotion. Do NOT rush to fit the clip length; the clip is long enough. No required gesture; stillness is fine.\n- Start speaking within about half a second of the clip opening and let the voice land naturally at the end; no cut-off, no artificial silence padding.\n\nAUDIO / VOICE: exactly ONE adult Vietnamese female voice (Lan), natural Northern Vietnamese accent, spontaneous and warm, like talking to a friend, NOT a news-anchor or narration tone. Quiet studio room tone only. No music, no echo, no other voice, no background speech.\n\nNEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time."
   }
  ]

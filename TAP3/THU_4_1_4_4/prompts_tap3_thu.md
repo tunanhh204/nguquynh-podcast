@@ -131,21 +131,7 @@ ILLUSTRATIVE RECONSTRUCTION: generic scene, not a specific real place, workshop,
 STRICT NEGATIVES: no people speaking, no voice, no narration, no music, no black bars, no letterbox, no fade, no dissolve, no double exposure, no cut, no split-screen, no title card, no subtitles, no captions, no readable text, no labels, no logos, no watermark, no flicker, no warping, no morphing.
 ```
 
-## Clip 6 · 4.3-B3 · EVIDENCE · 4 s
-
-```
-CREATE ONE PHOTOREALISTIC B-ROLL CLIP. Landscape 16:9, 1920×1080, 24 fps, full-bleed, ONE continuous shot with no cuts, about 4 seconds.
-
-VISUAL SUBJECT (must match the spoken moment “thơm”):
-Finished cane syrup in a clear glass jar on a rustic wooden table by a window, amber color glowing in soft daylight, a wooden spoon lifting a slow thick drip, faint steam.
-CAMERA: one slow, restrained move (locked-off static frame); natural real-world motion in the scene. Not a still image.
-AUDIO: quiet natural ambient sound only. Nobody speaks.
-ILLUSTRATIVE RECONSTRUCTION: generic scene, not a specific real place, workshop, artisan or person; no recognizable face; no readable text.
-
-STRICT NEGATIVES: no people speaking, no voice, no narration, no music, no black bars, no letterbox, no fade, no dissolve, no double exposure, no cut, no split-screen, no title card, no subtitles, no captions, no readable text, no labels, no logos, no watermark, no flicker, no warping, no morphing.
-```
-
-## Clip 7 · 4.4 · PODCAST · 4 s
+## Clip 6 · 4.4 · PODCAST · 4 s
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no zoom, no title, no subtitle.

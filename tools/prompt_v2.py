@@ -110,7 +110,7 @@ def main():
             if b['shot_id'] not in a.broll: continue
             n += 1
             items.append(dict(n=n, scene_id=f'T{N}_SCENE_{n:02d}', shot_id=f't{N}_{e}-B{k}', entry=f'{e}-B{k}', kind='EVIDENCE', shot='', speaker='', speaker_name='',
-                              text=f"(B-roll {b['shot_id']}, không lời) chèn từ cụm “{b['trigger']}” của câu {e}", spoken='', words=0, seconds=min(10, max(4, math.ceil(b['source_sec']))),
+                              text=(t_ := f"(B-roll {b['shot_id']}, không lời) chèn từ cụm “{b['trigger']}” của câu {e}"), spoken='', words=len([w for w in t_.split() if any(c.isalnum() for c in w)]), seconds=min(10, max(4, math.ceil(b['source_sec']))),
                               trigger_phrase=b['trigger'], parent_entry=e, evidence_subject=b.get('subject_en', b['subject']), src=l.get('src', []), view=b.get('view', ''), broll_k=k,
                               rights_class=b['classes'], filename=f'line_{n:03d}.mp4', prompt=broll(b, l)))
     meta = dict(schema_version='1.0', title=f"Ngư Quỳnh Foods – Tập {N} – PROMPT THỬ NGHIỆM {'/'.join(a.lines)}", project_title=f"Ngư Quỳnh Foods – Tập {N}: THỬ cụm {a.lines[0]}–{a.lines[-1]}",
