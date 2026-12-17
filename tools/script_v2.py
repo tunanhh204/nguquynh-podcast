@@ -50,11 +50,13 @@ def derive(d):
         l['words'] = W(l['text'])
         l['pauses'] = [dict(after=l['text'][max(0, pos - 12):pos + 1].strip(), mark=c, sec=round(s, 2)) for pos, c, s in ip]
         if special: l['pauses'].append(dict(after=l['pause_after']['phrase'], mark='đặc biệt', sec=special))
-        l['speech_sec'] = round(speech, 1)
-        l['gap_sec'] = round(gap, 1)
+        # làm tròn TRƯỚC khi cộng: mọi tổng khớp đúng (lời thoại + khoảng đáp = timeline), không lệch do làm tròn
+        speech = round(speech, 1); gap = round(gap, 1)
+        l['speech_sec'] = speech
+        l['gap_sec'] = gap
         l['timeline_sec'] = round(speech + gap, 1)
         l['source_clip_sec'] = round(speech + BUF, 1)
-        l['start'] = round(t, 1); l['end'] = round(t + speech + gap, 1); t += speech + gap
+        l['start'] = round(t, 1); l['end'] = round(t + speech + gap, 1); t = round(t + speech + gap, 1)
         l['context'] = dict(
             before=(f"{L[i-1]['spk_name']}: {L[i-1]['text']}" if i else '(đầu tập)'),
             after=(f"{L[i+1]['spk_name']}: {L[i+1]['text']}" if not last else '(hết tập)'),
@@ -115,6 +117,9 @@ def check(d, verbose=True):
         for x, y in zip(a.get('broll', []), b.get('broll', [])):
             if x.get('used_sec') != y.get('used_sec') or x.get('source_sec') != y.get('source_sec'): e(a['e'], f"B-roll '{x['trigger']}' giây dùng/giây nguồn cũ")
     if d.get('derived') != fresh['derived']: e('*', "mục 'derived' (tổng hợp timeline) cũ so với dữ liệu từng câu")
+    D = d.get('derived', {})
+    if abs(D.get('speech_sec', 0) + D.get('gap_sec', 0) - D.get('main_timeline_sec', 0)) > 0.05: e('*', "lời thoại + khoảng đáp ≠ timeline nội dung chính")
+    if abs(sum(l['timeline_sec'] for l in L) - D.get('main_timeline_sec', 0)) > 0.05: e('*', "tổng timeline từng câu ≠ timeline nội dung chính")
     cam = [l['e'] for l in L if l.get('gaze') == 'camera']
     if len(cam) > 1: e('*', f"{len(cam)} câu nhìn camera ({cam}); tối đa 1")
     for l in L:

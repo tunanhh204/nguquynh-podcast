@@ -16,7 +16,7 @@
     "hook_min_sec": 3.0,
     "hook_max_sec": 5.0,
     "hook_wps": 3.3,
-    "max_camera_lines": 2,
+    "max_camera_lines": 1,
     "knowledge_run": 3,
     "knowledge_broll_cover": 0.6,
     "long_claim_words": 18,
