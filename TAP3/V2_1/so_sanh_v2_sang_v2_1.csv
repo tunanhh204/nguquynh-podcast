@@ -1,0 +1,49 @@
+﻿Mã V2.1,Mã V2,Lời thoại V2,Lời thoại V2.1,Loại thay đổi,Lý do,Nhân vật V2,Nhân vật V2.1
+0.1,0.1,[0.1] Một mẻ mật ngon… người thợ phải để ý những gì?,"Một mẻ mật ngon, người thợ phải để ý những gì?",SỬA NHẸ,Hook theo định hướng của anh; không nhìn camera.,Lan,Lan
+1.1,1.1,"[1.1] Chào các bạn, mình là Bách. Đây là tập ba của Chuyện kể từ vị ngọt quê hương nhé!","Chào các bạn, mình là Bách. Tập ba của Chuyện kể từ vị ngọt quê hương bắt đầu nhé.",SỬA NHẸ,"Bỏ ""Đây là"" và ""nhé!"" kiểu đọc, rút gọn lời chào.",Bách,Bách
+1.2,1.2,"[1.2] Mình là Lan! Anh Bách ơi, câu hỏi lúc nãy… em chưa trả lời được đâu.","Mình là Lan. Câu hỏi lúc nãy hay đấy anh, nhưng em chưa trả lời được.",SỬA NHẸ,"Thay ""câu hỏi lúc nãy… em chưa trả lời được đâu"" bằng cách nói trực tiếp hơn.",Lan,Lan
+1.3,1.3,[1.3] Thì hôm nay mình cùng đi tìm. Mình kể chuyện những người nấu mật xứ Nghệ nhé.,Thì hôm nay mình đi tìm. Tập này mình kể chuyện những người nấu mật xứ Nghệ.,SỬA NHẸ,"Cắt sang cảnh xóm nghề chung chung, không nêu địa danh.",Bách,Bách
+1.4,1.4,[1.4] Hay quá! Thơm mùi khói bếp rồi.,Nghe thôi đã thấy mùi khói bếp rồi.,VIẾT LẠI,"Lan tưởng tượng không khí lò mật khi nghe ""người nấu mật"".",Lan,Lan
+2.1,2.0,"[2.0] Mật mía từng phổ biến khắp miền Trung, có cả Nghệ An đấy.",Mật mía từng phổ biến khắp miền Trung. Nghệ An là một nơi còn giữ nghề.,VIẾT LẠI,Bách đặt bối cảnh vùng trước khi vào chi tiết.,Bách,Bách
+2.2,2.1,"[2.1] Báo năm hai nghìn không trăm hai mươi kể, ở Giang Sơn Đông có chừng một trăm năm mươi hộ nấu mật.","Báo từng ghi ở Giang Sơn Đông, Đô Lương, có cả trăm hộ cùng nấu mật.",VIẾT LẠI,"Lan kể điều vừa đọc, dùng ""từng ghi"" để người nghe hiểu đây là số liệu quá khứ.",Lan,Lan
+2.3,2.2,[2.2] Cả xóm cùng làm à? Lâu đời lắm nhỉ.,"Cả xóm làm nghề, chắc lâu đời lắm.",VIẾT LẠI,"Bách suy ra từ con số Lan vừa nêu, không phải kiến thức mới.",Bách,Bách
+2.4,2.3,"[2.3] Chừng bảy mươi, tám mươi năm rồi anh ạ.",Có từ mấy chục năm nay anh ạ.,VIẾT LẠI,"Bỏ ""70–80 năm"" vì chỉ có một nguồn; dùng định tính.",Lan,Lan
+2.5,2.4,"[2.4] Anh nhớ họ nấu vào khoảng hai tháng trước Tết, lúc mía vừa chín.","Họ nấu theo mùa. Từ khoảng tháng mười một âm lịch là vào vụ, rộ nhất giữa tháng chạp, sát Tết.",VIẾT LẠI,Bách kể nhịp mùa vụ để người xem hình dung không khí làng nghề trước Tết.,Bách,Bách
+2.6,2.5,"[2.5] Ồ, bận nhất lại là sát Tết nhỉ.",Mùa bận nhất lại sát Tết.,SỬA NHẸ,Lan chạnh nghĩ đến những gia đình bận bịu đúng lúc người ta nghỉ ngơi.,Lan,Lan
+3.1,3.0,"[3.0] Trước khi ép, mía phải rửa sạch, chuốt vỏ bằng con dao lưỡi cong.","Mía chặt về phải rửa sạch, chuốt vỏ rồi mới đem ép.",VIẾT LẠI,"Bách chuyển từ ruộng sang xóm nghề, kể theo thứ tự công việc.",Bách,Bách
+3.2,3.1,[3.1] Một bài báo ở Anh Sơn còn bảo khâu ép mía là vất vả nhất.,Một bài báo ở Anh Sơn kể ép mía là khâu vất vả nhất.,SỬA NHẸ,Lan nêu một nhận định của bài báo; thương người làm.,Lan,Lan
+3.3,3.2,"[3.2] Ừ, nặng nhọc thật.",Nghe thôi đã thấy nặng nhọc.,VIẾT LẠI,Bách đồng cảm với câu vừa nghe.,Bách,Bách
+3.4,3.3,[3.3] Có anh còn chuyên ép mía thuê cho cả các hộ trong xóm nữa.,"Có người chuyên ép mía thuê cho cả xóm, tính tiền theo từng nồi nước mía.",VIẾT LẠI,Lan thêm một nhân vật lao động: người ép thuê.,Bách,Lan
+3.5,3.4,[3.4] Lọc cũng kỹ lắm. Có nhà lọc tới ba lần mới nấu.,Nước mía ép xong còn phải lọc kỹ. Có nơi cho qua nhiều lớp lọc mới đem nấu.,VIẾT LẠI,"Bách nói chi tiết mới về lọc, không giải thích lại lý do (Tập 2 đã làm).",Lan,Bách
+3.6,—,— (câu mới),"Mà nước mía ép xong phải nấu ngay trong ngày, để qua hôm sau là lên men.",MỚI,"Nguồn đơn, không có số liệu; chỉ diễn đạt định tính, nêu rõ ở chú thích.",—,Lan
+3.7,"3.5, 3.7","[3.5] Rồi mới đổ vào chảo gang lớn. Ở Giang Sơn Đông, mỗi chảo nấu ít nhất bốn tiếng. / [3.7] Còn ở Anh Sơn, người ta kể phải năm, sáu tiếng cơ.","Còn nấu bao lâu thì mỗi nơi một kiểu. Báo ghi có nơi chừng một, hai tiếng, có nơi bốn tiếng trở lên.",VIẾT LẠI,Bách cho thấy không có con số chung cho cả nghề nấu mật.,Bách / Bách,Bách
+3.8,3.6,[3.6] Bốn tiếng… đứng cạnh lò lửa luôn à?,"Chắc tùy lò, tùy chảo, tùy cách nấu.",VIẾT LẠI,"Diễn giải, nguồn [9][10] nói số chảo và hệ thống nấu khác nhau.",Lan,Lan
+4.1,4.1,"[4.1] Lan này, theo em người thợ làm sao biết mật đã tới độ?","Thế theo em, người thợ nhìn vào đâu để biết mật đã tới độ?",VIẾT LẠI,"Bách hỏi Lan để chuyển sang phần dấu hiệu; hỏi thật, muốn nghe Lan nghĩ gì.",Bách,Bách
+4.2,4.2,"[4.2] Em tưởng đủ bốn, năm tiếng là xong?",Em đoán là canh giờ. Nhưng mỗi nơi nấu một kiểu thế thì chắc không phải.,VIẾT LẠI,Lan vừa nghe chuyện thời gian mỗi nơi một kiểu nên tự bác ý đoán của mình.,Lan,Lan
+4.3,4.3,"[4.3] Đâu có. Họ nhìn màu, nhìn độ sánh. Mật đạt phải đặc mịn, thơm, vàng như màu cánh gián.","Họ nhìn màu và độ sánh. Mật đạt thì đặc mịn, nâu vàng, và phải thơm.",SỬA NHẸ,Bách trả lời bằng điều nhiều bài báo cùng mô tả.,Bách,Bách
+4.4,4.3b,[4.3b] Ra là vậy! Em chưa nghĩ tới.,"Vậy là dùng mắt, dùng cả mũi nữa.",VIẾT LẠI,"Lan tóm tắt lại, thích thú vì dấu hiệu rất đời thường.",Lan,Lan
+4.5,4.4,"[4.4] Mật cháy thì đen, hết thơm luôn.","Lửa to thì mật cháy, đen, hết thơm.",SỬA NHẸ,Bách nói về lỗi hay gặp nhất.,Lan,Bách
+4.6,4.5,"[4.5] Cho nên giữ lửa mới là cái khó. Lửa to thì mật cháy, lửa nhỏ thì nấu mãi chưa xong.","Lửa nhỏ thì nấu mãi không xong, nên người thợ phải canh lửa suốt.",VIẾT LẠI,"Bách nói tiếp vế còn lại, nối với câu trước nên giọng liền mạch.",Bách,Bách
+4.7,—,— (câu mới),Có nơi thợ còn chỉnh lửa để mật đặc hay loãng tùy ý mình.,MỚI,"Nguồn đơn, không số liệu.",—,Lan
+4.8,4.6,"[4.6] Lại còn đảo đều tay, vớt bọt suốt buổi. Ở Đô Lương họ vớt bằng vợt làm từ lưới vải màn.",Vớt bọt thì tập trước mình nói rồi. Ở Đô Lương họ còn vớt bằng vợt làm từ lưới vải màn.,VIẾT LẠI,Bách nhắc lại Tập 2 một nhịp rồi thêm chi tiết mới.,Lan,Bách
+4.9,—,— (câu mới),Em đọc thấy mía càng bẩn thì bọt càng nhiều.,MỚI,"Nguồn đơn, không có số liệu.",—,Lan
+4.10,4.7,"[4.7] Toàn việc bằng mắt, bằng tay cả.","Toàn việc làm bằng mắt, bằng tay.",SỬA NHẸ,"Lan tổng kết cảm nhận, giọng chậm lại.",Bách,Bách
+4.11,"4.9, 4.11",[4.9] Báo năm hai nghìn không trăm mười bảy kể ông thợ ở làng Găng làm hơn ba mươi năm. / [4.11] Có ông còn dặn phải cẩn thận từ lúc chọn giống đến lúc nấu.,"Báo kể có ông thợ làng Găng làm nghề lâu năm, vẫn dặn phải cẩn thận từ lúc chọn giống đến lúc nấu.",SỬA NHẸ,Bách kể lời dặn của một người thợ để nối sang chuyện giống mía.,Bách / Bách,Lan
+4.12,4.12,"[4.12] Ở Giang Sơn Đông người ta chỉ trồng giống Tân Đại Đường, vì cây cứng, ít đổ, nhiều nước ngọt.","Ở Giang Sơn Đông người ta chọn giống mía cây cứng, ít đổ, nhiều nước ngọt.",SỬA NHẸ,Không đọc tên giống Tân Đại Đường vì chỉ có một nguồn; có thể đưa vào chú thích nếu anh duyệt ngoại lệ.,Lan,Bách
+4.13,4.13,"[4.13] Chọn mía, giữ lửa, nhìn màu… toàn kinh nghiệm.","Mía tốt, lửa đều, tay quen. Nghe đơn giản mà làm hoài mới thạo.",VIẾT LẠI,Bách tổng kết phần kinh nghiệm bằng cảm nhận của mình.,Bách,Lan
+5.1,5.0,"[5.0] Báo năm hai nghìn không trăm hai mươi lăm kể, xã Nghĩa Hưng làm đường từ nước mía, vẫn hàng trăm hộ theo nghề.","Gần đây báo còn ghi, ở xã Nghĩa Hưng vẫn có hàng trăm hộ làm mật và làm đường.",VIẾT LẠI,Lan đưa nghề về hiện tại: vẫn còn người theo nghề.,Lan,Bách
+5.2,5.1a,[5.1a] Hàng trăm hộ cơ à? Nghề còn khỏe nhỉ.,Nghề còn sống khỏe thật.,VIẾT LẠI,Bách vui khi nghe nghề vẫn tiếp nối.,Bách,Lan
+5.3,—,— (câu mới),Báo cũng kể có em học sinh nghỉ học là phụ nhà nấu mật.,MỚI,"Một hộ, không nêu tên em học sinh.",—,Bách
+5.4,—,— (câu mới),Nghề được nối tiếp từ những việc nhỏ như vậy.,MỚI,"Lan rút ra ý nghĩa từ chi tiết vừa nghe; giọng chậm, ấm.",—,Lan
+5.5,5.1b,"[5.1b] Có anh Yên bỏ nghề thầu xây dựng, cùng vợ trở về với cái lò.","Có một anh ở đó bỏ nghề thầu xây dựng, cùng vợ về nấu mật làm đường phên.",VIẾT LẠI,"ĐIỀU KIỆN: chỉ một nguồn (Đại Đoàn Kết). Nguồn nói về đường phên, nhấn mật là sản phẩm trung gian. Chờ anh duyệt hoặc xác minh thêm. Bỏ đoạn này thì kịch bản vẫn liền mạch.",Lan,Bách
+5.6,5.1c,[5.1c] Bỏ nghề thầu để về với lửa… chắc phải yêu nghề lắm.,"Bỏ một nghề đang ổn để về với cái chảo, chắc phải yêu nghề lắm.",SỬA NHẸ,Bách xúc động nhẹ trước quyết định của người trở lại nghề.,Bách,Lan
+5.7,5.3,"[5.3] Còn em thì nghĩ tới cả một xóm cùng giữ nghề, chừng bảy tám chục năm rồi.","Với anh, quý nhất là cả một xóm cùng giữ nghề mấy chục năm.",VIẾT LẠI,"Bách nói cảm nhận riêng, dựa trên số liệu đã nêu ở phần đầu.",Lan,Bách
+5.8,5.2,"[5.2] Với anh là sự kiên nhẫn. Không vội, không để cháy, mới có mẻ mật đẹp.","Với em là sự kiên nhẫn. Không vội, không để cháy, mới có mẻ mật đẹp.",SỬA NHẸ,Lan trả lời bằng cảm nhận của riêng mình; kết lại cả phần kinh nghiệm.,Bách,Lan
+5.9,5.4,[5.4] Ừ… nghề còn là nhờ đôi tay ấy.,Nghề còn là nhờ những đôi tay ấy.,SỬA NHẸ,"Lan khép lại bằng một câu ngắn, ấm, nối sang lời hẹn.",Bách,Bách
+6.1,6.1,"[6.1] Tập sau, mình sẽ xem mật mía đi vào gian bếp của người Việt thế nào. Hẹn gặp lại bạn nhé!","Tập sau, mình sẽ xem mật mía đi vào gian bếp của người Việt thế nào. Hẹn gặp lại các bạn!",SỬA NHẸ,"Lan chuyển sang tập sau và chào kết, nhìn thẳng vào camera (câu duy nhất).",Lan,Lan
+
+CÂU V2 KHÔNG CÒN TRONG V2.1
+4.8,,Phải lâu năm mới quen được… nhỉ?
+4.10,,Hơn ba mươi năm… bên một cái chảo.
+4.12b,,Hay nhỉ!
+5.1,,Anh thấy nghề này quý nhất ở đâu?
