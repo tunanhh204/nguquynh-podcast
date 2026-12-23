@@ -91,12 +91,16 @@ def broll(b, l):
             f"{CFG['negative_broll']}")
 
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument('script'); ap.add_argument('--lines', nargs='+', required=True)
+    ap = argparse.ArgumentParser(); ap.add_argument('script'); ap.add_argument('--lines', nargs='+'); ap.add_argument('--all', action='store_true', help='cả tập: mọi câu + mọi B-roll cho phép AI_RECONSTRUCTION; B-roll chỉ REAL/GRAPHIC ghi ở CSV, không sinh prompt')
     ap.add_argument('--broll', nargs='*', default=[]); ap.add_argument('--out', required=True); a = ap.parse_args()
     d = json.load(open(a.script, encoding='utf-8'))
     E, W = S2.check(d, verbose=False)
     if E: sys.exit('Dừng: script_v2.py check còn lỗi.')
     os.makedirs(a.out, exist_ok=True)
+    if a.all:
+        a.lines = [l['e'] for l in d['lines']]
+        a.broll = [b['shot_id'] for l in d['lines'] for b in l.get('broll', []) if 'AI_RECONSTRUCTION' in b['classes']]
+    elif not a.lines: sys.exit('Cần --lines hoặc --all')
     L = {l['e']: l for l in d['lines']}; items = []; n = 0; N = d['episode']
     for e in a.lines:
         l = L[e]; sp = CFG['speakers'][l['spk']]; n += 1
@@ -112,9 +116,9 @@ def main():
             items.append(dict(n=n, scene_id=f'T{N}_SCENE_{n:02d}', shot_id=f't{N}_{e}-B{k}', entry=f'{e}-B{k}', kind='EVIDENCE', shot='', speaker='', speaker_name='',
                               text=(t_ := f"(B-roll {b['shot_id']}, không lời) chèn từ cụm “{b['trigger']}” của câu {e}"), spoken='', words=len([w for w in t_.split() if any(c.isalnum() for c in w)]), seconds=min(10, max(4, math.ceil(b['source_sec']))),
                               trigger_phrase=b['trigger'], parent_entry=e, evidence_subject=b.get('subject_en', b['subject']), src=l.get('src', []), view=b.get('view', ''), broll_k=k,
-                              rights_class=b['classes'], filename=f'line_{n:03d}.mp4', prompt=broll(b, l)))
-    meta = dict(schema_version='1.0', title=f"Ngư Quỳnh Foods – Tập {N} – PROMPT THỬ NGHIỆM {'/'.join(a.lines)}", project_title=f"Ngư Quỳnh Foods – Tập {N}: THỬ cụm {a.lines[0]}–{a.lines[-1]}",
-                episode=N, episode_title=d['title'], next_episode=None, note=f"Prompt thử nghiệm Standard V2 từ {os.path.basename(a.script)} ({d['version']}). KHÔNG sản xuất cả tập.",
+                              rights_class=b['classes'], caption=('Hình ảnh minh họa' if 'AI_RECONSTRUCTION' in b['classes'] and not any(c in b['classes'] for c in ('REAL','LICENSED')) else b.get('caption', '')), real_first=True, sourcing=b.get('sourcing', ''), filename=f'line_{n:03d}.mp4', prompt=broll(b, l)))
+    meta = dict(schema_version='1.0', title=f"Ngư Quỳnh Foods – Tập {N} – {'FULL' if a.all else 'PROMPT THỬ NGHIỆM ' + '/'.join(a.lines)}", project_title=(f"Ngư Quỳnh Foods – Tập {N}: {d['title']}" if a.all else f"Ngư Quỳnh Foods – Tập {N}: THỬ cụm {a.lines[0]}–{a.lines[-1]}"),
+                episode=N, episode_title=d['title'], next_episode=None, note=(f"Prompt cả tập Standard V2 từ {os.path.basename(a.script)} ({d['version']}). Màn kết 10 s riêng và logo/nhạc series làm ở hậu kỳ, không phải clip Vids." if a.all else f"Prompt thử nghiệm Standard V2 từ {os.path.basename(a.script)} ({d['version']}). KHÔNG sản xuất cả tập."),
                 speaker_map={k: v['identity'] for k, v in CFG['speakers'].items()}, images=imgs(), items=items)
     json.dump(meta, open(os.path.join(a.out, f'prompts_tap{N}_thu.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     with open(os.path.join(a.out, f'prompts_tap{N}_thu.md'), 'w', encoding='utf-8') as f:
@@ -123,6 +127,11 @@ def main():
     with open(os.path.join(a.out, f'theo_doi_tap{N}_thu.csv'), 'w', newline='', encoding='utf-8-sig') as f:
         w = csv.writer(f); w.writerow(['clip', 'file', 'câu', 'loại', 'người nói', 'cỡ cảnh', 'số từ', 'giây nguồn', 'đã tạo', 'đã nhận', 'đạt (nghe/xem)', 'ghi chú'])
         for it in items: w.writerow([it['n'], it['filename'], it['entry'], 'Thoại' if it['kind'] == 'PODCAST' else 'B-roll', it['speaker_name'], it['shot'] or 'B-roll', it['words'], it['seconds'], '', '', 'NOT TESTED', ''])
+        if a.all:
+            w.writerow([]); w.writerow(['B-ROLL KHÔNG SINH PROMPT AI (quay/tìm thật hoặc đồ họa)', 'mã', 'câu', 'nhóm', 'loại nguồn', 'giây nguồn', 'ghi chú'])
+            for l in d['lines']:
+                for b in l.get('broll', []):
+                    if b['shot_id'] not in a.broll: w.writerow(['', b['shot_id'], l['e'], b['group'], '/'.join(b['classes']), b['source_sec'], b['subject']])
     print(f'Đã sinh {len(items)} prompt vào {a.out}')
 
 if __name__ == '__main__':
