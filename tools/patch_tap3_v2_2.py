@@ -3,6 +3,15 @@ Cỡ cảnh xen kẽ toàn/cận (mở đầu cỡ toàn), bỏ nhìn ống kín
 import json, subprocess, sys, copy
 src, out = sys.argv[1], sys.argv[2]
 d = json.load(open(src, encoding='utf-8')); L = {l['e']: l for l in d['lines']}
+
+# --- Mở đầu nối liền từ Tập 2 (kết Tập 2: Lan hỏi "người thợ dựa vào đâu để biết một mẻ mật đã đạt độ?", Bách hẹn "Nghề nấu mật và bí quyết xưa")
+def setl(e, text, stress, why, **kw):
+    l = L[e]; l['text'] = text; l['stress'] = stress; l['why'] = why; l.update(kw)
+setl('0.1', 'Người thợ dựa vào đâu để biết một mẻ mật đã đạt độ?', ['dựa vào đâu', 'đạt độ'], 'Lan nhắc lại đúng câu hỏi bỏ ngỏ ở cuối Tập 2; vẫn tò mò thật sự, hỏi Bách và cả người xem.', note='Hook = câu hỏi cuối Tập 2, nối liền hai tập. Toàn cảnh, không B-roll.', broll=[], cover=0)
+setl('1.1', 'Chào các bạn, Bách đây. Đó là câu hỏi mình dừng lại ở cuối tập hai.', ['cuối tập hai'], 'Bách chào và nối ngay với câu hỏi cuối Tập 2, giọng thân mật như nối lại cuộc trò chuyện.', gesture='gật nhẹ khi nói tên mình', note='Nối liền Tập 2 sang Tập 3.')
+setl('1.2', 'Mình là Lan. Tập trước em biết nước mía thành mật thế nào, còn người thợ nhìn gì thì em chưa biết.', ['người thợ nhìn gì'], 'Lan tự giới thiệu, tóm ý Tập 2 rồi nói điều mình còn chưa biết; hơi bối rối vui.', note='Tóm Tập 2 (không có số liệu), dẫn vào chủ đề Tập 3.')
+setl('1.3', 'Thì hôm nay mình đi tìm. Tập ba của Chuyện kể từ vị ngọt quê hương kể về những người nấu mật xứ Nghệ.', ['hôm nay mình đi tìm', 'những người nấu mật'], 'Bách giới thiệu chủ đề tập: con người và kinh nghiệm của nghề nấu mật, không lặp quy trình Tập 2.', broll=[], cover=0, note='Giới thiệu chủ đề, toàn cảnh, chưa chen dẫn chứng.')
+L['2.1']['broll'] = [b for b in L['2.1']['broll'] if b['shot_id'] == 'A01']
 W = set('0.1 1.1 1.2 1.3 1.4 2.1 2.2 2.3 2.4 2.5 2.6 3.3 3.8 4.1 4.4 4.10 5.7 5.8 6.1'.split())
 for e, l in L.items(): l['shot'] = 'wide' if e in W else 'close'
 L['6.1']['gaze'] = 'partner'; L['6.1']['gesture'] = 'mỉm cười, vẫy nhẹ tay chào người nghe khi nói "Hẹn gặp lại"' if False else 'mỉm cười, gật nhẹ khi chào kết'
@@ -21,9 +30,7 @@ AI = 'Chỉ dùng khi không có REAL/LICENSED phù hợp; phải có chú thíc
 def nb(sid, trig, view, move, subj, used, src_sec, motif):
     return dict(shot_id=sid, group='A', trigger=trig, view=view, move=move, subject=subj, classes=['REAL', 'LICENSED', 'AI_RECONSTRUCTION'], w=1, motif=motif,
         sourcing='REAL ruộng mía; stock/AI chỉ minh họa chung, không địa danh', status='CHƯA TÌM', rights='Chưa xác định', priority='REAL > LICENSED > AI_RECONSTRUCTION', ai_note=AI, used_sec=used, source_sec=src_sec)
-ADD = {'1.3': nb('A09', 'những người nấu mật', 'wide', 'pan chậm', 'Cánh đồng mía rộng lúc hoàng hôn, người nông dân nhỏ xa xa giữa hàng mía', 2.5, 4.0, 'ruộng mía'),
-       '2.3': nb('A10', 'chắc lâu đời lắm', 'wide', 'tĩnh', 'Ruộng mía bát ngát buổi sớm, sương mỏng, hàng mía thẳng tắp', 3.0, 4.5, 'hàng mía'),
-       '2.1': nb('A11', 'từng phổ biến', 'closeup', 'tilt xuống', 'Cận cảnh thân mía tím sẫm, các đốt mía và lớp phấn trắng, giọt sương', 2.0, 3.5, 'thân mía'),
+ADD = {'2.3': nb('A10', 'chắc lâu đời lắm', 'wide', 'tĩnh', 'Ruộng mía bát ngát buổi sớm, sương mỏng, hàng mía thẳng tắp', 3.0, 4.5, 'hàng mía'),
        '4.13': nb('A12', 'Mía tốt', 'action', 'máy cầm tay', 'Người nông dân chặt gốc mía, từng cây ngả xuống ruộng (không thấy mặt)', 2.2, 3.8, 'thu hoạch'),
        '5.4': nb('A13', 'những việc nhỏ', 'closeup', 'tĩnh', 'Bó mía vừa thu hoạch xếp cạnh ruộng, tay người buộc dây rơm (không thấy mặt)', 2.3, 3.8, 'thu hoạch')}
 for e, b in ADD.items():

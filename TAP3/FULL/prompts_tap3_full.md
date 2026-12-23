@@ -2,7 +2,7 @@
 
 Phiên bản kịch bản: V2.2-PHAN-CANH. Mỗi clip chờ anh bấm “Dùng”.
 
-## Clip 1 · 0.1 · PODCAST · 5 s
+## Clip 1 · 0.1 · PODCAST · 6 s
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
@@ -18,17 +18,17 @@ OPENING: starts already seated mid-conversation, relaxed.
 
 SCRIPT LOCK: dialogue verbatim from script entry 0.1. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
-“Một mẻ mật ngon, người thợ phải để ý những gì?”
+“Người thợ dựa vào đâu để biết một mẻ mật đã đạt độ?”
 
 CONVERSATION CONTEXT (for acting only. NEVER speak, show or caption these two lines):
   before: (đầu tập)
-  after: Bách: Chào các bạn, Bách đây. Mình vào tập ba của Chuyện kể từ vị ngọt quê hương nhé.
+  after: Bách: Chào các bạn, Bách đây. Đó là câu hỏi mình dừng lại ở cuối tập hai.
 
 NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation between colleagues, NOT a recital.
 - Communicative purpose: genuinely curious: asks a real question and truly wants the partner's answer; slight natural rise at the end of the question; eyebrows lightly raised.
-- Why: Lan thật sự tò mò về bí quyết; chưa biết câu trả lời; hỏi cả Bách lẫn người xem.
-- Stressed words (lightly, not shouted): “mật ngon”, “để ý”.
-- Beats (guides, breathe naturally): after “mẻ mật ngon,” a natural beat of roughly 0.22 s.
+- Why: Lan nhắc lại đúng câu hỏi bỏ ngỏ ở cuối Tập 2; vẫn tò mò thật sự, hỏi Bách và cả người xem.
+- Stressed words (lightly, not shouted): “dựa vào đâu”, “đạt độ”.
+- Beats (guides, breathe naturally): no special pauses.
 - Pace: chậm vừa. Natural speed for the emotion; do not rush. Optional body language, only if it comes naturally: hơi nghiêng người về phía Bách, lông mày nhướn nhẹ.
 - EXPRESSION: a living face, not a recital: micro-expressions that follow the meaning, small nods and head movements, natural blinks, slight body shifts, voice rising and falling with emotion. Never flat, monotone, news-reading or frozen.
 - Start speaking within ~0.5 s; end naturally, no cut-off, no silence padding.
@@ -38,21 +38,7 @@ AUDIO / VOICE: exactly ONE adult Vietnamese female voice (Lan), natural Northern
 NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
 ```
 
-## Clip 2 · 0.1-B1 · EVIDENCE · 4 s
-
-```
-CREATE ONE PHOTOREALISTIC B-ROLL CLIP. Landscape 16:9, 1920×1080, 24 fps, full-bleed, ONE continuous shot with no cuts, about 4 seconds.
-
-VISUAL SUBJECT (must match the spoken moment “Một mẻ mật ngon”):
-Bọt mật sôi lăn tăn trong chảo, ánh lửa hắt lên mặt mật
-CAMERA: one slow, restrained move (very gentle, stable handheld feel); natural real-world motion in the scene. Not a still image.
-AUDIO: quiet natural ambient sound only. Nobody speaks.
-ILLUSTRATIVE RECONSTRUCTION: generic scene, not a specific real place, workshop, artisan or person; no recognizable face; no readable text.
-
-STRICT NEGATIVES: no people speaking, no voice, no narration, no music, no black bars, no letterbox, no fade, no dissolve, no double exposure, no cut, no split-screen, no title card, no subtitles, no captions, no readable text, no labels, no logos, no watermark, no flicker, no warping, no morphing.
-```
-
-## Clip 3 · 1.1 · PODCAST · 8 s
+## Clip 2 · 1.1 · PODCAST · 8 s
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
@@ -68,16 +54,16 @@ OPENING: starts already seated mid-conversation, relaxed.
 
 SCRIPT LOCK: dialogue verbatim from script entry 1.1. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
-“Chào các bạn, Bách đây. Mình vào tập ba của Chuyện kể từ vị ngọt quê hương nhé.”
+“Chào các bạn, Bách đây. Đó là câu hỏi mình dừng lại ở cuối tập hai.”
 
 CONVERSATION CONTEXT (for acting only. NEVER speak, show or caption these two lines):
-  before: Lan: Một mẻ mật ngon, người thợ phải để ý những gì?
-  after: Lan: Mình là Lan. Câu hỏi lúc nãy hay đấy anh, nhưng em chưa trả lời được.
+  before: Lan: Người thợ dựa vào đâu để biết một mẻ mật đã đạt độ?
+  after: Lan: Mình là Lan. Tập trước em biết nước mía thành mật thế nào, còn người thợ nhìn gì thì em chưa biết.
 
 NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation between colleagues, NOT a recital.
 - Communicative purpose: a clear friendly pivot to a new topic, lifted energy, brighter voice.
-- Why: Bách mở chương trình, giọng tự nhiên như chào bạn bè.
-- Stressed words (lightly, not shouted): “tập ba”.
+- Why: Bách chào và nối ngay với câu hỏi cuối Tập 2, giọng thân mật như nối lại cuộc trò chuyện.
+- Stressed words (lightly, not shouted): “cuối tập hai”.
 - Beats (guides, breathe naturally): after “Chào các bạn,” a natural beat of roughly 0.22 s; after “Bách đây.” a natural beat of roughly 0.35 s.
 - Pace: vừa. Natural speed for the emotion; do not rush. Optional body language, only if it comes naturally: gật nhẹ khi nói tên mình.
 - EXPRESSION: a living face, not a recital: micro-expressions that follow the meaning, small nods and head movements, natural blinks, slight body shifts, voice rising and falling with emotion. Never flat, monotone, news-reading or frozen.
@@ -88,7 +74,7 @@ AUDIO / VOICE: exactly ONE adult Vietnamese male voice (Bách), natural Northern
 NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
 ```
 
-## Clip 4 · 1.2 · PODCAST · 7 s
+## Clip 3 · 1.2 · PODCAST · 10 s
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
@@ -104,17 +90,17 @@ OPENING: starts already seated mid-conversation, relaxed.
 
 SCRIPT LOCK: dialogue verbatim from script entry 1.2. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
-“Mình là Lan. Câu hỏi lúc nãy hay đấy anh, nhưng em chưa trả lời được.”
+“Mình là Lan. Tập trước em biết nước mía thành mật thế nào, còn người thợ nhìn gì thì em chưa biết.”
 
 CONVERSATION CONTEXT (for acting only. NEVER speak, show or caption these two lines):
-  before: Bách: Chào các bạn, Bách đây. Mình vào tập ba của Chuyện kể từ vị ngọt quê hương nhé.
-  after: Bách: Thì hôm nay mình đi tìm. Tập này mình kể chuyện những người nấu mật xứ Nghệ.
+  before: Bách: Chào các bạn, Bách đây. Đó là câu hỏi mình dừng lại ở cuối tập hai.
+  after: Bách: Thì hôm nay mình đi tìm. Tập ba của Chuyện kể từ vị ngọt quê hương kể về những người nấu mật xứ Nghệ.
 
 NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation between colleagues, NOT a recital.
 - Communicative purpose: a spontaneous, light reaction: thinking aloud, voice a little lower in energy and softer than an explanation, not a performed "wow".
-- Why: Lan nối lại câu hỏi hook; hơi bối rối vui vì mình là người vừa hỏi.
-- Stressed words (lightly, not shouted): “chưa trả lời được”.
-- Beats (guides, breathe naturally): after “Mình là Lan.” a natural beat of roughly 0.25 s; after “hay đấy anh,” a natural beat of roughly 0.18 s.
+- Why: Lan tự giới thiệu, tóm ý Tập 2 rồi nói điều mình còn chưa biết; hơi bối rối vui.
+- Stressed words (lightly, not shouted): “người thợ nhìn gì”.
+- Beats (guides, breathe naturally): after “Mình là Lan.” a natural beat of roughly 0.25 s; after “mật thế nào,” a natural beat of roughly 0.18 s.
 - Pace: vừa. Natural speed for the emotion; do not rush. Optional body language, only if it comes naturally: mỉm cười, lắc đầu nhẹ khi nói chưa trả lời được.
 - EXPRESSION: a living face, not a recital: micro-expressions that follow the meaning, small nods and head movements, natural blinks, slight body shifts, voice rising and falling with emotion. Never flat, monotone, news-reading or frozen.
 - Start speaking within ~0.5 s; end naturally, no cut-off, no silence padding.
@@ -124,7 +110,7 @@ AUDIO / VOICE: exactly ONE adult Vietnamese female voice (Lan), natural Northern
 NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
 ```
 
-## Clip 5 · 1.3 · PODCAST · 8 s
+## Clip 4 · 1.3 · PODCAST · 10 s
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
@@ -140,16 +126,16 @@ OPENING: starts already seated mid-conversation, relaxed.
 
 SCRIPT LOCK: dialogue verbatim from script entry 1.3. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
-“Thì hôm nay mình đi tìm. Tập này mình kể chuyện những người nấu mật xứ Nghệ.”
+“Thì hôm nay mình đi tìm. Tập ba của Chuyện kể từ vị ngọt quê hương kể về những người nấu mật xứ Nghệ.”
 
 CONVERSATION CONTEXT (for acting only. NEVER speak, show or caption these two lines):
-  before: Lan: Mình là Lan. Câu hỏi lúc nãy hay đấy anh, nhưng em chưa trả lời được.
+  before: Lan: Mình là Lan. Tập trước em biết nước mía thành mật thế nào, còn người thợ nhìn gì thì em chưa biết.
   after: Lan: Em ngửi thấy mùi khói bếp rồi đấy.
 
 NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation between colleagues, NOT a recital.
 - Communicative purpose: a clear friendly pivot to a new topic, lifted energy, brighter voice.
-- Why: Bách định hướng cả tập: nói về con người, không giải thích quy trình.
-- Stressed words (lightly, not shouted): “những người nấu mật”.
+- Why: Bách giới thiệu chủ đề tập: con người và kinh nghiệm của nghề nấu mật, không lặp quy trình Tập 2.
+- Stressed words (lightly, not shouted): “hôm nay mình đi tìm”, “những người nấu mật”.
 - Beats (guides, breathe naturally): after “mình đi tìm.” a natural beat of roughly 0.35 s.
 - Pace: vừa. Natural speed for the emotion; do not rush. No required gesture; stillness is fine.
 - EXPRESSION: a living face, not a recital: micro-expressions that follow the meaning, small nods and head movements, natural blinks, slight body shifts, voice rising and falling with emotion. Never flat, monotone, news-reading or frozen.
@@ -160,35 +146,7 @@ AUDIO / VOICE: exactly ONE adult Vietnamese male voice (Bách), natural Northern
 NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
 ```
 
-## Clip 6 · 1.3-B1 · EVIDENCE · 4 s
-
-```
-CREATE ONE PHOTOREALISTIC B-ROLL CLIP. Landscape 16:9, 1920×1080, 24 fps, full-bleed, ONE continuous shot with no cuts, about 4 seconds.
-
-VISUAL SUBJECT (must match the spoken moment “những người nấu mật”):
-Xóm làm nghề buổi sáng, mái lò và sân ép (cảnh chung, không nêu tên nơi)
-CAMERA: one slow, restrained move (slow smooth pan); natural real-world motion in the scene. Not a still image.
-AUDIO: quiet natural ambient sound only. Nobody speaks.
-ILLUSTRATIVE RECONSTRUCTION: generic scene, not a specific real place, workshop, artisan or person; no recognizable face; no readable text.
-
-STRICT NEGATIVES: no people speaking, no voice, no narration, no music, no black bars, no letterbox, no fade, no dissolve, no double exposure, no cut, no split-screen, no title card, no subtitles, no captions, no readable text, no labels, no logos, no watermark, no flicker, no warping, no morphing.
-```
-
-## Clip 7 · 1.3-B2 · EVIDENCE · 4 s
-
-```
-CREATE ONE PHOTOREALISTIC B-ROLL CLIP. Landscape 16:9, 1920×1080, 24 fps, full-bleed, ONE continuous shot with no cuts, about 4 seconds.
-
-VISUAL SUBJECT (must match the spoken moment “những người nấu mật”):
-Cánh đồng mía rộng lúc hoàng hôn, người nông dân nhỏ xa xa giữa hàng mía
-CAMERA: one slow, restrained move (slow smooth pan); natural real-world motion in the scene. Not a still image.
-AUDIO: quiet natural ambient sound only. Nobody speaks.
-ILLUSTRATIVE RECONSTRUCTION: generic scene, not a specific real place, workshop, artisan or person; no recognizable face; no readable text.
-
-STRICT NEGATIVES: no people speaking, no voice, no narration, no music, no black bars, no letterbox, no fade, no dissolve, no double exposure, no cut, no split-screen, no title card, no subtitles, no captions, no readable text, no labels, no logos, no watermark, no flicker, no warping, no morphing.
-```
-
-## Clip 8 · 1.4 · PODCAST · 4 s
+## Clip 5 · 1.4 · PODCAST · 4 s
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
@@ -207,7 +165,7 @@ VERBATIM LINE:
 “Em ngửi thấy mùi khói bếp rồi đấy.”
 
 CONVERSATION CONTEXT (for acting only. NEVER speak, show or caption these two lines):
-  before: Bách: Thì hôm nay mình đi tìm. Tập này mình kể chuyện những người nấu mật xứ Nghệ.
+  before: Bách: Thì hôm nay mình đi tìm. Tập ba của Chuyện kể từ vị ngọt quê hương kể về những người nấu mật xứ Nghệ.
   after: Bách: Mật mía từng phổ biến khắp miền Trung. Nghệ An là một nơi còn giữ nghề.
 
 NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation between colleagues, NOT a recital.
@@ -224,7 +182,7 @@ AUDIO / VOICE: exactly ONE adult Vietnamese female voice (Lan), natural Northern
 NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
 ```
 
-## Clip 9 · 2.1 · PODCAST · 7 s
+## Clip 6 · 2.1 · PODCAST · 7 s
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
@@ -260,10 +218,10 @@ AUDIO / VOICE: exactly ONE adult Vietnamese male voice (Bách), natural Northern
 NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
 ```
 
-## Clip 10 · 2.1-B1 · EVIDENCE · 5 s
+## Clip 7 · 2.1-B1 · EVIDENCE · 7 s
 
 ```
-CREATE ONE PHOTOREALISTIC B-ROLL CLIP. Landscape 16:9, 1920×1080, 24 fps, full-bleed, ONE continuous shot with no cuts, about 5 seconds.
+CREATE ONE PHOTOREALISTIC B-ROLL CLIP. Landscape 16:9, 1920×1080, 24 fps, full-bleed, ONE continuous shot with no cuts, about 7 seconds.
 
 VISUAL SUBJECT (must match the spoken moment “khắp miền Trung”):
 Ruộng mía chín buổi sáng, lá mía đung đưa trong gió
@@ -274,21 +232,7 @@ ILLUSTRATIVE RECONSTRUCTION: generic scene, not a specific real place, workshop,
 STRICT NEGATIVES: no people speaking, no voice, no narration, no music, no black bars, no letterbox, no fade, no dissolve, no double exposure, no cut, no split-screen, no title card, no subtitles, no captions, no readable text, no labels, no logos, no watermark, no flicker, no warping, no morphing.
 ```
 
-## Clip 11 · 2.1-B2 · EVIDENCE · 5 s
-
-```
-CREATE ONE PHOTOREALISTIC B-ROLL CLIP. Landscape 16:9, 1920×1080, 24 fps, full-bleed, ONE continuous shot with no cuts, about 5 seconds.
-
-VISUAL SUBJECT (must match the spoken moment “từng phổ biến”):
-Cận cảnh thân mía tím sẫm, các đốt mía và lớp phấn trắng, giọt sương
-CAMERA: one slow, restrained move (slow tilt down); natural real-world motion in the scene. Not a still image.
-AUDIO: quiet natural ambient sound only. Nobody speaks.
-ILLUSTRATIVE RECONSTRUCTION: generic scene, not a specific real place, workshop, artisan or person; no recognizable face; no readable text.
-
-STRICT NEGATIVES: no people speaking, no voice, no narration, no music, no black bars, no letterbox, no fade, no dissolve, no double exposure, no cut, no split-screen, no title card, no subtitles, no captions, no readable text, no labels, no logos, no watermark, no flicker, no warping, no morphing.
-```
-
-## Clip 12 · 2.2 · PODCAST · 8 s
+## Clip 8 · 2.2 · PODCAST · 8 s
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
@@ -324,7 +268,7 @@ AUDIO / VOICE: exactly ONE adult Vietnamese female voice (Lan), natural Northern
 NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
 ```
 
-## Clip 13 · 2.3 · PODCAST · 4 s
+## Clip 9 · 2.3 · PODCAST · 4 s
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
@@ -360,7 +304,7 @@ AUDIO / VOICE: exactly ONE adult Vietnamese male voice (Bách), natural Northern
 NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
 ```
 
-## Clip 14 · 2.3-B1 · EVIDENCE · 4 s
+## Clip 10 · 2.3-B1 · EVIDENCE · 4 s
 
 ```
 CREATE ONE PHOTOREALISTIC B-ROLL CLIP. Landscape 16:9, 1920×1080, 24 fps, full-bleed, ONE continuous shot with no cuts, about 4 seconds.
@@ -374,7 +318,7 @@ ILLUSTRATIVE RECONSTRUCTION: generic scene, not a specific real place, workshop,
 STRICT NEGATIVES: no people speaking, no voice, no narration, no music, no black bars, no letterbox, no fade, no dissolve, no double exposure, no cut, no split-screen, no title card, no subtitles, no captions, no readable text, no labels, no logos, no watermark, no flicker, no warping, no morphing.
 ```
 
-## Clip 15 · 2.4 · PODCAST · 4 s
+## Clip 11 · 2.4 · PODCAST · 4 s
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
@@ -410,7 +354,7 @@ AUDIO / VOICE: exactly ONE adult Vietnamese female voice (Lan), natural Northern
 NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
 ```
 
-## Clip 16 · 2.5 · PODCAST · 10 s
+## Clip 12 · 2.5 · PODCAST · 10 s
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
@@ -446,7 +390,7 @@ AUDIO / VOICE: exactly ONE adult Vietnamese male voice (Bách), natural Northern
 NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
 ```
 
-## Clip 17 · 2.5-B1 · EVIDENCE · 4 s
+## Clip 13 · 2.5-B1 · EVIDENCE · 4 s
 
 ```
 CREATE ONE PHOTOREALISTIC B-ROLL CLIP. Landscape 16:9, 1920×1080, 24 fps, full-bleed, ONE continuous shot with no cuts, about 4 seconds.
@@ -460,7 +404,7 @@ ILLUSTRATIVE RECONSTRUCTION: generic scene, not a specific real place, workshop,
 STRICT NEGATIVES: no people speaking, no voice, no narration, no music, no black bars, no letterbox, no fade, no dissolve, no double exposure, no cut, no split-screen, no title card, no subtitles, no captions, no readable text, no labels, no logos, no watermark, no flicker, no warping, no morphing.
 ```
 
-## Clip 18 · 2.5-B2 · EVIDENCE · 5 s
+## Clip 14 · 2.5-B2 · EVIDENCE · 5 s
 
 ```
 CREATE ONE PHOTOREALISTIC B-ROLL CLIP. Landscape 16:9, 1920×1080, 24 fps, full-bleed, ONE continuous shot with no cuts, about 5 seconds.
@@ -474,7 +418,7 @@ ILLUSTRATIVE RECONSTRUCTION: generic scene, not a specific real place, workshop,
 STRICT NEGATIVES: no people speaking, no voice, no narration, no music, no black bars, no letterbox, no fade, no dissolve, no double exposure, no cut, no split-screen, no title card, no subtitles, no captions, no readable text, no labels, no logos, no watermark, no flicker, no warping, no morphing.
 ```
 
-## Clip 19 · 2.6 · PODCAST · 3 s
+## Clip 15 · 2.6 · PODCAST · 3 s
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
@@ -510,7 +454,7 @@ AUDIO / VOICE: exactly ONE adult Vietnamese female voice (Lan), natural Northern
 NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
 ```
 
-## Clip 20 · 3.1 · PODCAST · 6 s
+## Clip 16 · 3.1 · PODCAST · 6 s
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
@@ -544,7 +488,7 @@ AUDIO / VOICE: exactly ONE adult Vietnamese male voice (Bách), natural Northern
 NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
 ```
 
-## Clip 21 · 3.1-B1 · EVIDENCE · 4 s
+## Clip 17 · 3.1-B1 · EVIDENCE · 4 s
 
 ```
 CREATE ONE PHOTOREALISTIC B-ROLL CLIP. Landscape 16:9, 1920×1080, 24 fps, full-bleed, ONE continuous shot with no cuts, about 4 seconds.
@@ -558,7 +502,7 @@ ILLUSTRATIVE RECONSTRUCTION: generic scene, not a specific real place, workshop,
 STRICT NEGATIVES: no people speaking, no voice, no narration, no music, no black bars, no letterbox, no fade, no dissolve, no double exposure, no cut, no split-screen, no title card, no subtitles, no captions, no readable text, no labels, no logos, no watermark, no flicker, no warping, no morphing.
 ```
 
-## Clip 22 · 3.1-B2 · EVIDENCE · 4 s
+## Clip 18 · 3.1-B2 · EVIDENCE · 4 s
 
 ```
 CREATE ONE PHOTOREALISTIC B-ROLL CLIP. Landscape 16:9, 1920×1080, 24 fps, full-bleed, ONE continuous shot with no cuts, about 4 seconds.
@@ -572,7 +516,7 @@ ILLUSTRATIVE RECONSTRUCTION: generic scene, not a specific real place, workshop,
 STRICT NEGATIVES: no people speaking, no voice, no narration, no music, no black bars, no letterbox, no fade, no dissolve, no double exposure, no cut, no split-screen, no title card, no subtitles, no captions, no readable text, no labels, no logos, no watermark, no flicker, no warping, no morphing.
 ```
 
-## Clip 23 · 3.2 · PODCAST · 7 s
+## Clip 19 · 3.2 · PODCAST · 7 s
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
@@ -606,7 +550,7 @@ AUDIO / VOICE: exactly ONE adult Vietnamese female voice (Lan), natural Northern
 NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
 ```
 
-## Clip 24 · 3.3 · PODCAST · 4 s
+## Clip 20 · 3.3 · PODCAST · 4 s
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
@@ -642,7 +586,7 @@ AUDIO / VOICE: exactly ONE adult Vietnamese male voice (Bách), natural Northern
 NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
 ```
 
-## Clip 25 · 3.4 · PODCAST · 7 s
+## Clip 21 · 3.4 · PODCAST · 7 s
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
@@ -676,7 +620,7 @@ AUDIO / VOICE: exactly ONE adult Vietnamese female voice (Lan), natural Northern
 NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
 ```
 
-## Clip 26 · 3.4-B1 · EVIDENCE · 4 s
+## Clip 22 · 3.4-B1 · EVIDENCE · 4 s
 
 ```
 CREATE ONE PHOTOREALISTIC B-ROLL CLIP. Landscape 16:9, 1920×1080, 24 fps, full-bleed, ONE continuous shot with no cuts, about 4 seconds.
@@ -690,7 +634,7 @@ ILLUSTRATIVE RECONSTRUCTION: generic scene, not a specific real place, workshop,
 STRICT NEGATIVES: no people speaking, no voice, no narration, no music, no black bars, no letterbox, no fade, no dissolve, no double exposure, no cut, no split-screen, no title card, no subtitles, no captions, no readable text, no labels, no logos, no watermark, no flicker, no warping, no morphing.
 ```
 
-## Clip 27 · 3.4-B2 · EVIDENCE · 5 s
+## Clip 23 · 3.4-B2 · EVIDENCE · 5 s
 
 ```
 CREATE ONE PHOTOREALISTIC B-ROLL CLIP. Landscape 16:9, 1920×1080, 24 fps, full-bleed, ONE continuous shot with no cuts, about 5 seconds.
@@ -704,7 +648,7 @@ ILLUSTRATIVE RECONSTRUCTION: generic scene, not a specific real place, workshop,
 STRICT NEGATIVES: no people speaking, no voice, no narration, no music, no black bars, no letterbox, no fade, no dissolve, no double exposure, no cut, no split-screen, no title card, no subtitles, no captions, no readable text, no labels, no logos, no watermark, no flicker, no warping, no morphing.
 ```
 
-## Clip 28 · 3.5 · PODCAST · 8 s
+## Clip 24 · 3.5 · PODCAST · 8 s
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
@@ -738,7 +682,7 @@ AUDIO / VOICE: exactly ONE adult Vietnamese male voice (Bách), natural Northern
 NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
 ```
 
-## Clip 29 · 3.5-B1 · EVIDENCE · 5 s
+## Clip 25 · 3.5-B1 · EVIDENCE · 5 s
 
 ```
 CREATE ONE PHOTOREALISTIC B-ROLL CLIP. Landscape 16:9, 1920×1080, 24 fps, full-bleed, ONE continuous shot with no cuts, about 5 seconds.
@@ -752,7 +696,7 @@ ILLUSTRATIVE RECONSTRUCTION: generic scene, not a specific real place, workshop,
 STRICT NEGATIVES: no people speaking, no voice, no narration, no music, no black bars, no letterbox, no fade, no dissolve, no double exposure, no cut, no split-screen, no title card, no subtitles, no captions, no readable text, no labels, no logos, no watermark, no flicker, no warping, no morphing.
 ```
 
-## Clip 30 · 3.5-B2 · EVIDENCE · 5 s
+## Clip 26 · 3.5-B2 · EVIDENCE · 5 s
 
 ```
 CREATE ONE PHOTOREALISTIC B-ROLL CLIP. Landscape 16:9, 1920×1080, 24 fps, full-bleed, ONE continuous shot with no cuts, about 5 seconds.
@@ -766,7 +710,7 @@ ILLUSTRATIVE RECONSTRUCTION: generic scene, not a specific real place, workshop,
 STRICT NEGATIVES: no people speaking, no voice, no narration, no music, no black bars, no letterbox, no fade, no dissolve, no double exposure, no cut, no split-screen, no title card, no subtitles, no captions, no readable text, no labels, no logos, no watermark, no flicker, no warping, no morphing.
 ```
 
-## Clip 31 · 3.6 · PODCAST · 8 s
+## Clip 27 · 3.6 · PODCAST · 8 s
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
@@ -800,7 +744,7 @@ AUDIO / VOICE: exactly ONE adult Vietnamese female voice (Lan), natural Northern
 NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
 ```
 
-## Clip 32 · 3.6-B1 · EVIDENCE · 6 s
+## Clip 28 · 3.6-B1 · EVIDENCE · 6 s
 
 ```
 CREATE ONE PHOTOREALISTIC B-ROLL CLIP. Landscape 16:9, 1920×1080, 24 fps, full-bleed, ONE continuous shot with no cuts, about 6 seconds.
@@ -814,7 +758,7 @@ ILLUSTRATIVE RECONSTRUCTION: generic scene, not a specific real place, workshop,
 STRICT NEGATIVES: no people speaking, no voice, no narration, no music, no black bars, no letterbox, no fade, no dissolve, no double exposure, no cut, no split-screen, no title card, no subtitles, no captions, no readable text, no labels, no logos, no watermark, no flicker, no warping, no morphing.
 ```
 
-## Clip 33 · 3.6-B2 · EVIDENCE · 4 s
+## Clip 29 · 3.6-B2 · EVIDENCE · 4 s
 
 ```
 CREATE ONE PHOTOREALISTIC B-ROLL CLIP. Landscape 16:9, 1920×1080, 24 fps, full-bleed, ONE continuous shot with no cuts, about 4 seconds.
@@ -828,7 +772,7 @@ ILLUSTRATIVE RECONSTRUCTION: generic scene, not a specific real place, workshop,
 STRICT NEGATIVES: no people speaking, no voice, no narration, no music, no black bars, no letterbox, no fade, no dissolve, no double exposure, no cut, no split-screen, no title card, no subtitles, no captions, no readable text, no labels, no logos, no watermark, no flicker, no warping, no morphing.
 ```
 
-## Clip 34 · 3.7 · PODCAST · 6 s
+## Clip 30 · 3.7 · PODCAST · 6 s
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
@@ -862,7 +806,7 @@ AUDIO / VOICE: exactly ONE adult Vietnamese male voice (Bách), natural Northern
 NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
 ```
 
-## Clip 35 · 3.8 · PODCAST · 3 s
+## Clip 31 · 3.8 · PODCAST · 3 s
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
@@ -898,7 +842,7 @@ AUDIO / VOICE: exactly ONE adult Vietnamese female voice (Lan), natural Northern
 NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
 ```
 
-## Clip 36 · 4.1 · PODCAST · 6 s
+## Clip 32 · 4.1 · PODCAST · 6 s
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
@@ -934,7 +878,7 @@ AUDIO / VOICE: exactly ONE adult Vietnamese male voice (Bách), natural Northern
 NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
 ```
 
-## Clip 37 · 4.2 · PODCAST · 7 s
+## Clip 33 · 4.2 · PODCAST · 7 s
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
@@ -968,7 +912,7 @@ AUDIO / VOICE: exactly ONE adult Vietnamese female voice (Lan), natural Northern
 NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
 ```
 
-## Clip 38 · 4.3 · PODCAST · 9 s
+## Clip 34 · 4.3 · PODCAST · 9 s
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
@@ -1002,7 +946,7 @@ AUDIO / VOICE: exactly ONE adult Vietnamese male voice (Bách), natural Northern
 NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
 ```
 
-## Clip 39 · 4.3-B1 · EVIDENCE · 4 s
+## Clip 35 · 4.3-B1 · EVIDENCE · 4 s
 
 ```
 CREATE ONE PHOTOREALISTIC B-ROLL CLIP. Landscape 16:9, 1920×1080, 24 fps, full-bleed, ONE continuous shot with no cuts, about 4 seconds.
@@ -1016,7 +960,7 @@ ILLUSTRATIVE RECONSTRUCTION: generic scene, not a specific real place, workshop,
 STRICT NEGATIVES: no people speaking, no voice, no narration, no music, no black bars, no letterbox, no fade, no dissolve, no double exposure, no cut, no split-screen, no title card, no subtitles, no captions, no readable text, no labels, no logos, no watermark, no flicker, no warping, no morphing.
 ```
 
-## Clip 40 · 4.3-B2 · EVIDENCE · 4 s
+## Clip 36 · 4.3-B2 · EVIDENCE · 4 s
 
 ```
 CREATE ONE PHOTOREALISTIC B-ROLL CLIP. Landscape 16:9, 1920×1080, 24 fps, full-bleed, ONE continuous shot with no cuts, about 4 seconds.
@@ -1030,7 +974,7 @@ ILLUSTRATIVE RECONSTRUCTION: generic scene, not a specific real place, workshop,
 STRICT NEGATIVES: no people speaking, no voice, no narration, no music, no black bars, no letterbox, no fade, no dissolve, no double exposure, no cut, no split-screen, no title card, no subtitles, no captions, no readable text, no labels, no logos, no watermark, no flicker, no warping, no morphing.
 ```
 
-## Clip 41 · 4.4 · PODCAST · 4 s
+## Clip 37 · 4.4 · PODCAST · 4 s
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
@@ -1066,7 +1010,7 @@ AUDIO / VOICE: exactly ONE adult Vietnamese female voice (Lan), natural Northern
 NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
 ```
 
-## Clip 42 · 4.5 · PODCAST · 5 s
+## Clip 38 · 4.5 · PODCAST · 5 s
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
@@ -1100,7 +1044,7 @@ AUDIO / VOICE: exactly ONE adult Vietnamese male voice (Bách), natural Northern
 NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
 ```
 
-## Clip 43 · 4.5-B1 · EVIDENCE · 5 s
+## Clip 39 · 4.5-B1 · EVIDENCE · 5 s
 
 ```
 CREATE ONE PHOTOREALISTIC B-ROLL CLIP. Landscape 16:9, 1920×1080, 24 fps, full-bleed, ONE continuous shot with no cuts, about 5 seconds.
@@ -1114,7 +1058,7 @@ ILLUSTRATIVE RECONSTRUCTION: generic scene, not a specific real place, workshop,
 STRICT NEGATIVES: no people speaking, no voice, no narration, no music, no black bars, no letterbox, no fade, no dissolve, no double exposure, no cut, no split-screen, no title card, no subtitles, no captions, no readable text, no labels, no logos, no watermark, no flicker, no warping, no morphing.
 ```
 
-## Clip 44 · 4.6 · PODCAST · 7 s
+## Clip 40 · 4.6 · PODCAST · 7 s
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
@@ -1148,7 +1092,7 @@ AUDIO / VOICE: exactly ONE adult Vietnamese male voice (Bách), natural Northern
 NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
 ```
 
-## Clip 45 · 4.6-B1 · EVIDENCE · 5 s
+## Clip 41 · 4.6-B1 · EVIDENCE · 5 s
 
 ```
 CREATE ONE PHOTOREALISTIC B-ROLL CLIP. Landscape 16:9, 1920×1080, 24 fps, full-bleed, ONE continuous shot with no cuts, about 5 seconds.
@@ -1162,7 +1106,7 @@ ILLUSTRATIVE RECONSTRUCTION: generic scene, not a specific real place, workshop,
 STRICT NEGATIVES: no people speaking, no voice, no narration, no music, no black bars, no letterbox, no fade, no dissolve, no double exposure, no cut, no split-screen, no title card, no subtitles, no captions, no readable text, no labels, no logos, no watermark, no flicker, no warping, no morphing.
 ```
 
-## Clip 46 · 4.6-B2 · EVIDENCE · 4 s
+## Clip 42 · 4.6-B2 · EVIDENCE · 4 s
 
 ```
 CREATE ONE PHOTOREALISTIC B-ROLL CLIP. Landscape 16:9, 1920×1080, 24 fps, full-bleed, ONE continuous shot with no cuts, about 4 seconds.
@@ -1176,7 +1120,7 @@ ILLUSTRATIVE RECONSTRUCTION: generic scene, not a specific real place, workshop,
 STRICT NEGATIVES: no people speaking, no voice, no narration, no music, no black bars, no letterbox, no fade, no dissolve, no double exposure, no cut, no split-screen, no title card, no subtitles, no captions, no readable text, no labels, no logos, no watermark, no flicker, no warping, no morphing.
 ```
 
-## Clip 47 · 4.7 · PODCAST · 6 s
+## Clip 43 · 4.7 · PODCAST · 6 s
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
@@ -1210,7 +1154,7 @@ AUDIO / VOICE: exactly ONE adult Vietnamese female voice (Lan), natural Northern
 NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
 ```
 
-## Clip 48 · 4.7-B1 · EVIDENCE · 7 s
+## Clip 44 · 4.7-B1 · EVIDENCE · 7 s
 
 ```
 CREATE ONE PHOTOREALISTIC B-ROLL CLIP. Landscape 16:9, 1920×1080, 24 fps, full-bleed, ONE continuous shot with no cuts, about 7 seconds.
@@ -1224,7 +1168,7 @@ ILLUSTRATIVE RECONSTRUCTION: generic scene, not a specific real place, workshop,
 STRICT NEGATIVES: no people speaking, no voice, no narration, no music, no black bars, no letterbox, no fade, no dissolve, no double exposure, no cut, no split-screen, no title card, no subtitles, no captions, no readable text, no labels, no logos, no watermark, no flicker, no warping, no morphing.
 ```
 
-## Clip 49 · 4.8 · PODCAST · 9 s
+## Clip 45 · 4.8 · PODCAST · 9 s
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
@@ -1258,7 +1202,7 @@ AUDIO / VOICE: exactly ONE adult Vietnamese male voice (Bách), natural Northern
 NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
 ```
 
-## Clip 50 · 4.9 · PODCAST · 4 s
+## Clip 46 · 4.9 · PODCAST · 4 s
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
@@ -1292,7 +1236,7 @@ AUDIO / VOICE: exactly ONE adult Vietnamese female voice (Lan), natural Northern
 NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
 ```
 
-## Clip 51 · 4.9-B1 · EVIDENCE · 5 s
+## Clip 47 · 4.9-B1 · EVIDENCE · 5 s
 
 ```
 CREATE ONE PHOTOREALISTIC B-ROLL CLIP. Landscape 16:9, 1920×1080, 24 fps, full-bleed, ONE continuous shot with no cuts, about 5 seconds.
@@ -1306,7 +1250,7 @@ ILLUSTRATIVE RECONSTRUCTION: generic scene, not a specific real place, workshop,
 STRICT NEGATIVES: no people speaking, no voice, no narration, no music, no black bars, no letterbox, no fade, no dissolve, no double exposure, no cut, no split-screen, no title card, no subtitles, no captions, no readable text, no labels, no logos, no watermark, no flicker, no warping, no morphing.
 ```
 
-## Clip 52 · 4.10 · PODCAST · 4 s
+## Clip 48 · 4.10 · PODCAST · 4 s
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
@@ -1342,7 +1286,7 @@ AUDIO / VOICE: exactly ONE adult Vietnamese male voice (Bách), natural Northern
 NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
 ```
 
-## Clip 53 · 4.11 · PODCAST · 10 s
+## Clip 49 · 4.11 · PODCAST · 10 s
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
@@ -1376,7 +1320,7 @@ AUDIO / VOICE: exactly ONE adult Vietnamese female voice (Lan), natural Northern
 NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
 ```
 
-## Clip 54 · 4.12 · PODCAST · 8 s
+## Clip 50 · 4.12 · PODCAST · 8 s
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
@@ -1410,7 +1354,7 @@ AUDIO / VOICE: exactly ONE adult Vietnamese male voice (Bách), natural Northern
 NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
 ```
 
-## Clip 55 · 4.13 · PODCAST · 8 s
+## Clip 51 · 4.13 · PODCAST · 8 s
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
@@ -1444,7 +1388,7 @@ AUDIO / VOICE: exactly ONE adult Vietnamese female voice (Lan), natural Northern
 NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
 ```
 
-## Clip 56 · 4.13-B1 · EVIDENCE · 4 s
+## Clip 52 · 4.13-B1 · EVIDENCE · 4 s
 
 ```
 CREATE ONE PHOTOREALISTIC B-ROLL CLIP. Landscape 16:9, 1920×1080, 24 fps, full-bleed, ONE continuous shot with no cuts, about 4 seconds.
@@ -1458,7 +1402,7 @@ ILLUSTRATIVE RECONSTRUCTION: generic scene, not a specific real place, workshop,
 STRICT NEGATIVES: no people speaking, no voice, no narration, no music, no black bars, no letterbox, no fade, no dissolve, no double exposure, no cut, no split-screen, no title card, no subtitles, no captions, no readable text, no labels, no logos, no watermark, no flicker, no warping, no morphing.
 ```
 
-## Clip 57 · 4.13-B2 · EVIDENCE · 4 s
+## Clip 53 · 4.13-B2 · EVIDENCE · 4 s
 
 ```
 CREATE ONE PHOTOREALISTIC B-ROLL CLIP. Landscape 16:9, 1920×1080, 24 fps, full-bleed, ONE continuous shot with no cuts, about 4 seconds.
@@ -1472,7 +1416,7 @@ ILLUSTRATIVE RECONSTRUCTION: generic scene, not a specific real place, workshop,
 STRICT NEGATIVES: no people speaking, no voice, no narration, no music, no black bars, no letterbox, no fade, no dissolve, no double exposure, no cut, no split-screen, no title card, no subtitles, no captions, no readable text, no labels, no logos, no watermark, no flicker, no warping, no morphing.
 ```
 
-## Clip 58 · 5.1 · PODCAST · 8 s
+## Clip 54 · 5.1 · PODCAST · 8 s
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
@@ -1506,7 +1450,7 @@ AUDIO / VOICE: exactly ONE adult Vietnamese male voice (Bách), natural Northern
 NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
 ```
 
-## Clip 59 · 5.2 · PODCAST · 4 s
+## Clip 55 · 5.2 · PODCAST · 4 s
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
@@ -1540,7 +1484,7 @@ AUDIO / VOICE: exactly ONE adult Vietnamese female voice (Lan), natural Northern
 NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
 ```
 
-## Clip 60 · 5.3 · PODCAST · 6 s
+## Clip 56 · 5.3 · PODCAST · 6 s
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
@@ -1574,7 +1518,7 @@ AUDIO / VOICE: exactly ONE adult Vietnamese male voice (Bách), natural Northern
 NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
 ```
 
-## Clip 61 · 5.4 · PODCAST · 4 s
+## Clip 57 · 5.4 · PODCAST · 4 s
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
@@ -1608,7 +1552,7 @@ AUDIO / VOICE: exactly ONE adult Vietnamese female voice (Lan), natural Northern
 NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
 ```
 
-## Clip 62 · 5.4-B1 · EVIDENCE · 4 s
+## Clip 58 · 5.4-B1 · EVIDENCE · 4 s
 
 ```
 CREATE ONE PHOTOREALISTIC B-ROLL CLIP. Landscape 16:9, 1920×1080, 24 fps, full-bleed, ONE continuous shot with no cuts, about 4 seconds.
@@ -1622,7 +1566,7 @@ ILLUSTRATIVE RECONSTRUCTION: generic scene, not a specific real place, workshop,
 STRICT NEGATIVES: no people speaking, no voice, no narration, no music, no black bars, no letterbox, no fade, no dissolve, no double exposure, no cut, no split-screen, no title card, no subtitles, no captions, no readable text, no labels, no logos, no watermark, no flicker, no warping, no morphing.
 ```
 
-## Clip 63 · 5.7 · PODCAST · 7 s
+## Clip 59 · 5.7 · PODCAST · 7 s
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
@@ -1658,7 +1602,7 @@ AUDIO / VOICE: exactly ONE adult Vietnamese male voice (Bách), natural Northern
 NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
 ```
 
-## Clip 64 · 5.8 · PODCAST · 9 s
+## Clip 60 · 5.8 · PODCAST · 9 s
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
@@ -1694,7 +1638,7 @@ AUDIO / VOICE: exactly ONE adult Vietnamese female voice (Lan), natural Northern
 NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
 ```
 
-## Clip 65 · 5.8-B1 · EVIDENCE · 7 s
+## Clip 61 · 5.8-B1 · EVIDENCE · 7 s
 
 ```
 CREATE ONE PHOTOREALISTIC B-ROLL CLIP. Landscape 16:9, 1920×1080, 24 fps, full-bleed, ONE continuous shot with no cuts, about 7 seconds.
@@ -1708,7 +1652,7 @@ ILLUSTRATIVE RECONSTRUCTION: generic scene, not a specific real place, workshop,
 STRICT NEGATIVES: no people speaking, no voice, no narration, no music, no black bars, no letterbox, no fade, no dissolve, no double exposure, no cut, no split-screen, no title card, no subtitles, no captions, no readable text, no labels, no logos, no watermark, no flicker, no warping, no morphing.
 ```
 
-## Clip 66 · 5.9 · PODCAST · 4 s
+## Clip 62 · 5.9 · PODCAST · 4 s
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
@@ -1742,7 +1686,7 @@ AUDIO / VOICE: exactly ONE adult Vietnamese male voice (Bách), natural Northern
 NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
 ```
 
-## Clip 67 · 5.9-B1 · EVIDENCE · 4 s
+## Clip 63 · 5.9-B1 · EVIDENCE · 4 s
 
 ```
 CREATE ONE PHOTOREALISTIC B-ROLL CLIP. Landscape 16:9, 1920×1080, 24 fps, full-bleed, ONE continuous shot with no cuts, about 4 seconds.
@@ -1756,7 +1700,7 @@ ILLUSTRATIVE RECONSTRUCTION: generic scene, not a specific real place, workshop,
 STRICT NEGATIVES: no people speaking, no voice, no narration, no music, no black bars, no letterbox, no fade, no dissolve, no double exposure, no cut, no split-screen, no title card, no subtitles, no captions, no readable text, no labels, no logos, no watermark, no flicker, no warping, no morphing.
 ```
 
-## Clip 68 · 6.1 · PODCAST · 9 s
+## Clip 64 · 6.1 · PODCAST · 9 s
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
