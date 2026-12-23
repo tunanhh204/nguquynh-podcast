@@ -3,7 +3,7 @@ Cỡ cảnh xen kẽ toàn/cận (mở đầu cỡ toàn), bỏ nhìn ống kín
 import json, subprocess, sys, copy
 src, out = sys.argv[1], sys.argv[2]
 d = json.load(open(src, encoding='utf-8')); L = {l['e']: l for l in d['lines']}
-W = set('0.1 1.1 1.2 1.3 2.3 2.6 3.2 3.3 3.5 3.7 4.1 4.2 4.4 4.6 4.8 4.10 4.12 5.1 5.3 5.7 5.8 6.1'.split())
+W = set('0.1 1.1 1.2 1.3 1.4 2.1 2.2 2.3 2.4 2.5 2.6 3.3 3.8 4.1 4.4 4.10 5.7 5.8 6.1'.split())
 for e, l in L.items(): l['shot'] = 'wide' if e in W else 'close'
 L['6.1']['gaze'] = 'partner'; L['6.1']['gesture'] = 'mỉm cười, vẫy nhẹ tay chào người nghe khi nói "Hẹn gặp lại"' if False else 'mỉm cười, gật nhẹ khi chào kết'
 L['6.1']['listener'] = 'mỉm cười, gật đầu nhẹ, miệng vẫn khép'
