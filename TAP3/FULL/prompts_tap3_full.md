@@ -6,7 +6,7 @@ Phiên bản kịch bản: V3-KICH-BAN-ANH-SUA. Mỗi clip chờ anh bấm “D�
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
-FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
+FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes stay visible, never a side profile; eyes open except quick blinks.
 
 REFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.
 STUDIO / WARDROBE LOCK: Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face.
@@ -42,7 +42,7 @@ NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the l
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
-FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
+FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes stay visible, never a side profile; eyes open except quick blinks.
 
 REFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.
 STUDIO / WARDROBE LOCK: Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face.
@@ -78,7 +78,7 @@ NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the l
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
-FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
+FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes stay visible, never a side profile; eyes open except quick blinks.
 
 REFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.
 STUDIO / WARDROBE LOCK: Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face.
@@ -114,7 +114,7 @@ NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the l
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
-FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
+FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes stay visible, never a side profile; eyes open except quick blinks.
 
 REFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.
 STUDIO / WARDROBE LOCK: Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face.
@@ -150,7 +150,7 @@ NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the l
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
-FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
+FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes stay visible, never a side profile; eyes open except quick blinks.
 
 REFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.
 STUDIO / WARDROBE LOCK: Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face.
@@ -186,7 +186,7 @@ NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the l
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
-FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
+FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes stay visible, never a side profile; eyes open except quick blinks.
 
 REFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.
 STUDIO / WARDROBE LOCK: Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face.
@@ -222,7 +222,7 @@ NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the l
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
-FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
+FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes stay visible, never a side profile; eyes open except quick blinks.
 
 REFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.
 STUDIO / WARDROBE LOCK: Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face.
@@ -279,7 +279,7 @@ STRICT NEGATIVES: no visible person speaking, no second voice, no repeated or sk
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
-FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
+FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes stay visible, never a side profile; eyes open except quick blinks.
 
 REFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.
 STUDIO / WARDROBE LOCK: Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face.
@@ -315,7 +315,7 @@ NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the l
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
-FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
+FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes stay visible, never a side profile; eyes open except quick blinks.
 
 REFERENCE LOCK / IDENTITY LOCK (highest priority): the only visible person and only speaker is Bách (bach_can_canh.png): adult Vietnamese man, short neat side-parted black hair, burgundy knit quarter-zip sweater, cream-striped collar, cream shirt, white 'Ngư Quỳnh Foods' chest logo, seated on the left. Use bach_can_canh.png as the sole identity and framing reference. Never exchange identities, faces, hairstyles, seats or clothing.
 STUDIO / WARDROBE LOCK: tight close-up, head and shoulders, matching bach_can_canh.png, seated at the glossy white table with only Bách's own black desktop microphone. Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face. The other host is completely absent from every frame, including reflections.
@@ -370,7 +370,7 @@ STRICT NEGATIVES: no visible person speaking, no second voice, no repeated or sk
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
-FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
+FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes stay visible, never a side profile; eyes open except quick blinks.
 
 REFERENCE LOCK / IDENTITY LOCK (highest priority): the only visible person and only speaker is Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket, burgundy trim and collar bow, pearl-gold buttons, burgundy skirt, seated on the right. Use lan_can_canh.png as the sole identity and framing reference. Never exchange identities, faces, hairstyles, seats or clothing.
 STUDIO / WARDROBE LOCK: tight close-up, head and shoulders, matching lan_can_canh.png, seated at the glossy white table with only Lan's own black desktop microphone. Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face. The other host is completely absent from every frame, including reflections.
@@ -404,7 +404,7 @@ NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the l
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
-FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
+FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes stay visible, never a side profile; eyes open except quick blinks.
 
 REFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.
 STUDIO / WARDROBE LOCK: Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face.
@@ -461,7 +461,7 @@ STRICT NEGATIVES: no visible person speaking, no second voice, no repeated or sk
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
-FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
+FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes stay visible, never a side profile; eyes open except quick blinks.
 
 REFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.
 STUDIO / WARDROBE LOCK: Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face.
@@ -497,7 +497,7 @@ NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the l
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
-FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
+FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes stay visible, never a side profile; eyes open except quick blinks.
 
 REFERENCE LOCK / IDENTITY LOCK (highest priority): the only visible person and only speaker is Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket, burgundy trim and collar bow, pearl-gold buttons, burgundy skirt, seated on the right. Use lan_can_canh.png as the sole identity and framing reference. Never exchange identities, faces, hairstyles, seats or clothing.
 STUDIO / WARDROBE LOCK: tight close-up, head and shoulders, matching lan_can_canh.png, seated at the glossy white table with only Lan's own black desktop microphone. Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face. The other host is completely absent from every frame, including reflections.
@@ -531,7 +531,7 @@ NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the l
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
-FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
+FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes stay visible, never a side profile; eyes open except quick blinks.
 
 REFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.
 STUDIO / WARDROBE LOCK: Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face.
@@ -567,7 +567,7 @@ NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the l
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
-FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
+FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes stay visible, never a side profile; eyes open except quick blinks.
 
 REFERENCE LOCK / IDENTITY LOCK (highest priority): the only visible person and only speaker is Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket, burgundy trim and collar bow, pearl-gold buttons, burgundy skirt, seated on the right. Use lan_can_canh.png as the sole identity and framing reference. Never exchange identities, faces, hairstyles, seats or clothing.
 STUDIO / WARDROBE LOCK: tight close-up, head and shoulders, matching lan_can_canh.png, seated at the glossy white table with only Lan's own black desktop microphone. Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face. The other host is completely absent from every frame, including reflections.
@@ -622,7 +622,7 @@ STRICT NEGATIVES: no visible person speaking, no second voice, no repeated or sk
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
-FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
+FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes stay visible, never a side profile; eyes open except quick blinks.
 
 REFERENCE LOCK / IDENTITY LOCK (highest priority): the only visible person and only speaker is Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket, burgundy trim and collar bow, pearl-gold buttons, burgundy skirt, seated on the right. Use lan_can_canh.png as the sole identity and framing reference. Never exchange identities, faces, hairstyles, seats or clothing.
 STUDIO / WARDROBE LOCK: tight close-up, head and shoulders, matching lan_can_canh.png, seated at the glossy white table with only Lan's own black desktop microphone. Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face. The other host is completely absent from every frame, including reflections.
@@ -677,7 +677,7 @@ STRICT NEGATIVES: no visible person speaking, no second voice, no repeated or sk
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
-FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
+FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes stay visible, never a side profile; eyes open except quick blinks.
 
 REFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.
 STUDIO / WARDROBE LOCK: Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face.
@@ -713,7 +713,7 @@ NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the l
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
-FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
+FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes stay visible, never a side profile; eyes open except quick blinks.
 
 REFERENCE LOCK / IDENTITY LOCK (highest priority): the only visible person and only speaker is Bách (bach_can_canh.png): adult Vietnamese man, short neat side-parted black hair, burgundy knit quarter-zip sweater, cream-striped collar, cream shirt, white 'Ngư Quỳnh Foods' chest logo, seated on the left. Use bach_can_canh.png as the sole identity and framing reference. Never exchange identities, faces, hairstyles, seats or clothing.
 STUDIO / WARDROBE LOCK: tight close-up, head and shoulders, matching bach_can_canh.png, seated at the glossy white table with only Bách's own black desktop microphone. Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face. The other host is completely absent from every frame, including reflections.
@@ -768,7 +768,7 @@ STRICT NEGATIVES: no visible person speaking, no second voice, no repeated or sk
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
-FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
+FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes stay visible, never a side profile; eyes open except quick blinks.
 
 REFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.
 STUDIO / WARDROBE LOCK: Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face.
@@ -804,7 +804,7 @@ NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the l
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
-FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
+FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes stay visible, never a side profile; eyes open except quick blinks.
 
 REFERENCE LOCK / IDENTITY LOCK (highest priority): the only visible person and only speaker is Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket, burgundy trim and collar bow, pearl-gold buttons, burgundy skirt, seated on the right. Use lan_can_canh.png as the sole identity and framing reference. Never exchange identities, faces, hairstyles, seats or clothing.
 STUDIO / WARDROBE LOCK: tight close-up, head and shoulders, matching lan_can_canh.png, seated at the glossy white table with only Lan's own black desktop microphone. Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face. The other host is completely absent from every frame, including reflections.
@@ -859,7 +859,7 @@ STRICT NEGATIVES: no visible person speaking, no second voice, no repeated or sk
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
-FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
+FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes stay visible, never a side profile; eyes open except quick blinks.
 
 REFERENCE LOCK / IDENTITY LOCK (highest priority): the only visible person and only speaker is Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket, burgundy trim and collar bow, pearl-gold buttons, burgundy skirt, seated on the right. Use lan_can_canh.png as the sole identity and framing reference. Never exchange identities, faces, hairstyles, seats or clothing.
 STUDIO / WARDROBE LOCK: tight close-up, head and shoulders, matching lan_can_canh.png, seated at the glossy white table with only Lan's own black desktop microphone. Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face. The other host is completely absent from every frame, including reflections.
@@ -914,7 +914,7 @@ STRICT NEGATIVES: no visible person speaking, no second voice, no repeated or sk
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
-FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
+FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes stay visible, never a side profile; eyes open except quick blinks.
 
 REFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.
 STUDIO / WARDROBE LOCK: Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face.
@@ -992,7 +992,7 @@ STRICT NEGATIVES: no visible person speaking, no second voice, no repeated or sk
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
-FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
+FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes stay visible, never a side profile; eyes open except quick blinks.
 
 REFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.
 STUDIO / WARDROBE LOCK: Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face.
@@ -1028,7 +1028,7 @@ NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the l
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
-FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
+FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes stay visible, never a side profile; eyes open except quick blinks.
 
 REFERENCE LOCK / IDENTITY LOCK (highest priority): the only visible person and only speaker is Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket, burgundy trim and collar bow, pearl-gold buttons, burgundy skirt, seated on the right. Use lan_can_canh.png as the sole identity and framing reference. Never exchange identities, faces, hairstyles, seats or clothing.
 STUDIO / WARDROBE LOCK: tight close-up, head and shoulders, matching lan_can_canh.png, seated at the glossy white table with only Lan's own black desktop microphone. Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face. The other host is completely absent from every frame, including reflections.
@@ -1062,7 +1062,7 @@ NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the l
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
-FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
+FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes stay visible, never a side profile; eyes open except quick blinks.
 
 REFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.
 STUDIO / WARDROBE LOCK: Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face.
@@ -1098,7 +1098,7 @@ NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the l
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
-FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
+FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes stay visible, never a side profile; eyes open except quick blinks.
 
 REFERENCE LOCK / IDENTITY LOCK (highest priority): the only visible person and only speaker is Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket, burgundy trim and collar bow, pearl-gold buttons, burgundy skirt, seated on the right. Use lan_can_canh.png as the sole identity and framing reference. Never exchange identities, faces, hairstyles, seats or clothing.
 STUDIO / WARDROBE LOCK: tight close-up, head and shoulders, matching lan_can_canh.png, seated at the glossy white table with only Lan's own black desktop microphone. Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face. The other host is completely absent from every frame, including reflections.
@@ -1153,7 +1153,7 @@ STRICT NEGATIVES: no visible person speaking, no second voice, no repeated or sk
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
-FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
+FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes stay visible, never a side profile; eyes open except quick blinks.
 
 REFERENCE LOCK / IDENTITY LOCK (highest priority): the only visible person and only speaker is Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket, burgundy trim and collar bow, pearl-gold buttons, burgundy skirt, seated on the right. Use lan_can_canh.png as the sole identity and framing reference. Never exchange identities, faces, hairstyles, seats or clothing.
 STUDIO / WARDROBE LOCK: tight close-up, head and shoulders, matching lan_can_canh.png, seated at the glossy white table with only Lan's own black desktop microphone. Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face. The other host is completely absent from every frame, including reflections.
@@ -1187,7 +1187,7 @@ NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the l
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
-FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
+FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes stay visible, never a side profile; eyes open except quick blinks.
 
 REFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.
 STUDIO / WARDROBE LOCK: Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face.
@@ -1223,7 +1223,7 @@ NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the l
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
-FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
+FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes stay visible, never a side profile; eyes open except quick blinks.
 
 REFERENCE LOCK / IDENTITY LOCK (highest priority): the only visible person and only speaker is Bách (bach_can_canh.png): adult Vietnamese man, short neat side-parted black hair, burgundy knit quarter-zip sweater, cream-striped collar, cream shirt, white 'Ngư Quỳnh Foods' chest logo, seated on the left. Use bach_can_canh.png as the sole identity and framing reference. Never exchange identities, faces, hairstyles, seats or clothing.
 STUDIO / WARDROBE LOCK: tight close-up, head and shoulders, matching bach_can_canh.png, seated at the glossy white table with only Bách's own black desktop microphone. Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face. The other host is completely absent from every frame, including reflections.
@@ -1257,7 +1257,7 @@ NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the l
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
-FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
+FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes stay visible, never a side profile; eyes open except quick blinks.
 
 REFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.
 STUDIO / WARDROBE LOCK: Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face.
@@ -1293,7 +1293,7 @@ NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the l
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
-FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
+FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes stay visible, never a side profile; eyes open except quick blinks.
 
 REFERENCE LOCK / IDENTITY LOCK (highest priority): the only visible person and only speaker is Bách (bach_can_canh.png): adult Vietnamese man, short neat side-parted black hair, burgundy knit quarter-zip sweater, cream-striped collar, cream shirt, white 'Ngư Quỳnh Foods' chest logo, seated on the left. Use bach_can_canh.png as the sole identity and framing reference. Never exchange identities, faces, hairstyles, seats or clothing.
 STUDIO / WARDROBE LOCK: tight close-up, head and shoulders, matching bach_can_canh.png, seated at the glossy white table with only Bách's own black desktop microphone. Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face. The other host is completely absent from every frame, including reflections.
@@ -1348,7 +1348,7 @@ STRICT NEGATIVES: no visible person speaking, no second voice, no repeated or sk
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
-FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
+FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes stay visible, never a side profile; eyes open except quick blinks.
 
 REFERENCE LOCK / IDENTITY LOCK (highest priority): the only visible person and only speaker is Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket, burgundy trim and collar bow, pearl-gold buttons, burgundy skirt, seated on the right. Use lan_can_canh.png as the sole identity and framing reference. Never exchange identities, faces, hairstyles, seats or clothing.
 STUDIO / WARDROBE LOCK: tight close-up, head and shoulders, matching lan_can_canh.png, seated at the glossy white table with only Lan's own black desktop microphone. Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face. The other host is completely absent from every frame, including reflections.
@@ -1382,7 +1382,7 @@ NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the l
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
-FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
+FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes stay visible, never a side profile; eyes open except quick blinks.
 
 REFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.
 STUDIO / WARDROBE LOCK: Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face.
@@ -1418,7 +1418,7 @@ NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the l
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
-FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
+FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes stay visible, never a side profile; eyes open except quick blinks.
 
 REFERENCE LOCK / IDENTITY LOCK (highest priority): the only visible person and only speaker is Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket, burgundy trim and collar bow, pearl-gold buttons, burgundy skirt, seated on the right. Use lan_can_canh.png as the sole identity and framing reference. Never exchange identities, faces, hairstyles, seats or clothing.
 STUDIO / WARDROBE LOCK: tight close-up, head and shoulders, matching lan_can_canh.png, seated at the glossy white table with only Lan's own black desktop microphone. Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face. The other host is completely absent from every frame, including reflections.
@@ -1452,7 +1452,7 @@ NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the l
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
-FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
+FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes stay visible, never a side profile; eyes open except quick blinks.
 
 REFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.
 STUDIO / WARDROBE LOCK: Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face.
@@ -1509,7 +1509,7 @@ STRICT NEGATIVES: no visible person speaking, no second voice, no repeated or sk
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
-FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
+FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes stay visible, never a side profile; eyes open except quick blinks.
 
 REFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.
 STUDIO / WARDROBE LOCK: Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face.
@@ -1545,7 +1545,7 @@ NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the l
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
-FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
+FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes stay visible, never a side profile; eyes open except quick blinks.
 
 REFERENCE LOCK / IDENTITY LOCK (highest priority): the only visible person and only speaker is Bách (bach_can_canh.png): adult Vietnamese man, short neat side-parted black hair, burgundy knit quarter-zip sweater, cream-striped collar, cream shirt, white 'Ngư Quỳnh Foods' chest logo, seated on the left. Use bach_can_canh.png as the sole identity and framing reference. Never exchange identities, faces, hairstyles, seats or clothing.
 STUDIO / WARDROBE LOCK: tight close-up, head and shoulders, matching bach_can_canh.png, seated at the glossy white table with only Bách's own black desktop microphone. Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face. The other host is completely absent from every frame, including reflections.
@@ -1600,7 +1600,7 @@ STRICT NEGATIVES: no visible person speaking, no second voice, no repeated or sk
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
-FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
+FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes stay visible, never a side profile; eyes open except quick blinks.
 
 REFERENCE LOCK / IDENTITY LOCK (highest priority): the only visible person and only speaker is Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket, burgundy trim and collar bow, pearl-gold buttons, burgundy skirt, seated on the right. Use lan_can_canh.png as the sole identity and framing reference. Never exchange identities, faces, hairstyles, seats or clothing.
 STUDIO / WARDROBE LOCK: tight close-up, head and shoulders, matching lan_can_canh.png, seated at the glossy white table with only Lan's own black desktop microphone. Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face. The other host is completely absent from every frame, including reflections.
@@ -1634,7 +1634,7 @@ NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the l
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
-FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
+FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes stay visible, never a side profile; eyes open except quick blinks.
 
 REFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.
 STUDIO / WARDROBE LOCK: Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face.
@@ -1670,7 +1670,7 @@ NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the l
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
-FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
+FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes stay visible, never a side profile; eyes open except quick blinks.
 
 REFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.
 STUDIO / WARDROBE LOCK: Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face.
@@ -1706,7 +1706,7 @@ NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the l
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
-FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
+FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes stay visible, never a side profile; eyes open except quick blinks.
 
 REFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.
 STUDIO / WARDROBE LOCK: Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face.
