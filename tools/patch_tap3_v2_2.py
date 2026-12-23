@@ -5,14 +5,27 @@ src, out = sys.argv[1], sys.argv[2]
 d = json.load(open(src, encoding='utf-8')); L = {l['e']: l for l in d['lines']}
 
 # --- Mở đầu nối liền từ Tập 2 (kết Tập 2: Lan hỏi "người thợ dựa vào đâu để biết một mẻ mật đã đạt độ?", Bách hẹn "Nghề nấu mật và bí quyết xưa")
-def setl(e, text, stress, why, **kw):
-    l = L[e]; l['text'] = text; l['stress'] = stress; l['why'] = why; l.update(kw)
-setl('0.1', 'Người thợ dựa vào đâu để biết một mẻ mật đã đạt độ?', ['dựa vào đâu', 'đạt độ'], 'Lan nhắc lại đúng câu hỏi bỏ ngỏ ở cuối Tập 2; vẫn tò mò thật sự, hỏi Bách và cả người xem.', note='Hook = câu hỏi cuối Tập 2, nối liền hai tập. Toàn cảnh, không B-roll.', broll=[], cover=0)
-setl('1.1', 'Chào các bạn, Bách đây. Đó là câu hỏi mình dừng lại ở cuối tập hai.', ['cuối tập hai'], 'Bách chào và nối ngay với câu hỏi cuối Tập 2, giọng thân mật như nối lại cuộc trò chuyện.', gesture='gật nhẹ khi nói tên mình', note='Nối liền Tập 2 sang Tập 3.')
-setl('1.2', 'Mình là Lan. Tập trước em biết nước mía thành mật thế nào, còn người thợ nhìn gì thì em chưa biết.', ['người thợ nhìn gì'], 'Lan tự giới thiệu, tóm ý Tập 2 rồi nói điều mình còn chưa biết; hơi bối rối vui.', note='Tóm Tập 2 (không có số liệu), dẫn vào chủ đề Tập 3.')
-setl('1.3', 'Thì hôm nay mình đi tìm. Tập ba của Chuyện kể từ vị ngọt quê hương kể về những người nấu mật xứ Nghệ.', ['hôm nay mình đi tìm', 'những người nấu mật'], 'Bách giới thiệu chủ đề tập: con người và kinh nghiệm của nghề nấu mật, không lặp quy trình Tập 2.', broll=[], cover=0, note='Giới thiệu chủ đề, toàn cảnh, chưa chen dẫn chứng.')
+import copy as _c
+base = _c.deepcopy(L['1.3'])
+def mk(e, spk, text, stress, why, purpose, gesture=None, hook=False, note=''):
+    l = _c.deepcopy(base); l.update(e=e, spk=spk, spk_name='Bách' if spk == 'A' else 'Lan', text=text, stress=stress, why=why, purpose=purpose, gesture=gesture,
+                                    hook=hook, note=note, broll=[], cover=0, claim=False, src=[], named=False, caption=None, pace='vừa', v2_id=e)
+    l.pop('pause_after', None)
+    if not hook: l.pop('hook', None)
+    return l
+INTRO = [
+ mk('0.1', 'A', 'Chào các bạn, mình là Bách, rất vui được gặp lại.', ['Bách', 'gặp lại'], 'Bách mở tập bằng lời chào và tự giới thiệu, giọng ấm như gặp lại bạn cũ.', 'chuyển chủ đề', 'mỉm cười, gật nhẹ khi nói tên mình', True, 'Mở tập: nhân vật tự giới thiệu trước. Toàn cảnh, không B-roll.'),
+ mk('1.1', 'B', 'Còn mình là Lan. Chào mừng các bạn đến với tập ba của Chuyện kể từ vị ngọt quê hương.', ['Lan', 'tập ba'], 'Lan tự giới thiệu và chào khán giả, tiếp nhịp với Bách.', 'chuyển chủ đề', 'mỉm cười, gật nhẹ khi nói tên mình', note='Giới thiệu nhân vật thứ hai và tên chương trình.'),
+ mk('1.2', 'A', 'Ở tập trước, mình và Lan đã đi từ cây mía đến chảo nước mía, xem nó biến thành mật thế nào.', ['tập trước', 'biến thành mật'], 'Bách nhắc lại nội dung Tập 2 để nối mạch, kể thong thả.', 'kể chuyện', None, note='Tóm Tập 2: cây mía, nấu nước mía thành mật (không số liệu).'),
+ mk('1.3', 'B', 'Em còn nhớ màu nâu cánh gián, nhưng người thợ nhìn gì để biết mật tới độ thì em chưa biết.', ['màu nâu cánh gián', 'chưa biết'], 'Lan nhớ chi tiết Tập 2 rồi nói điều mình còn chưa biết, hơi bối rối vui.', 'phản ứng', 'mỉm cười, lắc đầu nhẹ khi nói chưa biết', note='Nối sang câu hỏi bỏ ngỏ cuối Tập 2.'),
+ mk('1.4', 'A', 'Thì hôm nay mình đi tìm. Tập này mình kể chuyện những người nấu mật xứ Nghệ.', ['hôm nay mình đi tìm', 'những người nấu mật'], 'Bách định hướng cả tập: con người và kinh nghiệm nghề nấu mật, không lặp quy trình Tập 2.', 'chuyển chủ đề', note='Giới thiệu chủ đề, toàn cảnh, chưa chen dẫn chứng.'),
+]
+old14 = L['1.4']; old14['e'] = old14['v2_id'] = '1.5'
+d['lines'] = INTRO + [l for l in d['lines'] if l['e'] not in ('0.1', '1.1', '1.2', '1.3')]
+for l in d['lines']: pass
+L = {l['e']: l for l in d['lines']}
 L['2.1']['broll'] = [b for b in L['2.1']['broll'] if b['shot_id'] == 'A01']
-W = set('0.1 1.1 1.2 1.3 1.4 2.1 2.2 2.3 2.4 2.5 2.6 3.3 3.8 4.1 4.4 4.10 5.7 5.8 6.1'.split())
+W = set('0.1 1.1 1.2 1.3 1.4 1.5 2.1 2.2 2.3 2.4 2.5 2.6 3.3 3.8 4.1 4.4 4.10 5.7 5.8 6.1'.split())
 for e, l in L.items(): l['shot'] = 'wide' if e in W else 'close'
 L['6.1']['gaze'] = 'partner'; L['6.1']['gesture'] = 'mỉm cười, vẫy nhẹ tay chào người nghe khi nói "Hẹn gặp lại"' if False else 'mỉm cười, gật nhẹ khi chào kết'
 L['6.1']['listener'] = 'mỉm cười, gật đầu nhẹ, miệng vẫn khép'
