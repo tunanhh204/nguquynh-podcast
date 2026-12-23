@@ -44,10 +44,15 @@ def perf_block(l):
             f"- Pace: {l['pace']}. Natural speed for the emotion; do not rush.{g}\n"
             f"- {expr}\n- Start speaking within ~0.5 s; end naturally, no cut-off, no silence padding.")
 
+def brief(t, tail=False, n=16):
+    """rút ngắn câu ngữ cảnh để prompt dưới 4.000 ký tự"""
+    who, _, x = t.partition(': '); w = x.split()
+    return t if len(w) <= n else f"{who}: " + ('… ' + ' '.join(w[-n:]) if tail else ' '.join(w[:n]) + ' …')
+
 def ctx_block(l):
     c = l['context']
     return ("CONVERSATION CONTEXT (for acting only. NEVER speak, show or caption these two lines):\n"
-            f"  before: {c['before']}\n  after: {c['after']}")
+            f"  before: {brief(c['before'], tail=True)}\n  after: {brief(c['after'])}")
 
 def lock_blocks(l, sp, other):
     return (f"SCRIPT LOCK: dialogue verbatim from script entry {l['e']}. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.\nVERBATIM LINE:\n“{l['text']}”")
@@ -128,7 +133,7 @@ def main():
         l = L[e]; sp = CFG['speakers'][l['spk']]; n += 1
         assert l.get('gaze') != 'camera' or l.get('outro'), 'camera chỉ ở outro'
         items.append(dict(n=n, scene_id=f'T{N}_SCENE_{n:02d}', shot_id=f't{N}_{e}', entry=e, kind='PODCAST', shot=l['shot'], speaker=l['spk'], speaker_name=sp['name'],
-                          speaker_gender=sp['gender'], text=l['text'], spoken=l['text'], words=l['words'], seconds=min(10, math.ceil(l['source_clip_sec'])),
+                          speaker_gender=sp['gender'], text=l['text'], spoken=l['text'], words=l['words'], seconds=min(10, max(4, math.ceil(l['source_clip_sec']))),
                           claim=bool(l.get('claim')), src=l.get('src', []), hook=bool(l.get('hook')), outro=bool(l.get('outro')), gaze=l.get('gaze', 'partner'),
                           performance=dict(purpose=l['purpose'], stress=l['stress'], pauses=l['pauses'], speech_sec_est=l['speech_sec'], source_clip_sec=l['source_clip_sec'], context=l['context']),
                           filename=f'line_{n:03d}.mp4', prompt=podcast(l)))

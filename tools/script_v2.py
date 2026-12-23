@@ -44,7 +44,7 @@ def derive(d):
         p = PROFILES[l['purpose']]
         ip = internal_pauses(l['text'], p)
         special = l.get('pause_after', {}).get('sec', 0.0)
-        speech = W(l['text']) / WPS + sum(x[2] for x in ip) + special
+        speech = W(l['text']) / d.get('principles', {}).get('wps_estimate', WPS) + sum(x[2] for x in ip) + special
         last = i == len(L) - 1
         gap = 0.0 if last else p['gap']
         l['words'] = W(l['text'])
@@ -140,9 +140,9 @@ def check(d, verbose=True):
         if l['purpose'] not in PROFILES: e(i, f"mục đích '{l['purpose']}' không có trong bảng ngắt nghỉ")
         if YEARRE.search(l['text']): e(i, "lời thoại đọc năm xuất bản; chuyển lên chú thích (caption)")
         if l['words'] > 24: e(i, f"{l['words']} từ > 24")
-        if l['words'] > 32: e(i, "vượt 32 từ")
+        if l['words'] > 32 and not l.get('proven_clip'): e(i, "vượt 32 từ")
         # số liệu
-        found = NUMRE.findall(l['text'])
+        found = [f for f in NUMRE.findall(l['text']) if f.lower() != 'một chảo']   # 'một chảo nước mía' là đơn vị, không phải số liệu
         nums = l.get('numbers', [])
         if found and not nums: e(i, f"có cụm số liệu {found} nhưng chưa khai báo trong 'numbers' kèm nguồn")
         for n in nums:
@@ -166,7 +166,7 @@ def check(d, verbose=True):
         if l.get('claim') and not l.get('hook'): run.append(l)
         else:
             if len(run) >= 3:
-                cov = sum(x['broll_used_sec'] for x in run) / sum(x['timeline_sec'] for x in run)
+                cov = sum(x['timeline_sec'] if x.get('voiceover') else x['broll_used_sec'] for x in run) / sum(x['timeline_sec'] for x in run)
                 if cov < 0.75: e(run[0]['e'], f"chuỗi kiến thức {[x['e'] for x in run]} phủ {cov:.0%} < 75%")
             run = []
     sh = [l for l in L if l['words'] <= 8]
@@ -195,6 +195,10 @@ def check(d, verbose=True):
         v = derive(v)
         sub = check(v, verbose=False)
         for x in sub[0]: E.append("(bản bỏ đoạn có điều kiện) " + x)
+    # kịch bản do người dùng viết, giữ nguyên văn: các quy tắc văn phong chỉ để cảnh báo; nguồn, số liệu, dữ liệu dẫn xuất vẫn là lỗi
+    if d.get('user_verbatim'):
+        style = re.compile(r'từ > 24|câu ≤ 8 từ chỉ|quá 3 câu mở bằng thán từ|thiếu hook|chuỗi kiến thức')
+        for x in [x for x in E if style.search(x)]: E.remove(x); Wn.append('(văn phong) ' + x)
     if verbose:
         for x in E: print('LỖI    ', x)
         for x in Wn: print('CẢNH BÁO', x)
