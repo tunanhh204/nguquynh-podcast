@@ -15,10 +15,10 @@ def mk(e, spk, text, stress, why, purpose, gesture=None, hook=False, note=''):
     return l
 INTRO = [
  mk('0.1', 'A', 'Chào các bạn, mình là Bách, rất vui được gặp lại.', ['Bách', 'gặp lại'], 'Bách mở tập bằng lời chào và tự giới thiệu, giọng ấm như gặp lại bạn cũ.', 'chuyển chủ đề', 'mỉm cười, gật nhẹ khi nói tên mình', True, 'Mở tập: nhân vật tự giới thiệu trước. Toàn cảnh, không B-roll.'),
- mk('1.1', 'B', 'Còn mình là Lan. Chào mừng các bạn đến với tập ba của Chuyện kể từ vị ngọt quê hương.', ['Lan', 'tập ba'], 'Lan tự giới thiệu và chào khán giả, tiếp nhịp với Bách.', 'chuyển chủ đề', 'mỉm cười, gật nhẹ khi nói tên mình', note='Giới thiệu nhân vật thứ hai và tên chương trình.'),
+ mk('1.1', 'B', 'Còn mình là Lan. Hôm nay tụi mình nói về nghề nấu mật và những bí quyết xưa của người thợ.', ['Lan', 'bí quyết xưa'], 'Lan tự giới thiệu rồi nói thẳng chủ đề tập, tự nhiên như kể cho bạn nghe.', 'chuyển chủ đề', 'mỉm cười, gật nhẹ khi nói tên mình', note='Giới thiệu nhân vật thứ hai và chủ đề Tập 3 (Nghề nấu mật và bí quyết xưa).'),
  mk('1.2', 'A', 'Ở tập trước, mình và Lan đã đi từ cây mía đến chảo nước mía, xem nó biến thành mật thế nào.', ['tập trước', 'biến thành mật'], 'Bách nhắc lại nội dung Tập 2 để nối mạch, kể thong thả.', 'kể chuyện', None, note='Tóm Tập 2: cây mía, nấu nước mía thành mật (không số liệu).'),
  mk('1.3', 'B', 'Em còn nhớ màu nâu cánh gián, nhưng người thợ nhìn gì để biết mật tới độ thì em chưa biết.', ['màu nâu cánh gián', 'chưa biết'], 'Lan nhớ chi tiết Tập 2 rồi nói điều mình còn chưa biết, hơi bối rối vui.', 'phản ứng', 'mỉm cười, lắc đầu nhẹ khi nói chưa biết', note='Nối sang câu hỏi bỏ ngỏ cuối Tập 2.'),
- mk('1.4', 'A', 'Thì hôm nay mình đi tìm. Tập này mình kể chuyện những người nấu mật xứ Nghệ.', ['hôm nay mình đi tìm', 'những người nấu mật'], 'Bách định hướng cả tập: con người và kinh nghiệm nghề nấu mật, không lặp quy trình Tập 2.', 'chuyển chủ đề', note='Giới thiệu chủ đề, toàn cảnh, chưa chen dẫn chứng.'),
+ mk('1.4', 'A', 'Thì mình đi tìm thôi. Tập này mình kể chuyện những người nấu mật xứ Nghệ.', ['đi tìm', 'những người nấu mật'], 'Bách định hướng cả tập: con người và kinh nghiệm nghề nấu mật, không lặp quy trình Tập 2.', 'chuyển chủ đề', note='Giới thiệu chủ đề, toàn cảnh, chưa chen dẫn chứng.'),
 ]
 old14 = L['1.4']; old14['e'] = old14['v2_id'] = '1.5'
 d['lines'] = INTRO + [l for l in d['lines'] if l['e'] not in ('0.1', '1.1', '1.2', '1.3')]

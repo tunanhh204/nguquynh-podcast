@@ -367,7 +367,7 @@
    "end": 4.7,
    "context": {
     "before": "(đầu tập)",
-    "after": "Lan: Còn mình là Lan. Chào mừng các bạn đến với tập ba của Chuyện kể từ vị ngọt quê hương.",
+    "after": "Lan: Còn mình là Lan. Hôm nay tụi mình nói về nghề nấu mật và những bí quyết xưa của người thợ.",
     "why": "Bách mở tập bằng lời chào và tự giới thiệu, giọng ấm như gặp lại bạn cũ.",
     "read_aloud": false
    },
@@ -382,12 +382,12 @@
    "shot": "wide",
    "gaze": "partner",
    "purpose": "chuyển chủ đề",
-   "text": "Còn mình là Lan. Chào mừng các bạn đến với tập ba của Chuyện kể từ vị ngọt quê hương.",
+   "text": "Còn mình là Lan. Hôm nay tụi mình nói về nghề nấu mật và những bí quyết xưa của người thợ.",
    "stress": [
     "Lan",
-    "tập ba"
+    "bí quyết xưa"
    ],
-   "why": "Lan tự giới thiệu và chào khán giả, tiếp nhịp với Bách.",
+   "why": "Lan tự giới thiệu rồi nói thẳng chủ đề tập, tự nhiên như kể cho bạn nghe.",
    "v2_id": "1.1",
    "claim": false,
    "src": [],
@@ -399,11 +399,11 @@
    "end_state": "giữ tư thế, nhìn người đối diện",
    "caption": null,
    "conditional": false,
-   "note": "Giới thiệu nhân vật thứ hai và tên chương trình.",
+   "note": "Giới thiệu nhân vật thứ hai và chủ đề Tập 3 (Nghề nấu mật và bí quyết xưa).",
    "broll": [],
    "cover": 0,
    "cutaway": true,
-   "words": 20,
+   "words": 21,
    "pauses": [
     {
      "after": "mình là Lan.",
@@ -411,20 +411,20 @@
      "sec": 0.35
     }
    ],
-   "speech_sec": 7.5,
+   "speech_sec": 7.9,
    "gap_sec": 0.3,
-   "timeline_sec": 7.8,
-   "source_clip_sec": 8.3,
+   "timeline_sec": 8.2,
+   "source_clip_sec": 8.7,
    "start": 4.7,
-   "end": 12.5,
+   "end": 12.9,
    "context": {
     "before": "Bách: Chào các bạn, mình là Bách, rất vui được gặp lại.",
     "after": "Bách: Ở tập trước, mình và Lan đã đi từ cây mía đến chảo nước mía, xem nó biến thành mật thế nào.",
-    "why": "Lan tự giới thiệu và chào khán giả, tiếp nhịp với Bách.",
+    "why": "Lan tự giới thiệu rồi nói thẳng chủ đề tập, tự nhiên như kể cho bạn nghe.",
     "read_aloud": false
    },
    "broll_used_sec": 0,
-   "studio_sec": 7.8
+   "studio_sec": 8.2
   },
   {
    "e": "1.2",
@@ -471,10 +471,10 @@
    "gap_sec": 0.3,
    "timeline_sec": 8.8,
    "source_clip_sec": 9.3,
-   "start": 12.5,
-   "end": 21.3,
+   "start": 12.9,
+   "end": 21.7,
    "context": {
-    "before": "Lan: Còn mình là Lan. Chào mừng các bạn đến với tập ba của Chuyện kể từ vị ngọt quê hương.",
+    "before": "Lan: Còn mình là Lan. Hôm nay tụi mình nói về nghề nấu mật và những bí quyết xưa của người thợ.",
     "after": "Lan: Em còn nhớ màu nâu cánh gián, nhưng người thợ nhìn gì để biết mật tới độ thì em chưa biết.",
     "why": "Bách nhắc lại nội dung Tập 2 để nối mạch, kể thong thả.",
     "read_aloud": false
@@ -522,11 +522,11 @@
    "gap_sec": 0.2,
    "timeline_sec": 7.9,
    "source_clip_sec": 8.5,
-   "start": 21.3,
-   "end": 29.2,
+   "start": 21.7,
+   "end": 29.6,
    "context": {
     "before": "Bách: Ở tập trước, mình và Lan đã đi từ cây mía đến chảo nước mía, xem nó biến thành mật thế nào.",
-    "after": "Bách: Thì hôm nay mình đi tìm. Tập này mình kể chuyện những người nấu mật xứ Nghệ.",
+    "after": "Bách: Thì mình đi tìm thôi. Tập này mình kể chuyện những người nấu mật xứ Nghệ.",
     "why": "Lan nhớ chi tiết Tập 2 rồi nói điều mình còn chưa biết, hơi bối rối vui.",
     "read_aloud": false
    },
@@ -540,9 +540,9 @@
    "shot": "wide",
    "gaze": "partner",
    "purpose": "chuyển chủ đề",
-   "text": "Thì hôm nay mình đi tìm. Tập này mình kể chuyện những người nấu mật xứ Nghệ.",
+   "text": "Thì mình đi tìm thôi. Tập này mình kể chuyện những người nấu mật xứ Nghệ.",
    "stress": [
-    "hôm nay mình đi tìm",
+    "đi tìm",
     "những người nấu mật"
    ],
    "why": "Bách định hướng cả tập: con người và kinh nghiệm nghề nấu mật, không lặp quy trình Tập 2.",
@@ -561,20 +561,20 @@
    "broll": [],
    "cover": 0,
    "cutaway": true,
-   "words": 17,
+   "words": 16,
    "pauses": [
     {
-     "after": "mình đi tìm.",
+     "after": "đi tìm thôi.",
      "mark": ".",
      "sec": 0.35
     }
    ],
-   "speech_sec": 6.4,
+   "speech_sec": 6.1,
    "gap_sec": 0.3,
-   "timeline_sec": 6.7,
-   "source_clip_sec": 7.2,
-   "start": 29.2,
-   "end": 35.9,
+   "timeline_sec": 6.4,
+   "source_clip_sec": 6.9,
+   "start": 29.6,
+   "end": 36.0,
    "context": {
     "before": "Lan: Em còn nhớ màu nâu cánh gián, nhưng người thợ nhìn gì để biết mật tới độ thì em chưa biết.",
     "after": "Lan: Em ngửi thấy mùi khói bếp rồi đấy.",
@@ -582,7 +582,7 @@
     "read_aloud": false
    },
    "broll_used_sec": 0,
-   "studio_sec": 6.7
+   "studio_sec": 6.4
   },
   {
    "e": "1.5",
@@ -615,10 +615,10 @@
    "gap_sec": 0.2,
    "timeline_sec": 3.1,
    "source_clip_sec": 3.7,
-   "start": 35.9,
-   "end": 39.0,
+   "start": 36.0,
+   "end": 39.1,
    "context": {
-    "before": "Bách: Thì hôm nay mình đi tìm. Tập này mình kể chuyện những người nấu mật xứ Nghệ.",
+    "before": "Bách: Thì mình đi tìm thôi. Tập này mình kể chuyện những người nấu mật xứ Nghệ.",
     "after": "Bách: Mật mía từng phổ biến khắp miền Trung. Nghệ An là một nơi còn giữ nghề.",
     "why": "Lan tưởng tượng không khí lò mật khi nghe \"người nấu mật\".",
     "read_aloud": false
@@ -690,8 +690,8 @@
    "gap_sec": 0.3,
    "timeline_sec": 6.4,
    "source_clip_sec": 6.9,
-   "start": 39.0,
-   "end": 45.4,
+   "start": 39.1,
+   "end": 45.5,
    "context": {
     "before": "Lan: Em ngửi thấy mùi khói bếp rồi đấy.",
     "after": "Lan: Báo từng ghi ở Giang Sơn Đông, Đô Lương, có cả trăm hộ cùng nấu mật.",
@@ -795,8 +795,8 @@
    "gap_sec": 0.3,
    "timeline_sec": 6.6,
    "source_clip_sec": 7.1,
-   "start": 45.4,
-   "end": 52.0,
+   "start": 45.5,
+   "end": 52.1,
    "context": {
     "before": "Bách: Mật mía từng phổ biến khắp miền Trung. Nghệ An là một nơi còn giữ nghề.",
     "after": "Bách: Cả xóm làm nghề, chắc lâu đời lắm.",
@@ -866,8 +866,8 @@
    "gap_sec": 0.5,
    "timeline_sec": 3.7,
    "source_clip_sec": 4.0,
-   "start": 52.0,
-   "end": 55.7,
+   "start": 52.1,
+   "end": 55.8,
    "context": {
     "before": "Lan: Báo từng ghi ở Giang Sơn Đông, Đô Lương, có cả trăm hộ cùng nấu mật.",
     "after": "Lan: Có từ mấy chục năm nay anh ạ.",
@@ -921,8 +921,8 @@
    "gap_sec": 0.3,
    "timeline_sec": 3.2,
    "source_clip_sec": 3.7,
-   "start": 55.7,
-   "end": 58.9,
+   "start": 55.8,
+   "end": 59.0,
    "context": {
     "before": "Bách: Cả xóm làm nghề, chắc lâu đời lắm.",
     "after": "Bách: Họ nấu theo mùa. Từ khoảng tháng mười một âm lịch là vào vụ, rộ nhất giữa tháng chạp, sát Tết.",
@@ -1066,8 +1066,8 @@
    "gap_sec": 0.3,
    "timeline_sec": 8.8,
    "source_clip_sec": 9.3,
-   "start": 58.9,
-   "end": 67.7,
+   "start": 59.0,
+   "end": 67.8,
    "context": {
     "before": "Lan: Có từ mấy chục năm nay anh ạ.",
     "after": "Lan: Mùa bận nhất lại sát Tết.",
@@ -1109,8 +1109,8 @@
    "gap_sec": 0.5,
    "timeline_sec": 2.6,
    "source_clip_sec": 2.9,
-   "start": 67.7,
-   "end": 70.3,
+   "start": 67.8,
+   "end": 70.4,
    "context": {
     "before": "Bách: Họ nấu theo mùa. Từ khoảng tháng mười một âm lịch là vào vụ, rộ nhất giữa tháng chạp, sát Tết.",
     "after": "Bách: Mía chặt về phải rửa sạch, chuốt vỏ rồi mới đem ép.",
@@ -1226,8 +1226,8 @@
    "gap_sec": 0.3,
    "timeline_sec": 4.9,
    "source_clip_sec": 5.4,
-   "start": 70.3,
-   "end": 75.2,
+   "start": 70.4,
+   "end": 75.3,
    "context": {
     "before": "Lan: Mùa bận nhất lại sát Tết.",
     "after": "Lan: Em đọc một bài về Anh Sơn, người ta bảo ép mía là khâu cực nhất.",
@@ -1319,8 +1319,8 @@
    "gap_sec": 0.3,
    "timeline_sec": 6.3,
    "source_clip_sec": 6.8,
-   "start": 75.2,
-   "end": 81.5,
+   "start": 75.3,
+   "end": 81.6,
    "context": {
     "before": "Bách: Mía chặt về phải rửa sạch, chuốt vỏ rồi mới đem ép.",
     "after": "Bách: Nghe thôi đã thấy nặng nhọc.",
@@ -1371,8 +1371,8 @@
    "gap_sec": 0.5,
    "timeline_sec": 3.1,
    "source_clip_sec": 3.4,
-   "start": 81.5,
-   "end": 84.6,
+   "start": 81.6,
+   "end": 84.7,
    "context": {
     "before": "Lan: Em đọc một bài về Anh Sơn, người ta bảo ép mía là khâu cực nhất.",
     "after": "Lan: Có người chuyên ép mía thuê cho cả xóm, tính tiền theo từng nồi nước mía.",
@@ -1468,8 +1468,8 @@
    "gap_sec": 0.3,
    "timeline_sec": 6.3,
    "source_clip_sec": 6.8,
-   "start": 84.6,
-   "end": 90.9,
+   "start": 84.7,
+   "end": 91.0,
    "context": {
     "before": "Bách: Nghe thôi đã thấy nặng nhọc.",
     "after": "Bách: Nước mía ép xong còn phải lọc kỹ. Có nơi cho qua nhiều lớp lọc mới đem nấu.",
@@ -1566,8 +1566,8 @@
    "gap_sec": 0.3,
    "timeline_sec": 7.1,
    "source_clip_sec": 7.6,
-   "start": 90.9,
-   "end": 98.0,
+   "start": 91.0,
+   "end": 98.1,
    "context": {
     "before": "Lan: Có người chuyên ép mía thuê cho cả xóm, tính tiền theo từng nồi nước mía.",
     "after": "Lan: Mà nước mía ép xong phải nấu ngay trong ngày, để qua hôm sau là lên men.",
@@ -1662,8 +1662,8 @@
    "gap_sec": 0.3,
    "timeline_sec": 6.7,
    "source_clip_sec": 7.2,
-   "start": 98.0,
-   "end": 104.7,
+   "start": 98.1,
+   "end": 104.8,
    "context": {
     "before": "Bách: Nước mía ép xong còn phải lọc kỹ. Có nơi cho qua nhiều lớp lọc mới đem nấu.",
     "after": "Bách: Còn nấu bao lâu thì mỗi nơi một kiểu, không có mốc chung.",
@@ -1735,8 +1735,8 @@
    "gap_sec": 0.3,
    "timeline_sec": 5.2,
    "source_clip_sec": 5.7,
-   "start": 104.7,
-   "end": 109.9,
+   "start": 104.8,
+   "end": 110.0,
    "context": {
     "before": "Lan: Mà nước mía ép xong phải nấu ngay trong ngày, để qua hôm sau là lên men.",
     "after": "Lan: Mỗi mẻ một khác thôi.",
@@ -1777,8 +1777,8 @@
    "gap_sec": 0.5,
    "timeline_sec": 2.3,
    "source_clip_sec": 2.6,
-   "start": 109.9,
-   "end": 112.2,
+   "start": 110.0,
+   "end": 112.3,
    "context": {
     "before": "Bách: Còn nấu bao lâu thì mỗi nơi một kiểu, không có mốc chung.",
     "after": "Bách: Thế theo em, người thợ nhìn vào đâu để biết mật đã tới độ?",
@@ -1826,8 +1826,8 @@
    "gap_sec": 0.2,
    "timeline_sec": 5.4,
    "source_clip_sec": 6.0,
-   "start": 112.2,
-   "end": 117.6,
+   "start": 112.3,
+   "end": 117.7,
    "context": {
     "before": "Lan: Mỗi mẻ một khác thôi.",
     "after": "Lan: Em đoán là canh giờ. Nhưng mỗi nơi nấu một kiểu thế thì chắc không phải.",
@@ -1875,8 +1875,8 @@
    "gap_sec": 0.2,
    "timeline_sec": 6.2,
    "source_clip_sec": 6.8,
-   "start": 117.6,
-   "end": 123.8,
+   "start": 117.7,
+   "end": 123.9,
    "context": {
     "before": "Bách: Thế theo em, người thợ nhìn vào đâu để biết mật đã tới độ?",
     "after": "Bách: Họ nhìn màu, nhìn độ sánh. Mật tới độ thì đặc mịn, nâu vàng, mà còn phải thơm nữa.",
@@ -2016,8 +2016,8 @@
    "gap_sec": 0.3,
    "timeline_sec": 8.3,
    "source_clip_sec": 8.8,
-   "start": 123.8,
-   "end": 132.1,
+   "start": 123.9,
+   "end": 132.2,
    "context": {
     "before": "Lan: Em đoán là canh giờ. Nhưng mỗi nơi nấu một kiểu thế thì chắc không phải.",
     "after": "Lan: Vậy là dùng mắt, dùng cả mũi nữa.",
@@ -2065,8 +2065,8 @@
    "gap_sec": 0.2,
    "timeline_sec": 3.2,
    "source_clip_sec": 3.8,
-   "start": 132.1,
-   "end": 135.3,
+   "start": 132.2,
+   "end": 135.4,
    "context": {
     "before": "Bách: Họ nhìn màu, nhìn độ sánh. Mật tới độ thì đặc mịn, nâu vàng, mà còn phải thơm nữa.",
     "after": "Bách: Lửa to thì mật cháy, đen, hết thơm.",
@@ -2147,8 +2147,8 @@
    "gap_sec": 0.3,
    "timeline_sec": 3.7,
    "source_clip_sec": 4.2,
-   "start": 135.3,
-   "end": 139.0,
+   "start": 135.4,
+   "end": 139.1,
    "context": {
     "before": "Lan: Vậy là dùng mắt, dùng cả mũi nữa.",
     "after": "Bách: Lửa nhỏ thì nấu mãi không xong, nên người thợ phải canh lửa suốt.",
@@ -2245,8 +2245,8 @@
    "gap_sec": 0.3,
    "timeline_sec": 5.6,
    "source_clip_sec": 6.1,
-   "start": 139.0,
-   "end": 144.6,
+   "start": 139.1,
+   "end": 144.7,
    "context": {
     "before": "Bách: Lửa to thì mật cháy, đen, hết thơm.",
     "after": "Lan: Có nơi thợ còn chỉnh lửa để mật đặc hay loãng tùy ý mình.",
@@ -2313,8 +2313,8 @@
    "gap_sec": 0.3,
    "timeline_sec": 5.3,
    "source_clip_sec": 5.8,
-   "start": 144.6,
-   "end": 149.9,
+   "start": 144.7,
+   "end": 150.0,
    "context": {
     "before": "Bách: Lửa nhỏ thì nấu mãi không xong, nên người thợ phải canh lửa suốt.",
     "after": "Bách: Vớt bọt thì tập trước mình nói rồi. Ở Đô Lương họ còn vớt bằng vợt làm từ lưới vải màn.",
@@ -2409,8 +2409,8 @@
    "gap_sec": 0.3,
    "timeline_sec": 8.2,
    "source_clip_sec": 8.7,
-   "start": 149.9,
-   "end": 158.1,
+   "start": 150.0,
+   "end": 158.2,
    "context": {
     "before": "Lan: Có nơi thợ còn chỉnh lửa để mật đặc hay loãng tùy ý mình.",
     "after": "Lan: Em đọc thấy mía bẩn thì bọt nhiều.",
@@ -2477,8 +2477,8 @@
    "gap_sec": 0.3,
    "timeline_sec": 3.2,
    "source_clip_sec": 3.7,
-   "start": 158.1,
-   "end": 161.3,
+   "start": 158.2,
+   "end": 161.4,
    "context": {
     "before": "Bách: Vớt bọt thì tập trước mình nói rồi. Ở Đô Lương họ còn vớt bằng vợt làm từ lưới vải màn.",
     "after": "Bách: Toàn việc làm bằng mắt, bằng tay.",
@@ -2526,8 +2526,8 @@
    "gap_sec": 0.5,
    "timeline_sec": 3.3,
    "source_clip_sec": 3.6,
-   "start": 161.3,
-   "end": 164.6,
+   "start": 161.4,
+   "end": 164.7,
    "context": {
     "before": "Lan: Em đọc thấy mía bẩn thì bọt nhiều.",
     "after": "Lan: Báo kể có ông thợ làng Găng làm nghề lâu năm, vẫn dặn phải cẩn thận từ lúc chọn giống đến lúc nấu.",
@@ -2621,8 +2621,8 @@
    "gap_sec": 0.3,
    "timeline_sec": 8.8,
    "source_clip_sec": 9.3,
-   "start": 164.6,
-   "end": 173.4,
+   "start": 164.7,
+   "end": 173.5,
    "context": {
     "before": "Bách: Toàn việc làm bằng mắt, bằng tay.",
     "after": "Bách: Ở Giang Sơn Đông người ta chọn giống mía cây cứng, ít đổ, nhiều nước ngọt.",
@@ -2722,8 +2722,8 @@
    "gap_sec": 0.3,
    "timeline_sec": 6.6,
    "source_clip_sec": 7.1,
-   "start": 173.4,
-   "end": 180.0,
+   "start": 173.5,
+   "end": 180.1,
    "context": {
     "before": "Lan: Báo kể có ông thợ làng Găng làm nghề lâu năm, vẫn dặn phải cẩn thận từ lúc chọn giống đến lúc nấu.",
     "after": "Lan: Mía tốt, lửa đều, tay quen. Nghe đơn giản mà làm hoài mới thạo.",
@@ -2837,8 +2837,8 @@
    "gap_sec": 0.5,
    "timeline_sec": 7.1,
    "source_clip_sec": 7.4,
-   "start": 180.0,
-   "end": 187.1,
+   "start": 180.1,
+   "end": 187.2,
    "context": {
     "before": "Bách: Ở Giang Sơn Đông người ta chọn giống mía cây cứng, ít đổ, nhiều nước ngọt.",
     "after": "Bách: Gần đây báo còn ghi, ở xã Nghĩa Hưng vẫn còn nhiều hộ nấu mật, làm đường phên.",
@@ -2933,8 +2933,8 @@
    "gap_sec": 0.3,
    "timeline_sec": 7.3,
    "source_clip_sec": 7.8,
-   "start": 187.1,
-   "end": 194.4,
+   "start": 187.2,
+   "end": 194.5,
    "context": {
     "before": "Lan: Mía tốt, lửa đều, tay quen. Nghe đơn giản mà làm hoài mới thạo.",
     "after": "Lan: Vậy là nghề vẫn còn người theo.",
@@ -2975,8 +2975,8 @@
    "gap_sec": 0.2,
    "timeline_sec": 2.7,
    "source_clip_sec": 3.3,
-   "start": 194.4,
-   "end": 197.1,
+   "start": 194.5,
+   "end": 197.2,
    "context": {
     "before": "Bách: Gần đây báo còn ghi, ở xã Nghĩa Hưng vẫn còn nhiều hộ nấu mật, làm đường phên.",
     "after": "Bách: Báo cũng kể có em học sinh nghỉ học là phụ nhà nấu mật.",
@@ -3041,8 +3041,8 @@
    "gap_sec": 0.3,
    "timeline_sec": 5.3,
    "source_clip_sec": 5.8,
-   "start": 197.1,
-   "end": 202.4,
+   "start": 197.2,
+   "end": 202.5,
    "context": {
     "before": "Lan: Vậy là nghề vẫn còn người theo.",
     "after": "Lan: Nghề nối tiếp từ những việc nhỏ.",
@@ -3106,8 +3106,8 @@
    "gap_sec": 0.5,
    "timeline_sec": 3.0,
    "source_clip_sec": 3.3,
-   "start": 202.4,
-   "end": 205.4,
+   "start": 202.5,
+   "end": 205.5,
    "context": {
     "before": "Bách: Báo cũng kể có em học sinh nghỉ học là phụ nhà nấu mật.",
     "after": "Bách: Với anh, quý nhất là cả một xóm cùng giữ nghề mấy chục năm.",
@@ -3167,8 +3167,8 @@
    "gap_sec": 0.5,
    "timeline_sec": 5.8,
    "source_clip_sec": 6.1,
-   "start": 205.4,
-   "end": 211.2,
+   "start": 205.5,
+   "end": 211.3,
    "context": {
     "before": "Lan: Nghề nối tiếp từ những việc nhỏ.",
     "after": "Lan: Với em là sự kiên nhẫn. Không vội, không để cháy, mới có mẻ mật đẹp.",
@@ -3260,8 +3260,8 @@
    "gap_sec": 0.5,
    "timeline_sec": 8.0,
    "source_clip_sec": 8.3,
-   "start": 211.2,
-   "end": 219.2,
+   "start": 211.3,
+   "end": 219.3,
    "context": {
     "before": "Bách: Với anh, quý nhất là cả một xóm cùng giữ nghề mấy chục năm.",
     "after": "Bách: Nghề còn là nhờ những đôi tay ấy.",
@@ -3327,8 +3327,8 @@
    "gap_sec": 0.5,
    "timeline_sec": 3.4,
    "source_clip_sec": 3.7,
-   "start": 219.2,
-   "end": 222.6,
+   "start": 219.3,
+   "end": 222.7,
    "context": {
     "before": "Lan: Với em là sự kiên nhẫn. Không vội, không để cháy, mới có mẻ mật đẹp.",
     "after": "Lan: Tập sau, mình sẽ xem mật mía đi vào gian bếp của người Việt thế nào. Hẹn gặp lại các bạn!",
@@ -3382,8 +3382,8 @@
    "gap_sec": 0.0,
    "timeline_sec": 8.1,
    "source_clip_sec": 8.9,
-   "start": 222.6,
-   "end": 230.7,
+   "start": 222.7,
+   "end": 230.8,
    "context": {
     "before": "Bách: Nghề còn là nhờ những đôi tay ấy.",
     "after": "(hết tập)",
@@ -3399,12 +3399,12 @@
   "wps_estimate": 2.8,
   "lines": 41,
   "words": 564,
-  "speech_sec": 217.3,
+  "speech_sec": 217.4,
   "gap_sec": 13.4,
-  "main_timeline_sec": 230.7,
+  "main_timeline_sec": 230.8,
   "broll_sec": 123.3,
   "close_sec": 24.0,
-  "wide_sec": 83.4,
+  "wide_sec": 83.5,
   "pct": {
    "broll": 53.4,
    "close": 10.4,
@@ -3412,11 +3412,11 @@
   },
   "wide_lines": 20,
   "close_lines": 21,
-  "source_clip_sec_dialogue": 250.1,
+  "source_clip_sec_dialogue": 250.2,
   "source_clip_sec_broll": 184.8,
-  "total_with_logo_sec": 234.3,
-  "total_if_endscreen_overlays_last_10s": 234.3,
-  "total_if_endscreen_is_extra_tail": 244.3,
+  "total_with_logo_sec": 234.4,
+  "total_if_endscreen_overlays_last_10s": 234.4,
+  "total_if_endscreen_is_extra_tail": 244.4,
   "note_endscreen": "Pipeline hiện tại: màn hình kết thúc 10 giây PHỦ LÊN 10 giây cuối của video (video thu nhỏ sang trái), không kéo dài thêm. Nếu muốn 10 giây đuôi độc lập thì tổng là số 'extra_tail'."
  }
 }

@@ -22,7 +22,7 @@ VERBATIM LINE:
 
 CONVERSATION CONTEXT (for acting only. NEVER speak, show or caption these two lines):
   before: (đầu tập)
-  after: Lan: Còn mình là Lan. Chào mừng các bạn đến với tập ba của Chuyện kể từ vị ngọt quê hương.
+  after: Lan: Còn mình là Lan. Hôm nay tụi mình nói về nghề nấu mật và những bí quyết xưa của người thợ.
 
 NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation between colleagues, NOT a recital.
 - Communicative purpose: a clear friendly pivot to a new topic, lifted energy, brighter voice.
@@ -54,7 +54,7 @@ OPENING: starts already seated mid-conversation, relaxed.
 
 SCRIPT LOCK: dialogue verbatim from script entry 1.1. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
-“Còn mình là Lan. Chào mừng các bạn đến với tập ba của Chuyện kể từ vị ngọt quê hương.”
+“Còn mình là Lan. Hôm nay tụi mình nói về nghề nấu mật và những bí quyết xưa của người thợ.”
 
 CONVERSATION CONTEXT (for acting only. NEVER speak, show or caption these two lines):
   before: Bách: Chào các bạn, mình là Bách, rất vui được gặp lại.
@@ -62,8 +62,8 @@ CONVERSATION CONTEXT (for acting only. NEVER speak, show or caption these two li
 
 NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation between colleagues, NOT a recital.
 - Communicative purpose: a clear friendly pivot to a new topic, lifted energy, brighter voice.
-- Why: Lan tự giới thiệu và chào khán giả, tiếp nhịp với Bách.
-- Stressed words (lightly, not shouted): “Lan”, “tập ba”.
+- Why: Lan tự giới thiệu rồi nói thẳng chủ đề tập, tự nhiên như kể cho bạn nghe.
+- Stressed words (lightly, not shouted): “Lan”, “bí quyết xưa”.
 - Beats (guides, breathe naturally): after “mình là Lan.” a natural beat of roughly 0.35 s.
 - Pace: vừa. Natural speed for the emotion; do not rush. Optional body language, only if it comes naturally: mỉm cười, gật nhẹ khi nói tên mình.
 - EXPRESSION: a living face, not a recital: micro-expressions that follow the meaning, small nods and head movements, natural blinks, slight body shifts, voice rising and falling with emotion. Never flat, monotone, news-reading or frozen.
@@ -93,7 +93,7 @@ VERBATIM LINE:
 “Ở tập trước, mình và Lan đã đi từ cây mía đến chảo nước mía, xem nó biến thành mật thế nào.”
 
 CONVERSATION CONTEXT (for acting only. NEVER speak, show or caption these two lines):
-  before: Lan: Còn mình là Lan. Chào mừng các bạn đến với tập ba của Chuyện kể từ vị ngọt quê hương.
+  before: Lan: Còn mình là Lan. Hôm nay tụi mình nói về nghề nấu mật và những bí quyết xưa của người thợ.
   after: Lan: Em còn nhớ màu nâu cánh gián, nhưng người thợ nhìn gì để biết mật tới độ thì em chưa biết.
 
 NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation between colleagues, NOT a recital.
@@ -130,7 +130,7 @@ VERBATIM LINE:
 
 CONVERSATION CONTEXT (for acting only. NEVER speak, show or caption these two lines):
   before: Bách: Ở tập trước, mình và Lan đã đi từ cây mía đến chảo nước mía, xem nó biến thành mật thế nào.
-  after: Bách: Thì hôm nay mình đi tìm. Tập này mình kể chuyện những người nấu mật xứ Nghệ.
+  after: Bách: Thì mình đi tìm thôi. Tập này mình kể chuyện những người nấu mật xứ Nghệ.
 
 NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation between colleagues, NOT a recital.
 - Communicative purpose: a spontaneous, light reaction: thinking aloud, voice a little lower in energy and softer than an explanation, not a performed "wow".
@@ -146,7 +146,7 @@ AUDIO / VOICE: exactly ONE adult Vietnamese female voice (Lan), natural Northern
 NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
 ```
 
-## Clip 5 · 1.4 · PODCAST · 8 s
+## Clip 5 · 1.4 · PODCAST · 7 s
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
@@ -162,7 +162,7 @@ OPENING: starts already seated mid-conversation, relaxed.
 
 SCRIPT LOCK: dialogue verbatim from script entry 1.4. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
-“Thì hôm nay mình đi tìm. Tập này mình kể chuyện những người nấu mật xứ Nghệ.”
+“Thì mình đi tìm thôi. Tập này mình kể chuyện những người nấu mật xứ Nghệ.”
 
 CONVERSATION CONTEXT (for acting only. NEVER speak, show or caption these two lines):
   before: Lan: Em còn nhớ màu nâu cánh gián, nhưng người thợ nhìn gì để biết mật tới độ thì em chưa biết.
@@ -171,8 +171,8 @@ CONVERSATION CONTEXT (for acting only. NEVER speak, show or caption these two li
 NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation between colleagues, NOT a recital.
 - Communicative purpose: a clear friendly pivot to a new topic, lifted energy, brighter voice.
 - Why: Bách định hướng cả tập: con người và kinh nghiệm nghề nấu mật, không lặp quy trình Tập 2.
-- Stressed words (lightly, not shouted): “hôm nay mình đi tìm”, “những người nấu mật”.
-- Beats (guides, breathe naturally): after “mình đi tìm.” a natural beat of roughly 0.35 s.
+- Stressed words (lightly, not shouted): “đi tìm”, “những người nấu mật”.
+- Beats (guides, breathe naturally): after “đi tìm thôi.” a natural beat of roughly 0.35 s.
 - Pace: vừa. Natural speed for the emotion; do not rush. Optional body language, only if it comes naturally: hít nhẹ như ngửi khói bếp, mắt sáng lên.
 - EXPRESSION: a living face, not a recital: micro-expressions that follow the meaning, small nods and head movements, natural blinks, slight body shifts, voice rising and falling with emotion. Never flat, monotone, news-reading or frozen.
 - Start speaking within ~0.5 s; end naturally, no cut-off, no silence padding.
@@ -201,7 +201,7 @@ VERBATIM LINE:
 “Em ngửi thấy mùi khói bếp rồi đấy.”
 
 CONVERSATION CONTEXT (for acting only. NEVER speak, show or caption these two lines):
-  before: Bách: Thì hôm nay mình đi tìm. Tập này mình kể chuyện những người nấu mật xứ Nghệ.
+  before: Bách: Thì mình đi tìm thôi. Tập này mình kể chuyện những người nấu mật xứ Nghệ.
   after: Bách: Mật mía từng phổ biến khắp miền Trung. Nghệ An là một nơi còn giữ nghề.
 
 NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation between colleagues, NOT a recital.
