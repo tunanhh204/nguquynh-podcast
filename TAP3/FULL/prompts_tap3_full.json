@@ -35,10 +35,10 @@
    "speaker": "A",
    "speaker_name": "Bách",
    "speaker_gender": "male",
-   "text": "Chào các bạn, mình là Bách, rất vui được gặp lại.",
-   "spoken": "Chào các bạn, mình là Bách, rất vui được gặp lại.",
-   "words": 11,
-   "seconds": 6,
+   "text": "Chào cả nhà, lại là Bách đây ạ.",
+   "spoken": "Chào cả nhà, lại là Bách đây ạ.",
+   "words": 8,
+   "seconds": 4,
    "claim": false,
    "src": [],
    "hook": true,
@@ -47,32 +47,26 @@
    "performance": {
     "purpose": "chuyển chủ đề",
     "stress": [
-     "Bách",
-     "gặp lại"
+     "Bách"
     ],
     "pauses": [
      {
-      "after": "Chào các bạn,",
-      "mark": ",",
-      "sec": 0.22
-     },
-     {
-      "after": "mình là Bách,",
+      "after": "Chào cả nhà,",
       "mark": ",",
       "sec": 0.22
      }
     ],
-    "speech_sec_est": 4.4,
-    "source_clip_sec": 5.2,
+    "speech_sec_est": 3.1,
+    "source_clip_sec": 3.9,
     "context": {
      "before": "(đầu tập)",
-     "after": "Lan: Còn mình là Lan. Lại được ngồi trò chuyện cùng các bạn rồi.",
-     "why": "Bách mở tập bằng lời chào và tự giới thiệu, giọng ấm như gặp lại bạn cũ.",
+     "after": "Lan: Còn em là Lan. Cả nhà mình dạo này khỏe không ạ?",
+     "why": "Bách chào người xem quen, thân mật như gặp lại người nhà.",
      "read_aloud": false
     }
    },
    "filename": "line_001.mp4",
-   "prompt": "OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.\n\nREFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.\nSTUDIO / WARDROBE LOCK: Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face.\nLEFT: Bách (bach_can_canh.png): adult Vietnamese man, short neat side-parted black hair, red uniform polo with white trim and 'Ngư Quỳnh Foods' chest logo, seated on the left.\nRIGHT: Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, light lavender-purple sheer pussy-bow blouse with a soft bow at the collar, pearl buttons and puffed sleeves (NOT white, NOT blue), seated on the right.\nSPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; quay nhẹ nhìn người nói, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Bách's mouth only.\nEYE LINE: Bách looks at Lan, with brief natural glances down at sentence breaks; Lan looks at Bách. Nobody looks into the lens.\nCAMERA: natural documentary two-shot at eye level on a stable tripod with a barely perceptible slow drift; hosts relaxed, angled slightly toward each other; no shake, pan or reframing.\nOPENING: starts already seated mid-conversation, relaxed.\n\nSCRIPT LOCK: dialogue verbatim from script entry 0.1. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.\nVERBATIM LINE:\n“Chào các bạn, mình là Bách, rất vui được gặp lại.”\n\nCONVERSATION CONTEXT (for acting only. NEVER speak, show or caption these two lines):\n  before: (đầu tập)\n  after: Lan: Còn mình là Lan. Lại được ngồi trò chuyện cùng các bạn rồi.\n\nNATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation between colleagues, NOT a recital.\n- Communicative purpose: a clear friendly pivot to a new topic, lifted energy, brighter voice.\n- Why: Bách mở tập bằng lời chào và tự giới thiệu, giọng ấm như gặp lại bạn cũ.\n- Stressed words (lightly, not shouted): “Bách”, “gặp lại”.\n- Beats (guides, breathe naturally): after “Chào các bạn,” a natural beat of roughly 0.22 s; after “mình là Bách,” a natural beat of roughly 0.22 s.\n- Pace: vừa. Natural speed for the emotion; do not rush. Optional body language, only if it comes naturally: hơi nghiêng người về phía Bách, lông mày nhướn nhẹ.\n- EXPRESSION: a living face, not a recital: micro-expressions that follow the meaning, small nods and head movements, natural blinks, slight body shifts, voice rising and falling with emotion. Never flat, monotone, news-reading or frozen.\n- Start speaking within ~0.5 s; end naturally, no cut-off, no silence padding.\n\nAUDIO / VOICE: exactly ONE adult Vietnamese male voice (Bách), natural Northern Vietnamese accent, spontaneous and warm, NOT a news-anchor tone. Quiet room tone only. No music, echo or other voice.\n\nNEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time."
+   "prompt": "OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.\n\nREFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.\nSTUDIO / WARDROBE LOCK: Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face.\nLEFT: Bách (bach_can_canh.png): adult Vietnamese man, short neat side-parted black hair, red uniform polo with white trim and 'Ngư Quỳnh Foods' chest logo, seated on the left.\nRIGHT: Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, light lavender-purple sheer pussy-bow blouse with a soft bow at the collar, pearl buttons and puffed sleeves (NOT white, NOT blue), seated on the right.\nSPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; quay nhẹ nhìn người nói, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Bách's mouth only.\nEYE LINE: Bách looks at Lan, with brief natural glances down at sentence breaks; Lan looks at Bách. Nobody looks into the lens.\nCAMERA: natural documentary two-shot at eye level on a stable tripod with a barely perceptible slow drift; hosts relaxed, angled slightly toward each other; no shake, pan or reframing.\nOPENING: starts already seated mid-conversation, relaxed.\n\nSCRIPT LOCK: dialogue verbatim from script entry 0.1. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.\nVERBATIM LINE:\n“Chào cả nhà, lại là Bách đây ạ.”\n\nCONVERSATION CONTEXT (for acting only. NEVER speak, show or caption these two lines):\n  before: (đầu tập)\n  after: Lan: Còn em là Lan. Cả nhà mình dạo này khỏe không ạ?\n\nNATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation between colleagues, NOT a recital.\n- Communicative purpose: a clear friendly pivot to a new topic, lifted energy, brighter voice.\n- Why: Bách chào người xem quen, thân mật như gặp lại người nhà.\n- Stressed words (lightly, not shouted): “Bách”.\n- Beats (guides, breathe naturally): after “Chào cả nhà,” a natural beat of roughly 0.22 s.\n- Pace: vừa. Natural speed for the emotion; do not rush. Optional body language, only if it comes naturally: mỉm cười, gật nhẹ khi nói tên mình.\n- EXPRESSION: a living face, not a recital: micro-expressions that follow the meaning, small nods and head movements, natural blinks, slight body shifts, voice rising and falling with emotion. Never flat, monotone, news-reading or frozen.\n- Start speaking within ~0.5 s; end naturally, no cut-off, no silence padding.\n\nAUDIO / VOICE: exactly ONE adult Vietnamese male voice (Bách), natural Northern Vietnamese accent, spontaneous and warm, NOT a news-anchor tone. Quiet room tone only. No music, echo or other voice.\n\nNEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time."
   },
   {
    "n": 2,
@@ -84,9 +78,9 @@
    "speaker": "B",
    "speaker_name": "Lan",
    "speaker_gender": "female",
-   "text": "Còn mình là Lan. Lại được ngồi trò chuyện cùng các bạn rồi.",
-   "spoken": "Còn mình là Lan. Lại được ngồi trò chuyện cùng các bạn rồi.",
-   "words": 13,
+   "text": "Còn em là Lan. Cả nhà mình dạo này khỏe không ạ?",
+   "spoken": "Còn em là Lan. Cả nhà mình dạo này khỏe không ạ?",
+   "words": 12,
    "seconds": 6,
    "claim": false,
    "src": [],
@@ -97,26 +91,26 @@
     "purpose": "chuyển chủ đề",
     "stress": [
      "Lan",
-     "trò chuyện"
+     "khỏe không"
     ],
     "pauses": [
      {
-      "after": "mình là Lan.",
+      "after": "òn em là Lan.",
       "mark": ".",
       "sec": 0.35
      }
     ],
-    "speech_sec_est": 5.0,
-    "source_clip_sec": 5.8,
+    "speech_sec_est": 4.6,
+    "source_clip_sec": 5.4,
     "context": {
-     "before": "Bách: Chào các bạn, mình là Bách, rất vui được gặp lại.",
-     "after": "Bách: Ở tập trước, chúng ta đã cùng xem chảo nước mía trên bếp lửa biến thành mật thế nào.",
-     "why": "Lan chỉ tự giới thiệu và chào thân mật, chưa nói tới chủ đề.",
+     "before": "Bách: Chào cả nhà, lại là Bách đây ạ.",
+     "after": "Bách: Ở tập trước, chúng ta đã xem nấu nước mía thành mật rồi, em nhớ không?",
+     "why": "Lan giới thiệu mình rồi hỏi thăm người xem, vui và gần gũi.",
      "read_aloud": false
     }
    },
    "filename": "line_002.mp4",
-   "prompt": "OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.\n\nREFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.\nSTUDIO / WARDROBE LOCK: Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face.\nLEFT: Bách (bach_can_canh.png): adult Vietnamese man, short neat side-parted black hair, red uniform polo with white trim and 'Ngư Quỳnh Foods' chest logo, seated on the left.\nRIGHT: Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, light lavender-purple sheer pussy-bow blouse with a soft bow at the collar, pearl buttons and puffed sleeves (NOT white, NOT blue), seated on the right.\nSPEAKER LOCK: Lan is the ONLY person who speaks. Bách is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; quay nhẹ nhìn người nói, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Lan's mouth only.\nEYE LINE: Lan looks at Bách, with brief natural glances down at sentence breaks; Bách looks at Lan. Nobody looks into the lens.\nCAMERA: natural documentary two-shot at eye level on a stable tripod with a barely perceptible slow drift; hosts relaxed, angled slightly toward each other; no shake, pan or reframing.\nOPENING: starts already seated mid-conversation, relaxed.\n\nSCRIPT LOCK: dialogue verbatim from script entry 1.1. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.\nVERBATIM LINE:\n“Còn mình là Lan. Lại được ngồi trò chuyện cùng các bạn rồi.”\n\nCONVERSATION CONTEXT (for acting only. NEVER speak, show or caption these two lines):\n  before: Bách: Chào các bạn, mình là Bách, rất vui được gặp lại.\n  after: Bách: Ở tập trước, chúng ta đã cùng xem chảo nước mía trên bếp lửa biến thành mật thế nào.\n\nNATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation between colleagues, NOT a recital.\n- Communicative purpose: a clear friendly pivot to a new topic, lifted energy, brighter voice.\n- Why: Lan chỉ tự giới thiệu và chào thân mật, chưa nói tới chủ đề.\n- Stressed words (lightly, not shouted): “Lan”, “trò chuyện”.\n- Beats (guides, breathe naturally): after “mình là Lan.” a natural beat of roughly 0.35 s.\n- Pace: vừa. Natural speed for the emotion; do not rush. Optional body language, only if it comes naturally: mỉm cười, gật nhẹ khi nói tên mình.\n- EXPRESSION: a living face, not a recital: micro-expressions that follow the meaning, small nods and head movements, natural blinks, slight body shifts, voice rising and falling with emotion. Never flat, monotone, news-reading or frozen.\n- Start speaking within ~0.5 s; end naturally, no cut-off, no silence padding.\n\nAUDIO / VOICE: exactly ONE adult Vietnamese female voice (Lan), natural Northern Vietnamese accent, spontaneous and warm, NOT a news-anchor tone. Quiet room tone only. No music, echo or other voice.\n\nNEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time."
+   "prompt": "OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.\n\nREFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.\nSTUDIO / WARDROBE LOCK: Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face.\nLEFT: Bách (bach_can_canh.png): adult Vietnamese man, short neat side-parted black hair, red uniform polo with white trim and 'Ngư Quỳnh Foods' chest logo, seated on the left.\nRIGHT: Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, light lavender-purple sheer pussy-bow blouse with a soft bow at the collar, pearl buttons and puffed sleeves (NOT white, NOT blue), seated on the right.\nSPEAKER LOCK: Lan is the ONLY person who speaks. Bách is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; quay nhẹ nhìn người nói, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Lan's mouth only.\nEYE LINE: Lan looks at Bách, with brief natural glances down at sentence breaks; Bách looks at Lan. Nobody looks into the lens.\nCAMERA: natural documentary two-shot at eye level on a stable tripod with a barely perceptible slow drift; hosts relaxed, angled slightly toward each other; no shake, pan or reframing.\nOPENING: starts already seated mid-conversation, relaxed.\n\nSCRIPT LOCK: dialogue verbatim from script entry 1.1. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.\nVERBATIM LINE:\n“Còn em là Lan. Cả nhà mình dạo này khỏe không ạ?”\n\nCONVERSATION CONTEXT (for acting only. NEVER speak, show or caption these two lines):\n  before: Bách: Chào cả nhà, lại là Bách đây ạ.\n  after: Bách: Ở tập trước, chúng ta đã xem nấu nước mía thành mật rồi, em nhớ không?\n\nNATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation between colleagues, NOT a recital.\n- Communicative purpose: a clear friendly pivot to a new topic, lifted energy, brighter voice.\n- Why: Lan giới thiệu mình rồi hỏi thăm người xem, vui và gần gũi.\n- Stressed words (lightly, not shouted): “Lan”, “khỏe không”.\n- Beats (guides, breathe naturally): after “em là Lan.” a natural beat of roughly 0.35 s.\n- Pace: vừa. Natural speed for the emotion; do not rush. Optional body language, only if it comes naturally: mỉm cười, gật nhẹ khi nói tên mình.\n- EXPRESSION: a living face, not a recital: micro-expressions that follow the meaning, small nods and head movements, natural blinks, slight body shifts, voice rising and falling with emotion. Never flat, monotone, news-reading or frozen.\n- Start speaking within ~0.5 s; end naturally, no cut-off, no silence padding.\n\nAUDIO / VOICE: exactly ONE adult Vietnamese female voice (Lan), natural Northern Vietnamese accent, spontaneous and warm, NOT a news-anchor tone. Quiet room tone only. No music, echo or other voice.\n\nNEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time."
   },
   {
    "n": 3,
@@ -128,39 +122,44 @@
    "speaker": "A",
    "speaker_name": "Bách",
    "speaker_gender": "male",
-   "text": "Ở tập trước, chúng ta đã cùng xem chảo nước mía trên bếp lửa biến thành mật thế nào.",
-   "spoken": "Ở tập trước, chúng ta đã cùng xem chảo nước mía trên bếp lửa biến thành mật thế nào.",
-   "words": 19,
-   "seconds": 8,
+   "text": "Ở tập trước, chúng ta đã xem nấu nước mía thành mật rồi, em nhớ không?",
+   "spoken": "Ở tập trước, chúng ta đã xem nấu nước mía thành mật rồi, em nhớ không?",
+   "words": 16,
+   "seconds": 7,
    "claim": false,
    "src": [],
    "hook": false,
    "outro": false,
    "gaze": "partner",
    "performance": {
-    "purpose": "kể chuyện",
+    "purpose": "tò mò",
     "stress": [
      "tập trước",
-     "biến thành mật"
+     "nhớ không"
     ],
     "pauses": [
      {
       "after": "Ở tập trước,",
       "mark": ",",
-      "sec": 0.3
+      "sec": 0.22
+     },
+     {
+      "after": "hành mật rồi,",
+      "mark": ",",
+      "sec": 0.22
      }
     ],
-    "speech_sec_est": 7.1,
-    "source_clip_sec": 7.9,
+    "speech_sec_est": 6.2,
+    "source_clip_sec": 7.0,
     "context": {
-     "before": "Lan: Còn mình là Lan. Lại được ngồi trò chuyện cùng các bạn rồi.",
-     "after": "Lan: Em còn nhớ màu nâu cánh gián, nhưng người thợ nhìn gì để biết mật tới độ thì em chưa biết.",
-     "why": "Bách nhắc lại nội dung Tập 2 để nối mạch, kể thong thả.",
+     "before": "Lan: Còn em là Lan. Cả nhà mình dạo này khỏe không ạ?",
+     "after": "Lan: Nhớ chứ anh. Nhưng em vẫn thắc mắc, sao người thợ biết lúc nào thì mật được?",
+     "why": "Bách quay sang gợi lại Tập 2 với Lan, hỏi thật chứ không đọc tóm tắt.",
      "read_aloud": false
     }
    },
    "filename": "line_003.mp4",
-   "prompt": "OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.\n\nREFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.\nSTUDIO / WARDROBE LOCK: Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face.\nLEFT: Bách (bach_can_canh.png): adult Vietnamese man, short neat side-parted black hair, red uniform polo with white trim and 'Ngư Quỳnh Foods' chest logo, seated on the left.\nRIGHT: Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, light lavender-purple sheer pussy-bow blouse with a soft bow at the collar, pearl buttons and puffed sleeves (NOT white, NOT blue), seated on the right.\nSPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, gật đầu nhẹ một lần, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Bách's mouth only.\nEYE LINE: Bách looks at Lan, with brief natural glances down at sentence breaks; Lan looks at Bách. Nobody looks into the lens.\nCAMERA: natural documentary two-shot at eye level on a stable tripod with a barely perceptible slow drift; hosts relaxed, angled slightly toward each other; no shake, pan or reframing.\nOPENING: starts already seated mid-conversation, relaxed.\n\nSCRIPT LOCK: dialogue verbatim from script entry 1.2. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.\nVERBATIM LINE:\n“Ở tập trước, chúng ta đã cùng xem chảo nước mía trên bếp lửa biến thành mật thế nào.”\n\nCONVERSATION CONTEXT (for acting only. NEVER speak, show or caption these two lines):\n  before: Lan: Còn mình là Lan. Lại được ngồi trò chuyện cùng các bạn rồi.\n  after: Lan: Em còn nhớ màu nâu cánh gián, nhưng người thợ nhìn gì để biết mật tới độ thì em chưa biết.\n\nNATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation between colleagues, NOT a recital.\n- Communicative purpose: telling something they read or heard: relaxed storytelling rhythm, gentle emphasis on the surprising detail.\n- Why: Bách nhắc lại nội dung Tập 2 để nối mạch, kể thong thả.\n- Stressed words (lightly, not shouted): “tập trước”, “biến thành mật”.\n- Beats (guides, breathe naturally): after “Ở tập trước,” a natural beat of roughly 0.3 s.\n- Pace: vừa. Natural speed for the emotion; do not rush. Optional body language, only if it comes naturally: mỉm cười, lắc đầu nhẹ khi nói chưa trả lời được.\n- EXPRESSION: a living face, not a recital: micro-expressions that follow the meaning, small nods and head movements, natural blinks, slight body shifts, voice rising and falling with emotion. Never flat, monotone, news-reading or frozen.\n- Start speaking within ~0.5 s; end naturally, no cut-off, no silence padding.\n\nAUDIO / VOICE: exactly ONE adult Vietnamese male voice (Bách), natural Northern Vietnamese accent, spontaneous and warm, NOT a news-anchor tone. Quiet room tone only. No music, echo or other voice.\n\nNEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time."
+   "prompt": "OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.\n\nREFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.\nSTUDIO / WARDROBE LOCK: Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face.\nLEFT: Bách (bach_can_canh.png): adult Vietnamese man, short neat side-parted black hair, red uniform polo with white trim and 'Ngư Quỳnh Foods' chest logo, seated on the left.\nRIGHT: Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, light lavender-purple sheer pussy-bow blouse with a soft bow at the collar, pearl buttons and puffed sleeves (NOT white, NOT blue), seated on the right.\nSPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, gật đầu nhẹ một lần, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Bách's mouth only.\nEYE LINE: Bách looks at Lan, with brief natural glances down at sentence breaks; Lan looks at Bách. Nobody looks into the lens.\nCAMERA: natural documentary two-shot at eye level on a stable tripod with a barely perceptible slow drift; hosts relaxed, angled slightly toward each other; no shake, pan or reframing.\nOPENING: starts already seated mid-conversation, relaxed.\n\nSCRIPT LOCK: dialogue verbatim from script entry 1.2. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.\nVERBATIM LINE:\n“Ở tập trước, chúng ta đã xem nấu nước mía thành mật rồi, em nhớ không?”\n\nCONVERSATION CONTEXT (for acting only. NEVER speak, show or caption these two lines):\n  before: Lan: Còn em là Lan. Cả nhà mình dạo này khỏe không ạ?\n  after: Lan: Nhớ chứ anh. Nhưng em vẫn thắc mắc, sao người thợ biết lúc nào thì mật được?\n\nNATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation between colleagues, NOT a recital.\n- Communicative purpose: genuinely curious: asks a real question and truly wants the partner's answer; slight natural rise at the end of the question; eyebrows lightly raised.\n- Why: Bách quay sang gợi lại Tập 2 với Lan, hỏi thật chứ không đọc tóm tắt.\n- Stressed words (lightly, not shouted): “tập trước”, “nhớ không”.\n- Beats (guides, breathe naturally): after “Ở tập trước,” a natural beat of roughly 0.22 s; after “mật rồi,” a natural beat of roughly 0.22 s.\n- Pace: vừa. Natural speed for the emotion; do not rush. No required gesture; stillness is fine.\n- EXPRESSION: a living face, not a recital: micro-expressions that follow the meaning, small nods and head movements, natural blinks, slight body shifts, voice rising and falling with emotion. Never flat, monotone, news-reading or frozen.\n- Start speaking within ~0.5 s; end naturally, no cut-off, no silence padding.\n\nAUDIO / VOICE: exactly ONE adult Vietnamese male voice (Bách), natural Northern Vietnamese accent, spontaneous and warm, NOT a news-anchor tone. Quiet room tone only. No music, echo or other voice.\n\nNEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time."
   },
   {
    "n": 4,
@@ -172,10 +171,10 @@
    "speaker": "B",
    "speaker_name": "Lan",
    "speaker_gender": "female",
-   "text": "Em còn nhớ màu nâu cánh gián, nhưng người thợ nhìn gì để biết mật tới độ thì em chưa biết.",
-   "spoken": "Em còn nhớ màu nâu cánh gián, nhưng người thợ nhìn gì để biết mật tới độ thì em chưa biết.",
-   "words": 21,
-   "seconds": 9,
+   "text": "Nhớ chứ anh. Nhưng em vẫn thắc mắc, sao người thợ biết lúc nào thì mật được?",
+   "spoken": "Nhớ chứ anh. Nhưng em vẫn thắc mắc, sao người thợ biết lúc nào thì mật được?",
+   "words": 17,
+   "seconds": 8,
    "claim": false,
    "src": [],
    "hook": false,
@@ -184,27 +183,32 @@
    "performance": {
     "purpose": "phản ứng",
     "stress": [
-     "màu nâu cánh gián",
-     "chưa biết"
+     "Nhớ chứ",
+     "lúc nào"
     ],
     "pauses": [
      {
-      "after": "âu cánh gián,",
+      "after": "Nhớ chứ anh.",
+      "mark": ".",
+      "sec": 0.25
+     },
+     {
+      "after": "vẫn thắc mắc,",
       "mark": ",",
       "sec": 0.18
      }
     ],
-    "speech_sec_est": 7.7,
-    "source_clip_sec": 8.5,
+    "speech_sec_est": 6.5,
+    "source_clip_sec": 7.3,
     "context": {
-     "before": "Bách: Ở tập trước, chúng ta đã cùng xem chảo nước mía trên bếp lửa biến thành mật thế nào.",
-     "after": "Bách: Vậy hôm nay mình đi tìm câu trả lời, từ chính những người nấu mật xứ Nghệ.",
-     "why": "Lan nhớ chi tiết Tập 2 rồi nói điều mình còn chưa biết, hơi bối rối vui.",
+     "before": "Bách: Ở tập trước, chúng ta đã xem nấu nước mía thành mật rồi, em nhớ không?",
+     "after": "Bách: Anh cũng thắc mắc y như em. Thế nên hôm nay, mình nói chuyện nghề nấu mật xứ Nghệ nhé.",
+     "why": "Lan đáp ngay rồi nói điều còn thắc mắc từ cuối Tập 2.",
      "read_aloud": false
     }
    },
    "filename": "line_004.mp4",
-   "prompt": "OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.\n\nREFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.\nSTUDIO / WARDROBE LOCK: Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face.\nLEFT: Bách (bach_can_canh.png): adult Vietnamese man, short neat side-parted black hair, red uniform polo with white trim and 'Ngư Quỳnh Foods' chest logo, seated on the left.\nRIGHT: Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, light lavender-purple sheer pussy-bow blouse with a soft bow at the collar, pearl buttons and puffed sleeves (NOT white, NOT blue), seated on the right.\nSPEAKER LOCK: Lan is the ONLY person who speaks. Bách is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; quay nhẹ nhìn người nói, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Lan's mouth only.\nEYE LINE: Lan looks at Bách, with brief natural glances down at sentence breaks; Bách looks at Lan. Nobody looks into the lens.\nCAMERA: natural documentary two-shot at eye level on a stable tripod with a barely perceptible slow drift; hosts relaxed, angled slightly toward each other; no shake, pan or reframing.\nOPENING: starts already seated mid-conversation, relaxed.\n\nSCRIPT LOCK: dialogue verbatim from script entry 1.3. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.\nVERBATIM LINE:\n“Em còn nhớ màu nâu cánh gián, nhưng người thợ nhìn gì để biết mật tới độ thì em chưa biết.”\n\nCONVERSATION CONTEXT (for acting only. NEVER speak, show or caption these two lines):\n  before: Bách: Ở tập trước, chúng ta đã cùng xem chảo nước mía trên bếp lửa biến thành mật thế nào.\n  after: Bách: Vậy hôm nay mình đi tìm câu trả lời, từ chính những người nấu mật xứ Nghệ.\n\nNATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation between colleagues, NOT a recital.\n- Communicative purpose: a spontaneous, light reaction: thinking aloud, voice a little lower in energy and softer than an explanation, not a performed \"wow\".\n- Why: Lan nhớ chi tiết Tập 2 rồi nói điều mình còn chưa biết, hơi bối rối vui.\n- Stressed words (lightly, not shouted): “màu nâu cánh gián”, “chưa biết”.\n- Beats (guides, breathe naturally): after “cánh gián,” a natural beat of roughly 0.18 s.\n- Pace: vừa. Natural speed for the emotion; do not rush. Optional body language, only if it comes naturally: mỉm cười, lắc đầu nhẹ khi nói chưa biết.\n- EXPRESSION: a living face, not a recital: micro-expressions that follow the meaning, small nods and head movements, natural blinks, slight body shifts, voice rising and falling with emotion. Never flat, monotone, news-reading or frozen.\n- Start speaking within ~0.5 s; end naturally, no cut-off, no silence padding.\n\nAUDIO / VOICE: exactly ONE adult Vietnamese female voice (Lan), natural Northern Vietnamese accent, spontaneous and warm, NOT a news-anchor tone. Quiet room tone only. No music, echo or other voice.\n\nNEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time."
+   "prompt": "OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.\n\nREFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.\nSTUDIO / WARDROBE LOCK: Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face.\nLEFT: Bách (bach_can_canh.png): adult Vietnamese man, short neat side-parted black hair, red uniform polo with white trim and 'Ngư Quỳnh Foods' chest logo, seated on the left.\nRIGHT: Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, light lavender-purple sheer pussy-bow blouse with a soft bow at the collar, pearl buttons and puffed sleeves (NOT white, NOT blue), seated on the right.\nSPEAKER LOCK: Lan is the ONLY person who speaks. Bách is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; quay nhẹ nhìn người nói, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Lan's mouth only.\nEYE LINE: Lan looks at Bách, with brief natural glances down at sentence breaks; Bách looks at Lan. Nobody looks into the lens.\nCAMERA: natural documentary two-shot at eye level on a stable tripod with a barely perceptible slow drift; hosts relaxed, angled slightly toward each other; no shake, pan or reframing.\nOPENING: starts already seated mid-conversation, relaxed.\n\nSCRIPT LOCK: dialogue verbatim from script entry 1.3. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.\nVERBATIM LINE:\n“Nhớ chứ anh. Nhưng em vẫn thắc mắc, sao người thợ biết lúc nào thì mật được?”\n\nCONVERSATION CONTEXT (for acting only. NEVER speak, show or caption these two lines):\n  before: Bách: Ở tập trước, chúng ta đã xem nấu nước mía thành mật rồi, em nhớ không?\n  after: Bách: Anh cũng thắc mắc y như em. Thế nên hôm nay, mình nói chuyện nghề nấu mật xứ Nghệ nhé.\n\nNATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation between colleagues, NOT a recital.\n- Communicative purpose: a spontaneous, light reaction: thinking aloud, voice a little lower in energy and softer than an explanation, not a performed \"wow\".\n- Why: Lan đáp ngay rồi nói điều còn thắc mắc từ cuối Tập 2.\n- Stressed words (lightly, not shouted): “Nhớ chứ”, “lúc nào”.\n- Beats (guides, breathe naturally): after “Nhớ chứ anh.” a natural beat of roughly 0.25 s; after “vẫn thắc mắc,” a natural beat of roughly 0.18 s.\n- Pace: vừa. Natural speed for the emotion; do not rush. Optional body language, only if it comes naturally: gật nhanh, rồi hơi nghiêng đầu khi hỏi.\n- EXPRESSION: a living face, not a recital: micro-expressions that follow the meaning, small nods and head movements, natural blinks, slight body shifts, voice rising and falling with emotion. Never flat, monotone, news-reading or frozen.\n- Start speaking within ~0.5 s; end naturally, no cut-off, no silence padding.\n\nAUDIO / VOICE: exactly ONE adult Vietnamese female voice (Lan), natural Northern Vietnamese accent, spontaneous and warm, NOT a news-anchor tone. Quiet room tone only. No music, echo or other voice.\n\nNEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time."
   },
   {
    "n": 5,
@@ -216,10 +220,10 @@
    "speaker": "A",
    "speaker_name": "Bách",
    "speaker_gender": "male",
-   "text": "Vậy hôm nay mình đi tìm câu trả lời, từ chính những người nấu mật xứ Nghệ.",
-   "spoken": "Vậy hôm nay mình đi tìm câu trả lời, từ chính những người nấu mật xứ Nghệ.",
-   "words": 17,
-   "seconds": 8,
+   "text": "Anh cũng thắc mắc y như em. Thế nên hôm nay, mình nói chuyện nghề nấu mật xứ Nghệ nhé.",
+   "spoken": "Anh cũng thắc mắc y như em. Thế nên hôm nay, mình nói chuyện nghề nấu mật xứ Nghệ nhé.",
+   "words": 20,
+   "seconds": 9,
    "claim": false,
    "src": [],
    "hook": false,
@@ -228,27 +232,32 @@
    "performance": {
     "purpose": "chuyển chủ đề",
     "stress": [
-     "câu trả lời",
-     "những người nấu mật"
+     "y như em",
+     "nghề nấu mật"
     ],
     "pauses": [
      {
-      "after": "câu trả lời,",
+      "after": "mắc y như em.",
+      "mark": ".",
+      "sec": 0.35
+     },
+     {
+      "after": "nên hôm nay,",
       "mark": ",",
       "sec": 0.22
      }
     ],
-    "speech_sec_est": 6.3,
-    "source_clip_sec": 7.1,
+    "speech_sec_est": 7.7,
+    "source_clip_sec": 8.5,
     "context": {
-     "before": "Lan: Em còn nhớ màu nâu cánh gián, nhưng người thợ nhìn gì để biết mật tới độ thì em chưa biết.",
-     "after": "Lan: Em ngửi thấy mùi khói bếp rồi đấy.",
-     "why": "Bách định hướng cả tập: con người và kinh nghiệm nghề nấu mật, không lặp quy trình Tập 2.",
+     "before": "Lan: Nhớ chứ anh. Nhưng em vẫn thắc mắc, sao người thợ biết lúc nào thì mật được?",
+     "after": "Lan: Vâng, em hóng từ tập trước tới giờ đấy.",
+     "why": "Bách đồng tình rồi rủ Lan vào chủ đề, nhẹ nhàng.",
      "read_aloud": false
     }
    },
    "filename": "line_005.mp4",
-   "prompt": "OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.\n\nREFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.\nSTUDIO / WARDROBE LOCK: Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face.\nLEFT: Bách (bach_can_canh.png): adult Vietnamese man, short neat side-parted black hair, red uniform polo with white trim and 'Ngư Quỳnh Foods' chest logo, seated on the left.\nRIGHT: Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, light lavender-purple sheer pussy-bow blouse with a soft bow at the collar, pearl buttons and puffed sleeves (NOT white, NOT blue), seated on the right.\nSPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; quay nhẹ nhìn người nói, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Bách's mouth only.\nEYE LINE: Bách looks at Lan, with brief natural glances down at sentence breaks; Lan looks at Bách. Nobody looks into the lens.\nCAMERA: natural documentary two-shot at eye level on a stable tripod with a barely perceptible slow drift; hosts relaxed, angled slightly toward each other; no shake, pan or reframing.\nOPENING: starts already seated mid-conversation, relaxed.\n\nSCRIPT LOCK: dialogue verbatim from script entry 1.4. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.\nVERBATIM LINE:\n“Vậy hôm nay mình đi tìm câu trả lời, từ chính những người nấu mật xứ Nghệ.”\n\nCONVERSATION CONTEXT (for acting only. NEVER speak, show or caption these two lines):\n  before: Lan: Em còn nhớ màu nâu cánh gián, nhưng người thợ nhìn gì để biết mật tới độ thì em chưa biết.\n  after: Lan: Em ngửi thấy mùi khói bếp rồi đấy.\n\nNATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation between colleagues, NOT a recital.\n- Communicative purpose: a clear friendly pivot to a new topic, lifted energy, brighter voice.\n- Why: Bách định hướng cả tập: con người và kinh nghiệm nghề nấu mật, không lặp quy trình Tập 2.\n- Stressed words (lightly, not shouted): “câu trả lời”, “những người nấu mật”.\n- Beats (guides, breathe naturally): after “câu trả lời,” a natural beat of roughly 0.22 s.\n- Pace: vừa. Natural speed for the emotion; do not rush. Optional body language, only if it comes naturally: hít nhẹ như ngửi khói bếp, mắt sáng lên.\n- EXPRESSION: a living face, not a recital: micro-expressions that follow the meaning, small nods and head movements, natural blinks, slight body shifts, voice rising and falling with emotion. Never flat, monotone, news-reading or frozen.\n- Start speaking within ~0.5 s; end naturally, no cut-off, no silence padding.\n\nAUDIO / VOICE: exactly ONE adult Vietnamese male voice (Bách), natural Northern Vietnamese accent, spontaneous and warm, NOT a news-anchor tone. Quiet room tone only. No music, echo or other voice.\n\nNEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time."
+   "prompt": "OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.\n\nREFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.\nSTUDIO / WARDROBE LOCK: Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face.\nLEFT: Bách (bach_can_canh.png): adult Vietnamese man, short neat side-parted black hair, red uniform polo with white trim and 'Ngư Quỳnh Foods' chest logo, seated on the left.\nRIGHT: Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, light lavender-purple sheer pussy-bow blouse with a soft bow at the collar, pearl buttons and puffed sleeves (NOT white, NOT blue), seated on the right.\nSPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; quay nhẹ nhìn người nói, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Bách's mouth only.\nEYE LINE: Bách looks at Lan, with brief natural glances down at sentence breaks; Lan looks at Bách. Nobody looks into the lens.\nCAMERA: natural documentary two-shot at eye level on a stable tripod with a barely perceptible slow drift; hosts relaxed, angled slightly toward each other; no shake, pan or reframing.\nOPENING: starts already seated mid-conversation, relaxed.\n\nSCRIPT LOCK: dialogue verbatim from script entry 1.4. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.\nVERBATIM LINE:\n“Anh cũng thắc mắc y như em. Thế nên hôm nay, mình nói chuyện nghề nấu mật xứ Nghệ nhé.”\n\nCONVERSATION CONTEXT (for acting only. NEVER speak, show or caption these two lines):\n  before: Lan: Nhớ chứ anh. Nhưng em vẫn thắc mắc, sao người thợ biết lúc nào thì mật được?\n  after: Lan: Vâng, em hóng từ tập trước tới giờ đấy.\n\nNATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation between colleagues, NOT a recital.\n- Communicative purpose: a clear friendly pivot to a new topic, lifted energy, brighter voice.\n- Why: Bách đồng tình rồi rủ Lan vào chủ đề, nhẹ nhàng.\n- Stressed words (lightly, not shouted): “y như em”, “nghề nấu mật”.\n- Beats (guides, breathe naturally): after “mắc y như em.” a natural beat of roughly 0.35 s; after “nên hôm nay,” a natural beat of roughly 0.22 s.\n- Pace: vừa. Natural speed for the emotion; do not rush. No required gesture; stillness is fine.\n- EXPRESSION: a living face, not a recital: micro-expressions that follow the meaning, small nods and head movements, natural blinks, slight body shifts, voice rising and falling with emotion. Never flat, monotone, news-reading or frozen.\n- Start speaking within ~0.5 s; end naturally, no cut-off, no silence padding.\n\nAUDIO / VOICE: exactly ONE adult Vietnamese male voice (Bách), natural Northern Vietnamese accent, spontaneous and warm, NOT a news-anchor tone. Quiet room tone only. No music, echo or other voice.\n\nNEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time."
   },
   {
    "n": 6,
@@ -260,10 +269,10 @@
    "speaker": "B",
    "speaker_name": "Lan",
    "speaker_gender": "female",
-   "text": "Em ngửi thấy mùi khói bếp rồi đấy.",
-   "spoken": "Em ngửi thấy mùi khói bếp rồi đấy.",
-   "words": 8,
-   "seconds": 4,
+   "text": "Vâng, em hóng từ tập trước tới giờ đấy.",
+   "spoken": "Vâng, em hóng từ tập trước tới giờ đấy.",
+   "words": 9,
+   "seconds": 5,
    "claim": false,
    "src": [],
    "hook": false,
@@ -272,20 +281,26 @@
    "performance": {
     "purpose": "phản ứng",
     "stress": [
-     "mùi khói bếp"
+     "hóng"
     ],
-    "pauses": [],
-    "speech_sec_est": 2.9,
-    "source_clip_sec": 3.7,
+    "pauses": [
+     {
+      "after": "Vâng,",
+      "mark": ",",
+      "sec": 0.18
+     }
+    ],
+    "speech_sec_est": 3.4,
+    "source_clip_sec": 4.2,
     "context": {
-     "before": "Bách: Vậy hôm nay mình đi tìm câu trả lời, từ chính những người nấu mật xứ Nghệ.",
+     "before": "Bách: Anh cũng thắc mắc y như em. Thế nên hôm nay, mình nói chuyện nghề nấu mật xứ Nghệ nhé.",
      "after": "Bách: Mật mía từng phổ biến khắp miền Trung. Nghệ An là một nơi còn giữ nghề.",
-     "why": "Lan tưởng tượng không khí lò mật khi nghe \"người nấu mật\".",
+     "why": "Lan hào hứng thật, đùa nhẹ với Bách.",
      "read_aloud": false
     }
    },
    "filename": "line_006.mp4",
-   "prompt": "OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.\n\nREFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.\nSTUDIO / WARDROBE LOCK: Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face.\nLEFT: Bách (bach_can_canh.png): adult Vietnamese man, short neat side-parted black hair, red uniform polo with white trim and 'Ngư Quỳnh Foods' chest logo, seated on the left.\nRIGHT: Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, light lavender-purple sheer pussy-bow blouse with a soft bow at the collar, pearl buttons and puffed sleeves (NOT white, NOT blue), seated on the right.\nSPEAKER LOCK: Lan is the ONLY person who speaks. Bách is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; quay nhẹ nhìn người nói, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Lan's mouth only.\nEYE LINE: Lan looks at Bách, with brief natural glances down at sentence breaks; Bách looks at Lan. Nobody looks into the lens.\nCAMERA: natural documentary two-shot at eye level on a stable tripod with a barely perceptible slow drift; hosts relaxed, angled slightly toward each other; no shake, pan or reframing.\nOPENING: starts already seated mid-conversation, relaxed.\n\nSCRIPT LOCK: dialogue verbatim from script entry 1.5. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.\nVERBATIM LINE:\n“Em ngửi thấy mùi khói bếp rồi đấy.”\n\nCONVERSATION CONTEXT (for acting only. NEVER speak, show or caption these two lines):\n  before: Bách: Vậy hôm nay mình đi tìm câu trả lời, từ chính những người nấu mật xứ Nghệ.\n  after: Bách: Mật mía từng phổ biến khắp miền Trung. Nghệ An là một nơi còn giữ nghề.\n\nNATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation between colleagues, NOT a recital.\n- Communicative purpose: a spontaneous, light reaction: thinking aloud, voice a little lower in energy and softer than an explanation, not a performed \"wow\".\n- Why: Lan tưởng tượng không khí lò mật khi nghe \"người nấu mật\".\n- Stressed words (lightly, not shouted): “mùi khói bếp”.\n- Beats (guides, breathe naturally): no special pauses.\n- Pace: nhanh vừa. Natural speed for the emotion; do not rush. No required gesture; stillness is fine.\n- EXPRESSION: a living face, not a recital: micro-expressions that follow the meaning, small nods and head movements, natural blinks, slight body shifts, voice rising and falling with emotion. Never flat, monotone, news-reading or frozen.\n- Start speaking within ~0.5 s; end naturally, no cut-off, no silence padding.\n\nAUDIO / VOICE: exactly ONE adult Vietnamese female voice (Lan), natural Northern Vietnamese accent, spontaneous and warm, NOT a news-anchor tone. Quiet room tone only. No music, echo or other voice.\n\nNEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time."
+   "prompt": "OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.\n\nREFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.\nSTUDIO / WARDROBE LOCK: Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face.\nLEFT: Bách (bach_can_canh.png): adult Vietnamese man, short neat side-parted black hair, red uniform polo with white trim and 'Ngư Quỳnh Foods' chest logo, seated on the left.\nRIGHT: Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, light lavender-purple sheer pussy-bow blouse with a soft bow at the collar, pearl buttons and puffed sleeves (NOT white, NOT blue), seated on the right.\nSPEAKER LOCK: Lan is the ONLY person who speaks. Bách is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; quay nhẹ nhìn người nói, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Lan's mouth only.\nEYE LINE: Lan looks at Bách, with brief natural glances down at sentence breaks; Bách looks at Lan. Nobody looks into the lens.\nCAMERA: natural documentary two-shot at eye level on a stable tripod with a barely perceptible slow drift; hosts relaxed, angled slightly toward each other; no shake, pan or reframing.\nOPENING: starts already seated mid-conversation, relaxed.\n\nSCRIPT LOCK: dialogue verbatim from script entry 1.5. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.\nVERBATIM LINE:\n“Vâng, em hóng từ tập trước tới giờ đấy.”\n\nCONVERSATION CONTEXT (for acting only. NEVER speak, show or caption these two lines):\n  before: Bách: Anh cũng thắc mắc y như em. Thế nên hôm nay, mình nói chuyện nghề nấu mật xứ Nghệ nhé.\n  after: Bách: Mật mía từng phổ biến khắp miền Trung. Nghệ An là một nơi còn giữ nghề.\n\nNATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation between colleagues, NOT a recital.\n- Communicative purpose: a spontaneous, light reaction: thinking aloud, voice a little lower in energy and softer than an explanation, not a performed \"wow\".\n- Why: Lan hào hứng thật, đùa nhẹ với Bách.\n- Stressed words (lightly, not shouted): “hóng”.\n- Beats (guides, breathe naturally): after “Vâng,” a natural beat of roughly 0.18 s.\n- Pace: vừa. Natural speed for the emotion; do not rush. Optional body language, only if it comes naturally: cười nhẹ.\n- EXPRESSION: a living face, not a recital: micro-expressions that follow the meaning, small nods and head movements, natural blinks, slight body shifts, voice rising and falling with emotion. Never flat, monotone, news-reading or frozen.\n- Start speaking within ~0.5 s; end naturally, no cut-off, no silence padding.\n\nAUDIO / VOICE: exactly ONE adult Vietnamese female voice (Lan), natural Northern Vietnamese accent, spontaneous and warm, NOT a news-anchor tone. Quiet room tone only. No music, echo or other voice.\n\nNEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time."
   },
   {
    "n": 7,
@@ -324,14 +339,14 @@
     "speech_sec_est": 6.1,
     "source_clip_sec": 6.9,
     "context": {
-     "before": "Lan: Em ngửi thấy mùi khói bếp rồi đấy.",
+     "before": "Lan: Vâng, em hóng từ tập trước tới giờ đấy.",
      "after": "Lan: Báo từng ghi ở Giang Sơn Đông, Đô Lương, có cả trăm hộ cùng nấu mật.",
      "why": "Bách đặt bối cảnh vùng trước khi vào chi tiết.",
      "read_aloud": false
     }
    },
    "filename": "line_007.mp4",
-   "prompt": "OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.\n\nREFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.\nSTUDIO / WARDROBE LOCK: Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face.\nLEFT: Bách (bach_can_canh.png): adult Vietnamese man, short neat side-parted black hair, red uniform polo with white trim and 'Ngư Quỳnh Foods' chest logo, seated on the left.\nRIGHT: Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, light lavender-purple sheer pussy-bow blouse with a soft bow at the collar, pearl buttons and puffed sleeves (NOT white, NOT blue), seated on the right.\nSPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, gật đầu nhẹ một lần, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Bách's mouth only.\nEYE LINE: Bách looks at Lan, with brief natural glances down at sentence breaks; Lan looks at Bách. Nobody looks into the lens.\nCAMERA: natural documentary two-shot at eye level on a stable tripod with a barely perceptible slow drift; hosts relaxed, angled slightly toward each other; no shake, pan or reframing.\nOPENING: starts already seated mid-conversation, relaxed.\n\nSCRIPT LOCK: dialogue verbatim from script entry 2.1. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.\nVERBATIM LINE:\n“Mật mía từng phổ biến khắp miền Trung. Nghệ An là một nơi còn giữ nghề.”\n\nCONVERSATION CONTEXT (for acting only. NEVER speak, show or caption these two lines):\n  before: Lan: Em ngửi thấy mùi khói bếp rồi đấy.\n  after: Lan: Báo từng ghi ở Giang Sơn Đông, Đô Lương, có cả trăm hộ cùng nấu mật.\n\nNATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation between colleagues, NOT a recital.\n- Communicative purpose: telling something they read or heard: relaxed storytelling rhythm, gentle emphasis on the surprising detail.\n- Why: Bách đặt bối cảnh vùng trước khi vào chi tiết.\n- Stressed words (lightly, not shouted): “khắp miền Trung”, “còn giữ nghề”.\n- Beats (guides, breathe naturally): after “miền Trung.” a natural beat of roughly 0.42 s.\n- Pace: vừa. Natural speed for the emotion; do not rush. No required gesture; stillness is fine.\n- EXPRESSION: a living face, not a recital: micro-expressions that follow the meaning, small nods and head movements, natural blinks, slight body shifts, voice rising and falling with emotion. Never flat, monotone, news-reading or frozen.\n- Start speaking within ~0.5 s; end naturally, no cut-off, no silence padding.\n\nAUDIO / VOICE: exactly ONE adult Vietnamese male voice (Bách), natural Northern Vietnamese accent, spontaneous and warm, NOT a news-anchor tone. Quiet room tone only. No music, echo or other voice.\n\nNEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time."
+   "prompt": "OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.\n\nREFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.\nSTUDIO / WARDROBE LOCK: Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face.\nLEFT: Bách (bach_can_canh.png): adult Vietnamese man, short neat side-parted black hair, red uniform polo with white trim and 'Ngư Quỳnh Foods' chest logo, seated on the left.\nRIGHT: Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, light lavender-purple sheer pussy-bow blouse with a soft bow at the collar, pearl buttons and puffed sleeves (NOT white, NOT blue), seated on the right.\nSPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, gật đầu nhẹ một lần, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Bách's mouth only.\nEYE LINE: Bách looks at Lan, with brief natural glances down at sentence breaks; Lan looks at Bách. Nobody looks into the lens.\nCAMERA: natural documentary two-shot at eye level on a stable tripod with a barely perceptible slow drift; hosts relaxed, angled slightly toward each other; no shake, pan or reframing.\nOPENING: starts already seated mid-conversation, relaxed.\n\nSCRIPT LOCK: dialogue verbatim from script entry 2.1. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.\nVERBATIM LINE:\n“Mật mía từng phổ biến khắp miền Trung. Nghệ An là một nơi còn giữ nghề.”\n\nCONVERSATION CONTEXT (for acting only. NEVER speak, show or caption these two lines):\n  before: Lan: Vâng, em hóng từ tập trước tới giờ đấy.\n  after: Lan: Báo từng ghi ở Giang Sơn Đông, Đô Lương, có cả trăm hộ cùng nấu mật.\n\nNATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation between colleagues, NOT a recital.\n- Communicative purpose: telling something they read or heard: relaxed storytelling rhythm, gentle emphasis on the surprising detail.\n- Why: Bách đặt bối cảnh vùng trước khi vào chi tiết.\n- Stressed words (lightly, not shouted): “khắp miền Trung”, “còn giữ nghề”.\n- Beats (guides, breathe naturally): after “miền Trung.” a natural beat of roughly 0.42 s.\n- Pace: vừa. Natural speed for the emotion; do not rush. No required gesture; stillness is fine.\n- EXPRESSION: a living face, not a recital: micro-expressions that follow the meaning, small nods and head movements, natural blinks, slight body shifts, voice rising and falling with emotion. Never flat, monotone, news-reading or frozen.\n- Start speaking within ~0.5 s; end naturally, no cut-off, no silence padding.\n\nAUDIO / VOICE: exactly ONE adult Vietnamese male voice (Bách), natural Northern Vietnamese accent, spontaneous and warm, NOT a news-anchor tone. Quiet room tone only. No music, echo or other voice.\n\nNEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time."
   },
   {
    "n": 8,

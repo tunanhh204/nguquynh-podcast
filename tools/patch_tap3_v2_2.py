@@ -14,14 +14,14 @@ def mk(e, spk, text, stress, why, purpose, gesture=None, hook=False, note=''):
     if not hook: l.pop('hook', None)
     return l
 INTRO = [
- mk('0.1', 'A', 'Chào các bạn, mình là Bách, rất vui được gặp lại.', ['Bách', 'gặp lại'], 'Bách mở tập bằng lời chào và tự giới thiệu, giọng ấm như gặp lại bạn cũ.', 'chuyển chủ đề', 'mỉm cười, gật nhẹ khi nói tên mình', True, 'Mở tập: nhân vật tự giới thiệu trước. Toàn cảnh, không B-roll.'),
- mk('1.1', 'B', 'Còn mình là Lan. Lại được ngồi trò chuyện cùng các bạn rồi.', ['Lan', 'trò chuyện'], 'Lan chỉ tự giới thiệu và chào thân mật, chưa nói tới chủ đề.', 'chuyển chủ đề', 'mỉm cười, gật nhẹ khi nói tên mình', note='Chỉ giới thiệu nhân vật thứ hai; chủ đề để tới câu 1.4.'),
- mk('1.2', 'A', 'Ở tập trước, chúng ta đã cùng xem chảo nước mía trên bếp lửa biến thành mật thế nào.', ['tập trước', 'biến thành mật'], 'Bách nhắc lại nội dung Tập 2 để nối mạch, kể thong thả.', 'kể chuyện', None, note='Tóm Tập 2: nấu nước mía thành mật (không số liệu).'),
- mk('1.3', 'B', 'Em còn nhớ màu nâu cánh gián, nhưng người thợ nhìn gì để biết mật tới độ thì em chưa biết.', ['màu nâu cánh gián', 'chưa biết'], 'Lan nhớ chi tiết Tập 2 rồi nói điều mình còn chưa biết, hơi bối rối vui.', 'phản ứng', 'mỉm cười, lắc đầu nhẹ khi nói chưa biết', note='Nối sang câu hỏi bỏ ngỏ cuối Tập 2.'),
- mk('1.4', 'A', 'Vậy hôm nay mình đi tìm câu trả lời, từ chính những người nấu mật xứ Nghệ.', ['câu trả lời', 'những người nấu mật'], 'Bách định hướng cả tập: con người và kinh nghiệm nghề nấu mật, không lặp quy trình Tập 2.', 'chuyển chủ đề', note='Giới thiệu chủ đề, toàn cảnh, chưa chen dẫn chứng.'),
+ mk('0.1', 'A', 'Chào cả nhà, lại là Bách đây ạ.', ['Bách'], 'Bách chào người xem quen, thân mật như gặp lại người nhà.', 'chuyển chủ đề', 'mỉm cười, gật nhẹ khi nói tên mình', True, 'Chỉ giới thiệu bản thân. Toàn cảnh, không B-roll.'),
+ mk('1.1', 'B', 'Còn em là Lan. Cả nhà mình dạo này khỏe không ạ?', ['Lan', 'khỏe không'], 'Lan giới thiệu mình rồi hỏi thăm người xem, vui và gần gũi.', 'chuyển chủ đề', 'mỉm cười, gật nhẹ khi nói tên mình', note='Chỉ giới thiệu bản thân, chưa nói chủ đề.'),
+ mk('1.2', 'A', 'Ở tập trước, chúng ta đã xem nấu nước mía thành mật rồi, em nhớ không?', ['tập trước', 'nhớ không'], 'Bách quay sang gợi lại Tập 2 với Lan, hỏi thật chứ không đọc tóm tắt.', 'tò mò', note='Nhắc Tập 2 bằng câu hỏi (không số liệu).'),
+ mk('1.3', 'B', 'Nhớ chứ anh. Nhưng em vẫn thắc mắc, sao người thợ biết lúc nào thì mật được?', ['Nhớ chứ', 'lúc nào'], 'Lan đáp ngay rồi nói điều còn thắc mắc từ cuối Tập 2.', 'phản ứng', 'gật nhanh, rồi hơi nghiêng đầu khi hỏi', note='Nối sang điều bỏ ngỏ cuối Tập 2.'),
+ mk('1.4', 'A', 'Anh cũng thắc mắc y như em. Thế nên hôm nay, mình nói chuyện nghề nấu mật xứ Nghệ nhé.', ['y như em', 'nghề nấu mật'], 'Bách đồng tình rồi rủ Lan vào chủ đề, nhẹ nhàng.', 'chuyển chủ đề', note='Đến đây mới vào chủ đề; toàn cảnh, chưa chen dẫn chứng.'),
+ mk('1.5', 'B', 'Vâng, em hóng từ tập trước tới giờ đấy.', ['hóng'], 'Lan hào hứng thật, đùa nhẹ với Bách.', 'phản ứng', 'cười nhẹ', note='Câu đáp ngắn, khép phần mở đầu.'),
 ]
-old14 = L['1.4']; old14['e'] = old14['v2_id'] = '1.5'
-d['lines'] = INTRO + [l for l in d['lines'] if l['e'] not in ('0.1', '1.1', '1.2', '1.3')]
+d['lines'] = INTRO + [l for l in d['lines'] if l['e'] not in ('0.1', '1.1', '1.2', '1.3', '1.4')]
 for l in d['lines']: pass
 L = {l['e']: l for l in d['lines']}
 L['2.1']['broll'] = [b for b in L['2.1']['broll'] if b['shot_id'] == 'A01']
@@ -29,8 +29,8 @@ W = set('0.1 1.1 1.2 1.3 1.4 1.5 2.1 2.2 2.3 2.4 2.5 2.6 3.3 3.8 4.1 4.4 4.10 5.
 for e, l in L.items(): l['shot'] = 'wide' if e in W else 'close'
 L['6.1']['gaze'] = 'partner'; L['6.1']['gesture'] = 'mỉm cười, vẫy nhẹ tay chào người nghe khi nói "Hẹn gặp lại"' if False else 'mỉm cười, gật nhẹ khi chào kết'
 L['6.1']['listener'] = 'mỉm cười, gật đầu nhẹ, miệng vẫn khép'
-G = {'0.1': 'hơi nghiêng người về phía Bách, lông mày nhướn nhẹ',
- '1.2': 'mỉm cười, lắc đầu nhẹ khi nói chưa trả lời được', '1.4': 'hít nhẹ như ngửi khói bếp, mắt sáng lên',
+G = {
+
  '2.2': 'tay kể nhẹ khi nhắc cả trăm hộ', '2.3': 'ngả người ra sau, gật gù', '2.4': 'nghiêng đầu cười, gật',
  '3.2': 'hơi nhăn mặt thương cảm khi nói khâu cực nhọc', '3.3': 'gật chậm, thở nhẹ', '3.6': 'giơ một ngón tay khi nói "trong ngày"',
  '4.2': 'nhìn lên suy nghĩ rồi nhìn Bách', '4.4': 'chạm nhẹ vào mũi, cười', '4.9': 'nhướn mày như vừa nhớ ra',
