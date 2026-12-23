@@ -6,7 +6,7 @@ Phiên bản kịch bản: V3-KICH-BAN-ANH-SUA. Mỗi clip chờ anh bấm “D�
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
-FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame, also while speaking or turning. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
+FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
 
 REFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.
 STUDIO / WARDROBE LOCK: Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face.
@@ -15,7 +15,7 @@ RIGHT: Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, p
 SPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, thỉnh thoảng gật nhẹ, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Bách's mouth only.
 EYE LINE: Bách looks at Lan, with brief natural glances down at sentence breaks; Lan looks at Bách. Nobody looks into the lens.
 CAMERA: natural documentary two-shot at eye level on a locked tripod; hosts relaxed, angled slightly toward each other; no shake, pan, zoom or reframing.
-OPENING: from the start-image pose both turn gently toward each other within the first half second, then the line begins.
+OPENING: both turn gently toward each other in the first half second, then the line begins.
 
 SCRIPT LOCK: dialogue verbatim from script entry 1a. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
@@ -42,7 +42,7 @@ NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the l
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
-FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame, also while speaking or turning. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
+FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
 
 REFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.
 STUDIO / WARDROBE LOCK: Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face.
@@ -51,7 +51,7 @@ RIGHT: Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, p
 SPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, thỉnh thoảng gật nhẹ, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Bách's mouth only.
 EYE LINE: Bách looks at Lan, with brief natural glances down at sentence breaks; Lan looks at Bách. Nobody looks into the lens.
 CAMERA: natural documentary two-shot at eye level on a locked tripod; hosts relaxed, angled slightly toward each other; no shake, pan, zoom or reframing.
-OPENING: from the start-image pose both turn gently toward each other within the first half second, then the line begins.
+OPENING: both turn gently toward each other in the first half second, then the line begins.
 
 SCRIPT LOCK: dialogue verbatim from script entry 1b. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
@@ -78,7 +78,7 @@ NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the l
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
-FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame, also while speaking or turning. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
+FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
 
 REFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.
 STUDIO / WARDROBE LOCK: Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face.
@@ -87,7 +87,7 @@ RIGHT: Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, p
 SPEAKER LOCK: Lan is the ONLY person who speaks. Bách is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, thỉnh thoảng gật nhẹ, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Lan's mouth only.
 EYE LINE: Lan looks at Bách, with brief natural glances down at sentence breaks; Bách looks at Lan. Nobody looks into the lens.
 CAMERA: natural documentary two-shot at eye level on a locked tripod; hosts relaxed, angled slightly toward each other; no shake, pan, zoom or reframing.
-OPENING: from the start-image pose both turn gently toward each other within the first half second, then the line begins.
+OPENING: both turn gently toward each other in the first half second, then the line begins.
 
 SCRIPT LOCK: dialogue verbatim from script entry 2a. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
@@ -114,7 +114,7 @@ NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the l
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
-FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame, also while speaking or turning. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
+FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
 
 REFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.
 STUDIO / WARDROBE LOCK: Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face.
@@ -123,7 +123,7 @@ RIGHT: Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, p
 SPEAKER LOCK: Lan is the ONLY person who speaks. Bách is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, thỉnh thoảng gật nhẹ, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Lan's mouth only.
 EYE LINE: Lan looks at Bách, with brief natural glances down at sentence breaks; Bách looks at Lan. Nobody looks into the lens.
 CAMERA: natural documentary two-shot at eye level on a locked tripod; hosts relaxed, angled slightly toward each other; no shake, pan, zoom or reframing.
-OPENING: from the start-image pose both turn gently toward each other within the first half second, then the line begins.
+OPENING: both turn gently toward each other in the first half second, then the line begins.
 
 SCRIPT LOCK: dialogue verbatim from script entry 2b. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
@@ -150,7 +150,7 @@ NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the l
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
-FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame, also while speaking or turning. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
+FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
 
 REFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.
 STUDIO / WARDROBE LOCK: Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face.
@@ -159,7 +159,7 @@ RIGHT: Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, p
 SPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, thỉnh thoảng gật nhẹ, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Bách's mouth only.
 EYE LINE: Bách looks at Lan, with brief natural glances down at sentence breaks; Lan looks at Bách. Nobody looks into the lens.
 CAMERA: natural documentary two-shot at eye level on a locked tripod; hosts relaxed, angled slightly toward each other; no shake, pan, zoom or reframing.
-OPENING: from the start-image pose both turn gently toward each other within the first half second, then the line begins.
+OPENING: both turn gently toward each other in the first half second, then the line begins.
 
 SCRIPT LOCK: dialogue verbatim from script entry 3a. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
@@ -186,7 +186,7 @@ NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the l
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
-FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame, also while speaking or turning. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
+FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
 
 REFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.
 STUDIO / WARDROBE LOCK: Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face.
@@ -195,7 +195,7 @@ RIGHT: Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, p
 SPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, thỉnh thoảng gật nhẹ, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Bách's mouth only.
 EYE LINE: Bách looks at Lan, with brief natural glances down at sentence breaks; Lan looks at Bách. Nobody looks into the lens.
 CAMERA: natural documentary two-shot at eye level on a locked tripod; hosts relaxed, angled slightly toward each other; no shake, pan, zoom or reframing.
-OPENING: from the start-image pose both turn gently toward each other within the first half second, then the line begins.
+OPENING: both turn gently toward each other in the first half second, then the line begins.
 
 SCRIPT LOCK: dialogue verbatim from script entry 3b. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
@@ -222,7 +222,7 @@ NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the l
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
-FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame, also while speaking or turning. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
+FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
 
 REFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.
 STUDIO / WARDROBE LOCK: Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face.
@@ -231,7 +231,7 @@ RIGHT: Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, p
 SPEAKER LOCK: Lan is the ONLY person who speaks. Bách is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, thỉnh thoảng gật nhẹ, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Lan's mouth only.
 EYE LINE: Lan looks at Bách, with brief natural glances down at sentence breaks; Bách looks at Lan. Nobody looks into the lens.
 CAMERA: natural documentary two-shot at eye level on a locked tripod; hosts relaxed, angled slightly toward each other; no shake, pan, zoom or reframing.
-OPENING: from the start-image pose both turn gently toward each other within the first half second, then the line begins.
+OPENING: both turn gently toward each other in the first half second, then the line begins.
 
 SCRIPT LOCK: dialogue verbatim from script entry 4. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
@@ -279,7 +279,7 @@ STRICT NEGATIVES: no visible person speaking, no second voice, no repeated or sk
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
-FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame, also while speaking or turning. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
+FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
 
 REFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.
 STUDIO / WARDROBE LOCK: Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face.
@@ -288,7 +288,7 @@ RIGHT: Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, p
 SPEAKER LOCK: Lan is the ONLY person who speaks. Bách is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, thỉnh thoảng gật nhẹ, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Lan's mouth only.
 EYE LINE: Lan looks at Bách, with brief natural glances down at sentence breaks; Bách looks at Lan. Nobody looks into the lens.
 CAMERA: natural documentary two-shot at eye level on a locked tripod; hosts relaxed, angled slightly toward each other; no shake, pan, zoom or reframing.
-OPENING: from the start-image pose both turn gently toward each other within the first half second, then the line begins.
+OPENING: both turn gently toward each other in the first half second, then the line begins.
 
 SCRIPT LOCK: dialogue verbatim from script entry 6. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
@@ -315,7 +315,7 @@ NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the l
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
-FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame, also while speaking or turning. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
+FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
 
 REFERENCE LOCK / IDENTITY LOCK (highest priority): the only visible person and only speaker is Bách (bach_can_canh.png): adult Vietnamese man, short neat side-parted black hair, burgundy knit quarter-zip sweater, cream-striped collar, cream shirt, white 'Ngư Quỳnh Foods' chest logo, seated on the left. Use bach_can_canh.png as the sole identity and framing reference. Never exchange identities, faces, hairstyles, seats or clothing.
 STUDIO / WARDROBE LOCK: tight close-up, head and shoulders, matching bach_can_canh.png, seated at the glossy white table with only Bách's own black desktop microphone. Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face. The other host is completely absent from every frame, including reflections.
@@ -370,7 +370,7 @@ STRICT NEGATIVES: no visible person speaking, no second voice, no repeated or sk
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
-FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame, also while speaking or turning. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
+FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
 
 REFERENCE LOCK / IDENTITY LOCK (highest priority): the only visible person and only speaker is Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket, burgundy trim and collar bow, pearl-gold buttons, burgundy skirt, seated on the right. Use lan_can_canh.png as the sole identity and framing reference. Never exchange identities, faces, hairstyles, seats or clothing.
 STUDIO / WARDROBE LOCK: tight close-up, head and shoulders, matching lan_can_canh.png, seated at the glossy white table with only Lan's own black desktop microphone. Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face. The other host is completely absent from every frame, including reflections.
@@ -404,7 +404,7 @@ NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the l
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
-FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame, also while speaking or turning. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
+FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
 
 REFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.
 STUDIO / WARDROBE LOCK: Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face.
@@ -413,7 +413,7 @@ RIGHT: Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, p
 SPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, thỉnh thoảng gật nhẹ, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Bách's mouth only.
 EYE LINE: Bách looks at Lan, with brief natural glances down at sentence breaks; Lan looks at Bách. Nobody looks into the lens.
 CAMERA: natural documentary two-shot at eye level on a locked tripod; hosts relaxed, angled slightly toward each other; no shake, pan, zoom or reframing.
-OPENING: from the start-image pose both turn gently toward each other within the first half second, then the line begins.
+OPENING: both turn gently toward each other in the first half second, then the line begins.
 
 SCRIPT LOCK: dialogue verbatim from script entry 9a. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
@@ -461,7 +461,7 @@ STRICT NEGATIVES: no visible person speaking, no second voice, no repeated or sk
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
-FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame, also while speaking or turning. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
+FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
 
 REFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.
 STUDIO / WARDROBE LOCK: Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face.
@@ -470,7 +470,7 @@ RIGHT: Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, p
 SPEAKER LOCK: Lan is the ONLY person who speaks. Bách is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, thỉnh thoảng gật nhẹ, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Lan's mouth only.
 EYE LINE: Lan looks at Bách, with brief natural glances down at sentence breaks; Bách looks at Lan. Nobody looks into the lens.
 CAMERA: natural documentary two-shot at eye level on a locked tripod; hosts relaxed, angled slightly toward each other; no shake, pan, zoom or reframing.
-OPENING: from the start-image pose both turn gently toward each other within the first half second, then the line begins.
+OPENING: both turn gently toward each other in the first half second, then the line begins.
 
 SCRIPT LOCK: dialogue verbatim from script entry 10a. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
@@ -497,7 +497,7 @@ NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the l
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
-FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame, also while speaking or turning. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
+FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
 
 REFERENCE LOCK / IDENTITY LOCK (highest priority): the only visible person and only speaker is Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket, burgundy trim and collar bow, pearl-gold buttons, burgundy skirt, seated on the right. Use lan_can_canh.png as the sole identity and framing reference. Never exchange identities, faces, hairstyles, seats or clothing.
 STUDIO / WARDROBE LOCK: tight close-up, head and shoulders, matching lan_can_canh.png, seated at the glossy white table with only Lan's own black desktop microphone. Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face. The other host is completely absent from every frame, including reflections.
@@ -531,7 +531,7 @@ NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the l
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
-FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame, also while speaking or turning. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
+FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
 
 REFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.
 STUDIO / WARDROBE LOCK: Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face.
@@ -540,7 +540,7 @@ RIGHT: Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, p
 SPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, thỉnh thoảng gật nhẹ, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Bách's mouth only.
 EYE LINE: Bách looks at Lan, with brief natural glances down at sentence breaks; Lan looks at Bách. Nobody looks into the lens.
 CAMERA: natural documentary two-shot at eye level on a locked tripod; hosts relaxed, angled slightly toward each other; no shake, pan, zoom or reframing.
-OPENING: from the start-image pose both turn gently toward each other within the first half second, then the line begins.
+OPENING: both turn gently toward each other in the first half second, then the line begins.
 
 SCRIPT LOCK: dialogue verbatim from script entry 11. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
@@ -567,7 +567,7 @@ NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the l
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
-FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame, also while speaking or turning. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
+FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
 
 REFERENCE LOCK / IDENTITY LOCK (highest priority): the only visible person and only speaker is Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket, burgundy trim and collar bow, pearl-gold buttons, burgundy skirt, seated on the right. Use lan_can_canh.png as the sole identity and framing reference. Never exchange identities, faces, hairstyles, seats or clothing.
 STUDIO / WARDROBE LOCK: tight close-up, head and shoulders, matching lan_can_canh.png, seated at the glossy white table with only Lan's own black desktop microphone. Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face. The other host is completely absent from every frame, including reflections.
@@ -622,7 +622,7 @@ STRICT NEGATIVES: no visible person speaking, no second voice, no repeated or sk
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
-FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame, also while speaking or turning. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
+FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
 
 REFERENCE LOCK / IDENTITY LOCK (highest priority): the only visible person and only speaker is Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket, burgundy trim and collar bow, pearl-gold buttons, burgundy skirt, seated on the right. Use lan_can_canh.png as the sole identity and framing reference. Never exchange identities, faces, hairstyles, seats or clothing.
 STUDIO / WARDROBE LOCK: tight close-up, head and shoulders, matching lan_can_canh.png, seated at the glossy white table with only Lan's own black desktop microphone. Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face. The other host is completely absent from every frame, including reflections.
@@ -677,7 +677,7 @@ STRICT NEGATIVES: no visible person speaking, no second voice, no repeated or sk
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
-FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame, also while speaking or turning. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
+FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
 
 REFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.
 STUDIO / WARDROBE LOCK: Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face.
@@ -686,7 +686,7 @@ RIGHT: Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, p
 SPEAKER LOCK: Lan is the ONLY person who speaks. Bách is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, thỉnh thoảng gật nhẹ, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Lan's mouth only.
 EYE LINE: Lan looks at Bách, with brief natural glances down at sentence breaks; Bách looks at Lan. Nobody looks into the lens.
 CAMERA: natural documentary two-shot at eye level on a locked tripod; hosts relaxed, angled slightly toward each other; no shake, pan, zoom or reframing.
-OPENING: from the start-image pose both turn gently toward each other within the first half second, then the line begins.
+OPENING: both turn gently toward each other in the first half second, then the line begins.
 
 SCRIPT LOCK: dialogue verbatim from script entry 16. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
@@ -713,7 +713,7 @@ NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the l
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
-FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame, also while speaking or turning. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
+FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
 
 REFERENCE LOCK / IDENTITY LOCK (highest priority): the only visible person and only speaker is Bách (bach_can_canh.png): adult Vietnamese man, short neat side-parted black hair, burgundy knit quarter-zip sweater, cream-striped collar, cream shirt, white 'Ngư Quỳnh Foods' chest logo, seated on the left. Use bach_can_canh.png as the sole identity and framing reference. Never exchange identities, faces, hairstyles, seats or clothing.
 STUDIO / WARDROBE LOCK: tight close-up, head and shoulders, matching bach_can_canh.png, seated at the glossy white table with only Bách's own black desktop microphone. Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face. The other host is completely absent from every frame, including reflections.
@@ -768,7 +768,7 @@ STRICT NEGATIVES: no visible person speaking, no second voice, no repeated or sk
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
-FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame, also while speaking or turning. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
+FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
 
 REFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.
 STUDIO / WARDROBE LOCK: Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face.
@@ -777,7 +777,7 @@ RIGHT: Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, p
 SPEAKER LOCK: Lan is the ONLY person who speaks. Bách is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, thỉnh thoảng gật nhẹ, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Lan's mouth only.
 EYE LINE: Lan looks at Bách, with brief natural glances down at sentence breaks; Bách looks at Lan. Nobody looks into the lens.
 CAMERA: natural documentary two-shot at eye level on a locked tripod; hosts relaxed, angled slightly toward each other; no shake, pan, zoom or reframing.
-OPENING: from the start-image pose both turn gently toward each other within the first half second, then the line begins.
+OPENING: both turn gently toward each other in the first half second, then the line begins.
 
 SCRIPT LOCK: dialogue verbatim from script entry 18a. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
@@ -804,7 +804,7 @@ NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the l
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
-FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame, also while speaking or turning. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
+FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
 
 REFERENCE LOCK / IDENTITY LOCK (highest priority): the only visible person and only speaker is Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket, burgundy trim and collar bow, pearl-gold buttons, burgundy skirt, seated on the right. Use lan_can_canh.png as the sole identity and framing reference. Never exchange identities, faces, hairstyles, seats or clothing.
 STUDIO / WARDROBE LOCK: tight close-up, head and shoulders, matching lan_can_canh.png, seated at the glossy white table with only Lan's own black desktop microphone. Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face. The other host is completely absent from every frame, including reflections.
@@ -859,7 +859,7 @@ STRICT NEGATIVES: no visible person speaking, no second voice, no repeated or sk
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
-FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame, also while speaking or turning. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
+FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
 
 REFERENCE LOCK / IDENTITY LOCK (highest priority): the only visible person and only speaker is Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket, burgundy trim and collar bow, pearl-gold buttons, burgundy skirt, seated on the right. Use lan_can_canh.png as the sole identity and framing reference. Never exchange identities, faces, hairstyles, seats or clothing.
 STUDIO / WARDROBE LOCK: tight close-up, head and shoulders, matching lan_can_canh.png, seated at the glossy white table with only Lan's own black desktop microphone. Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face. The other host is completely absent from every frame, including reflections.
@@ -914,7 +914,7 @@ STRICT NEGATIVES: no visible person speaking, no second voice, no repeated or sk
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
-FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame, also while speaking or turning. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
+FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
 
 REFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.
 STUDIO / WARDROBE LOCK: Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face.
@@ -923,7 +923,7 @@ RIGHT: Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, p
 SPEAKER LOCK: Lan is the ONLY person who speaks. Bách is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, thỉnh thoảng gật nhẹ, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Lan's mouth only.
 EYE LINE: Lan looks at Bách, with brief natural glances down at sentence breaks; Bách looks at Lan. Nobody looks into the lens.
 CAMERA: natural documentary two-shot at eye level on a locked tripod; hosts relaxed, angled slightly toward each other; no shake, pan, zoom or reframing.
-OPENING: from the start-image pose both turn gently toward each other within the first half second, then the line begins.
+OPENING: both turn gently toward each other in the first half second, then the line begins.
 
 SCRIPT LOCK: dialogue verbatim from script entry 22. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
@@ -992,7 +992,7 @@ STRICT NEGATIVES: no visible person speaking, no second voice, no repeated or sk
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
-FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame, also while speaking or turning. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
+FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
 
 REFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.
 STUDIO / WARDROBE LOCK: Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face.
@@ -1001,7 +1001,7 @@ RIGHT: Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, p
 SPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, thỉnh thoảng gật nhẹ, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Bách's mouth only.
 EYE LINE: Bách looks at Lan, with brief natural glances down at sentence breaks; Lan looks at Bách. Nobody looks into the lens.
 CAMERA: natural documentary two-shot at eye level on a locked tripod; hosts relaxed, angled slightly toward each other; no shake, pan, zoom or reframing.
-OPENING: from the start-image pose both turn gently toward each other within the first half second, then the line begins.
+OPENING: both turn gently toward each other in the first half second, then the line begins.
 
 SCRIPT LOCK: dialogue verbatim from script entry 25. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
@@ -1028,7 +1028,7 @@ NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the l
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
-FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame, also while speaking or turning. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
+FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
 
 REFERENCE LOCK / IDENTITY LOCK (highest priority): the only visible person and only speaker is Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket, burgundy trim and collar bow, pearl-gold buttons, burgundy skirt, seated on the right. Use lan_can_canh.png as the sole identity and framing reference. Never exchange identities, faces, hairstyles, seats or clothing.
 STUDIO / WARDROBE LOCK: tight close-up, head and shoulders, matching lan_can_canh.png, seated at the glossy white table with only Lan's own black desktop microphone. Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face. The other host is completely absent from every frame, including reflections.
@@ -1062,7 +1062,7 @@ NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the l
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
-FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame, also while speaking or turning. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
+FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
 
 REFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.
 STUDIO / WARDROBE LOCK: Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face.
@@ -1071,7 +1071,7 @@ RIGHT: Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, p
 SPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, thỉnh thoảng gật nhẹ, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Bách's mouth only.
 EYE LINE: Bách looks at Lan, with brief natural glances down at sentence breaks; Lan looks at Bách. Nobody looks into the lens.
 CAMERA: natural documentary two-shot at eye level on a locked tripod; hosts relaxed, angled slightly toward each other; no shake, pan, zoom or reframing.
-OPENING: from the start-image pose both turn gently toward each other within the first half second, then the line begins.
+OPENING: both turn gently toward each other in the first half second, then the line begins.
 
 SCRIPT LOCK: dialogue verbatim from script entry 27. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
@@ -1098,7 +1098,7 @@ NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the l
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
-FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame, also while speaking or turning. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
+FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
 
 REFERENCE LOCK / IDENTITY LOCK (highest priority): the only visible person and only speaker is Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket, burgundy trim and collar bow, pearl-gold buttons, burgundy skirt, seated on the right. Use lan_can_canh.png as the sole identity and framing reference. Never exchange identities, faces, hairstyles, seats or clothing.
 STUDIO / WARDROBE LOCK: tight close-up, head and shoulders, matching lan_can_canh.png, seated at the glossy white table with only Lan's own black desktop microphone. Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face. The other host is completely absent from every frame, including reflections.
@@ -1153,7 +1153,7 @@ STRICT NEGATIVES: no visible person speaking, no second voice, no repeated or sk
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
-FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame, also while speaking or turning. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
+FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
 
 REFERENCE LOCK / IDENTITY LOCK (highest priority): the only visible person and only speaker is Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket, burgundy trim and collar bow, pearl-gold buttons, burgundy skirt, seated on the right. Use lan_can_canh.png as the sole identity and framing reference. Never exchange identities, faces, hairstyles, seats or clothing.
 STUDIO / WARDROBE LOCK: tight close-up, head and shoulders, matching lan_can_canh.png, seated at the glossy white table with only Lan's own black desktop microphone. Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face. The other host is completely absent from every frame, including reflections.
@@ -1187,7 +1187,7 @@ NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the l
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
-FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame, also while speaking or turning. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
+FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
 
 REFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.
 STUDIO / WARDROBE LOCK: Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face.
@@ -1196,7 +1196,7 @@ RIGHT: Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, p
 SPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, thỉnh thoảng gật nhẹ, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Bách's mouth only.
 EYE LINE: Bách looks at Lan, with brief natural glances down at sentence breaks; Lan looks at Bách. Nobody looks into the lens.
 CAMERA: natural documentary two-shot at eye level on a locked tripod; hosts relaxed, angled slightly toward each other; no shake, pan, zoom or reframing.
-OPENING: from the start-image pose both turn gently toward each other within the first half second, then the line begins.
+OPENING: both turn gently toward each other in the first half second, then the line begins.
 
 SCRIPT LOCK: dialogue verbatim from script entry 31a. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
@@ -1223,7 +1223,7 @@ NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the l
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
-FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame, also while speaking or turning. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
+FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
 
 REFERENCE LOCK / IDENTITY LOCK (highest priority): the only visible person and only speaker is Bách (bach_can_canh.png): adult Vietnamese man, short neat side-parted black hair, burgundy knit quarter-zip sweater, cream-striped collar, cream shirt, white 'Ngư Quỳnh Foods' chest logo, seated on the left. Use bach_can_canh.png as the sole identity and framing reference. Never exchange identities, faces, hairstyles, seats or clothing.
 STUDIO / WARDROBE LOCK: tight close-up, head and shoulders, matching bach_can_canh.png, seated at the glossy white table with only Bách's own black desktop microphone. Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face. The other host is completely absent from every frame, including reflections.
@@ -1257,7 +1257,7 @@ NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the l
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
-FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame, also while speaking or turning. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
+FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
 
 REFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.
 STUDIO / WARDROBE LOCK: Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face.
@@ -1266,7 +1266,7 @@ RIGHT: Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, p
 SPEAKER LOCK: Lan is the ONLY person who speaks. Bách is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, thỉnh thoảng gật nhẹ, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Lan's mouth only.
 EYE LINE: Lan looks at Bách, with brief natural glances down at sentence breaks; Bách looks at Lan. Nobody looks into the lens.
 CAMERA: natural documentary two-shot at eye level on a locked tripod; hosts relaxed, angled slightly toward each other; no shake, pan, zoom or reframing.
-OPENING: from the start-image pose both turn gently toward each other within the first half second, then the line begins.
+OPENING: both turn gently toward each other in the first half second, then the line begins.
 
 SCRIPT LOCK: dialogue verbatim from script entry 32. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
@@ -1293,7 +1293,7 @@ NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the l
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
-FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame, also while speaking or turning. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
+FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
 
 REFERENCE LOCK / IDENTITY LOCK (highest priority): the only visible person and only speaker is Bách (bach_can_canh.png): adult Vietnamese man, short neat side-parted black hair, burgundy knit quarter-zip sweater, cream-striped collar, cream shirt, white 'Ngư Quỳnh Foods' chest logo, seated on the left. Use bach_can_canh.png as the sole identity and framing reference. Never exchange identities, faces, hairstyles, seats or clothing.
 STUDIO / WARDROBE LOCK: tight close-up, head and shoulders, matching bach_can_canh.png, seated at the glossy white table with only Bách's own black desktop microphone. Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face. The other host is completely absent from every frame, including reflections.
@@ -1348,7 +1348,7 @@ STRICT NEGATIVES: no visible person speaking, no second voice, no repeated or sk
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
-FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame, also while speaking or turning. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
+FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
 
 REFERENCE LOCK / IDENTITY LOCK (highest priority): the only visible person and only speaker is Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket, burgundy trim and collar bow, pearl-gold buttons, burgundy skirt, seated on the right. Use lan_can_canh.png as the sole identity and framing reference. Never exchange identities, faces, hairstyles, seats or clothing.
 STUDIO / WARDROBE LOCK: tight close-up, head and shoulders, matching lan_can_canh.png, seated at the glossy white table with only Lan's own black desktop microphone. Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face. The other host is completely absent from every frame, including reflections.
@@ -1382,7 +1382,7 @@ NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the l
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
-FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame, also while speaking or turning. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
+FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
 
 REFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.
 STUDIO / WARDROBE LOCK: Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face.
@@ -1391,7 +1391,7 @@ RIGHT: Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, p
 SPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, thỉnh thoảng gật nhẹ, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Bách's mouth only.
 EYE LINE: Bách looks at Lan, with brief natural glances down at sentence breaks; Lan looks at Bách. Nobody looks into the lens.
 CAMERA: natural documentary two-shot at eye level on a locked tripod; hosts relaxed, angled slightly toward each other; no shake, pan, zoom or reframing.
-OPENING: from the start-image pose both turn gently toward each other within the first half second, then the line begins.
+OPENING: both turn gently toward each other in the first half second, then the line begins.
 
 SCRIPT LOCK: dialogue verbatim from script entry 35. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
@@ -1418,7 +1418,7 @@ NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the l
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
-FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame, also while speaking or turning. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
+FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
 
 REFERENCE LOCK / IDENTITY LOCK (highest priority): the only visible person and only speaker is Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket, burgundy trim and collar bow, pearl-gold buttons, burgundy skirt, seated on the right. Use lan_can_canh.png as the sole identity and framing reference. Never exchange identities, faces, hairstyles, seats or clothing.
 STUDIO / WARDROBE LOCK: tight close-up, head and shoulders, matching lan_can_canh.png, seated at the glossy white table with only Lan's own black desktop microphone. Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face. The other host is completely absent from every frame, including reflections.
@@ -1452,7 +1452,7 @@ NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the l
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
-FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame, also while speaking or turning. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
+FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
 
 REFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.
 STUDIO / WARDROBE LOCK: Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face.
@@ -1461,7 +1461,7 @@ RIGHT: Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, p
 SPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, thỉnh thoảng gật nhẹ, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Bách's mouth only.
 EYE LINE: Bách looks at Lan, with brief natural glances down at sentence breaks; Lan looks at Bách. Nobody looks into the lens.
 CAMERA: natural documentary two-shot at eye level on a locked tripod; hosts relaxed, angled slightly toward each other; no shake, pan, zoom or reframing.
-OPENING: from the start-image pose both turn gently toward each other within the first half second, then the line begins.
+OPENING: both turn gently toward each other in the first half second, then the line begins.
 
 SCRIPT LOCK: dialogue verbatim from script entry 37. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
@@ -1509,7 +1509,7 @@ STRICT NEGATIVES: no visible person speaking, no second voice, no repeated or sk
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
-FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame, also while speaking or turning. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
+FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
 
 REFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.
 STUDIO / WARDROBE LOCK: Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face.
@@ -1518,7 +1518,7 @@ RIGHT: Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, p
 SPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, thỉnh thoảng gật nhẹ, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Bách's mouth only.
 EYE LINE: Bách looks at Lan, with brief natural glances down at sentence breaks; Lan looks at Bách. Nobody looks into the lens.
 CAMERA: natural documentary two-shot at eye level on a locked tripod; hosts relaxed, angled slightly toward each other; no shake, pan, zoom or reframing.
-OPENING: from the start-image pose both turn gently toward each other within the first half second, then the line begins.
+OPENING: both turn gently toward each other in the first half second, then the line begins.
 
 SCRIPT LOCK: dialogue verbatim from script entry 39a. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
@@ -1545,7 +1545,7 @@ NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the l
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
-FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame, also while speaking or turning. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
+FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
 
 REFERENCE LOCK / IDENTITY LOCK (highest priority): the only visible person and only speaker is Bách (bach_can_canh.png): adult Vietnamese man, short neat side-parted black hair, burgundy knit quarter-zip sweater, cream-striped collar, cream shirt, white 'Ngư Quỳnh Foods' chest logo, seated on the left. Use bach_can_canh.png as the sole identity and framing reference. Never exchange identities, faces, hairstyles, seats or clothing.
 STUDIO / WARDROBE LOCK: tight close-up, head and shoulders, matching bach_can_canh.png, seated at the glossy white table with only Bách's own black desktop microphone. Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face. The other host is completely absent from every frame, including reflections.
@@ -1600,7 +1600,7 @@ STRICT NEGATIVES: no visible person speaking, no second voice, no repeated or sk
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
-FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame, also while speaking or turning. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
+FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
 
 REFERENCE LOCK / IDENTITY LOCK (highest priority): the only visible person and only speaker is Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket, burgundy trim and collar bow, pearl-gold buttons, burgundy skirt, seated on the right. Use lan_can_canh.png as the sole identity and framing reference. Never exchange identities, faces, hairstyles, seats or clothing.
 STUDIO / WARDROBE LOCK: tight close-up, head and shoulders, matching lan_can_canh.png, seated at the glossy white table with only Lan's own black desktop microphone. Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face. The other host is completely absent from every frame, including reflections.
@@ -1634,7 +1634,7 @@ NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the l
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
-FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame, also while speaking or turning. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
+FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
 
 REFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.
 STUDIO / WARDROBE LOCK: Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face.
@@ -1643,7 +1643,7 @@ RIGHT: Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, p
 SPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, thỉnh thoảng gật nhẹ, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Bách's mouth only.
 EYE LINE: Bách looks at Lan, with brief natural glances down at sentence breaks; Lan looks at Bách. Nobody looks into the lens.
 CAMERA: natural documentary two-shot at eye level on a locked tripod; hosts relaxed, angled slightly toward each other; no shake, pan, zoom or reframing.
-OPENING: from the start-image pose both turn gently toward each other within the first half second, then the line begins.
+OPENING: both turn gently toward each other in the first half second, then the line begins.
 
 SCRIPT LOCK: dialogue verbatim from script entry 41a. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
@@ -1670,7 +1670,7 @@ NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the l
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
-FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame, also while speaking or turning. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
+FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
 
 REFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.
 STUDIO / WARDROBE LOCK: Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face.
@@ -1679,7 +1679,7 @@ RIGHT: Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, p
 SPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, thỉnh thoảng gật nhẹ, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Bách's mouth only.
 EYE LINE: Bách looks at Lan, with brief natural glances down at sentence breaks; Lan looks at Bách. Nobody looks into the lens.
 CAMERA: natural documentary two-shot at eye level on a locked tripod; hosts relaxed, angled slightly toward each other; no shake, pan, zoom or reframing.
-OPENING: from the start-image pose both turn gently toward each other within the first half second, then the line begins.
+OPENING: both turn gently toward each other in the first half second, then the line begins.
 
 SCRIPT LOCK: dialogue verbatim from script entry 41b. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
@@ -1706,7 +1706,7 @@ NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the l
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
-FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame, also while speaking or turning. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
+FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.
 
 REFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.
 STUDIO / WARDROBE LOCK: Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face.
@@ -1715,7 +1715,7 @@ RIGHT: Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, p
 SPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, thỉnh thoảng gật nhẹ, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Bách's mouth only.
 EYE LINE: Bách looks at Lan, with brief natural glances down at sentence breaks; Lan looks at Bách. Nobody looks into the lens.
 CAMERA: natural documentary two-shot at eye level on a locked tripod; hosts relaxed, angled slightly toward each other; no shake, pan, zoom or reframing.
-OPENING: from the start-image pose both turn gently toward each other within the first half second, then the line begins.
+OPENING: both turn gently toward each other in the first half second, then the line begins.
 
 SCRIPT LOCK: dialogue verbatim from script entry 41c. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:

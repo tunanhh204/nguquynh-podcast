@@ -13,9 +13,9 @@ import build_episode as BE
 
 CFG = BE.CFG
 STUDIO = ("Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face.")
-CLEAN = ("FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame, also while speaking or turning. "
+CLEAN = ("FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. "
          "Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.")
-OPEN = {'wide': "OPENING: from the start-image pose both turn gently toward each other within the first half second, then the line begins.",
+OPEN = {'wide': "OPENING: both turn gently toward each other in the first half second, then the line begins.",
         'close': "OPENING: from the start-image pose the eyes move to the partner within the first half second, then the line begins."}
 PURPOSE = {
  'tò mò': 'genuinely curious: asks a real question and truly wants the partner\'s answer; slight natural rise at the end of the question; eyebrows lightly raised',
