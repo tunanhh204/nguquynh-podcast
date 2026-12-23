@@ -12,6 +12,7 @@ import script_v2 as S2
 import build_episode as BE
 
 CFG = BE.CFG
+STUDIO = ("Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face.")
 PURPOSE = {
  'tò mò': 'genuinely curious: asks a real question and truly wants the partner\'s answer; slight natural rise at the end of the question; eyebrows lightly raised',
  'phản ứng': 'a spontaneous, light reaction: thinking aloud, voice a little lower in energy and softer than an explanation, not a performed "wow"',
@@ -35,13 +36,13 @@ def perf_block(l):
         return a.split(' ', 1)[1] if i > 0 and l['text'][i - 1] != ' ' and ' ' in a else a
     pz = '; '.join(f"after “{clean(p['after'])}” a natural beat of roughly {p['sec']} s" for p in l['pauses']) or 'no special pauses'
     g = f" Optional body language, only if it comes naturally: {l['gesture']}." if l.get('gesture') else ' No required gesture; stillness is fine.'
-    expr = ("EXPRESSION: a living face, not a recital. Natural micro-expressions that follow the meaning (brows, eyes, small smile or frown), small head movements and nods, "
-            "natural blinks, shoulders and torso shifting slightly, voice rising and falling with the emotion, softer on asides, a little warmer on key words. Never a flat, monotone, news-reading delivery, never a frozen face or stiff posture.")
-    return (f"NATURAL CONVERSATION & EMOTIONAL DELIVERY: this is a real conversation between two colleagues, NOT a recital.\n"
-            f"- Communicative purpose: {pur}.\n- Why this line is said: {l['why']}\n"
-            f"- Stressed words (lightly, not shouted): {st}.\n- Beats (guides, not a stopwatch; breathe and let them happen naturally): {pz}.\n"
-            f"- Pace: {l['pace']}. Speak at whatever speed feels natural for the emotion. Do NOT rush to fit the clip length; the clip is long enough.{g}\n"
-            f"- {expr}\n- Start speaking within about half a second of the clip opening and let the voice land naturally at the end; no cut-off, no artificial silence padding.")
+    expr = ("EXPRESSION: a living face, not a recital: micro-expressions that follow the meaning, small nods and head movements, natural blinks, slight body shifts, "
+            "voice rising and falling with emotion. Never flat, monotone, news-reading or frozen.")
+    return (f"NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation between colleagues, NOT a recital.\n"
+            f"- Communicative purpose: {pur}.\n- Why: {l['why']}\n"
+            f"- Stressed words (lightly, not shouted): {st}.\n- Beats (guides, breathe naturally): {pz}.\n"
+            f"- Pace: {l['pace']}. Natural speed for the emotion; do not rush.{g}\n"
+            f"- {expr}\n- Start speaking within ~0.5 s; end naturally, no cut-off, no silence padding.")
 
 def ctx_block(l):
     c = l['context']
@@ -52,8 +53,8 @@ def lock_blocks(l, sp, other):
     return (f"SCRIPT LOCK: dialogue verbatim from script entry {l['e']}. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.\nVERBATIM LINE:\n“{l['text']}”")
 
 def voice(sp):
-    return (f"AUDIO / VOICE: exactly ONE adult Vietnamese {sp['gender']} voice ({sp['name']}), natural Northern Vietnamese accent, spontaneous and warm, like talking to a friend, "
-            "NOT a news-anchor or narration tone. Quiet studio room tone only. No music, no echo, no other voice, no background speech.")
+    return (f"AUDIO / VOICE: exactly ONE adult Vietnamese {sp['gender']} voice ({sp['name']}), natural Northern Vietnamese accent, spontaneous and warm, NOT a news-anchor tone. "
+            "Quiet room tone only. No music, echo or other voice.")
 
 def listener_line(l, other):
     r = l.get('listener') or 'quiet attentive face, eyes on the speaker'
@@ -67,21 +68,21 @@ def podcast(l):
     out = (f"OUTPUT CONTRACT: ONE continuous take, landscape 16:9, {V['width']}×{V['height']}, {V['fps']} fps, full-bleed, no cut, no title, no subtitle.\n\n")
     if l['shot'] == 'wide':
         out += ("REFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.\n"
-                f"STUDIO / WARDROBE LOCK: {CFG['studio']}\nLEFT: {CFG['speakers']['A']['identity']}\nRIGHT: {CFG['speakers']['B']['identity']}\n"
+                f"STUDIO / WARDROBE LOCK: {STUDIO}\nLEFT: {CFG['speakers']['A']['identity']}\nRIGHT: {CFG['speakers']['B']['identity']}\n"
                 f"SPEAKER LOCK: {sp['name']} is the ONLY person who speaks. {listener_line(l, other)} Accurate Vietnamese lip-sync on {sp['name']}'s mouth only.\n"
                 f"EYE LINE: {sp['name']} looks at {other['name']}, with brief natural glances down at sentence breaks; {other['name']} looks at {sp['name']}. Nobody looks into the lens.\n")
     else:
         side = 'right' if sp['seat'] == 'left' else 'left'
         out += (f"REFERENCE LOCK / IDENTITY LOCK (highest priority): the only visible person and only speaker is {sp['identity']} Use {sp['ref']} as the sole identity and framing reference. Never exchange identities, faces, hairstyles, seats or clothing.\n"
-                f"STUDIO / WARDROBE LOCK: tight close-up, head and shoulders, matching {sp['ref']}, seated at the glossy white table with only {sp['name']}'s own black desktop microphone. {CFG['studio']} The other host is completely absent from every frame, including reflections.\n"
+                f"STUDIO / WARDROBE LOCK: tight close-up, head and shoulders, matching {sp['ref']}, seated at the glossy white table with only {sp['name']}'s own black desktop microphone. {STUDIO} The other host is completely absent from every frame, including reflections.\n"
                 f"SPEAKER LOCK: {sp['name']} is the only speaker; accurate Vietnamese lip-sync. (The off-screen listener {other['name']} keeps lips closed, so there is no second voice.)\n"
                 + (f"EYE LINE: for this line ONLY, {sp['name']} speaks warmly to the camera lens, as to one viewer; relaxed, soft blinks, no stare.\n" if cam else
                    f"EYE LINE: {sp['name']}'s eyes are on {other['name']} just off-camera to the {side} of the lens, face turned about 15 to 20 degrees toward the {side}; brief glances down are fine. NEVER into the lens.\n"))
-    cam_txt = ("CAMERA: natural documentary two-shot at eye level on a stable tripod, with a barely perceptible slow drift; the hosts sit relaxed at a slight angle toward each other, not stiffly facing the lens; no shake, no pan, no reframing."
+    cam_txt = ("CAMERA: natural documentary two-shot at eye level on a stable tripod with a barely perceptible slow drift; hosts relaxed, angled slightly toward each other; no shake, pan or reframing."
                if l['shot'] == 'wide' else
                "CAMERA: intimate but natural interview-style close-up at eye level, slightly off-axis 3/4 angle (as filmed from beside the partner's seat), shallow depth of field, soft background, a barely perceptible slow push-in of a few percent; shoulders turned a little, not a passport-style front-on pose; no shake or reframing.")
     out += (cam_txt + "\n"
-            "OPENING: the clip starts with the speaker already seated in conversation posture, relaxed, not turning toward the lens.\n\n"
+            "OPENING: starts already seated mid-conversation, relaxed.\n\n"
             + lock_blocks(l, sp, other) + "\n\n" + ctx_block(l) + "\n\n" + perf_block(l) + "\n\n" + voice(sp) + "\n\n" + neg)
     return out
 
@@ -104,7 +105,8 @@ def main():
     os.makedirs(a.out, exist_ok=True)
     if a.all:
         a.lines = [l['e'] for l in d['lines']]
-        a.broll = [b['shot_id'] for l in d['lines'] for b in l.get('broll', []) if 'AI_RECONSTRUCTION' in b['classes']]
+        # tối đa 2 B-roll AI liền nhau mỗi câu (extension cảnh báo 3 cảnh dẫn chứng liền nhau); cảnh thứ 3 để quay/tìm thật
+        a.broll = [b['shot_id'] for l in d['lines'] for b in [x for x in l.get('broll', []) if 'AI_RECONSTRUCTION' in x['classes']][:2]]
     elif not a.lines: sys.exit('Cần --lines hoặc --all')
     L = {l['e']: l for l in d['lines']}; items = []; n = 0; N = d['episode']
     for e in a.lines:
