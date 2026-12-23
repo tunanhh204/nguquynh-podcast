@@ -93,7 +93,7 @@ def main():
     prev_claims = []
     runs, cur = [], []
     for sg in segs:
-        it = next((x for x in ep.items if x['kind'] == 'PODCAST' and x['entry'] == sg.get('entry')), None)
+        it = next((x for x in ep.items if (x['kind'] == 'PODCAST' or x.get('voiceover')) and x['entry'] == sg.get('entry')), None)
         if it and it.get('claim') and not it.get('hook'):
             cur.append(sg)
         else:
@@ -104,7 +104,8 @@ def main():
         runs.append(cur)
     for rn in runs:
         dur = sum(x['end'] - x['start'] for x in rn)
-        cov = sum(min(b_['d'], x['end'] - x['start']) for x in rn for b_ in x['broll']) / max(0.1, dur)
+        vo = {x_['entry'] for x_ in ep.items if x_.get('voiceover')}
+        cov = sum((x['end'] - x['start']) if x.get('entry') in vo else sum(min(b_['d'], x['end'] - x['start']) for b_ in x['broll']) for x in rn) / max(0.1, dur)
         row(f"B-roll thực tế phủ đoạn kiến thức {rn[0]['entry']}–{rn[-1]['entry']}", cov >= LIM['knowledge_broll_cover'] - 0.05,
             f'{cov:.0%} của {dur:.0f} s', f"≥ {LIM['knowledge_broll_cover']:.0%}")
     words_rows = []

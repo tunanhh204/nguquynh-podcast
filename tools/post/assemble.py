@@ -76,7 +76,7 @@ def trigger_time(words, text, trigger, first, last):
 
 def plan(ep, allow_missing):
     segs, notes = [], []
-    pod = [it for it in ep.items if it['kind'] == 'PODCAST']
+    pod = [it for it in ep.items if it['kind'] == 'PODCAST' or it.get('voiceover')]
     for it in pod:
         rec = ep.intake(it)
         if not rec:

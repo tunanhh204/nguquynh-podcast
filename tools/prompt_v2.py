@@ -96,9 +96,23 @@ def broll(b, l):
             "ILLUSTRATIVE RECONSTRUCTION: generic scene, not a specific real place, workshop, artisan or person; no recognizable face; no readable text.\n\n"
             f"{CFG['negative_broll']}")
 
+NEG_VO = ("STRICT NEGATIVES: no visible person speaking, no second voice, no repeated or skipped words, no music, no black bars, no letterbox, no fade, no dissolve, no cut, no split-screen, "
+          "no title card, no subtitles, no captions, no readable text, no logos, no watermark, no flicker, no warping, no morphing.")
+
+def voiceover(l):
+    """Cảnh dẫn chứng: hình thực tế + giọng nhân vật đọc trọn câu (một câu = một cảnh)."""
+    sp = CFG['speakers'][l['spk']]; V = CFG['video']; st = ', '.join(f'“{s}”' for s in l['stress'])
+    return (f"CREATE ONE PHOTOREALISTIC DOCUMENTARY CLIP WITH VOICE-OVER. Landscape 16:9, {V['width']}×{V['height']}, {V['fps']} fps, full-bleed, ONE continuous shot, no cuts. No podcast host, studio or microphone visible.\n\n"
+            f"VOICE-OVER LOCK: exactly ONE adult Vietnamese {sp['gender']} voice ({sp['name']}), off-screen, natural Northern Vietnamese accent. Start within ~0.5 s. Speak the line exactly once, in full; no added, omitted, repeated or reordered word.\n"
+            f"EXACT LINE:\n“{l['text']}”\n\n"
+            f"DELIVERY: a real conversation with a colleague across the table, warm and spontaneous, NOT a narrator or news-reader. Purpose: {PURPOSE[l['purpose']]}. Lightly stressed: {st}. Natural pauses at commas and full stops, voice rising and falling with the meaning; do not rush.\n\n"
+            f"VISUAL (must match the spoken line):\n{l['voiceover']['subject_en']}\nNatural real-world motion; one slow, restrained camera move. Not a still image.\n\n"
+            "AUDIO: the voice is clear and in front, as recorded in a quiet studio; very quiet natural ambience under it. No music, no echo.\n"
+            "ILLUSTRATIVE RECONSTRUCTION: generic scene, not a specific real place, workshop or person; no recognizable face.\n\n" + NEG_VO)
+
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument('script'); ap.add_argument('--lines', nargs='+'); ap.add_argument('--all', action='store_true', help='cả tập: mọi câu + mọi B-roll cho phép AI_RECONSTRUCTION; B-roll chỉ REAL/GRAPHIC ghi ở CSV, không sinh prompt')
-    ap.add_argument('--broll', nargs='*', default=[]); ap.add_argument('--out', required=True); a = ap.parse_args()
+    ap.add_argument('--broll', nargs='*', default=[]); ap.add_argument('--out', required=True); ap.add_argument('--voiceover', action='store_true', help='gộp cảnh dẫn chứng với giọng nhân vật: mỗi câu đúng một cảnh, không sinh B-roll câm riêng'); a = ap.parse_args()
     d = json.load(open(a.script, encoding='utf-8'))
     E, W = S2.check(d, verbose=False)
     if E: sys.exit('Dừng: script_v2.py check còn lỗi.')
@@ -107,7 +121,8 @@ def main():
         a.lines = [l['e'] for l in d['lines']]
         # tối đa 2 B-roll AI liền nhau mỗi câu (extension cảnh báo 3 cảnh dẫn chứng liền nhau); cảnh thứ 3 để quay/tìm thật
         a.broll = [b['shot_id'] for l in d['lines'] for b in [x for x in l.get('broll', []) if 'AI_RECONSTRUCTION' in x['classes']][:2]]
-    elif not a.lines: sys.exit('Cần --lines hoặc --all')
+    if a.voiceover: a.broll = []
+    if not a.lines: sys.exit('Cần --lines hoặc --all')
     L = {l['e']: l for l in d['lines']}; items = []; n = 0; N = d['episode']
     for e in a.lines:
         l = L[e]; sp = CFG['speakers'][l['spk']]; n += 1
@@ -117,6 +132,8 @@ def main():
                           claim=bool(l.get('claim')), src=l.get('src', []), hook=bool(l.get('hook')), outro=bool(l.get('outro')), gaze=l.get('gaze', 'partner'),
                           performance=dict(purpose=l['purpose'], stress=l['stress'], pauses=l['pauses'], speech_sec_est=l['speech_sec'], source_clip_sec=l['source_clip_sec'], context=l['context']),
                           filename=f'line_{n:03d}.mp4', prompt=podcast(l)))
+        if a.voiceover and l.get('voiceover'):
+            items[-1].update(kind='EVIDENCE', shot='', shot_label=f"DẪN CHỨNG + giọng {sp['name']}", voiceover=True, evidence_subject=l['voiceover']['subject_en'], caption='Hình ảnh minh họa', prompt=voiceover(l))
         for k, b in enumerate(l.get('broll', []), 1):
             if b['shot_id'] not in a.broll: continue
             n += 1
@@ -133,12 +150,12 @@ def main():
         for it in items: f.write(f"## Clip {it['n']} · {it['entry']} · {it['kind']} · {it['seconds']} s\n\n```\n{it['prompt']}\n```\n\n")
     with open(os.path.join(a.out, f'theo_doi_tap{N}_thu.csv'), 'w', newline='', encoding='utf-8-sig') as f:
         w = csv.writer(f); w.writerow(['clip', 'file', 'câu', 'loại', 'người nói', 'cỡ cảnh', 'số từ', 'giây nguồn', 'đã tạo', 'đã nhận', 'đạt (nghe/xem)', 'ghi chú'])
-        for it in items: w.writerow([it['n'], it['filename'], it['entry'], 'Thoại' if it['kind'] == 'PODCAST' else 'B-roll', it['speaker_name'], it['shot'] or 'B-roll', it['words'], it['seconds'], '', '', 'NOT TESTED', f"Chú thích khi dựng: {it['caption']}" if it.get('caption') else ''])
+        for it in items: w.writerow([it['n'], it['filename'], it['entry'], 'Thoại' if it['kind'] == 'PODCAST' else ('Dẫn chứng + giọng' if it.get('voiceover') else 'B-roll'), it['speaker_name'], it['shot'] or ('dẫn chứng' if it.get('voiceover') else 'B-roll'), it['words'], it['seconds'], '', '', 'NOT TESTED', f"Chú thích khi dựng: {it['caption']}" if it.get('caption') else ''])
         if a.all:
-            w.writerow([]); w.writerow(['B-ROLL KHÔNG SINH PROMPT AI (quay/tìm thật hoặc đồ họa)', 'mã', 'câu', 'nhóm', 'loại nguồn', 'giây nguồn', 'ghi chú'])
+            w.writerow([]); w.writerow(['TƯ LIỆU CÓ THỂ CHÈN THÊM KHI DỰNG (không bắt buộc, không sinh prompt)' if a.voiceover else 'B-ROLL KHÔNG SINH PROMPT AI (quay/tìm thật hoặc đồ họa)', 'mã', 'câu', 'nhóm', 'loại nguồn', 'giây nguồn', 'ghi chú'])
             for l in d['lines']:
                 for b in l.get('broll', []):
-                    if b['shot_id'] not in a.broll: w.writerow(['', b['shot_id'], l['e'], b['group'], '/'.join(b['classes']), b['source_sec'], b['subject']])
+                    if b['shot_id'] not in a.broll and b['shot_id'] != (l.get('voiceover') or {}).get('shot_id' if a.voiceover else ''): w.writerow(['', b['shot_id'], l['e'], b['group'], '/'.join(b['classes']), b['source_sec'], b['subject']])
     print(f'Đã sinh {len(items)} prompt vào {a.out}')
 
 if __name__ == '__main__':

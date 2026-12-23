@@ -5,81 +5,70 @@
 4,line_004.mp4,1.3,Thoại,Lan,wide,17,8,,,NOT TESTED,
 5,line_005.mp4,1.4,Thoại,Bách,wide,19,8,,,NOT TESTED,
 6,line_006.mp4,1.5,Thoại,Lan,wide,9,5,,,NOT TESTED,
-7,line_007.mp4,2.1,Thoại,Bách,wide,21,9,,,NOT TESTED,
-8,line_008.mp4,2.1-B1,B-roll,,B-roll,13,9,,,NOT TESTED,Chú thích khi dựng: Hình ảnh minh họa
-9,line_009.mp4,2.2,Thoại,Lan,wide,20,9,,,NOT TESTED,
-10,line_010.mp4,2.3,Thoại,Bách,wide,10,5,,,NOT TESTED,
-11,line_011.mp4,2.3-B1,B-roll,,B-roll,14,5,,,NOT TESTED,Chú thích khi dựng: Hình ảnh minh họa
-12,line_012.mp4,2.4,Thoại,Lan,wide,8,4,,,NOT TESTED,
-13,line_013.mp4,2.5,Thoại,Bách,wide,21,10,,,NOT TESTED,
-14,line_014.mp4,2.5-B1,B-roll,,B-roll,13,4,,,NOT TESTED,Chú thích khi dựng: Hình ảnh minh họa
-15,line_015.mp4,2.5-B2,B-roll,,B-roll,12,5,,,NOT TESTED,Chú thích khi dựng: Hình ảnh minh họa
-16,line_016.mp4,2.6,Thoại,Lan,wide,8,4,,,NOT TESTED,
-17,line_017.mp4,3.1,Thoại,Bách,close,17,8,,,NOT TESTED,
-18,line_018.mp4,3.1-B1,B-roll,,B-roll,13,4,,,NOT TESTED,Chú thích khi dựng: Hình ảnh minh họa
-19,line_019.mp4,3.1-B2,B-roll,,B-roll,12,4,,,NOT TESTED,Chú thích khi dựng: Hình ảnh minh họa
-20,line_020.mp4,3.2,Thoại,Lan,close,18,8,,,NOT TESTED,
-21,line_021.mp4,3.3,Thoại,Bách,wide,7,5,,,NOT TESTED,
-22,line_022.mp4,3.4,Thoại,Lan,close,18,8,,,NOT TESTED,
-23,line_023.mp4,3.4-B1,B-roll,,B-roll,12,4,,,NOT TESTED,Chú thích khi dựng: Hình ảnh minh họa
-24,line_024.mp4,3.4-B2,B-roll,,B-roll,14,6,,,NOT TESTED,Chú thích khi dựng: Hình ảnh minh họa
-25,line_025.mp4,3.5,Thoại,Bách,close,18,8,,,NOT TESTED,
-26,line_026.mp4,3.5-B1,B-roll,,B-roll,12,5,,,NOT TESTED,Chú thích khi dựng: Hình ảnh minh họa
-27,line_027.mp4,3.5-B2,B-roll,,B-roll,12,5,,,NOT TESTED,Chú thích khi dựng: Hình ảnh minh họa
-28,line_028.mp4,3.6,Thoại,Lan,close,19,8,,,NOT TESTED,
-29,line_029.mp4,3.6-B1,B-roll,,B-roll,14,6,,,NOT TESTED,Chú thích khi dựng: Hình ảnh minh họa
-30,line_030.mp4,3.6-B2,B-roll,,B-roll,12,4,,,NOT TESTED,Chú thích khi dựng: Hình ảnh minh họa
-31,line_031.mp4,3.7,Thoại,Bách,close,16,8,,,NOT TESTED,
-32,line_032.mp4,3.8,Thoại,Lan,wide,6,4,,,NOT TESTED,
-33,line_033.mp4,4.1,Thoại,Bách,wide,20,9,,,NOT TESTED,
-34,line_034.mp4,4.2,Thoại,Lan,close,18,8,,,NOT TESTED,
-35,line_035.mp4,4.3,Thoại,Bách,close,19,10,,,NOT TESTED,
-36,line_036.mp4,4.3-B1,B-roll,,B-roll,11,5,,,NOT TESTED,Chú thích khi dựng: Hình ảnh minh họa
-37,line_037.mp4,4.3-B2,B-roll,,B-roll,12,5,,,NOT TESTED,Chú thích khi dựng: Hình ảnh minh họa
-38,line_038.mp4,4.4,Thoại,Lan,wide,8,4,,,NOT TESTED,
-39,line_039.mp4,4.5,Thoại,Bách,close,11,6,,,NOT TESTED,
-40,line_040.mp4,4.5-B1,B-roll,,B-roll,12,6,,,NOT TESTED,Chú thích khi dựng: Hình ảnh minh họa
-41,line_041.mp4,4.6,Thoại,Bách,close,15,7,,,NOT TESTED,
-42,line_042.mp4,4.6-B1,B-roll,,B-roll,12,5,,,NOT TESTED,Chú thích khi dựng: Hình ảnh minh họa
-43,line_043.mp4,4.6-B2,B-roll,,B-roll,12,4,,,NOT TESTED,Chú thích khi dựng: Hình ảnh minh họa
-44,line_044.mp4,4.7,Thoại,Lan,close,18,8,,,NOT TESTED,
-45,line_045.mp4,4.7-B1,B-roll,,B-roll,13,8,,,NOT TESTED,Chú thích khi dựng: Hình ảnh minh họa
-46,line_046.mp4,4.8,Thoại,Bách,close,21,10,,,NOT TESTED,
-47,line_047.mp4,4.9,Thoại,Lan,close,8,4,,,NOT TESTED,
-48,line_048.mp4,4.9-B1,B-roll,,B-roll,12,5,,,NOT TESTED,Chú thích khi dựng: Hình ảnh minh họa
-49,line_049.mp4,4.10,Thoại,Bách,wide,8,4,,,NOT TESTED,
-50,line_050.mp4,4.11,Thoại,Lan,close,24,10,,,NOT TESTED,
-51,line_051.mp4,4.12,Thoại,Bách,close,17,8,,,NOT TESTED,
-52,line_052.mp4,4.13,Thoại,Lan,close,18,10,,,NOT TESTED,
-53,line_053.mp4,4.13-B1,B-roll,,B-roll,12,5,,,NOT TESTED,Chú thích khi dựng: Hình ảnh minh họa
-54,line_054.mp4,4.13-B2,B-roll,,B-roll,12,5,,,NOT TESTED,Chú thích khi dựng: Hình ảnh minh họa
-55,line_055.mp4,5.1,Thoại,Bách,close,22,10,,,NOT TESTED,
-56,line_056.mp4,5.2,Thoại,Lan,close,7,4,,,NOT TESTED,
-57,line_057.mp4,5.3,Thoại,Bách,close,16,7,,,NOT TESTED,
-58,line_058.mp4,5.4,Thoại,Lan,close,8,4,,,NOT TESTED,
-59,line_059.mp4,5.4-B1,B-roll,,B-roll,13,4,,,NOT TESTED,Chú thích khi dựng: Hình ảnh minh họa
-60,line_060.mp4,5.7,Thoại,Bách,wide,17,8,,,NOT TESTED,
-61,line_061.mp4,5.8,Thoại,Lan,wide,18,9,,,NOT TESTED,
-62,line_062.mp4,5.8-B1,B-roll,,B-roll,13,7,,,NOT TESTED,Chú thích khi dựng: Hình ảnh minh họa
-63,line_063.mp4,5.9,Thoại,Bách,close,8,4,,,NOT TESTED,
-64,line_064.mp4,5.9-B1,B-roll,,B-roll,13,4,,,NOT TESTED,Chú thích khi dựng: Hình ảnh minh họa
-65,line_065.mp4,6.1,Thoại,Lan,wide,20,9,,,NOT TESTED,
+7,line_007.mp4,2.1,Dẫn chứng + giọng,Bách,dẫn chứng,21,9,,,NOT TESTED,Chú thích khi dựng: Hình ảnh minh họa
+8,line_008.mp4,2.2,Thoại,Lan,wide,20,9,,,NOT TESTED,
+9,line_009.mp4,2.3,Thoại,Bách,wide,10,5,,,NOT TESTED,
+10,line_010.mp4,2.4,Thoại,Lan,wide,8,4,,,NOT TESTED,
+11,line_011.mp4,2.5,Dẫn chứng + giọng,Bách,dẫn chứng,21,10,,,NOT TESTED,Chú thích khi dựng: Hình ảnh minh họa
+12,line_012.mp4,2.6,Thoại,Lan,wide,8,4,,,NOT TESTED,
+13,line_013.mp4,3.1,Dẫn chứng + giọng,Bách,dẫn chứng,17,8,,,NOT TESTED,Chú thích khi dựng: Hình ảnh minh họa
+14,line_014.mp4,3.2,Thoại,Lan,close,18,8,,,NOT TESTED,
+15,line_015.mp4,3.3,Thoại,Bách,wide,7,5,,,NOT TESTED,
+16,line_016.mp4,3.4,Thoại,Lan,close,18,8,,,NOT TESTED,
+17,line_017.mp4,3.5,Dẫn chứng + giọng,Bách,dẫn chứng,18,8,,,NOT TESTED,Chú thích khi dựng: Hình ảnh minh họa
+18,line_018.mp4,3.6,Dẫn chứng + giọng,Lan,dẫn chứng,19,8,,,NOT TESTED,Chú thích khi dựng: Hình ảnh minh họa
+19,line_019.mp4,3.7,Thoại,Bách,close,16,8,,,NOT TESTED,
+20,line_020.mp4,3.8,Thoại,Lan,wide,6,4,,,NOT TESTED,
+21,line_021.mp4,4.1,Thoại,Bách,wide,20,9,,,NOT TESTED,
+22,line_022.mp4,4.2,Thoại,Lan,close,18,8,,,NOT TESTED,
+23,line_023.mp4,4.3,Dẫn chứng + giọng,Bách,dẫn chứng,19,10,,,NOT TESTED,Chú thích khi dựng: Hình ảnh minh họa
+24,line_024.mp4,4.4,Thoại,Lan,wide,8,4,,,NOT TESTED,
+25,line_025.mp4,4.5,Dẫn chứng + giọng,Bách,dẫn chứng,11,6,,,NOT TESTED,Chú thích khi dựng: Hình ảnh minh họa
+26,line_026.mp4,4.6,Dẫn chứng + giọng,Bách,dẫn chứng,15,7,,,NOT TESTED,Chú thích khi dựng: Hình ảnh minh họa
+27,line_027.mp4,4.7,Thoại,Lan,close,18,8,,,NOT TESTED,
+28,line_028.mp4,4.8,Thoại,Bách,close,21,10,,,NOT TESTED,
+29,line_029.mp4,4.9,Dẫn chứng + giọng,Lan,dẫn chứng,8,4,,,NOT TESTED,Chú thích khi dựng: Hình ảnh minh họa
+30,line_030.mp4,4.10,Thoại,Bách,wide,8,4,,,NOT TESTED,
+31,line_031.mp4,4.11,Thoại,Lan,close,24,10,,,NOT TESTED,
+32,line_032.mp4,4.12,Thoại,Bách,close,17,8,,,NOT TESTED,
+33,line_033.mp4,4.13,Dẫn chứng + giọng,Lan,dẫn chứng,18,10,,,NOT TESTED,Chú thích khi dựng: Hình ảnh minh họa
+34,line_034.mp4,5.1,Thoại,Bách,close,22,10,,,NOT TESTED,
+35,line_035.mp4,5.2,Thoại,Lan,close,7,4,,,NOT TESTED,
+36,line_036.mp4,5.3,Thoại,Bách,close,16,7,,,NOT TESTED,
+37,line_037.mp4,5.4,Dẫn chứng + giọng,Lan,dẫn chứng,8,4,,,NOT TESTED,Chú thích khi dựng: Hình ảnh minh họa
+38,line_038.mp4,5.7,Thoại,Bách,wide,17,8,,,NOT TESTED,
+39,line_039.mp4,5.8,Thoại,Lan,wide,18,9,,,NOT TESTED,
+40,line_040.mp4,5.9,Dẫn chứng + giọng,Bách,dẫn chứng,8,4,,,NOT TESTED,Chú thích khi dựng: Hình ảnh minh họa
+41,line_041.mp4,6.1,Thoại,Lan,wide,20,9,,,NOT TESTED,
 
-B-ROLL KHÔNG SINH PROMPT AI (quay/tìm thật hoặc đồ họa),mã,câu,nhóm,loại nguồn,giây nguồn,ghi chú
+"TƯ LIỆU CÓ THỂ CHÈN THÊM KHI DỰNG (không bắt buộc, không sinh prompt)",mã,câu,nhóm,loại nguồn,giây nguồn,ghi chú
 ,B11,2.2,B,GRAPHIC,4.5,"Bản đồ Nghệ An, đánh dấu huyện Đô Lương (đồ họa)"
 ,B16,2.2,B,REAL,6.0,"Xóm nghề ở Giang Sơn Đông, Đô Lương: mái lò, sân ép (cảnh quay thật tại địa điểm)"
+,A10,2.3,A,REAL/LICENSED/AI_RECONSTRUCTION,4.3,"Ruộng mía bát ngát buổi sớm, sương mỏng, hàng mía thẳng tắp"
+,A02,2.5,A,REAL/LICENSED/AI_RECONSTRUCTION,3.8,"Cận cảnh thân mía chín, đốt mía và lớp phấn trắng ngoài vỏ"
 ,A05,2.5,A,REAL/LICENSED/AI_RECONSTRUCTION,3.8,Mía bó thành từng bó được gánh và chở ra khỏi ruộng
-,B03,3.1,B,REAL/LICENSED/AI_RECONSTRUCTION,4.2,"Chuốt vỏ mía bằng dao lưỡi cong, mảnh vỏ rơi xuống"
+,A04,3.1,A,REAL/LICENSED/AI_RECONSTRUCTION,3.3,Tước lá mía và bó mía thành từng bó
+,B02,3.1,B,REAL/LICENSED/AI_RECONSTRUCTION,3.3,"Nước chảy rửa thân mía, giọt nước đọng trên vỏ"
 ,B12,3.2,B,GRAPHIC,4.0,"Bản đồ Nghệ An, đánh dấu huyện Anh Sơn (đồ họa)"
 ,B04,3.2,B,REAL/LICENSED,5.3,"Đưa từng cây mía vào máy ép, nước mía chảy ra"
+,B06,3.4,B,REAL/LICENSED/AI_RECONSTRUCTION,4.0,Sân ép mía: nhiều bó mía của các nhà xếp chờ đến lượt ép
+,B05,3.4,B,REAL/LICENSED/AI_RECONSTRUCTION,5.3,"Dòng nước mía chảy xuống thùng, bọt nhỏ nổi lên"
+,B08,3.5,B,REAL/LICENSED/AI_RECONSTRUCTION,4.8,"Cận cảnh nước mía trong dần sau khi lọc, ánh sáng xuyên qua ca"
+,B09,3.6,B,REAL/LICENSED/AI_RECONSTRUCTION,3.8,"Thùng nước mía để lâu, mặt nước nổi bọt khí"
 ,G01,3.7,B,GRAPHIC,7.4,"Đồ họa định tính: ba chảo nấu cạnh nhau, mỗi chảo một nhịp nấu riêng, không số giờ"
+,C02,4.3,C,REAL/LICENSED/AI_RECONSTRUCTION,4.1,Mật nâu vàng chảy thành dòng từ chiếc muôi gỗ
 ,C04,4.3,C,REAL/LICENSED/AI_RECONSTRUCTION,4.1,"Mật thành phẩm trong lọ thủy tinh, màu cánh gián dưới ánh cửa sổ"
+,C07,4.6,C,REAL/LICENSED/AI_RECONSTRUCTION,3.7,Mật sôi dâng cao sát mép chảo
+,C11,4.7,C,REAL/LICENSED/AI_RECONSTRUCTION,7.5,"Mật được chỉnh lửa để đặc hơn hoặc loãng hơn, so hai muôi mật"
 ,C09,4.8,C,REAL/LICENSED,4.7,Vợt lưới nhấc lớp bọt đen khỏi mặt mật vàng
 ,C10,4.8,C,REAL/LICENSED/GRAPHIC,6.3,Cái vợt thủ công lưới mịn gắn cán tre (đồ vật)
 ,D01,4.11,D,REAL/LICENSED/GRAPHIC,6.5,Đôi bàn tay chai sạn của người thợ lớn tuổi trên cán chảo (không thấy mặt)
 ,A07,4.11,A,REAL/LICENSED,4.8,Bàn tay người nông dân đặt lên thân mía kiểm tra độ cứng
 ,A08,4.12,A,REAL/LICENSED,4.1,"Cận cảnh đốt mía dày, gốc mía đứng vững trong gió"
 ,A06,4.12,A,REAL/LICENSED,5.4,"Mặt cắt thân mía, nước mía ứa ra lấp lánh"
+,D06,4.13,D,REAL/LICENSED/AI_RECONSTRUCTION,4.1,Bàn tay người thợ cầm cán gỗ đã sờn màu
+,A12,4.13,A,REAL/LICENSED/AI_RECONSTRUCTION,4.1,"Người nông dân chặt gốc mía, từng cây ngả xuống ruộng (không thấy mặt)"
 ,B13,5.1,B,GRAPHIC,4.8,"Bản đồ Nghệ An, đánh dấu xã Nghĩa Hưng (đồ họa)"
 ,D05,5.1,D,REAL,6.5,"Xóm nghề Nghĩa Hưng buổi chiều, nhiều mái lò (cảnh quay thật tại địa điểm)"
 ,D07,5.3,D,REAL/LICENSED,7.2,Đôi tay trẻ cầm muôi phụ gia đình nấu mật (không thấy mặt)
+,D03,5.8,D,REAL/LICENSED/AI_RECONSTRUCTION,6.7,Bàn tay rót mật vào chai thủy tinh bằng phễu

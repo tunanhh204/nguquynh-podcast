@@ -711,7 +711,11 @@
     "read_aloud": false
    },
    "broll_used_sec": 6.8,
-   "studio_sec": 1.7
+   "studio_sec": 1.7,
+   "voiceover": {
+    "shot_id": "A01",
+    "subject_en": "Wide view over a ripe sugarcane field in soft morning light, tall cane leaves swaying in the breeze; the camera pans slowly along the rows."
+   }
   },
   {
    "e": "2.2",
@@ -1093,7 +1097,11 @@
     "read_aloud": false
    },
    "broll_used_sec": 8.0,
-   "studio_sec": 0.8
+   "studio_sec": 0.8,
+   "voiceover": {
+    "shot_id": "A03",
+    "subject_en": "Harvest in a sugarcane field: a farmer seen from behind, face not visible, cuts ripe purple-green cane stalks at the base with a machete; stalks tip over one by one onto a growing pile."
+   }
   },
   {
    "e": "2.6",
@@ -1259,7 +1267,11 @@
     "read_aloud": false
    },
    "broll_used_sec": 6.3,
-   "studio_sec": 0.8
+   "studio_sec": 0.8,
+   "voiceover": {
+    "shot_id": "B03",
+    "subject_en": "Close-up of weathered hands scraping the skin of a freshly washed sugarcane stalk with a curved knife; thin peelings fall away, water drops glisten on the stalk, a stack of cane behind."
+   }
   },
   {
    "e": "3.2",
@@ -1609,7 +1621,11 @@
     "read_aloud": false
    },
    "broll_used_sec": 6.6,
-   "studio_sec": 0.8
+   "studio_sec": 0.8,
+   "voiceover": {
+    "shot_id": "B07",
+    "subject_en": "Close-up of fresh pale-green cane juice poured through layers of white cloth stretched over a large pot; foam and fibre stay on the cloth, clearer juice drips below."
+   }
   },
   {
    "e": "3.6",
@@ -1705,7 +1721,11 @@
     "read_aloud": false
    },
    "broll_used_sec": 6.6,
-   "studio_sec": 0.8
+   "studio_sec": 0.8,
+   "voiceover": {
+    "shot_id": "B14",
+    "subject_en": "Freshly pressed cane juice being poured from a bucket into a very wide cast-iron pan on a brick wood-fired stove, flames starting underneath, first wisps of steam."
+   }
   },
   {
    "e": "3.7",
@@ -2085,7 +2105,11 @@
     "read_aloud": false
    },
    "broll_used_sec": 7.8,
-   "studio_sec": 0.8
+   "studio_sec": 0.8,
+   "voiceover": {
+    "shot_id": "C03",
+    "subject_en": "Macro close-up of a wooden ladle lifted from thick cane syrup: the smooth golden-brown syrup clings to the ladle and falls in a slow, thick, glossy ribbon, faint steam."
+   }
   },
   {
    "e": "4.4",
@@ -2216,7 +2240,11 @@
     "read_aloud": false
    },
    "broll_used_sec": 4.3,
-   "studio_sec": 0.5
+   "studio_sec": 0.5,
+   "voiceover": {
+    "shot_id": "C05",
+    "subject_en": "Close-up of the edge of a cast-iron pan of cane syrup over a fire that is too strong: the syrup at the rim burns black, bubbles violently, thin dark smoke rises."
+   }
   },
   {
    "e": "4.6",
@@ -2314,7 +2342,11 @@
     "read_aloud": false
    },
    "broll_used_sec": 5.5,
-   "studio_sec": 0.6
+   "studio_sec": 0.6,
+   "voiceover": {
+    "shot_id": "C06",
+    "subject_en": "At the mouth of a brick wood-fired stove, the hands of a craftsman, face not visible, push in and pull back firewood to control the flames under a wide pan of simmering syrup."
+   }
   },
   {
    "e": "4.7",
@@ -2556,7 +2588,11 @@
     "read_aloud": false
    },
    "broll_used_sec": 2.9,
-   "studio_sec": 0.3
+   "studio_sec": 0.3,
+   "voiceover": {
+    "shot_id": "C12",
+    "subject_en": "Close-up of dark thick foam rising on the surface of boiling cane juice in a wide pan, bits of plant residue gathering in the foam, steam drifting."
+   }
   },
   {
    "e": "4.10",
@@ -2926,7 +2962,11 @@
     "read_aloud": false
    },
    "broll_used_sec": 5.2,
-   "studio_sec": 3.6
+   "studio_sec": 3.6,
+   "voiceover": {
+    "shot_id": "A02",
+    "subject_en": "Close-up tilting slowly down a ripe sugarcane stalk in the field: firm purple joints, natural white powdery bloom on the skin, sunlight between the leaves."
+   }
   },
   {
    "e": "5.1",
@@ -3207,7 +3247,11 @@
    },
    "broll_used_sec": 2.0,
    "studio_sec": 1.4,
-   "cover": 0.6
+   "cover": 0.6,
+   "voiceover": {
+    "shot_id": "A13",
+    "subject_en": "Close-up of hands, face not visible, tying a bundle of freshly cut sugarcane with straw at the edge of a field, late afternoon light."
+   }
   },
   {
    "e": "5.7",
@@ -3427,7 +3471,11 @@
     "read_aloud": false
    },
    "broll_used_sec": 2.0,
-   "studio_sec": 1.4
+   "studio_sec": 1.4,
+   "voiceover": {
+    "shot_id": "D04",
+    "subject_en": "Close-up of a craftsman's weathered hands holding a worn wooden ladle, slowly pouring finished amber cane syrup into a glass jar, warm light, face not visible."
+   }
   },
   {
    "e": "6.1",

@@ -39,7 +39,7 @@ def check_clip(ep, it):
     has_star = sum(s > POST['watermark']['detect_threshold'] for s in ws) >= max(1, len(ws) // 3)
     rec = dict(file=it['filename'], entry=it['entry'], kind=it['kind'], probe=pr, letterbox_s=lb, black=bl,
                watermark=dict(present=has_star, median_score=round(float(sorted(ws)[len(ws) // 2]), 3) if ws else None))
-    if it['kind'] == 'PODCAST':
+    if (it['kind'] == 'PODCAST' or it.get('voiceover')):
         words, err = try_asr(p)
         if words is None:
             first, last = speech_span(p)
@@ -48,7 +48,7 @@ def check_clip(ep, it):
             words, cmp = [], None
         else:
             cmp = compare(it['text'], words)
-    if it['kind'] == 'PODCAST' and cmp is not None:
+    if (it['kind'] == 'PODCAST' or it.get('voiceover')) and cmp is not None:
         rec.update(words=words, compare={k: v for k, v in cmp.items() if k != 'pairs'})
         if cmp['score'] < POST['pass_score']:
             issues.append(f"lời khớp {cmp['score']:.0%}")
@@ -60,7 +60,7 @@ def check_clip(ep, it):
             issues.append('lặp: ' + ', '.join(cmp['repeats']))
         if words and pr['vdur'] - words[-1]['e'] < 0.12:
             issues.append('câu bị cắt sát cuối clip')
-    if it['kind'] == 'PODCAST':
+    if (it['kind'] == 'PODCAST' or it.get('voiceover')):
         cuts = [t for t in scene_cuts(p) if 0.3 < t < pr['vdur'] - 0.3]
         if cuts:
             issues.append('có cắt cảnh trong clip ở ' + ', '.join(f'{t:.1f}s' for t in cuts))

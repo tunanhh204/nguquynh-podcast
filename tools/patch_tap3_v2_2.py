@@ -90,5 +90,23 @@ for e, (t, st, tr) in TALK.items():
     L[e]['text'] = t; L[e]['stress'] = st
     for b in L[e]['broll']:
         if b['shot_id'] in tr: b['trigger'] = tr[b['shot_id']]
+# --- Cảnh dẫn chứng đi kèm giọng nhân vật (một câu = một cảnh, như Tập 2). Không dùng cho câu nêu địa danh/người cụ thể.
+VO = {
+ '2.1': ('A01', 'Wide view over a ripe sugarcane field in soft morning light, tall cane leaves swaying in the breeze; the camera pans slowly along the rows.'),
+ '2.5': ('A03', 'Harvest in a sugarcane field: a farmer seen from behind, face not visible, cuts ripe purple-green cane stalks at the base with a machete; stalks tip over one by one onto a growing pile.'),
+ '3.1': ('B03', 'Close-up of weathered hands scraping the skin of a freshly washed sugarcane stalk with a curved knife; thin peelings fall away, water drops glisten on the stalk, a stack of cane behind.'),
+ '3.5': ('B07', 'Close-up of fresh pale-green cane juice poured through layers of white cloth stretched over a large pot; foam and fibre stay on the cloth, clearer juice drips below.'),
+ '3.6': ('B14', 'Freshly pressed cane juice being poured from a bucket into a very wide cast-iron pan on a brick wood-fired stove, flames starting underneath, first wisps of steam.'),
+ '4.3': ('C03', 'Macro close-up of a wooden ladle lifted from thick cane syrup: the smooth golden-brown syrup clings to the ladle and falls in a slow, thick, glossy ribbon, faint steam.'),
+ '4.5': ('C05', 'Close-up of the edge of a cast-iron pan of cane syrup over a fire that is too strong: the syrup at the rim burns black, bubbles violently, thin dark smoke rises.'),
+ '4.6': ('C06', 'At the mouth of a brick wood-fired stove, the hands of a craftsman, face not visible, push in and pull back firewood to control the flames under a wide pan of simmering syrup.'),
+ '4.9': ('C12', 'Close-up of dark thick foam rising on the surface of boiling cane juice in a wide pan, bits of plant residue gathering in the foam, steam drifting.'),
+ '4.13': ('A02', 'Close-up tilting slowly down a ripe sugarcane stalk in the field: firm purple joints, natural white powdery bloom on the skin, sunlight between the leaves.'),
+ '5.4': ('A13', 'Close-up of hands, face not visible, tying a bundle of freshly cut sugarcane with straw at the edge of a field, late afternoon light.'),
+ '5.9': ('D04', 'Close-up of a craftsman\'s weathered hands holding a worn wooden ladle, slowly pouring finished amber cane syrup into a glass jar, warm light, face not visible.'),
+}
+for e, (sid, subj) in VO.items():
+    assert not L[e]['named'], e
+    L[e]['voiceover'] = dict(shot_id=sid, subject_en=subj)
 d['version'] = 'V2.2-PHAN-CANH'; d['status'] = 'Chỉnh phân cảnh theo phản hồi 23/12/2026; lời thoại viết lại theo giọng nói chuyện, thông tin và nguồn giữ nguyên'
 json.dump(d, open(out, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
