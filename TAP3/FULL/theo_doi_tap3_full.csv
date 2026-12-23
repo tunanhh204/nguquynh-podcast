@@ -1,10 +1,10 @@
 ﻿clip,file,câu,loại,người nói,cỡ cảnh,số từ,giây nguồn,đã tạo,đã nhận,đạt (nghe/xem),ghi chú
 1,line_001.mp4,1a,Thoại,Bách,wide,17,6,,,NOT TESTED,
-2,line_002.mp4,1b,Thoại,Bách,wide,18,7,,,NOT TESTED,
+2,line_002.mp4,1b,Thoại,Bách,close,18,7,,,NOT TESTED,
 3,line_003.mp4,2a,Thoại,Lan,wide,26,10,,,NOT TESTED,
-4,line_004.mp4,2b,Thoại,Lan,wide,18,7,,,NOT TESTED,
+4,line_004.mp4,2b,Thoại,Lan,close,18,7,,,NOT TESTED,
 5,line_005.mp4,3a,Thoại,Bách,wide,27,10,,,NOT TESTED,
-6,line_006.mp4,3b,Thoại,Bách,wide,19,7,,,NOT TESTED,
+6,line_006.mp4,3b,Thoại,Bách,close,19,7,,,NOT TESTED,
 7,line_007.mp4,4,Thoại,Lan,wide,20,7,,,NOT TESTED,
 8,line_008.mp4,5,Dẫn chứng + giọng,Bách,dẫn chứng,28,10,,,NOT TESTED,Chú thích khi dựng: Hình ảnh minh họa
 9,line_009.mp4,6,Thoại,Lan,wide,30,10,,,NOT TESTED,
@@ -52,7 +52,7 @@
 51,line_051.mp4,40a,Dẫn chứng + giọng,Lan,dẫn chứng,27,10,,,NOT TESTED,Chú thích khi dựng: Hình ảnh minh họa
 52,line_052.mp4,40b,Thoại,Lan,close,22,8,,,NOT TESTED,
 53,line_053.mp4,41a,Thoại,Bách,wide,19,7,,,NOT TESTED,
-54,line_054.mp4,41b,Thoại,Bách,wide,17,6,,,NOT TESTED,
+54,line_054.mp4,41b,Thoại,Bách,close,17,6,,,NOT TESTED,
 55,line_055.mp4,41c,Thoại,Bách,wide,33,10,,,NOT TESTED,
 
 "TƯ LIỆU CÓ THỂ CHÈN THÊM KHI DỰNG (không bắt buộc, không sinh prompt)",mã,câu,nhóm,loại nguồn,giây nguồn,ghi chú
