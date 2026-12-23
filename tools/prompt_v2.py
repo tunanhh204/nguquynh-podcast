@@ -13,8 +13,10 @@ import build_episode as BE
 
 CFG = BE.CFG
 STUDIO = ("Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face.")
-CLEAN = ("CLEAN FRAME: lower-right corner shows only the plain set. Any faint star or mark there in the start image is an overlay, not scenery: do not redraw it. "
-         "Only the wall and sweater logos exist.")
+CLEAN = ("FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame, also while speaking or turning. "
+         "Heads turn at most about 30 degrees, both eyes of each visible person stay in view, never a side profile; eyes open except quick blinks.")
+OPEN = {'wide': "OPENING: from the start-image pose both turn gently toward each other within the first half second, then the line begins.",
+        'close': "OPENING: from the start-image pose the eyes move to the partner within the first half second, then the line begins."}
 PURPOSE = {
  'tò mò': 'genuinely curious: asks a real question and truly wants the partner\'s answer; slight natural rise at the end of the question; eyebrows lightly raised',
  'phản ứng': 'a spontaneous, light reaction: thinking aloud, voice a little lower in energy and softer than an explanation, not a performed "wow"',
@@ -41,7 +43,7 @@ def perf_block(l):
     expr = ("EXPRESSION: a living face, not a recital: micro-expressions that follow the meaning, small nods and head movements, natural blinks, slight body shifts, "
             "voice rising and falling with emotion. Never flat, monotone, news-reading or frozen.")
     return (f"NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation between colleagues, NOT a recital.\n"
-            f"- Communicative purpose: {pur}.\n- Why: {l['why']}\n"
+            f"- Communicative purpose: {pur}.\n"
             f"- Stressed words (lightly, not shouted): {st}.\n- Beats (guides, breathe naturally): {pz}.\n"
             f"- Pace: {l['pace']}. Natural speed for the emotion; do not rush.{g}\n"
             f"- {expr}\n- Start speaking within ~0.5 s; end naturally, no cut-off, no silence padding.")
@@ -85,11 +87,11 @@ def podcast(l):
                 f"SPEAKER LOCK: {sp['name']} is the only speaker; accurate Vietnamese lip-sync. (The off-screen listener {other['name']} keeps lips closed, so there is no second voice.)\n"
                 + (f"EYE LINE: for this line ONLY, {sp['name']} speaks warmly to the camera lens, as to one viewer; relaxed, soft blinks, no stare.\n" if cam else
                    f"EYE LINE: {sp['name']}'s eyes are on {other['name']} just off-camera to the {side} of the lens, face turned about 15 to 20 degrees toward the {side}; brief glances down are fine. NEVER into the lens.\n"))
-    cam_txt = ("CAMERA: natural documentary two-shot at eye level on a stable tripod with a barely perceptible slow drift; hosts relaxed, angled slightly toward each other; no shake, pan or reframing."
+    cam_txt = ("CAMERA: natural documentary two-shot at eye level on a locked tripod; hosts relaxed, angled slightly toward each other; no shake, pan, zoom or reframing."
                if l['shot'] == 'wide' else
-               "CAMERA: intimate but natural interview-style close-up at eye level, slightly off-axis 3/4 angle (as filmed from beside the partner's seat), shallow depth of field, soft background, a barely perceptible slow push-in of a few percent; shoulders turned a little, not a passport-style front-on pose; no shake or reframing.")
+               "CAMERA: intimate but natural interview-style close-up at eye level, slightly off-axis 3/4 angle (as filmed from beside the partner's seat), shallow depth of field, soft background, locked framing; shoulders turned a little, not a passport-style front-on pose; no shake, zoom or reframing.")
     out += (cam_txt + "\n"
-            "OPENING: starts already seated mid-conversation, relaxed.\n\n"
+            + OPEN[l['shot']] + "\n\n"
             + lock_blocks(l, sp, other) + "\n\n" + ctx_block(l) + "\n\n" + perf_block(l) + "\n\n" + voice(sp) + "\n\n" + neg)
     return out
 
