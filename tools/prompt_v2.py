@@ -35,11 +35,13 @@ def perf_block(l):
         return a.split(' ', 1)[1] if i > 0 and l['text'][i - 1] != ' ' and ' ' in a else a
     pz = '; '.join(f"after “{clean(p['after'])}” a natural beat of roughly {p['sec']} s" for p in l['pauses']) or 'no special pauses'
     g = f" Optional body language, only if it comes naturally: {l['gesture']}." if l.get('gesture') else ' No required gesture; stillness is fine.'
+    expr = ("EXPRESSION: a living face, not a recital. Natural micro-expressions that follow the meaning (brows, eyes, small smile or frown), small head movements and nods, "
+            "natural blinks, shoulders and torso shifting slightly, voice rising and falling with the emotion, softer on asides, a little warmer on key words. Never a flat, monotone, news-reading delivery, never a frozen face or stiff posture.")
     return (f"NATURAL CONVERSATION & EMOTIONAL DELIVERY: this is a real conversation between two colleagues, NOT a recital.\n"
             f"- Communicative purpose: {pur}.\n- Why this line is said: {l['why']}\n"
             f"- Stressed words (lightly, not shouted): {st}.\n- Beats (guides, not a stopwatch; breathe and let them happen naturally): {pz}.\n"
             f"- Pace: {l['pace']}. Speak at whatever speed feels natural for the emotion. Do NOT rush to fit the clip length; the clip is long enough.{g}\n"
-            "- Start speaking within about half a second of the clip opening and let the voice land naturally at the end; no cut-off, no artificial silence padding.")
+            f"- {expr}\n- Start speaking within about half a second of the clip opening and let the voice land naturally at the end; no cut-off, no artificial silence padding.")
 
 def ctx_block(l):
     c = l['context']
@@ -62,7 +64,7 @@ def podcast(l):
     sp = CFG['speakers'][l['spk']]; other = CFG['speakers']['B' if l['spk'] == 'A' else 'A']; V = CFG['video']
     cam = l.get('gaze') == 'camera'
     neg = CFG['negative_podcast_cam'] if cam else CFG['negative_podcast']
-    out = (f"OUTPUT CONTRACT: ONE continuous take, landscape 16:9, {V['width']}×{V['height']}, {V['fps']} fps, full-bleed, no cut, no zoom, no title, no subtitle.\n\n")
+    out = (f"OUTPUT CONTRACT: ONE continuous take, landscape 16:9, {V['width']}×{V['height']}, {V['fps']} fps, full-bleed, no cut, no title, no subtitle.\n\n")
     if l['shot'] == 'wide':
         out += ("REFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.\n"
                 f"STUDIO / WARDROBE LOCK: {CFG['studio']}\nLEFT: {CFG['speakers']['A']['identity']}\nRIGHT: {CFG['speakers']['B']['identity']}\n"
@@ -75,7 +77,10 @@ def podcast(l):
                 f"SPEAKER LOCK: {sp['name']} is the only speaker; accurate Vietnamese lip-sync. (The off-screen listener {other['name']} keeps lips closed, so there is no second voice.)\n"
                 + (f"EYE LINE: for this line ONLY, {sp['name']} speaks warmly to the camera lens, as to one viewer; relaxed, soft blinks, no stare.\n" if cam else
                    f"EYE LINE: {sp['name']}'s eyes are on {other['name']} just off-camera to the {side} of the lens, face turned about 15 to 20 degrees toward the {side}; brief glances down are fine. NEVER into the lens.\n"))
-    out += ("CAMERA LOCK: camera locked on a tripod; no shake, zoom, pan or reframing.\n"
+    cam_txt = ("CAMERA: natural documentary two-shot at eye level on a stable tripod, with a barely perceptible slow drift; the hosts sit relaxed at a slight angle toward each other, not stiffly facing the lens; no shake, no pan, no reframing."
+               if l['shot'] == 'wide' else
+               "CAMERA: intimate but natural interview-style close-up at eye level, slightly off-axis 3/4 angle (as filmed from beside the partner's seat), shallow depth of field, soft background, a barely perceptible slow push-in of a few percent; shoulders turned a little, not a passport-style front-on pose; no shake or reframing.")
+    out += (cam_txt + "\n"
             "OPENING: the clip starts with the speaker already seated in conversation posture, relaxed, not turning toward the lens.\n\n"
             + lock_blocks(l, sp, other) + "\n\n" + ctx_block(l) + "\n\n" + perf_block(l) + "\n\n" + voice(sp) + "\n\n" + neg)
     return out

@@ -1,17 +1,19 @@
 # Prompt thử nghiệm Tập 3: 0.1, 1.1, 1.2, 1.3, 1.4, 2.1, 2.2, 2.3, 2.4, 2.5, 2.6, 3.1, 3.2, 3.3, 3.4, 3.5, 3.6, 3.7, 3.8, 4.1, 4.2, 4.3, 4.4, 4.5, 4.6, 4.7, 4.8, 4.9, 4.10, 4.11, 4.12, 4.13, 5.1, 5.2, 5.3, 5.4, 5.7, 5.8, 5.9, 6.1
 
-Phiên bản kịch bản: V2.1-CHOT. Mỗi clip chờ anh bấm “Dùng”.
+Phiên bản kịch bản: V2.2-PHAN-CANH. Mỗi clip chờ anh bấm “Dùng”.
 
 ## Clip 1 · 0.1 · PODCAST · 5 s
 
 ```
-OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no zoom, no title, no subtitle.
+OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
 
-REFERENCE LOCK / IDENTITY LOCK (highest priority): the only visible person and only speaker is Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, light lavender-purple sheer pussy-bow blouse with a soft bow at the collar, pearl buttons and puffed sleeves (NOT white, NOT blue), seated on the right. Use lan_can_canh.png as the sole identity and framing reference. Never exchange identities, faces, hairstyles, seats or clothing.
-STUDIO / WARDROBE LOCK: tight close-up, head and shoulders, matching lan_can_canh.png, seated at the glossy white table with only Lan's own black desktop microphone. Fixed Ngư Quỳnh Foods podcast studio from toan_canh.png: glossy white podcast table, two black desktop microphones on round stands, three-bay warm-LED white shelving with the central red-and-white 'Ngư Quỳnh FOODS' wall logo, white-and-green floral centerpiece, two gold trophies, product boxes/bottles, two framed certificates and a row of red binders on the central shelf, green bonsai on the left. Do not add, remove, or alter any prop, outfit or facial feature. The other host is completely absent from every frame, including reflections.
-SPEAKER LOCK: Lan is the only speaker; accurate Vietnamese lip-sync. (The off-screen listener Bách keeps lips closed, so there is no second voice.)
-EYE LINE: Lan's eyes are on Bách just off-camera to the left of the lens, face turned about 15 to 20 degrees toward the left; brief glances down are fine. NEVER into the lens.
-CAMERA LOCK: camera locked on a tripod; no shake, zoom, pan or reframing.
+REFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.
+STUDIO / WARDROBE LOCK: Fixed Ngư Quỳnh Foods podcast studio from toan_canh.png: glossy white podcast table, two black desktop microphones on round stands, three-bay warm-LED white shelving with the central red-and-white 'Ngư Quỳnh FOODS' wall logo, white-and-green floral centerpiece, two gold trophies, product boxes/bottles, two framed certificates and a row of red binders on the central shelf, green bonsai on the left. Do not add, remove, or alter any prop, outfit or facial feature.
+LEFT: Bách (bach_can_canh.png): adult Vietnamese man, short neat side-parted black hair, red uniform polo with white trim and 'Ngư Quỳnh Foods' chest logo, seated on the left.
+RIGHT: Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, light lavender-purple sheer pussy-bow blouse with a soft bow at the collar, pearl buttons and puffed sleeves (NOT white, NOT blue), seated on the right.
+SPEAKER LOCK: Lan is the ONLY person who speaks. Bách is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, gật đầu nhẹ một lần, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Lan's mouth only.
+EYE LINE: Lan looks at Bách, with brief natural glances down at sentence breaks; Bách looks at Lan. Nobody looks into the lens.
+CAMERA: natural documentary two-shot at eye level on a stable tripod, with a barely perceptible slow drift; the hosts sit relaxed at a slight angle toward each other, not stiffly facing the lens; no shake, no pan, no reframing.
 OPENING: the clip starts with the speaker already seated in conversation posture, relaxed, not turning toward the lens.
 
 SCRIPT LOCK: dialogue verbatim from script entry 0.1. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
@@ -27,12 +29,13 @@ NATURAL CONVERSATION & EMOTIONAL DELIVERY: this is a real conversation between t
 - Why this line is said: Lan thật sự tò mò về bí quyết; chưa biết câu trả lời; hỏi cả Bách lẫn người xem.
 - Stressed words (lightly, not shouted): “mật ngon”, “để ý”.
 - Beats (guides, not a stopwatch; breathe and let them happen naturally): after “mẻ mật ngon,” a natural beat of roughly 0.22 s.
-- Pace: chậm vừa. Speak at whatever speed feels natural for the emotion. Do NOT rush to fit the clip length; the clip is long enough. No required gesture; stillness is fine.
+- Pace: chậm vừa. Speak at whatever speed feels natural for the emotion. Do NOT rush to fit the clip length; the clip is long enough. Optional body language, only if it comes naturally: hơi nghiêng người về phía Bách, lông mày nhướn nhẹ.
+- EXPRESSION: a living face, not a recital. Natural micro-expressions that follow the meaning (brows, eyes, small smile or frown), small head movements and nods, natural blinks, shoulders and torso shifting slightly, voice rising and falling with the emotion, softer on asides, a little warmer on key words. Never a flat, monotone, news-reading delivery, never a frozen face or stiff posture.
 - Start speaking within about half a second of the clip opening and let the voice land naturally at the end; no cut-off, no artificial silence padding.
 
 AUDIO / VOICE: exactly ONE adult Vietnamese female voice (Lan), natural Northern Vietnamese accent, spontaneous and warm, like talking to a friend, NOT a news-anchor or narration tone. Quiet studio room tone only. No music, no echo, no other voice, no background speech.
 
-NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
+NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
 ```
 
 ## Clip 2 · 0.1-B1 · EVIDENCE · 4 s
@@ -52,15 +55,15 @@ STRICT NEGATIVES: no people speaking, no voice, no narration, no music, no black
 ## Clip 3 · 1.1 · PODCAST · 8 s
 
 ```
-OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no zoom, no title, no subtitle.
+OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
 
 REFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.
 STUDIO / WARDROBE LOCK: Fixed Ngư Quỳnh Foods podcast studio from toan_canh.png: glossy white podcast table, two black desktop microphones on round stands, three-bay warm-LED white shelving with the central red-and-white 'Ngư Quỳnh FOODS' wall logo, white-and-green floral centerpiece, two gold trophies, product boxes/bottles, two framed certificates and a row of red binders on the central shelf, green bonsai on the left. Do not add, remove, or alter any prop, outfit or facial feature.
 LEFT: Bách (bach_can_canh.png): adult Vietnamese man, short neat side-parted black hair, red uniform polo with white trim and 'Ngư Quỳnh Foods' chest logo, seated on the left.
 RIGHT: Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, light lavender-purple sheer pussy-bow blouse with a soft bow at the collar, pearl buttons and puffed sleeves (NOT white, NOT blue), seated on the right.
-SPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; quiet attentive face, eyes on the speaker. Accurate Vietnamese lip-sync on Bách's mouth only.
+SPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; quay nhẹ nhìn người nói, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Bách's mouth only.
 EYE LINE: Bách looks at Lan, with brief natural glances down at sentence breaks; Lan looks at Bách. Nobody looks into the lens.
-CAMERA LOCK: camera locked on a tripod; no shake, zoom, pan or reframing.
+CAMERA: natural documentary two-shot at eye level on a stable tripod, with a barely perceptible slow drift; the hosts sit relaxed at a slight angle toward each other, not stiffly facing the lens; no shake, no pan, no reframing.
 OPENING: the clip starts with the speaker already seated in conversation posture, relaxed, not turning toward the lens.
 
 SCRIPT LOCK: dialogue verbatim from script entry 1.1. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
@@ -77,17 +80,18 @@ NATURAL CONVERSATION & EMOTIONAL DELIVERY: this is a real conversation between t
 - Stressed words (lightly, not shouted): “tập ba”.
 - Beats (guides, not a stopwatch; breathe and let them happen naturally): after “Chào các bạn,” a natural beat of roughly 0.22 s; after “Bách đây.” a natural beat of roughly 0.35 s.
 - Pace: vừa. Speak at whatever speed feels natural for the emotion. Do NOT rush to fit the clip length; the clip is long enough. Optional body language, only if it comes naturally: gật nhẹ khi nói tên mình.
+- EXPRESSION: a living face, not a recital. Natural micro-expressions that follow the meaning (brows, eyes, small smile or frown), small head movements and nods, natural blinks, shoulders and torso shifting slightly, voice rising and falling with the emotion, softer on asides, a little warmer on key words. Never a flat, monotone, news-reading delivery, never a frozen face or stiff posture.
 - Start speaking within about half a second of the clip opening and let the voice land naturally at the end; no cut-off, no artificial silence padding.
 
 AUDIO / VOICE: exactly ONE adult Vietnamese male voice (Bách), natural Northern Vietnamese accent, spontaneous and warm, like talking to a friend, NOT a news-anchor or narration tone. Quiet studio room tone only. No music, no echo, no other voice, no background speech.
 
-NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
+NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
 ```
 
 ## Clip 4 · 1.2 · PODCAST · 7 s
 
 ```
-OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no zoom, no title, no subtitle.
+OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
 
 REFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.
 STUDIO / WARDROBE LOCK: Fixed Ngư Quỳnh Foods podcast studio from toan_canh.png: glossy white podcast table, two black desktop microphones on round stands, three-bay warm-LED white shelving with the central red-and-white 'Ngư Quỳnh FOODS' wall logo, white-and-green floral centerpiece, two gold trophies, product boxes/bottles, two framed certificates and a row of red binders on the central shelf, green bonsai on the left. Do not add, remove, or alter any prop, outfit or facial feature.
@@ -95,7 +99,7 @@ LEFT: Bách (bach_can_canh.png): adult Vietnamese man, short neat side-parted bl
 RIGHT: Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, light lavender-purple sheer pussy-bow blouse with a soft bow at the collar, pearl buttons and puffed sleeves (NOT white, NOT blue), seated on the right.
 SPEAKER LOCK: Lan is the ONLY person who speaks. Bách is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; Bách khép môi, mỉm cười vì Lan tự đố mình. Accurate Vietnamese lip-sync on Lan's mouth only.
 EYE LINE: Lan looks at Bách, with brief natural glances down at sentence breaks; Bách looks at Lan. Nobody looks into the lens.
-CAMERA LOCK: camera locked on a tripod; no shake, zoom, pan or reframing.
+CAMERA: natural documentary two-shot at eye level on a stable tripod, with a barely perceptible slow drift; the hosts sit relaxed at a slight angle toward each other, not stiffly facing the lens; no shake, no pan, no reframing.
 OPENING: the clip starts with the speaker already seated in conversation posture, relaxed, not turning toward the lens.
 
 SCRIPT LOCK: dialogue verbatim from script entry 1.2. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
@@ -111,26 +115,27 @@ NATURAL CONVERSATION & EMOTIONAL DELIVERY: this is a real conversation between t
 - Why this line is said: Lan nối lại câu hỏi hook; hơi bối rối vui vì mình là người vừa hỏi.
 - Stressed words (lightly, not shouted): “chưa trả lời được”.
 - Beats (guides, not a stopwatch; breathe and let them happen naturally): after “Mình là Lan.” a natural beat of roughly 0.25 s; after “hay đấy anh,” a natural beat of roughly 0.18 s.
-- Pace: vừa. Speak at whatever speed feels natural for the emotion. Do NOT rush to fit the clip length; the clip is long enough. No required gesture; stillness is fine.
+- Pace: vừa. Speak at whatever speed feels natural for the emotion. Do NOT rush to fit the clip length; the clip is long enough. Optional body language, only if it comes naturally: mỉm cười, lắc đầu nhẹ khi nói chưa trả lời được.
+- EXPRESSION: a living face, not a recital. Natural micro-expressions that follow the meaning (brows, eyes, small smile or frown), small head movements and nods, natural blinks, shoulders and torso shifting slightly, voice rising and falling with the emotion, softer on asides, a little warmer on key words. Never a flat, monotone, news-reading delivery, never a frozen face or stiff posture.
 - Start speaking within about half a second of the clip opening and let the voice land naturally at the end; no cut-off, no artificial silence padding.
 
 AUDIO / VOICE: exactly ONE adult Vietnamese female voice (Lan), natural Northern Vietnamese accent, spontaneous and warm, like talking to a friend, NOT a news-anchor or narration tone. Quiet studio room tone only. No music, no echo, no other voice, no background speech.
 
-NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
+NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
 ```
 
 ## Clip 5 · 1.3 · PODCAST · 8 s
 
 ```
-OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no zoom, no title, no subtitle.
+OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
 
 REFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.
 STUDIO / WARDROBE LOCK: Fixed Ngư Quỳnh Foods podcast studio from toan_canh.png: glossy white podcast table, two black desktop microphones on round stands, three-bay warm-LED white shelving with the central red-and-white 'Ngư Quỳnh FOODS' wall logo, white-and-green floral centerpiece, two gold trophies, product boxes/bottles, two framed certificates and a row of red binders on the central shelf, green bonsai on the left. Do not add, remove, or alter any prop, outfit or facial feature.
 LEFT: Bách (bach_can_canh.png): adult Vietnamese man, short neat side-parted black hair, red uniform polo with white trim and 'Ngư Quỳnh Foods' chest logo, seated on the left.
 RIGHT: Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, light lavender-purple sheer pussy-bow blouse with a soft bow at the collar, pearl buttons and puffed sleeves (NOT white, NOT blue), seated on the right.
-SPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; quiet attentive face, eyes on the speaker. Accurate Vietnamese lip-sync on Bách's mouth only.
+SPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; quay nhẹ nhìn người nói, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Bách's mouth only.
 EYE LINE: Bách looks at Lan, with brief natural glances down at sentence breaks; Lan looks at Bách. Nobody looks into the lens.
-CAMERA LOCK: camera locked on a tripod; no shake, zoom, pan or reframing.
+CAMERA: natural documentary two-shot at eye level on a stable tripod, with a barely perceptible slow drift; the hosts sit relaxed at a slight angle toward each other, not stiffly facing the lens; no shake, no pan, no reframing.
 OPENING: the clip starts with the speaker already seated in conversation posture, relaxed, not turning toward the lens.
 
 SCRIPT LOCK: dialogue verbatim from script entry 1.3. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
@@ -147,17 +152,18 @@ NATURAL CONVERSATION & EMOTIONAL DELIVERY: this is a real conversation between t
 - Stressed words (lightly, not shouted): “những người nấu mật”.
 - Beats (guides, not a stopwatch; breathe and let them happen naturally): after “mình đi tìm.” a natural beat of roughly 0.35 s.
 - Pace: vừa. Speak at whatever speed feels natural for the emotion. Do NOT rush to fit the clip length; the clip is long enough. No required gesture; stillness is fine.
+- EXPRESSION: a living face, not a recital. Natural micro-expressions that follow the meaning (brows, eyes, small smile or frown), small head movements and nods, natural blinks, shoulders and torso shifting slightly, voice rising and falling with the emotion, softer on asides, a little warmer on key words. Never a flat, monotone, news-reading delivery, never a frozen face or stiff posture.
 - Start speaking within about half a second of the clip opening and let the voice land naturally at the end; no cut-off, no artificial silence padding.
 
 AUDIO / VOICE: exactly ONE adult Vietnamese male voice (Bách), natural Northern Vietnamese accent, spontaneous and warm, like talking to a friend, NOT a news-anchor or narration tone. Quiet studio room tone only. No music, no echo, no other voice, no background speech.
 
-NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
+NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
 ```
 
-## Clip 6 · 1.3-B1 · EVIDENCE · 5 s
+## Clip 6 · 1.3-B1 · EVIDENCE · 4 s
 
 ```
-CREATE ONE PHOTOREALISTIC B-ROLL CLIP. Landscape 16:9, 1920×1080, 24 fps, full-bleed, ONE continuous shot with no cuts, about 5 seconds.
+CREATE ONE PHOTOREALISTIC B-ROLL CLIP. Landscape 16:9, 1920×1080, 24 fps, full-bleed, ONE continuous shot with no cuts, about 4 seconds.
 
 VISUAL SUBJECT (must match the spoken moment “những người nấu mật”):
 Xóm làm nghề buổi sáng, mái lò và sân ép (cảnh chung, không nêu tên nơi)
@@ -168,16 +174,30 @@ ILLUSTRATIVE RECONSTRUCTION: generic scene, not a specific real place, workshop,
 STRICT NEGATIVES: no people speaking, no voice, no narration, no music, no black bars, no letterbox, no fade, no dissolve, no double exposure, no cut, no split-screen, no title card, no subtitles, no captions, no readable text, no labels, no logos, no watermark, no flicker, no warping, no morphing.
 ```
 
-## Clip 7 · 1.4 · PODCAST · 4 s
+## Clip 7 · 1.3-B2 · EVIDENCE · 4 s
 
 ```
-OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no zoom, no title, no subtitle.
+CREATE ONE PHOTOREALISTIC B-ROLL CLIP. Landscape 16:9, 1920×1080, 24 fps, full-bleed, ONE continuous shot with no cuts, about 4 seconds.
+
+VISUAL SUBJECT (must match the spoken moment “những người nấu mật”):
+Cánh đồng mía rộng lúc hoàng hôn, người nông dân nhỏ xa xa giữa hàng mía
+CAMERA: one slow, restrained move (slow smooth pan); natural real-world motion in the scene. Not a still image.
+AUDIO: quiet natural ambient sound only. Nobody speaks.
+ILLUSTRATIVE RECONSTRUCTION: generic scene, not a specific real place, workshop, artisan or person; no recognizable face; no readable text.
+
+STRICT NEGATIVES: no people speaking, no voice, no narration, no music, no black bars, no letterbox, no fade, no dissolve, no double exposure, no cut, no split-screen, no title card, no subtitles, no captions, no readable text, no labels, no logos, no watermark, no flicker, no warping, no morphing.
+```
+
+## Clip 8 · 1.4 · PODCAST · 4 s
+
+```
+OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
 
 REFERENCE LOCK / IDENTITY LOCK (highest priority): the only visible person and only speaker is Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, light lavender-purple sheer pussy-bow blouse with a soft bow at the collar, pearl buttons and puffed sleeves (NOT white, NOT blue), seated on the right. Use lan_can_canh.png as the sole identity and framing reference. Never exchange identities, faces, hairstyles, seats or clothing.
 STUDIO / WARDROBE LOCK: tight close-up, head and shoulders, matching lan_can_canh.png, seated at the glossy white table with only Lan's own black desktop microphone. Fixed Ngư Quỳnh Foods podcast studio from toan_canh.png: glossy white podcast table, two black desktop microphones on round stands, three-bay warm-LED white shelving with the central red-and-white 'Ngư Quỳnh FOODS' wall logo, white-and-green floral centerpiece, two gold trophies, product boxes/bottles, two framed certificates and a row of red binders on the central shelf, green bonsai on the left. Do not add, remove, or alter any prop, outfit or facial feature. The other host is completely absent from every frame, including reflections.
 SPEAKER LOCK: Lan is the only speaker; accurate Vietnamese lip-sync. (The off-screen listener Bách keeps lips closed, so there is no second voice.)
 EYE LINE: Lan's eyes are on Bách just off-camera to the left of the lens, face turned about 15 to 20 degrees toward the left; brief glances down are fine. NEVER into the lens.
-CAMERA LOCK: camera locked on a tripod; no shake, zoom, pan or reframing.
+CAMERA: intimate but natural interview-style close-up at eye level, slightly off-axis 3/4 angle (as filmed from beside the partner's seat), shallow depth of field, soft background, a barely perceptible slow push-in of a few percent; shoulders turned a little, not a passport-style front-on pose; no shake or reframing.
 OPENING: the clip starts with the speaker already seated in conversation posture, relaxed, not turning toward the lens.
 
 SCRIPT LOCK: dialogue verbatim from script entry 1.4. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
@@ -193,24 +213,25 @@ NATURAL CONVERSATION & EMOTIONAL DELIVERY: this is a real conversation between t
 - Why this line is said: Lan tưởng tượng không khí lò mật khi nghe "người nấu mật".
 - Stressed words (lightly, not shouted): “mùi khói bếp”.
 - Beats (guides, not a stopwatch; breathe and let them happen naturally): no special pauses.
-- Pace: nhanh vừa. Speak at whatever speed feels natural for the emotion. Do NOT rush to fit the clip length; the clip is long enough. No required gesture; stillness is fine.
+- Pace: nhanh vừa. Speak at whatever speed feels natural for the emotion. Do NOT rush to fit the clip length; the clip is long enough. Optional body language, only if it comes naturally: hít nhẹ như ngửi khói bếp, mắt sáng lên.
+- EXPRESSION: a living face, not a recital. Natural micro-expressions that follow the meaning (brows, eyes, small smile or frown), small head movements and nods, natural blinks, shoulders and torso shifting slightly, voice rising and falling with the emotion, softer on asides, a little warmer on key words. Never a flat, monotone, news-reading delivery, never a frozen face or stiff posture.
 - Start speaking within about half a second of the clip opening and let the voice land naturally at the end; no cut-off, no artificial silence padding.
 
 AUDIO / VOICE: exactly ONE adult Vietnamese female voice (Lan), natural Northern Vietnamese accent, spontaneous and warm, like talking to a friend, NOT a news-anchor or narration tone. Quiet studio room tone only. No music, no echo, no other voice, no background speech.
 
-NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
+NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
 ```
 
-## Clip 8 · 2.1 · PODCAST · 7 s
+## Clip 9 · 2.1 · PODCAST · 7 s
 
 ```
-OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no zoom, no title, no subtitle.
+OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
 
 REFERENCE LOCK / IDENTITY LOCK (highest priority): the only visible person and only speaker is Bách (bach_can_canh.png): adult Vietnamese man, short neat side-parted black hair, red uniform polo with white trim and 'Ngư Quỳnh Foods' chest logo, seated on the left. Use bach_can_canh.png as the sole identity and framing reference. Never exchange identities, faces, hairstyles, seats or clothing.
 STUDIO / WARDROBE LOCK: tight close-up, head and shoulders, matching bach_can_canh.png, seated at the glossy white table with only Bách's own black desktop microphone. Fixed Ngư Quỳnh Foods podcast studio from toan_canh.png: glossy white podcast table, two black desktop microphones on round stands, three-bay warm-LED white shelving with the central red-and-white 'Ngư Quỳnh FOODS' wall logo, white-and-green floral centerpiece, two gold trophies, product boxes/bottles, two framed certificates and a row of red binders on the central shelf, green bonsai on the left. Do not add, remove, or alter any prop, outfit or facial feature. The other host is completely absent from every frame, including reflections.
 SPEAKER LOCK: Bách is the only speaker; accurate Vietnamese lip-sync. (The off-screen listener Lan keeps lips closed, so there is no second voice.)
 EYE LINE: Bách's eyes are on Lan just off-camera to the right of the lens, face turned about 15 to 20 degrees toward the right; brief glances down are fine. NEVER into the lens.
-CAMERA LOCK: camera locked on a tripod; no shake, zoom, pan or reframing.
+CAMERA: intimate but natural interview-style close-up at eye level, slightly off-axis 3/4 angle (as filmed from beside the partner's seat), shallow depth of field, soft background, a barely perceptible slow push-in of a few percent; shoulders turned a little, not a passport-style front-on pose; no shake or reframing.
 OPENING: the clip starts with the speaker already seated in conversation posture, relaxed, not turning toward the lens.
 
 SCRIPT LOCK: dialogue verbatim from script entry 2.1. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
@@ -227,17 +248,18 @@ NATURAL CONVERSATION & EMOTIONAL DELIVERY: this is a real conversation between t
 - Stressed words (lightly, not shouted): “khắp miền Trung”, “còn giữ nghề”.
 - Beats (guides, not a stopwatch; breathe and let them happen naturally): after “miền Trung.” a natural beat of roughly 0.42 s.
 - Pace: vừa. Speak at whatever speed feels natural for the emotion. Do NOT rush to fit the clip length; the clip is long enough. No required gesture; stillness is fine.
+- EXPRESSION: a living face, not a recital. Natural micro-expressions that follow the meaning (brows, eyes, small smile or frown), small head movements and nods, natural blinks, shoulders and torso shifting slightly, voice rising and falling with the emotion, softer on asides, a little warmer on key words. Never a flat, monotone, news-reading delivery, never a frozen face or stiff posture.
 - Start speaking within about half a second of the clip opening and let the voice land naturally at the end; no cut-off, no artificial silence padding.
 
 AUDIO / VOICE: exactly ONE adult Vietnamese male voice (Bách), natural Northern Vietnamese accent, spontaneous and warm, like talking to a friend, NOT a news-anchor or narration tone. Quiet studio room tone only. No music, no echo, no other voice, no background speech.
 
-NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
+NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
 ```
 
-## Clip 9 · 2.1-B1 · EVIDENCE · 7 s
+## Clip 10 · 2.1-B1 · EVIDENCE · 5 s
 
 ```
-CREATE ONE PHOTOREALISTIC B-ROLL CLIP. Landscape 16:9, 1920×1080, 24 fps, full-bleed, ONE continuous shot with no cuts, about 7 seconds.
+CREATE ONE PHOTOREALISTIC B-ROLL CLIP. Landscape 16:9, 1920×1080, 24 fps, full-bleed, ONE continuous shot with no cuts, about 5 seconds.
 
 VISUAL SUBJECT (must match the spoken moment “khắp miền Trung”):
 Ruộng mía chín buổi sáng, lá mía đung đưa trong gió
@@ -248,16 +270,30 @@ ILLUSTRATIVE RECONSTRUCTION: generic scene, not a specific real place, workshop,
 STRICT NEGATIVES: no people speaking, no voice, no narration, no music, no black bars, no letterbox, no fade, no dissolve, no double exposure, no cut, no split-screen, no title card, no subtitles, no captions, no readable text, no labels, no logos, no watermark, no flicker, no warping, no morphing.
 ```
 
-## Clip 10 · 2.2 · PODCAST · 8 s
+## Clip 11 · 2.1-B2 · EVIDENCE · 5 s
 
 ```
-OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no zoom, no title, no subtitle.
+CREATE ONE PHOTOREALISTIC B-ROLL CLIP. Landscape 16:9, 1920×1080, 24 fps, full-bleed, ONE continuous shot with no cuts, about 5 seconds.
+
+VISUAL SUBJECT (must match the spoken moment “từng phổ biến”):
+Cận cảnh thân mía tím sẫm, các đốt mía và lớp phấn trắng, giọt sương
+CAMERA: one slow, restrained move (slow tilt down); natural real-world motion in the scene. Not a still image.
+AUDIO: quiet natural ambient sound only. Nobody speaks.
+ILLUSTRATIVE RECONSTRUCTION: generic scene, not a specific real place, workshop, artisan or person; no recognizable face; no readable text.
+
+STRICT NEGATIVES: no people speaking, no voice, no narration, no music, no black bars, no letterbox, no fade, no dissolve, no double exposure, no cut, no split-screen, no title card, no subtitles, no captions, no readable text, no labels, no logos, no watermark, no flicker, no warping, no morphing.
+```
+
+## Clip 12 · 2.2 · PODCAST · 8 s
+
+```
+OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
 
 REFERENCE LOCK / IDENTITY LOCK (highest priority): the only visible person and only speaker is Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, light lavender-purple sheer pussy-bow blouse with a soft bow at the collar, pearl buttons and puffed sleeves (NOT white, NOT blue), seated on the right. Use lan_can_canh.png as the sole identity and framing reference. Never exchange identities, faces, hairstyles, seats or clothing.
 STUDIO / WARDROBE LOCK: tight close-up, head and shoulders, matching lan_can_canh.png, seated at the glossy white table with only Lan's own black desktop microphone. Fixed Ngư Quỳnh Foods podcast studio from toan_canh.png: glossy white podcast table, two black desktop microphones on round stands, three-bay warm-LED white shelving with the central red-and-white 'Ngư Quỳnh FOODS' wall logo, white-and-green floral centerpiece, two gold trophies, product boxes/bottles, two framed certificates and a row of red binders on the central shelf, green bonsai on the left. Do not add, remove, or alter any prop, outfit or facial feature. The other host is completely absent from every frame, including reflections.
 SPEAKER LOCK: Lan is the only speaker; accurate Vietnamese lip-sync. (The off-screen listener Bách keeps lips closed, so there is no second voice.)
 EYE LINE: Lan's eyes are on Bách just off-camera to the left of the lens, face turned about 15 to 20 degrees toward the left; brief glances down are fine. NEVER into the lens.
-CAMERA LOCK: camera locked on a tripod; no shake, zoom, pan or reframing.
+CAMERA: intimate but natural interview-style close-up at eye level, slightly off-axis 3/4 angle (as filmed from beside the partner's seat), shallow depth of field, soft background, a barely perceptible slow push-in of a few percent; shoulders turned a little, not a passport-style front-on pose; no shake or reframing.
 OPENING: the clip starts with the speaker already seated in conversation posture, relaxed, not turning toward the lens.
 
 SCRIPT LOCK: dialogue verbatim from script entry 2.2. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
@@ -273,24 +309,27 @@ NATURAL CONVERSATION & EMOTIONAL DELIVERY: this is a real conversation between t
 - Why this line is said: Lan kể điều vừa đọc, dùng "từng ghi" để người nghe hiểu đây là số liệu quá khứ.
 - Stressed words (lightly, not shouted): “cả trăm hộ”, “Giang Sơn Đông”.
 - Beats (guides, not a stopwatch; breathe and let them happen naturally): after “Sơn Đông,” a natural beat of roughly 0.28 s; after “Đô Lương,” a natural beat of roughly 0.28 s.
-- Pace: vừa. Speak at whatever speed feels natural for the emotion. Do NOT rush to fit the clip length; the clip is long enough. No required gesture; stillness is fine.
+- Pace: vừa. Speak at whatever speed feels natural for the emotion. Do NOT rush to fit the clip length; the clip is long enough. Optional body language, only if it comes naturally: tay kể nhẹ khi nhắc cả trăm hộ.
+- EXPRESSION: a living face, not a recital. Natural micro-expressions that follow the meaning (brows, eyes, small smile or frown), small head movements and nods, natural blinks, shoulders and torso shifting slightly, voice rising and falling with the emotion, softer on asides, a little warmer on key words. Never a flat, monotone, news-reading delivery, never a frozen face or stiff posture.
 - Start speaking within about half a second of the clip opening and let the voice land naturally at the end; no cut-off, no artificial silence padding.
 
 AUDIO / VOICE: exactly ONE adult Vietnamese female voice (Lan), natural Northern Vietnamese accent, spontaneous and warm, like talking to a friend, NOT a news-anchor or narration tone. Quiet studio room tone only. No music, no echo, no other voice, no background speech.
 
-NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
+NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
 ```
 
-## Clip 11 · 2.3 · PODCAST · 4 s
+## Clip 13 · 2.3 · PODCAST · 4 s
 
 ```
-OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no zoom, no title, no subtitle.
+OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
 
-REFERENCE LOCK / IDENTITY LOCK (highest priority): the only visible person and only speaker is Bách (bach_can_canh.png): adult Vietnamese man, short neat side-parted black hair, red uniform polo with white trim and 'Ngư Quỳnh Foods' chest logo, seated on the left. Use bach_can_canh.png as the sole identity and framing reference. Never exchange identities, faces, hairstyles, seats or clothing.
-STUDIO / WARDROBE LOCK: tight close-up, head and shoulders, matching bach_can_canh.png, seated at the glossy white table with only Bách's own black desktop microphone. Fixed Ngư Quỳnh Foods podcast studio from toan_canh.png: glossy white podcast table, two black desktop microphones on round stands, three-bay warm-LED white shelving with the central red-and-white 'Ngư Quỳnh FOODS' wall logo, white-and-green floral centerpiece, two gold trophies, product boxes/bottles, two framed certificates and a row of red binders on the central shelf, green bonsai on the left. Do not add, remove, or alter any prop, outfit or facial feature. The other host is completely absent from every frame, including reflections.
-SPEAKER LOCK: Bách is the only speaker; accurate Vietnamese lip-sync. (The off-screen listener Lan keeps lips closed, so there is no second voice.)
-EYE LINE: Bách's eyes are on Lan just off-camera to the right of the lens, face turned about 15 to 20 degrees toward the right; brief glances down are fine. NEVER into the lens.
-CAMERA LOCK: camera locked on a tripod; no shake, zoom, pan or reframing.
+REFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.
+STUDIO / WARDROBE LOCK: Fixed Ngư Quỳnh Foods podcast studio from toan_canh.png: glossy white podcast table, two black desktop microphones on round stands, three-bay warm-LED white shelving with the central red-and-white 'Ngư Quỳnh FOODS' wall logo, white-and-green floral centerpiece, two gold trophies, product boxes/bottles, two framed certificates and a row of red binders on the central shelf, green bonsai on the left. Do not add, remove, or alter any prop, outfit or facial feature.
+LEFT: Bách (bach_can_canh.png): adult Vietnamese man, short neat side-parted black hair, red uniform polo with white trim and 'Ngư Quỳnh Foods' chest logo, seated on the left.
+RIGHT: Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, light lavender-purple sheer pussy-bow blouse with a soft bow at the collar, pearl buttons and puffed sleeves (NOT white, NOT blue), seated on the right.
+SPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; quay nhẹ nhìn người nói, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Bách's mouth only.
+EYE LINE: Bách looks at Lan, with brief natural glances down at sentence breaks; Lan looks at Bách. Nobody looks into the lens.
+CAMERA: natural documentary two-shot at eye level on a stable tripod, with a barely perceptible slow drift; the hosts sit relaxed at a slight angle toward each other, not stiffly facing the lens; no shake, no pan, no reframing.
 OPENING: the clip starts with the speaker already seated in conversation posture, relaxed, not turning toward the lens.
 
 SCRIPT LOCK: dialogue verbatim from script entry 2.3. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
@@ -306,24 +345,39 @@ NATURAL CONVERSATION & EMOTIONAL DELIVERY: this is a real conversation between t
 - Why this line is said: Bách suy ra từ con số Lan vừa nêu, không phải kiến thức mới.
 - Stressed words (lightly, not shouted): “lâu đời”.
 - Beats (guides, not a stopwatch; breathe and let them happen naturally): after “xóm làm nghề,” a natural beat of roughly 0.3 s.
-- Pace: chậm vừa. Speak at whatever speed feels natural for the emotion. Do NOT rush to fit the clip length; the clip is long enough. No required gesture; stillness is fine.
+- Pace: chậm vừa. Speak at whatever speed feels natural for the emotion. Do NOT rush to fit the clip length; the clip is long enough. Optional body language, only if it comes naturally: ngả người ra sau, gật gù.
+- EXPRESSION: a living face, not a recital. Natural micro-expressions that follow the meaning (brows, eyes, small smile or frown), small head movements and nods, natural blinks, shoulders and torso shifting slightly, voice rising and falling with the emotion, softer on asides, a little warmer on key words. Never a flat, monotone, news-reading delivery, never a frozen face or stiff posture.
 - Start speaking within about half a second of the clip opening and let the voice land naturally at the end; no cut-off, no artificial silence padding.
 
 AUDIO / VOICE: exactly ONE adult Vietnamese male voice (Bách), natural Northern Vietnamese accent, spontaneous and warm, like talking to a friend, NOT a news-anchor or narration tone. Quiet studio room tone only. No music, no echo, no other voice, no background speech.
 
-NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
+NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
 ```
 
-## Clip 12 · 2.4 · PODCAST · 4 s
+## Clip 14 · 2.3-B1 · EVIDENCE · 4 s
 
 ```
-OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no zoom, no title, no subtitle.
+CREATE ONE PHOTOREALISTIC B-ROLL CLIP. Landscape 16:9, 1920×1080, 24 fps, full-bleed, ONE continuous shot with no cuts, about 4 seconds.
+
+VISUAL SUBJECT (must match the spoken moment “chắc lâu đời lắm”):
+Ruộng mía bát ngát buổi sớm, sương mỏng, hàng mía thẳng tắp
+CAMERA: one slow, restrained move (locked-off static frame); natural real-world motion in the scene. Not a still image.
+AUDIO: quiet natural ambient sound only. Nobody speaks.
+ILLUSTRATIVE RECONSTRUCTION: generic scene, not a specific real place, workshop, artisan or person; no recognizable face; no readable text.
+
+STRICT NEGATIVES: no people speaking, no voice, no narration, no music, no black bars, no letterbox, no fade, no dissolve, no double exposure, no cut, no split-screen, no title card, no subtitles, no captions, no readable text, no labels, no logos, no watermark, no flicker, no warping, no morphing.
+```
+
+## Clip 15 · 2.4 · PODCAST · 4 s
+
+```
+OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
 
 REFERENCE LOCK / IDENTITY LOCK (highest priority): the only visible person and only speaker is Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, light lavender-purple sheer pussy-bow blouse with a soft bow at the collar, pearl buttons and puffed sleeves (NOT white, NOT blue), seated on the right. Use lan_can_canh.png as the sole identity and framing reference. Never exchange identities, faces, hairstyles, seats or clothing.
 STUDIO / WARDROBE LOCK: tight close-up, head and shoulders, matching lan_can_canh.png, seated at the glossy white table with only Lan's own black desktop microphone. Fixed Ngư Quỳnh Foods podcast studio from toan_canh.png: glossy white podcast table, two black desktop microphones on round stands, three-bay warm-LED white shelving with the central red-and-white 'Ngư Quỳnh FOODS' wall logo, white-and-green floral centerpiece, two gold trophies, product boxes/bottles, two framed certificates and a row of red binders on the central shelf, green bonsai on the left. Do not add, remove, or alter any prop, outfit or facial feature. The other host is completely absent from every frame, including reflections.
 SPEAKER LOCK: Lan is the only speaker; accurate Vietnamese lip-sync. (The off-screen listener Bách keeps lips closed, so there is no second voice.)
 EYE LINE: Lan's eyes are on Bách just off-camera to the left of the lens, face turned about 15 to 20 degrees toward the left; brief glances down are fine. NEVER into the lens.
-CAMERA LOCK: camera locked on a tripod; no shake, zoom, pan or reframing.
+CAMERA: intimate but natural interview-style close-up at eye level, slightly off-axis 3/4 angle (as filmed from beside the partner's seat), shallow depth of field, soft background, a barely perceptible slow push-in of a few percent; shoulders turned a little, not a passport-style front-on pose; no shake or reframing.
 OPENING: the clip starts with the speaker already seated in conversation posture, relaxed, not turning toward the lens.
 
 SCRIPT LOCK: dialogue verbatim from script entry 2.4. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
@@ -339,24 +393,25 @@ NATURAL CONVERSATION & EMOTIONAL DELIVERY: this is a real conversation between t
 - Why this line is said: Lan trả lời gọn, đúng với những gì báo ghi.
 - Stressed words (lightly, not shouted): “mấy chục năm”.
 - Beats (guides, not a stopwatch; breathe and let them happen naturally): no special pauses.
-- Pace: vừa. Speak at whatever speed feels natural for the emotion. Do NOT rush to fit the clip length; the clip is long enough. No required gesture; stillness is fine.
+- Pace: vừa. Speak at whatever speed feels natural for the emotion. Do NOT rush to fit the clip length; the clip is long enough. Optional body language, only if it comes naturally: nghiêng đầu cười, gật.
+- EXPRESSION: a living face, not a recital. Natural micro-expressions that follow the meaning (brows, eyes, small smile or frown), small head movements and nods, natural blinks, shoulders and torso shifting slightly, voice rising and falling with the emotion, softer on asides, a little warmer on key words. Never a flat, monotone, news-reading delivery, never a frozen face or stiff posture.
 - Start speaking within about half a second of the clip opening and let the voice land naturally at the end; no cut-off, no artificial silence padding.
 
 AUDIO / VOICE: exactly ONE adult Vietnamese female voice (Lan), natural Northern Vietnamese accent, spontaneous and warm, like talking to a friend, NOT a news-anchor or narration tone. Quiet studio room tone only. No music, no echo, no other voice, no background speech.
 
-NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
+NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
 ```
 
-## Clip 13 · 2.5 · PODCAST · 10 s
+## Clip 16 · 2.5 · PODCAST · 10 s
 
 ```
-OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no zoom, no title, no subtitle.
+OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
 
 REFERENCE LOCK / IDENTITY LOCK (highest priority): the only visible person and only speaker is Bách (bach_can_canh.png): adult Vietnamese man, short neat side-parted black hair, red uniform polo with white trim and 'Ngư Quỳnh Foods' chest logo, seated on the left. Use bach_can_canh.png as the sole identity and framing reference. Never exchange identities, faces, hairstyles, seats or clothing.
 STUDIO / WARDROBE LOCK: tight close-up, head and shoulders, matching bach_can_canh.png, seated at the glossy white table with only Bách's own black desktop microphone. Fixed Ngư Quỳnh Foods podcast studio from toan_canh.png: glossy white podcast table, two black desktop microphones on round stands, three-bay warm-LED white shelving with the central red-and-white 'Ngư Quỳnh FOODS' wall logo, white-and-green floral centerpiece, two gold trophies, product boxes/bottles, two framed certificates and a row of red binders on the central shelf, green bonsai on the left. Do not add, remove, or alter any prop, outfit or facial feature. The other host is completely absent from every frame, including reflections.
 SPEAKER LOCK: Bách is the only speaker; accurate Vietnamese lip-sync. (The off-screen listener Lan keeps lips closed, so there is no second voice.)
 EYE LINE: Bách's eyes are on Lan just off-camera to the right of the lens, face turned about 15 to 20 degrees toward the right; brief glances down are fine. NEVER into the lens.
-CAMERA LOCK: camera locked on a tripod; no shake, zoom, pan or reframing.
+CAMERA: intimate but natural interview-style close-up at eye level, slightly off-axis 3/4 angle (as filmed from beside the partner's seat), shallow depth of field, soft background, a barely perceptible slow push-in of a few percent; shoulders turned a little, not a passport-style front-on pose; no shake or reframing.
 OPENING: the clip starts with the speaker already seated in conversation posture, relaxed, not turning toward the lens.
 
 SCRIPT LOCK: dialogue verbatim from script entry 2.5. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
@@ -373,14 +428,15 @@ NATURAL CONVERSATION & EMOTIONAL DELIVERY: this is a real conversation between t
 - Stressed words (lightly, not shouted): “theo mùa”, “giữa tháng chạp”.
 - Beats (guides, not a stopwatch; breathe and let them happen naturally): after “nấu theo mùa.” a natural beat of roughly 0.42 s; after “là vào vụ,” a natural beat of roughly 0.3 s; after “tháng chạp,” a natural beat of roughly 0.3 s.
 - Pace: vừa. Speak at whatever speed feels natural for the emotion. Do NOT rush to fit the clip length; the clip is long enough. Optional body language, only if it comes naturally: ngón tay chỉ nhẹ lịch tưởng tượng.
+- EXPRESSION: a living face, not a recital. Natural micro-expressions that follow the meaning (brows, eyes, small smile or frown), small head movements and nods, natural blinks, shoulders and torso shifting slightly, voice rising and falling with the emotion, softer on asides, a little warmer on key words. Never a flat, monotone, news-reading delivery, never a frozen face or stiff posture.
 - Start speaking within about half a second of the clip opening and let the voice land naturally at the end; no cut-off, no artificial silence padding.
 
 AUDIO / VOICE: exactly ONE adult Vietnamese male voice (Bách), natural Northern Vietnamese accent, spontaneous and warm, like talking to a friend, NOT a news-anchor or narration tone. Quiet studio room tone only. No music, no echo, no other voice, no background speech.
 
-NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
+NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
 ```
 
-## Clip 14 · 2.5-B1 · EVIDENCE · 4 s
+## Clip 17 · 2.5-B1 · EVIDENCE · 4 s
 
 ```
 CREATE ONE PHOTOREALISTIC B-ROLL CLIP. Landscape 16:9, 1920×1080, 24 fps, full-bleed, ONE continuous shot with no cuts, about 4 seconds.
@@ -394,7 +450,7 @@ ILLUSTRATIVE RECONSTRUCTION: generic scene, not a specific real place, workshop,
 STRICT NEGATIVES: no people speaking, no voice, no narration, no music, no black bars, no letterbox, no fade, no dissolve, no double exposure, no cut, no split-screen, no title card, no subtitles, no captions, no readable text, no labels, no logos, no watermark, no flicker, no warping, no morphing.
 ```
 
-## Clip 15 · 2.5-B2 · EVIDENCE · 5 s
+## Clip 18 · 2.5-B2 · EVIDENCE · 5 s
 
 ```
 CREATE ONE PHOTOREALISTIC B-ROLL CLIP. Landscape 16:9, 1920×1080, 24 fps, full-bleed, ONE continuous shot with no cuts, about 5 seconds.
@@ -408,7 +464,7 @@ ILLUSTRATIVE RECONSTRUCTION: generic scene, not a specific real place, workshop,
 STRICT NEGATIVES: no people speaking, no voice, no narration, no music, no black bars, no letterbox, no fade, no dissolve, no double exposure, no cut, no split-screen, no title card, no subtitles, no captions, no readable text, no labels, no logos, no watermark, no flicker, no warping, no morphing.
 ```
 
-## Clip 16 · 2.5-B3 · EVIDENCE · 4 s
+## Clip 19 · 2.5-B3 · EVIDENCE · 4 s
 
 ```
 CREATE ONE PHOTOREALISTIC B-ROLL CLIP. Landscape 16:9, 1920×1080, 24 fps, full-bleed, ONE continuous shot with no cuts, about 4 seconds.
@@ -422,18 +478,18 @@ ILLUSTRATIVE RECONSTRUCTION: generic scene, not a specific real place, workshop,
 STRICT NEGATIVES: no people speaking, no voice, no narration, no music, no black bars, no letterbox, no fade, no dissolve, no double exposure, no cut, no split-screen, no title card, no subtitles, no captions, no readable text, no labels, no logos, no watermark, no flicker, no warping, no morphing.
 ```
 
-## Clip 17 · 2.6 · PODCAST · 3 s
+## Clip 20 · 2.6 · PODCAST · 3 s
 
 ```
-OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no zoom, no title, no subtitle.
+OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
 
 REFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.
 STUDIO / WARDROBE LOCK: Fixed Ngư Quỳnh Foods podcast studio from toan_canh.png: glossy white podcast table, two black desktop microphones on round stands, three-bay warm-LED white shelving with the central red-and-white 'Ngư Quỳnh FOODS' wall logo, white-and-green floral centerpiece, two gold trophies, product boxes/bottles, two framed certificates and a row of red binders on the central shelf, green bonsai on the left. Do not add, remove, or alter any prop, outfit or facial feature.
 LEFT: Bách (bach_can_canh.png): adult Vietnamese man, short neat side-parted black hair, red uniform polo with white trim and 'Ngư Quỳnh Foods' chest logo, seated on the left.
 RIGHT: Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, light lavender-purple sheer pussy-bow blouse with a soft bow at the collar, pearl buttons and puffed sleeves (NOT white, NOT blue), seated on the right.
-SPEAKER LOCK: Lan is the ONLY person who speaks. Bách is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; quiet attentive face, eyes on the speaker. Accurate Vietnamese lip-sync on Lan's mouth only.
+SPEAKER LOCK: Lan is the ONLY person who speaks. Bách is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, gật đầu nhẹ một lần, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Lan's mouth only.
 EYE LINE: Lan looks at Bách, with brief natural glances down at sentence breaks; Bách looks at Lan. Nobody looks into the lens.
-CAMERA LOCK: camera locked on a tripod; no shake, zoom, pan or reframing.
+CAMERA: natural documentary two-shot at eye level on a stable tripod, with a barely perceptible slow drift; the hosts sit relaxed at a slight angle toward each other, not stiffly facing the lens; no shake, no pan, no reframing.
 OPENING: the clip starts with the speaker already seated in conversation posture, relaxed, not turning toward the lens.
 
 SCRIPT LOCK: dialogue verbatim from script entry 2.6. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
@@ -450,23 +506,24 @@ NATURAL CONVERSATION & EMOTIONAL DELIVERY: this is a real conversation between t
 - Stressed words (lightly, not shouted): “bận nhất”, “sát Tết”.
 - Beats (guides, not a stopwatch; breathe and let them happen naturally): no special pauses.
 - Pace: chậm vừa. Speak at whatever speed feels natural for the emotion. Do NOT rush to fit the clip length; the clip is long enough. No required gesture; stillness is fine.
+- EXPRESSION: a living face, not a recital. Natural micro-expressions that follow the meaning (brows, eyes, small smile or frown), small head movements and nods, natural blinks, shoulders and torso shifting slightly, voice rising and falling with the emotion, softer on asides, a little warmer on key words. Never a flat, monotone, news-reading delivery, never a frozen face or stiff posture.
 - Start speaking within about half a second of the clip opening and let the voice land naturally at the end; no cut-off, no artificial silence padding.
 
 AUDIO / VOICE: exactly ONE adult Vietnamese female voice (Lan), natural Northern Vietnamese accent, spontaneous and warm, like talking to a friend, NOT a news-anchor or narration tone. Quiet studio room tone only. No music, no echo, no other voice, no background speech.
 
-NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
+NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
 ```
 
-## Clip 18 · 3.1 · PODCAST · 6 s
+## Clip 21 · 3.1 · PODCAST · 6 s
 
 ```
-OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no zoom, no title, no subtitle.
+OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
 
 REFERENCE LOCK / IDENTITY LOCK (highest priority): the only visible person and only speaker is Bách (bach_can_canh.png): adult Vietnamese man, short neat side-parted black hair, red uniform polo with white trim and 'Ngư Quỳnh Foods' chest logo, seated on the left. Use bach_can_canh.png as the sole identity and framing reference. Never exchange identities, faces, hairstyles, seats or clothing.
 STUDIO / WARDROBE LOCK: tight close-up, head and shoulders, matching bach_can_canh.png, seated at the glossy white table with only Bách's own black desktop microphone. Fixed Ngư Quỳnh Foods podcast studio from toan_canh.png: glossy white podcast table, two black desktop microphones on round stands, three-bay warm-LED white shelving with the central red-and-white 'Ngư Quỳnh FOODS' wall logo, white-and-green floral centerpiece, two gold trophies, product boxes/bottles, two framed certificates and a row of red binders on the central shelf, green bonsai on the left. Do not add, remove, or alter any prop, outfit or facial feature. The other host is completely absent from every frame, including reflections.
 SPEAKER LOCK: Bách is the only speaker; accurate Vietnamese lip-sync. (The off-screen listener Lan keeps lips closed, so there is no second voice.)
 EYE LINE: Bách's eyes are on Lan just off-camera to the right of the lens, face turned about 15 to 20 degrees toward the right; brief glances down are fine. NEVER into the lens.
-CAMERA LOCK: camera locked on a tripod; no shake, zoom, pan or reframing.
+CAMERA: intimate but natural interview-style close-up at eye level, slightly off-axis 3/4 angle (as filmed from beside the partner's seat), shallow depth of field, soft background, a barely perceptible slow push-in of a few percent; shoulders turned a little, not a passport-style front-on pose; no shake or reframing.
 OPENING: the clip starts with the speaker already seated in conversation posture, relaxed, not turning toward the lens.
 
 SCRIPT LOCK: dialogue verbatim from script entry 3.1. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
@@ -483,14 +540,15 @@ NATURAL CONVERSATION & EMOTIONAL DELIVERY: this is a real conversation between t
 - Stressed words (lightly, not shouted): “chuốt vỏ”.
 - Beats (guides, not a stopwatch; breathe and let them happen naturally): after “rửa sạch,” a natural beat of roughly 0.3 s.
 - Pace: vừa. Speak at whatever speed feels natural for the emotion. Do NOT rush to fit the clip length; the clip is long enough. No required gesture; stillness is fine.
+- EXPRESSION: a living face, not a recital. Natural micro-expressions that follow the meaning (brows, eyes, small smile or frown), small head movements and nods, natural blinks, shoulders and torso shifting slightly, voice rising and falling with the emotion, softer on asides, a little warmer on key words. Never a flat, monotone, news-reading delivery, never a frozen face or stiff posture.
 - Start speaking within about half a second of the clip opening and let the voice land naturally at the end; no cut-off, no artificial silence padding.
 
 AUDIO / VOICE: exactly ONE adult Vietnamese male voice (Bách), natural Northern Vietnamese accent, spontaneous and warm, like talking to a friend, NOT a news-anchor or narration tone. Quiet studio room tone only. No music, no echo, no other voice, no background speech.
 
-NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
+NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
 ```
 
-## Clip 19 · 3.1-B1 · EVIDENCE · 4 s
+## Clip 22 · 3.1-B1 · EVIDENCE · 4 s
 
 ```
 CREATE ONE PHOTOREALISTIC B-ROLL CLIP. Landscape 16:9, 1920×1080, 24 fps, full-bleed, ONE continuous shot with no cuts, about 4 seconds.
@@ -504,7 +562,7 @@ ILLUSTRATIVE RECONSTRUCTION: generic scene, not a specific real place, workshop,
 STRICT NEGATIVES: no people speaking, no voice, no narration, no music, no black bars, no letterbox, no fade, no dissolve, no double exposure, no cut, no split-screen, no title card, no subtitles, no captions, no readable text, no labels, no logos, no watermark, no flicker, no warping, no morphing.
 ```
 
-## Clip 20 · 3.1-B2 · EVIDENCE · 4 s
+## Clip 23 · 3.1-B2 · EVIDENCE · 4 s
 
 ```
 CREATE ONE PHOTOREALISTIC B-ROLL CLIP. Landscape 16:9, 1920×1080, 24 fps, full-bleed, ONE continuous shot with no cuts, about 4 seconds.
@@ -518,7 +576,7 @@ ILLUSTRATIVE RECONSTRUCTION: generic scene, not a specific real place, workshop,
 STRICT NEGATIVES: no people speaking, no voice, no narration, no music, no black bars, no letterbox, no fade, no dissolve, no double exposure, no cut, no split-screen, no title card, no subtitles, no captions, no readable text, no labels, no logos, no watermark, no flicker, no warping, no morphing.
 ```
 
-## Clip 21 · 3.1-B3 · EVIDENCE · 4 s
+## Clip 24 · 3.1-B3 · EVIDENCE · 4 s
 
 ```
 CREATE ONE PHOTOREALISTIC B-ROLL CLIP. Landscape 16:9, 1920×1080, 24 fps, full-bleed, ONE continuous shot with no cuts, about 4 seconds.
@@ -532,16 +590,18 @@ ILLUSTRATIVE RECONSTRUCTION: generic scene, not a specific real place, workshop,
 STRICT NEGATIVES: no people speaking, no voice, no narration, no music, no black bars, no letterbox, no fade, no dissolve, no double exposure, no cut, no split-screen, no title card, no subtitles, no captions, no readable text, no labels, no logos, no watermark, no flicker, no warping, no morphing.
 ```
 
-## Clip 22 · 3.2 · PODCAST · 7 s
+## Clip 25 · 3.2 · PODCAST · 7 s
 
 ```
-OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no zoom, no title, no subtitle.
+OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
 
-REFERENCE LOCK / IDENTITY LOCK (highest priority): the only visible person and only speaker is Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, light lavender-purple sheer pussy-bow blouse with a soft bow at the collar, pearl buttons and puffed sleeves (NOT white, NOT blue), seated on the right. Use lan_can_canh.png as the sole identity and framing reference. Never exchange identities, faces, hairstyles, seats or clothing.
-STUDIO / WARDROBE LOCK: tight close-up, head and shoulders, matching lan_can_canh.png, seated at the glossy white table with only Lan's own black desktop microphone. Fixed Ngư Quỳnh Foods podcast studio from toan_canh.png: glossy white podcast table, two black desktop microphones on round stands, three-bay warm-LED white shelving with the central red-and-white 'Ngư Quỳnh FOODS' wall logo, white-and-green floral centerpiece, two gold trophies, product boxes/bottles, two framed certificates and a row of red binders on the central shelf, green bonsai on the left. Do not add, remove, or alter any prop, outfit or facial feature. The other host is completely absent from every frame, including reflections.
-SPEAKER LOCK: Lan is the only speaker; accurate Vietnamese lip-sync. (The off-screen listener Bách keeps lips closed, so there is no second voice.)
-EYE LINE: Lan's eyes are on Bách just off-camera to the left of the lens, face turned about 15 to 20 degrees toward the left; brief glances down are fine. NEVER into the lens.
-CAMERA LOCK: camera locked on a tripod; no shake, zoom, pan or reframing.
+REFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.
+STUDIO / WARDROBE LOCK: Fixed Ngư Quỳnh Foods podcast studio from toan_canh.png: glossy white podcast table, two black desktop microphones on round stands, three-bay warm-LED white shelving with the central red-and-white 'Ngư Quỳnh FOODS' wall logo, white-and-green floral centerpiece, two gold trophies, product boxes/bottles, two framed certificates and a row of red binders on the central shelf, green bonsai on the left. Do not add, remove, or alter any prop, outfit or facial feature.
+LEFT: Bách (bach_can_canh.png): adult Vietnamese man, short neat side-parted black hair, red uniform polo with white trim and 'Ngư Quỳnh Foods' chest logo, seated on the left.
+RIGHT: Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, light lavender-purple sheer pussy-bow blouse with a soft bow at the collar, pearl buttons and puffed sleeves (NOT white, NOT blue), seated on the right.
+SPEAKER LOCK: Lan is the ONLY person who speaks. Bách is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, gật đầu nhẹ một lần, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Lan's mouth only.
+EYE LINE: Lan looks at Bách, with brief natural glances down at sentence breaks; Bách looks at Lan. Nobody looks into the lens.
+CAMERA: natural documentary two-shot at eye level on a stable tripod, with a barely perceptible slow drift; the hosts sit relaxed at a slight angle toward each other, not stiffly facing the lens; no shake, no pan, no reframing.
 OPENING: the clip starts with the speaker already seated in conversation posture, relaxed, not turning toward the lens.
 
 SCRIPT LOCK: dialogue verbatim from script entry 3.2. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
@@ -557,26 +617,27 @@ NATURAL CONVERSATION & EMOTIONAL DELIVERY: this is a real conversation between t
 - Why this line is said: Lan nêu một nhận định của bài báo; thương người làm.
 - Stressed words (lightly, not shouted): “cực nhất”.
 - Beats (guides, not a stopwatch; breathe and let them happen naturally): after “về Anh Sơn,” a natural beat of roughly 0.3 s.
-- Pace: vừa. Speak at whatever speed feels natural for the emotion. Do NOT rush to fit the clip length; the clip is long enough. No required gesture; stillness is fine.
+- Pace: vừa. Speak at whatever speed feels natural for the emotion. Do NOT rush to fit the clip length; the clip is long enough. Optional body language, only if it comes naturally: hơi nhăn mặt thương cảm khi nói khâu cực nhọc.
+- EXPRESSION: a living face, not a recital. Natural micro-expressions that follow the meaning (brows, eyes, small smile or frown), small head movements and nods, natural blinks, shoulders and torso shifting slightly, voice rising and falling with the emotion, softer on asides, a little warmer on key words. Never a flat, monotone, news-reading delivery, never a frozen face or stiff posture.
 - Start speaking within about half a second of the clip opening and let the voice land naturally at the end; no cut-off, no artificial silence padding.
 
 AUDIO / VOICE: exactly ONE adult Vietnamese female voice (Lan), natural Northern Vietnamese accent, spontaneous and warm, like talking to a friend, NOT a news-anchor or narration tone. Quiet studio room tone only. No music, no echo, no other voice, no background speech.
 
-NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
+NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
 ```
 
-## Clip 23 · 3.3 · PODCAST · 4 s
+## Clip 26 · 3.3 · PODCAST · 4 s
 
 ```
-OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no zoom, no title, no subtitle.
+OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
 
 REFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.
 STUDIO / WARDROBE LOCK: Fixed Ngư Quỳnh Foods podcast studio from toan_canh.png: glossy white podcast table, two black desktop microphones on round stands, three-bay warm-LED white shelving with the central red-and-white 'Ngư Quỳnh FOODS' wall logo, white-and-green floral centerpiece, two gold trophies, product boxes/bottles, two framed certificates and a row of red binders on the central shelf, green bonsai on the left. Do not add, remove, or alter any prop, outfit or facial feature.
 LEFT: Bách (bach_can_canh.png): adult Vietnamese man, short neat side-parted black hair, red uniform polo with white trim and 'Ngư Quỳnh Foods' chest logo, seated on the left.
 RIGHT: Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, light lavender-purple sheer pussy-bow blouse with a soft bow at the collar, pearl buttons and puffed sleeves (NOT white, NOT blue), seated on the right.
-SPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; quiet attentive face, eyes on the speaker. Accurate Vietnamese lip-sync on Bách's mouth only.
+SPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, gật đầu nhẹ một lần, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Bách's mouth only.
 EYE LINE: Bách looks at Lan, with brief natural glances down at sentence breaks; Lan looks at Bách. Nobody looks into the lens.
-CAMERA LOCK: camera locked on a tripod; no shake, zoom, pan or reframing.
+CAMERA: natural documentary two-shot at eye level on a stable tripod, with a barely perceptible slow drift; the hosts sit relaxed at a slight angle toward each other, not stiffly facing the lens; no shake, no pan, no reframing.
 OPENING: the clip starts with the speaker already seated in conversation posture, relaxed, not turning toward the lens.
 
 SCRIPT LOCK: dialogue verbatim from script entry 3.3. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
@@ -592,24 +653,25 @@ NATURAL CONVERSATION & EMOTIONAL DELIVERY: this is a real conversation between t
 - Why this line is said: Bách đồng cảm với câu vừa nghe.
 - Stressed words (lightly, not shouted): “nặng nhọc”.
 - Beats (guides, not a stopwatch; breathe and let them happen naturally): after “nặng nhọc” a natural beat of roughly 0.5 s.
-- Pace: vừa. Speak at whatever speed feels natural for the emotion. Do NOT rush to fit the clip length; the clip is long enough. No required gesture; stillness is fine.
+- Pace: vừa. Speak at whatever speed feels natural for the emotion. Do NOT rush to fit the clip length; the clip is long enough. Optional body language, only if it comes naturally: gật chậm, thở nhẹ.
+- EXPRESSION: a living face, not a recital. Natural micro-expressions that follow the meaning (brows, eyes, small smile or frown), small head movements and nods, natural blinks, shoulders and torso shifting slightly, voice rising and falling with the emotion, softer on asides, a little warmer on key words. Never a flat, monotone, news-reading delivery, never a frozen face or stiff posture.
 - Start speaking within about half a second of the clip opening and let the voice land naturally at the end; no cut-off, no artificial silence padding.
 
 AUDIO / VOICE: exactly ONE adult Vietnamese male voice (Bách), natural Northern Vietnamese accent, spontaneous and warm, like talking to a friend, NOT a news-anchor or narration tone. Quiet studio room tone only. No music, no echo, no other voice, no background speech.
 
-NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
+NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
 ```
 
-## Clip 24 · 3.4 · PODCAST · 7 s
+## Clip 27 · 3.4 · PODCAST · 7 s
 
 ```
-OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no zoom, no title, no subtitle.
+OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
 
 REFERENCE LOCK / IDENTITY LOCK (highest priority): the only visible person and only speaker is Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, light lavender-purple sheer pussy-bow blouse with a soft bow at the collar, pearl buttons and puffed sleeves (NOT white, NOT blue), seated on the right. Use lan_can_canh.png as the sole identity and framing reference. Never exchange identities, faces, hairstyles, seats or clothing.
 STUDIO / WARDROBE LOCK: tight close-up, head and shoulders, matching lan_can_canh.png, seated at the glossy white table with only Lan's own black desktop microphone. Fixed Ngư Quỳnh Foods podcast studio from toan_canh.png: glossy white podcast table, two black desktop microphones on round stands, three-bay warm-LED white shelving with the central red-and-white 'Ngư Quỳnh FOODS' wall logo, white-and-green floral centerpiece, two gold trophies, product boxes/bottles, two framed certificates and a row of red binders on the central shelf, green bonsai on the left. Do not add, remove, or alter any prop, outfit or facial feature. The other host is completely absent from every frame, including reflections.
 SPEAKER LOCK: Lan is the only speaker; accurate Vietnamese lip-sync. (The off-screen listener Bách keeps lips closed, so there is no second voice.)
 EYE LINE: Lan's eyes are on Bách just off-camera to the left of the lens, face turned about 15 to 20 degrees toward the left; brief glances down are fine. NEVER into the lens.
-CAMERA LOCK: camera locked on a tripod; no shake, zoom, pan or reframing.
+CAMERA: intimate but natural interview-style close-up at eye level, slightly off-axis 3/4 angle (as filmed from beside the partner's seat), shallow depth of field, soft background, a barely perceptible slow push-in of a few percent; shoulders turned a little, not a passport-style front-on pose; no shake or reframing.
 OPENING: the clip starts with the speaker already seated in conversation posture, relaxed, not turning toward the lens.
 
 SCRIPT LOCK: dialogue verbatim from script entry 3.4. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
@@ -626,14 +688,15 @@ NATURAL CONVERSATION & EMOTIONAL DELIVERY: this is a real conversation between t
 - Stressed words (lightly, not shouted): “ép mía thuê”, “từng nồi”.
 - Beats (guides, not a stopwatch; breathe and let them happen naturally): after “cho cả xóm,” a natural beat of roughly 0.28 s.
 - Pace: vừa. Speak at whatever speed feels natural for the emotion. Do NOT rush to fit the clip length; the clip is long enough. No required gesture; stillness is fine.
+- EXPRESSION: a living face, not a recital. Natural micro-expressions that follow the meaning (brows, eyes, small smile or frown), small head movements and nods, natural blinks, shoulders and torso shifting slightly, voice rising and falling with the emotion, softer on asides, a little warmer on key words. Never a flat, monotone, news-reading delivery, never a frozen face or stiff posture.
 - Start speaking within about half a second of the clip opening and let the voice land naturally at the end; no cut-off, no artificial silence padding.
 
 AUDIO / VOICE: exactly ONE adult Vietnamese female voice (Lan), natural Northern Vietnamese accent, spontaneous and warm, like talking to a friend, NOT a news-anchor or narration tone. Quiet studio room tone only. No music, no echo, no other voice, no background speech.
 
-NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
+NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
 ```
 
-## Clip 25 · 3.4-B1 · EVIDENCE · 4 s
+## Clip 28 · 3.4-B1 · EVIDENCE · 4 s
 
 ```
 CREATE ONE PHOTOREALISTIC B-ROLL CLIP. Landscape 16:9, 1920×1080, 24 fps, full-bleed, ONE continuous shot with no cuts, about 4 seconds.
@@ -647,7 +710,7 @@ ILLUSTRATIVE RECONSTRUCTION: generic scene, not a specific real place, workshop,
 STRICT NEGATIVES: no people speaking, no voice, no narration, no music, no black bars, no letterbox, no fade, no dissolve, no double exposure, no cut, no split-screen, no title card, no subtitles, no captions, no readable text, no labels, no logos, no watermark, no flicker, no warping, no morphing.
 ```
 
-## Clip 26 · 3.4-B2 · EVIDENCE · 5 s
+## Clip 29 · 3.4-B2 · EVIDENCE · 5 s
 
 ```
 CREATE ONE PHOTOREALISTIC B-ROLL CLIP. Landscape 16:9, 1920×1080, 24 fps, full-bleed, ONE continuous shot with no cuts, about 5 seconds.
@@ -661,16 +724,18 @@ ILLUSTRATIVE RECONSTRUCTION: generic scene, not a specific real place, workshop,
 STRICT NEGATIVES: no people speaking, no voice, no narration, no music, no black bars, no letterbox, no fade, no dissolve, no double exposure, no cut, no split-screen, no title card, no subtitles, no captions, no readable text, no labels, no logos, no watermark, no flicker, no warping, no morphing.
 ```
 
-## Clip 27 · 3.5 · PODCAST · 8 s
+## Clip 30 · 3.5 · PODCAST · 8 s
 
 ```
-OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no zoom, no title, no subtitle.
+OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
 
-REFERENCE LOCK / IDENTITY LOCK (highest priority): the only visible person and only speaker is Bách (bach_can_canh.png): adult Vietnamese man, short neat side-parted black hair, red uniform polo with white trim and 'Ngư Quỳnh Foods' chest logo, seated on the left. Use bach_can_canh.png as the sole identity and framing reference. Never exchange identities, faces, hairstyles, seats or clothing.
-STUDIO / WARDROBE LOCK: tight close-up, head and shoulders, matching bach_can_canh.png, seated at the glossy white table with only Bách's own black desktop microphone. Fixed Ngư Quỳnh Foods podcast studio from toan_canh.png: glossy white podcast table, two black desktop microphones on round stands, three-bay warm-LED white shelving with the central red-and-white 'Ngư Quỳnh FOODS' wall logo, white-and-green floral centerpiece, two gold trophies, product boxes/bottles, two framed certificates and a row of red binders on the central shelf, green bonsai on the left. Do not add, remove, or alter any prop, outfit or facial feature. The other host is completely absent from every frame, including reflections.
-SPEAKER LOCK: Bách is the only speaker; accurate Vietnamese lip-sync. (The off-screen listener Lan keeps lips closed, so there is no second voice.)
-EYE LINE: Bách's eyes are on Lan just off-camera to the right of the lens, face turned about 15 to 20 degrees toward the right; brief glances down are fine. NEVER into the lens.
-CAMERA LOCK: camera locked on a tripod; no shake, zoom, pan or reframing.
+REFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.
+STUDIO / WARDROBE LOCK: Fixed Ngư Quỳnh Foods podcast studio from toan_canh.png: glossy white podcast table, two black desktop microphones on round stands, three-bay warm-LED white shelving with the central red-and-white 'Ngư Quỳnh FOODS' wall logo, white-and-green floral centerpiece, two gold trophies, product boxes/bottles, two framed certificates and a row of red binders on the central shelf, green bonsai on the left. Do not add, remove, or alter any prop, outfit or facial feature.
+LEFT: Bách (bach_can_canh.png): adult Vietnamese man, short neat side-parted black hair, red uniform polo with white trim and 'Ngư Quỳnh Foods' chest logo, seated on the left.
+RIGHT: Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, light lavender-purple sheer pussy-bow blouse with a soft bow at the collar, pearl buttons and puffed sleeves (NOT white, NOT blue), seated on the right.
+SPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, gật đầu nhẹ một lần, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Bách's mouth only.
+EYE LINE: Bách looks at Lan, with brief natural glances down at sentence breaks; Lan looks at Bách. Nobody looks into the lens.
+CAMERA: natural documentary two-shot at eye level on a stable tripod, with a barely perceptible slow drift; the hosts sit relaxed at a slight angle toward each other, not stiffly facing the lens; no shake, no pan, no reframing.
 OPENING: the clip starts with the speaker already seated in conversation posture, relaxed, not turning toward the lens.
 
 SCRIPT LOCK: dialogue verbatim from script entry 3.5. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
@@ -687,14 +752,15 @@ NATURAL CONVERSATION & EMOTIONAL DELIVERY: this is a real conversation between t
 - Stressed words (lightly, not shouted): “lọc kỹ”, “nhiều lớp lọc”.
 - Beats (guides, not a stopwatch; breathe and let them happen naturally): after “phải lọc kỹ.” a natural beat of roughly 0.4 s.
 - Pace: vừa. Speak at whatever speed feels natural for the emotion. Do NOT rush to fit the clip length; the clip is long enough. No required gesture; stillness is fine.
+- EXPRESSION: a living face, not a recital. Natural micro-expressions that follow the meaning (brows, eyes, small smile or frown), small head movements and nods, natural blinks, shoulders and torso shifting slightly, voice rising and falling with the emotion, softer on asides, a little warmer on key words. Never a flat, monotone, news-reading delivery, never a frozen face or stiff posture.
 - Start speaking within about half a second of the clip opening and let the voice land naturally at the end; no cut-off, no artificial silence padding.
 
 AUDIO / VOICE: exactly ONE adult Vietnamese male voice (Bách), natural Northern Vietnamese accent, spontaneous and warm, like talking to a friend, NOT a news-anchor or narration tone. Quiet studio room tone only. No music, no echo, no other voice, no background speech.
 
-NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
+NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
 ```
 
-## Clip 28 · 3.5-B1 · EVIDENCE · 5 s
+## Clip 31 · 3.5-B1 · EVIDENCE · 5 s
 
 ```
 CREATE ONE PHOTOREALISTIC B-ROLL CLIP. Landscape 16:9, 1920×1080, 24 fps, full-bleed, ONE continuous shot with no cuts, about 5 seconds.
@@ -708,7 +774,7 @@ ILLUSTRATIVE RECONSTRUCTION: generic scene, not a specific real place, workshop,
 STRICT NEGATIVES: no people speaking, no voice, no narration, no music, no black bars, no letterbox, no fade, no dissolve, no double exposure, no cut, no split-screen, no title card, no subtitles, no captions, no readable text, no labels, no logos, no watermark, no flicker, no warping, no morphing.
 ```
 
-## Clip 29 · 3.5-B2 · EVIDENCE · 5 s
+## Clip 32 · 3.5-B2 · EVIDENCE · 5 s
 
 ```
 CREATE ONE PHOTOREALISTIC B-ROLL CLIP. Landscape 16:9, 1920×1080, 24 fps, full-bleed, ONE continuous shot with no cuts, about 5 seconds.
@@ -722,16 +788,16 @@ ILLUSTRATIVE RECONSTRUCTION: generic scene, not a specific real place, workshop,
 STRICT NEGATIVES: no people speaking, no voice, no narration, no music, no black bars, no letterbox, no fade, no dissolve, no double exposure, no cut, no split-screen, no title card, no subtitles, no captions, no readable text, no labels, no logos, no watermark, no flicker, no warping, no morphing.
 ```
 
-## Clip 30 · 3.6 · PODCAST · 8 s
+## Clip 33 · 3.6 · PODCAST · 8 s
 
 ```
-OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no zoom, no title, no subtitle.
+OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
 
 REFERENCE LOCK / IDENTITY LOCK (highest priority): the only visible person and only speaker is Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, light lavender-purple sheer pussy-bow blouse with a soft bow at the collar, pearl buttons and puffed sleeves (NOT white, NOT blue), seated on the right. Use lan_can_canh.png as the sole identity and framing reference. Never exchange identities, faces, hairstyles, seats or clothing.
 STUDIO / WARDROBE LOCK: tight close-up, head and shoulders, matching lan_can_canh.png, seated at the glossy white table with only Lan's own black desktop microphone. Fixed Ngư Quỳnh Foods podcast studio from toan_canh.png: glossy white podcast table, two black desktop microphones on round stands, three-bay warm-LED white shelving with the central red-and-white 'Ngư Quỳnh FOODS' wall logo, white-and-green floral centerpiece, two gold trophies, product boxes/bottles, two framed certificates and a row of red binders on the central shelf, green bonsai on the left. Do not add, remove, or alter any prop, outfit or facial feature. The other host is completely absent from every frame, including reflections.
 SPEAKER LOCK: Lan is the only speaker; accurate Vietnamese lip-sync. (The off-screen listener Bách keeps lips closed, so there is no second voice.)
 EYE LINE: Lan's eyes are on Bách just off-camera to the left of the lens, face turned about 15 to 20 degrees toward the left; brief glances down are fine. NEVER into the lens.
-CAMERA LOCK: camera locked on a tripod; no shake, zoom, pan or reframing.
+CAMERA: intimate but natural interview-style close-up at eye level, slightly off-axis 3/4 angle (as filmed from beside the partner's seat), shallow depth of field, soft background, a barely perceptible slow push-in of a few percent; shoulders turned a little, not a passport-style front-on pose; no shake or reframing.
 OPENING: the clip starts with the speaker already seated in conversation posture, relaxed, not turning toward the lens.
 
 SCRIPT LOCK: dialogue verbatim from script entry 3.6. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
@@ -747,15 +813,16 @@ NATURAL CONVERSATION & EMOTIONAL DELIVERY: this is a real conversation between t
 - Why this line is said: Lan chia sẻ điều thú vị đọc được: nhịp làm việc gấp của người thợ.
 - Stressed words (lightly, not shouted): “nấu ngay trong ngày”, “lên men”.
 - Beats (guides, not a stopwatch; breathe and let them happen naturally): after “trong ngày,” a natural beat of roughly 0.28 s.
-- Pace: vừa. Speak at whatever speed feels natural for the emotion. Do NOT rush to fit the clip length; the clip is long enough. No required gesture; stillness is fine.
+- Pace: vừa. Speak at whatever speed feels natural for the emotion. Do NOT rush to fit the clip length; the clip is long enough. Optional body language, only if it comes naturally: giơ một ngón tay khi nói "trong ngày".
+- EXPRESSION: a living face, not a recital. Natural micro-expressions that follow the meaning (brows, eyes, small smile or frown), small head movements and nods, natural blinks, shoulders and torso shifting slightly, voice rising and falling with the emotion, softer on asides, a little warmer on key words. Never a flat, monotone, news-reading delivery, never a frozen face or stiff posture.
 - Start speaking within about half a second of the clip opening and let the voice land naturally at the end; no cut-off, no artificial silence padding.
 
 AUDIO / VOICE: exactly ONE adult Vietnamese female voice (Lan), natural Northern Vietnamese accent, spontaneous and warm, like talking to a friend, NOT a news-anchor or narration tone. Quiet studio room tone only. No music, no echo, no other voice, no background speech.
 
-NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
+NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
 ```
 
-## Clip 31 · 3.6-B1 · EVIDENCE · 6 s
+## Clip 34 · 3.6-B1 · EVIDENCE · 6 s
 
 ```
 CREATE ONE PHOTOREALISTIC B-ROLL CLIP. Landscape 16:9, 1920×1080, 24 fps, full-bleed, ONE continuous shot with no cuts, about 6 seconds.
@@ -769,7 +836,7 @@ ILLUSTRATIVE RECONSTRUCTION: generic scene, not a specific real place, workshop,
 STRICT NEGATIVES: no people speaking, no voice, no narration, no music, no black bars, no letterbox, no fade, no dissolve, no double exposure, no cut, no split-screen, no title card, no subtitles, no captions, no readable text, no labels, no logos, no watermark, no flicker, no warping, no morphing.
 ```
 
-## Clip 32 · 3.6-B2 · EVIDENCE · 4 s
+## Clip 35 · 3.6-B2 · EVIDENCE · 4 s
 
 ```
 CREATE ONE PHOTOREALISTIC B-ROLL CLIP. Landscape 16:9, 1920×1080, 24 fps, full-bleed, ONE continuous shot with no cuts, about 4 seconds.
@@ -783,16 +850,18 @@ ILLUSTRATIVE RECONSTRUCTION: generic scene, not a specific real place, workshop,
 STRICT NEGATIVES: no people speaking, no voice, no narration, no music, no black bars, no letterbox, no fade, no dissolve, no double exposure, no cut, no split-screen, no title card, no subtitles, no captions, no readable text, no labels, no logos, no watermark, no flicker, no warping, no morphing.
 ```
 
-## Clip 33 · 3.7 · PODCAST · 6 s
+## Clip 36 · 3.7 · PODCAST · 6 s
 
 ```
-OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no zoom, no title, no subtitle.
+OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
 
-REFERENCE LOCK / IDENTITY LOCK (highest priority): the only visible person and only speaker is Bách (bach_can_canh.png): adult Vietnamese man, short neat side-parted black hair, red uniform polo with white trim and 'Ngư Quỳnh Foods' chest logo, seated on the left. Use bach_can_canh.png as the sole identity and framing reference. Never exchange identities, faces, hairstyles, seats or clothing.
-STUDIO / WARDROBE LOCK: tight close-up, head and shoulders, matching bach_can_canh.png, seated at the glossy white table with only Bách's own black desktop microphone. Fixed Ngư Quỳnh Foods podcast studio from toan_canh.png: glossy white podcast table, two black desktop microphones on round stands, three-bay warm-LED white shelving with the central red-and-white 'Ngư Quỳnh FOODS' wall logo, white-and-green floral centerpiece, two gold trophies, product boxes/bottles, two framed certificates and a row of red binders on the central shelf, green bonsai on the left. Do not add, remove, or alter any prop, outfit or facial feature. The other host is completely absent from every frame, including reflections.
-SPEAKER LOCK: Bách is the only speaker; accurate Vietnamese lip-sync. (The off-screen listener Lan keeps lips closed, so there is no second voice.)
-EYE LINE: Bách's eyes are on Lan just off-camera to the right of the lens, face turned about 15 to 20 degrees toward the right; brief glances down are fine. NEVER into the lens.
-CAMERA LOCK: camera locked on a tripod; no shake, zoom, pan or reframing.
+REFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.
+STUDIO / WARDROBE LOCK: Fixed Ngư Quỳnh Foods podcast studio from toan_canh.png: glossy white podcast table, two black desktop microphones on round stands, three-bay warm-LED white shelving with the central red-and-white 'Ngư Quỳnh FOODS' wall logo, white-and-green floral centerpiece, two gold trophies, product boxes/bottles, two framed certificates and a row of red binders on the central shelf, green bonsai on the left. Do not add, remove, or alter any prop, outfit or facial feature.
+LEFT: Bách (bach_can_canh.png): adult Vietnamese man, short neat side-parted black hair, red uniform polo with white trim and 'Ngư Quỳnh Foods' chest logo, seated on the left.
+RIGHT: Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, light lavender-purple sheer pussy-bow blouse with a soft bow at the collar, pearl buttons and puffed sleeves (NOT white, NOT blue), seated on the right.
+SPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, gật đầu nhẹ một lần, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Bách's mouth only.
+EYE LINE: Bách looks at Lan, with brief natural glances down at sentence breaks; Lan looks at Bách. Nobody looks into the lens.
+CAMERA: natural documentary two-shot at eye level on a stable tripod, with a barely perceptible slow drift; the hosts sit relaxed at a slight angle toward each other, not stiffly facing the lens; no shake, no pan, no reframing.
 OPENING: the clip starts with the speaker already seated in conversation posture, relaxed, not turning toward the lens.
 
 SCRIPT LOCK: dialogue verbatim from script entry 3.7. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
@@ -809,23 +878,24 @@ NATURAL CONVERSATION & EMOTIONAL DELIVERY: this is a real conversation between t
 - Stressed words (lightly, not shouted): “mỗi nơi một kiểu”, “không có mốc chung”.
 - Beats (guides, not a stopwatch; breathe and let them happen naturally): after “nơi một kiểu,” a natural beat of roughly 0.28 s.
 - Pace: vừa. Speak at whatever speed feels natural for the emotion. Do NOT rush to fit the clip length; the clip is long enough. No required gesture; stillness is fine.
+- EXPRESSION: a living face, not a recital. Natural micro-expressions that follow the meaning (brows, eyes, small smile or frown), small head movements and nods, natural blinks, shoulders and torso shifting slightly, voice rising and falling with the emotion, softer on asides, a little warmer on key words. Never a flat, monotone, news-reading delivery, never a frozen face or stiff posture.
 - Start speaking within about half a second of the clip opening and let the voice land naturally at the end; no cut-off, no artificial silence padding.
 
 AUDIO / VOICE: exactly ONE adult Vietnamese male voice (Bách), natural Northern Vietnamese accent, spontaneous and warm, like talking to a friend, NOT a news-anchor or narration tone. Quiet studio room tone only. No music, no echo, no other voice, no background speech.
 
-NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
+NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
 ```
 
-## Clip 34 · 3.8 · PODCAST · 3 s
+## Clip 37 · 3.8 · PODCAST · 3 s
 
 ```
-OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no zoom, no title, no subtitle.
+OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
 
 REFERENCE LOCK / IDENTITY LOCK (highest priority): the only visible person and only speaker is Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, light lavender-purple sheer pussy-bow blouse with a soft bow at the collar, pearl buttons and puffed sleeves (NOT white, NOT blue), seated on the right. Use lan_can_canh.png as the sole identity and framing reference. Never exchange identities, faces, hairstyles, seats or clothing.
 STUDIO / WARDROBE LOCK: tight close-up, head and shoulders, matching lan_can_canh.png, seated at the glossy white table with only Lan's own black desktop microphone. Fixed Ngư Quỳnh Foods podcast studio from toan_canh.png: glossy white podcast table, two black desktop microphones on round stands, three-bay warm-LED white shelving with the central red-and-white 'Ngư Quỳnh FOODS' wall logo, white-and-green floral centerpiece, two gold trophies, product boxes/bottles, two framed certificates and a row of red binders on the central shelf, green bonsai on the left. Do not add, remove, or alter any prop, outfit or facial feature. The other host is completely absent from every frame, including reflections.
 SPEAKER LOCK: Lan is the only speaker; accurate Vietnamese lip-sync. (The off-screen listener Bách keeps lips closed, so there is no second voice.)
 EYE LINE: Lan's eyes are on Bách just off-camera to the left of the lens, face turned about 15 to 20 degrees toward the left; brief glances down are fine. NEVER into the lens.
-CAMERA LOCK: camera locked on a tripod; no shake, zoom, pan or reframing.
+CAMERA: intimate but natural interview-style close-up at eye level, slightly off-axis 3/4 angle (as filmed from beside the partner's seat), shallow depth of field, soft background, a barely perceptible slow push-in of a few percent; shoulders turned a little, not a passport-style front-on pose; no shake or reframing.
 OPENING: the clip starts with the speaker already seated in conversation posture, relaxed, not turning toward the lens.
 
 SCRIPT LOCK: dialogue verbatim from script entry 3.8. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
@@ -842,25 +912,26 @@ NATURAL CONVERSATION & EMOTIONAL DELIVERY: this is a real conversation between t
 - Stressed words (lightly, not shouted): “một khác”.
 - Beats (guides, not a stopwatch; breathe and let them happen naturally): no special pauses.
 - Pace: vừa. Speak at whatever speed feels natural for the emotion. Do NOT rush to fit the clip length; the clip is long enough. No required gesture; stillness is fine.
+- EXPRESSION: a living face, not a recital. Natural micro-expressions that follow the meaning (brows, eyes, small smile or frown), small head movements and nods, natural blinks, shoulders and torso shifting slightly, voice rising and falling with the emotion, softer on asides, a little warmer on key words. Never a flat, monotone, news-reading delivery, never a frozen face or stiff posture.
 - Start speaking within about half a second of the clip opening and let the voice land naturally at the end; no cut-off, no artificial silence padding.
 
 AUDIO / VOICE: exactly ONE adult Vietnamese female voice (Lan), natural Northern Vietnamese accent, spontaneous and warm, like talking to a friend, NOT a news-anchor or narration tone. Quiet studio room tone only. No music, no echo, no other voice, no background speech.
 
-NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
+NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
 ```
 
-## Clip 35 · 4.1 · PODCAST · 6 s
+## Clip 38 · 4.1 · PODCAST · 6 s
 
 ```
-OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no zoom, no title, no subtitle.
+OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
 
 REFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.
 STUDIO / WARDROBE LOCK: Fixed Ngư Quỳnh Foods podcast studio from toan_canh.png: glossy white podcast table, two black desktop microphones on round stands, three-bay warm-LED white shelving with the central red-and-white 'Ngư Quỳnh FOODS' wall logo, white-and-green floral centerpiece, two gold trophies, product boxes/bottles, two framed certificates and a row of red binders on the central shelf, green bonsai on the left. Do not add, remove, or alter any prop, outfit or facial feature.
 LEFT: Bách (bach_can_canh.png): adult Vietnamese man, short neat side-parted black hair, red uniform polo with white trim and 'Ngư Quỳnh Foods' chest logo, seated on the left.
 RIGHT: Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, light lavender-purple sheer pussy-bow blouse with a soft bow at the collar, pearl buttons and puffed sleeves (NOT white, NOT blue), seated on the right.
-SPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; quiet attentive face, eyes on the speaker. Accurate Vietnamese lip-sync on Bách's mouth only.
+SPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, gật đầu nhẹ một lần, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Bách's mouth only.
 EYE LINE: Bách looks at Lan, with brief natural glances down at sentence breaks; Lan looks at Bách. Nobody looks into the lens.
-CAMERA LOCK: camera locked on a tripod; no shake, zoom, pan or reframing.
+CAMERA: natural documentary two-shot at eye level on a stable tripod, with a barely perceptible slow drift; the hosts sit relaxed at a slight angle toward each other, not stiffly facing the lens; no shake, no pan, no reframing.
 OPENING: the clip starts with the speaker already seated in conversation posture, relaxed, not turning toward the lens.
 
 SCRIPT LOCK: dialogue verbatim from script entry 4.1. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
@@ -877,23 +948,26 @@ NATURAL CONVERSATION & EMOTIONAL DELIVERY: this is a real conversation between t
 - Stressed words (lightly, not shouted): “nhìn vào đâu”, “tới độ”.
 - Beats (guides, not a stopwatch; breathe and let them happen naturally): after “Thế theo em,” a natural beat of roughly 0.22 s.
 - Pace: chậm vừa. Speak at whatever speed feels natural for the emotion. Do NOT rush to fit the clip length; the clip is long enough. No required gesture; stillness is fine.
+- EXPRESSION: a living face, not a recital. Natural micro-expressions that follow the meaning (brows, eyes, small smile or frown), small head movements and nods, natural blinks, shoulders and torso shifting slightly, voice rising and falling with the emotion, softer on asides, a little warmer on key words. Never a flat, monotone, news-reading delivery, never a frozen face or stiff posture.
 - Start speaking within about half a second of the clip opening and let the voice land naturally at the end; no cut-off, no artificial silence padding.
 
 AUDIO / VOICE: exactly ONE adult Vietnamese male voice (Bách), natural Northern Vietnamese accent, spontaneous and warm, like talking to a friend, NOT a news-anchor or narration tone. Quiet studio room tone only. No music, no echo, no other voice, no background speech.
 
-NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
+NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
 ```
 
-## Clip 36 · 4.2 · PODCAST · 7 s
+## Clip 39 · 4.2 · PODCAST · 7 s
 
 ```
-OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no zoom, no title, no subtitle.
+OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
 
-REFERENCE LOCK / IDENTITY LOCK (highest priority): the only visible person and only speaker is Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, light lavender-purple sheer pussy-bow blouse with a soft bow at the collar, pearl buttons and puffed sleeves (NOT white, NOT blue), seated on the right. Use lan_can_canh.png as the sole identity and framing reference. Never exchange identities, faces, hairstyles, seats or clothing.
-STUDIO / WARDROBE LOCK: tight close-up, head and shoulders, matching lan_can_canh.png, seated at the glossy white table with only Lan's own black desktop microphone. Fixed Ngư Quỳnh Foods podcast studio from toan_canh.png: glossy white podcast table, two black desktop microphones on round stands, three-bay warm-LED white shelving with the central red-and-white 'Ngư Quỳnh FOODS' wall logo, white-and-green floral centerpiece, two gold trophies, product boxes/bottles, two framed certificates and a row of red binders on the central shelf, green bonsai on the left. Do not add, remove, or alter any prop, outfit or facial feature. The other host is completely absent from every frame, including reflections.
-SPEAKER LOCK: Lan is the only speaker; accurate Vietnamese lip-sync. (The off-screen listener Bách keeps lips closed, so there is no second voice.)
-EYE LINE: Lan's eyes are on Bách just off-camera to the left of the lens, face turned about 15 to 20 degrees toward the left; brief glances down are fine. NEVER into the lens.
-CAMERA LOCK: camera locked on a tripod; no shake, zoom, pan or reframing.
+REFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.
+STUDIO / WARDROBE LOCK: Fixed Ngư Quỳnh Foods podcast studio from toan_canh.png: glossy white podcast table, two black desktop microphones on round stands, three-bay warm-LED white shelving with the central red-and-white 'Ngư Quỳnh FOODS' wall logo, white-and-green floral centerpiece, two gold trophies, product boxes/bottles, two framed certificates and a row of red binders on the central shelf, green bonsai on the left. Do not add, remove, or alter any prop, outfit or facial feature.
+LEFT: Bách (bach_can_canh.png): adult Vietnamese man, short neat side-parted black hair, red uniform polo with white trim and 'Ngư Quỳnh Foods' chest logo, seated on the left.
+RIGHT: Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, light lavender-purple sheer pussy-bow blouse with a soft bow at the collar, pearl buttons and puffed sleeves (NOT white, NOT blue), seated on the right.
+SPEAKER LOCK: Lan is the ONLY person who speaks. Bách is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; quay nhẹ nhìn người nói, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Lan's mouth only.
+EYE LINE: Lan looks at Bách, with brief natural glances down at sentence breaks; Bách looks at Lan. Nobody looks into the lens.
+CAMERA: natural documentary two-shot at eye level on a stable tripod, with a barely perceptible slow drift; the hosts sit relaxed at a slight angle toward each other, not stiffly facing the lens; no shake, no pan, no reframing.
 OPENING: the clip starts with the speaker already seated in conversation posture, relaxed, not turning toward the lens.
 
 SCRIPT LOCK: dialogue verbatim from script entry 4.2. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
@@ -909,24 +983,25 @@ NATURAL CONVERSATION & EMOTIONAL DELIVERY: this is a real conversation between t
 - Why this line is said: Lan vừa nghe chuyện thời gian mỗi nơi một kiểu nên tự bác ý đoán của mình.
 - Stressed words (lightly, not shouted): “canh giờ”, “không phải”.
 - Beats (guides, not a stopwatch; breathe and let them happen naturally): after “là canh giờ.” a natural beat of roughly 0.25 s.
-- Pace: vừa. Speak at whatever speed feels natural for the emotion. Do NOT rush to fit the clip length; the clip is long enough. Optional body language, only if it comes naturally: mỉm cười nghiêng đầu.
+- Pace: vừa. Speak at whatever speed feels natural for the emotion. Do NOT rush to fit the clip length; the clip is long enough. Optional body language, only if it comes naturally: nhìn lên suy nghĩ rồi nhìn Bách.
+- EXPRESSION: a living face, not a recital. Natural micro-expressions that follow the meaning (brows, eyes, small smile or frown), small head movements and nods, natural blinks, shoulders and torso shifting slightly, voice rising and falling with the emotion, softer on asides, a little warmer on key words. Never a flat, monotone, news-reading delivery, never a frozen face or stiff posture.
 - Start speaking within about half a second of the clip opening and let the voice land naturally at the end; no cut-off, no artificial silence padding.
 
 AUDIO / VOICE: exactly ONE adult Vietnamese female voice (Lan), natural Northern Vietnamese accent, spontaneous and warm, like talking to a friend, NOT a news-anchor or narration tone. Quiet studio room tone only. No music, no echo, no other voice, no background speech.
 
-NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
+NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
 ```
 
-## Clip 37 · 4.3 · PODCAST · 9 s
+## Clip 40 · 4.3 · PODCAST · 9 s
 
 ```
-OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no zoom, no title, no subtitle.
+OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
 
 REFERENCE LOCK / IDENTITY LOCK (highest priority): the only visible person and only speaker is Bách (bach_can_canh.png): adult Vietnamese man, short neat side-parted black hair, red uniform polo with white trim and 'Ngư Quỳnh Foods' chest logo, seated on the left. Use bach_can_canh.png as the sole identity and framing reference. Never exchange identities, faces, hairstyles, seats or clothing.
 STUDIO / WARDROBE LOCK: tight close-up, head and shoulders, matching bach_can_canh.png, seated at the glossy white table with only Bách's own black desktop microphone. Fixed Ngư Quỳnh Foods podcast studio from toan_canh.png: glossy white podcast table, two black desktop microphones on round stands, three-bay warm-LED white shelving with the central red-and-white 'Ngư Quỳnh FOODS' wall logo, white-and-green floral centerpiece, two gold trophies, product boxes/bottles, two framed certificates and a row of red binders on the central shelf, green bonsai on the left. Do not add, remove, or alter any prop, outfit or facial feature. The other host is completely absent from every frame, including reflections.
 SPEAKER LOCK: Bách is the only speaker; accurate Vietnamese lip-sync. (The off-screen listener Lan keeps lips closed, so there is no second voice.)
 EYE LINE: Bách's eyes are on Lan just off-camera to the right of the lens, face turned about 15 to 20 degrees toward the right; brief glances down are fine. NEVER into the lens.
-CAMERA LOCK: camera locked on a tripod; no shake, zoom, pan or reframing.
+CAMERA: intimate but natural interview-style close-up at eye level, slightly off-axis 3/4 angle (as filmed from beside the partner's seat), shallow depth of field, soft background, a barely perceptible slow push-in of a few percent; shoulders turned a little, not a passport-style front-on pose; no shake or reframing.
 OPENING: the clip starts with the speaker already seated in conversation posture, relaxed, not turning toward the lens.
 
 SCRIPT LOCK: dialogue verbatim from script entry 4.3. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
@@ -943,14 +1018,15 @@ NATURAL CONVERSATION & EMOTIONAL DELIVERY: this is a real conversation between t
 - Stressed words (lightly, not shouted): “màu”, “độ sánh”, “thơm”.
 - Beats (guides, not a stopwatch; breathe and let them happen naturally): after “Họ nhìn màu,” a natural beat of roughly 0.28 s; after “nhìn độ sánh.” a natural beat of roughly 0.4 s; after “thì đặc mịn,” a natural beat of roughly 0.28 s; after “nâu vàng,” a natural beat of roughly 0.28 s.
 - Pace: vừa. Speak at whatever speed feels natural for the emotion. Do NOT rush to fit the clip length; the clip is long enough. No required gesture; stillness is fine.
+- EXPRESSION: a living face, not a recital. Natural micro-expressions that follow the meaning (brows, eyes, small smile or frown), small head movements and nods, natural blinks, shoulders and torso shifting slightly, voice rising and falling with the emotion, softer on asides, a little warmer on key words. Never a flat, monotone, news-reading delivery, never a frozen face or stiff posture.
 - Start speaking within about half a second of the clip opening and let the voice land naturally at the end; no cut-off, no artificial silence padding.
 
 AUDIO / VOICE: exactly ONE adult Vietnamese male voice (Bách), natural Northern Vietnamese accent, spontaneous and warm, like talking to a friend, NOT a news-anchor or narration tone. Quiet studio room tone only. No music, no echo, no other voice, no background speech.
 
-NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
+NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
 ```
 
-## Clip 38 · 4.3-B1 · EVIDENCE · 4 s
+## Clip 41 · 4.3-B1 · EVIDENCE · 4 s
 
 ```
 CREATE ONE PHOTOREALISTIC B-ROLL CLIP. Landscape 16:9, 1920×1080, 24 fps, full-bleed, ONE continuous shot with no cuts, about 4 seconds.
@@ -964,7 +1040,7 @@ ILLUSTRATIVE RECONSTRUCTION: generic scene, not a specific real place, workshop,
 STRICT NEGATIVES: no people speaking, no voice, no narration, no music, no black bars, no letterbox, no fade, no dissolve, no double exposure, no cut, no split-screen, no title card, no subtitles, no captions, no readable text, no labels, no logos, no watermark, no flicker, no warping, no morphing.
 ```
 
-## Clip 39 · 4.3-B2 · EVIDENCE · 4 s
+## Clip 42 · 4.3-B2 · EVIDENCE · 4 s
 
 ```
 CREATE ONE PHOTOREALISTIC B-ROLL CLIP. Landscape 16:9, 1920×1080, 24 fps, full-bleed, ONE continuous shot with no cuts, about 4 seconds.
@@ -978,7 +1054,7 @@ ILLUSTRATIVE RECONSTRUCTION: generic scene, not a specific real place, workshop,
 STRICT NEGATIVES: no people speaking, no voice, no narration, no music, no black bars, no letterbox, no fade, no dissolve, no double exposure, no cut, no split-screen, no title card, no subtitles, no captions, no readable text, no labels, no logos, no watermark, no flicker, no warping, no morphing.
 ```
 
-## Clip 40 · 4.3-B3 · EVIDENCE · 4 s
+## Clip 43 · 4.3-B3 · EVIDENCE · 4 s
 
 ```
 CREATE ONE PHOTOREALISTIC B-ROLL CLIP. Landscape 16:9, 1920×1080, 24 fps, full-bleed, ONE continuous shot with no cuts, about 4 seconds.
@@ -992,18 +1068,18 @@ ILLUSTRATIVE RECONSTRUCTION: generic scene, not a specific real place, workshop,
 STRICT NEGATIVES: no people speaking, no voice, no narration, no music, no black bars, no letterbox, no fade, no dissolve, no double exposure, no cut, no split-screen, no title card, no subtitles, no captions, no readable text, no labels, no logos, no watermark, no flicker, no warping, no morphing.
 ```
 
-## Clip 41 · 4.4 · PODCAST · 4 s
+## Clip 44 · 4.4 · PODCAST · 4 s
 
 ```
-OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no zoom, no title, no subtitle.
+OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
 
 REFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.
 STUDIO / WARDROBE LOCK: Fixed Ngư Quỳnh Foods podcast studio from toan_canh.png: glossy white podcast table, two black desktop microphones on round stands, three-bay warm-LED white shelving with the central red-and-white 'Ngư Quỳnh FOODS' wall logo, white-and-green floral centerpiece, two gold trophies, product boxes/bottles, two framed certificates and a row of red binders on the central shelf, green bonsai on the left. Do not add, remove, or alter any prop, outfit or facial feature.
 LEFT: Bách (bach_can_canh.png): adult Vietnamese man, short neat side-parted black hair, red uniform polo with white trim and 'Ngư Quỳnh Foods' chest logo, seated on the left.
 RIGHT: Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, light lavender-purple sheer pussy-bow blouse with a soft bow at the collar, pearl buttons and puffed sleeves (NOT white, NOT blue), seated on the right.
-SPEAKER LOCK: Lan is the ONLY person who speaks. Bách is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; quiet attentive face, eyes on the speaker. Accurate Vietnamese lip-sync on Lan's mouth only.
+SPEAKER LOCK: Lan is the ONLY person who speaks. Bách is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; quay nhẹ nhìn người nói, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Lan's mouth only.
 EYE LINE: Lan looks at Bách, with brief natural glances down at sentence breaks; Bách looks at Lan. Nobody looks into the lens.
-CAMERA LOCK: camera locked on a tripod; no shake, zoom, pan or reframing.
+CAMERA: natural documentary two-shot at eye level on a stable tripod, with a barely perceptible slow drift; the hosts sit relaxed at a slight angle toward each other, not stiffly facing the lens; no shake, no pan, no reframing.
 OPENING: the clip starts with the speaker already seated in conversation posture, relaxed, not turning toward the lens.
 
 SCRIPT LOCK: dialogue verbatim from script entry 4.4. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
@@ -1019,24 +1095,25 @@ NATURAL CONVERSATION & EMOTIONAL DELIVERY: this is a real conversation between t
 - Why this line is said: Lan tóm tắt lại, thích thú vì dấu hiệu rất đời thường.
 - Stressed words (lightly, not shouted): “mắt”, “mũi”.
 - Beats (guides, not a stopwatch; breathe and let them happen naturally): after “là dùng mắt,” a natural beat of roughly 0.18 s.
-- Pace: vừa. Speak at whatever speed feels natural for the emotion. Do NOT rush to fit the clip length; the clip is long enough. No required gesture; stillness is fine.
+- Pace: vừa. Speak at whatever speed feels natural for the emotion. Do NOT rush to fit the clip length; the clip is long enough. Optional body language, only if it comes naturally: chạm nhẹ vào mũi, cười.
+- EXPRESSION: a living face, not a recital. Natural micro-expressions that follow the meaning (brows, eyes, small smile or frown), small head movements and nods, natural blinks, shoulders and torso shifting slightly, voice rising and falling with the emotion, softer on asides, a little warmer on key words. Never a flat, monotone, news-reading delivery, never a frozen face or stiff posture.
 - Start speaking within about half a second of the clip opening and let the voice land naturally at the end; no cut-off, no artificial silence padding.
 
 AUDIO / VOICE: exactly ONE adult Vietnamese female voice (Lan), natural Northern Vietnamese accent, spontaneous and warm, like talking to a friend, NOT a news-anchor or narration tone. Quiet studio room tone only. No music, no echo, no other voice, no background speech.
 
-NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
+NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
 ```
 
-## Clip 42 · 4.5 · PODCAST · 5 s
+## Clip 45 · 4.5 · PODCAST · 5 s
 
 ```
-OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no zoom, no title, no subtitle.
+OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
 
 REFERENCE LOCK / IDENTITY LOCK (highest priority): the only visible person and only speaker is Bách (bach_can_canh.png): adult Vietnamese man, short neat side-parted black hair, red uniform polo with white trim and 'Ngư Quỳnh Foods' chest logo, seated on the left. Use bach_can_canh.png as the sole identity and framing reference. Never exchange identities, faces, hairstyles, seats or clothing.
 STUDIO / WARDROBE LOCK: tight close-up, head and shoulders, matching bach_can_canh.png, seated at the glossy white table with only Bách's own black desktop microphone. Fixed Ngư Quỳnh Foods podcast studio from toan_canh.png: glossy white podcast table, two black desktop microphones on round stands, three-bay warm-LED white shelving with the central red-and-white 'Ngư Quỳnh FOODS' wall logo, white-and-green floral centerpiece, two gold trophies, product boxes/bottles, two framed certificates and a row of red binders on the central shelf, green bonsai on the left. Do not add, remove, or alter any prop, outfit or facial feature. The other host is completely absent from every frame, including reflections.
 SPEAKER LOCK: Bách is the only speaker; accurate Vietnamese lip-sync. (The off-screen listener Lan keeps lips closed, so there is no second voice.)
 EYE LINE: Bách's eyes are on Lan just off-camera to the right of the lens, face turned about 15 to 20 degrees toward the right; brief glances down are fine. NEVER into the lens.
-CAMERA LOCK: camera locked on a tripod; no shake, zoom, pan or reframing.
+CAMERA: intimate but natural interview-style close-up at eye level, slightly off-axis 3/4 angle (as filmed from beside the partner's seat), shallow depth of field, soft background, a barely perceptible slow push-in of a few percent; shoulders turned a little, not a passport-style front-on pose; no shake or reframing.
 OPENING: the clip starts with the speaker already seated in conversation posture, relaxed, not turning toward the lens.
 
 SCRIPT LOCK: dialogue verbatim from script entry 4.5. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
@@ -1053,14 +1130,15 @@ NATURAL CONVERSATION & EMOTIONAL DELIVERY: this is a real conversation between t
 - Stressed words (lightly, not shouted): “cháy”, “hết thơm”.
 - Beats (guides, not a stopwatch; breathe and let them happen naturally): after “thì mật cháy,” a natural beat of roughly 0.28 s; after “cháy, đen,” a natural beat of roughly 0.28 s.
 - Pace: vừa. Speak at whatever speed feels natural for the emotion. Do NOT rush to fit the clip length; the clip is long enough. No required gesture; stillness is fine.
+- EXPRESSION: a living face, not a recital. Natural micro-expressions that follow the meaning (brows, eyes, small smile or frown), small head movements and nods, natural blinks, shoulders and torso shifting slightly, voice rising and falling with the emotion, softer on asides, a little warmer on key words. Never a flat, monotone, news-reading delivery, never a frozen face or stiff posture.
 - Start speaking within about half a second of the clip opening and let the voice land naturally at the end; no cut-off, no artificial silence padding.
 
 AUDIO / VOICE: exactly ONE adult Vietnamese male voice (Bách), natural Northern Vietnamese accent, spontaneous and warm, like talking to a friend, NOT a news-anchor or narration tone. Quiet studio room tone only. No music, no echo, no other voice, no background speech.
 
-NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
+NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
 ```
 
-## Clip 43 · 4.5-B1 · EVIDENCE · 5 s
+## Clip 46 · 4.5-B1 · EVIDENCE · 5 s
 
 ```
 CREATE ONE PHOTOREALISTIC B-ROLL CLIP. Landscape 16:9, 1920×1080, 24 fps, full-bleed, ONE continuous shot with no cuts, about 5 seconds.
@@ -1074,16 +1152,18 @@ ILLUSTRATIVE RECONSTRUCTION: generic scene, not a specific real place, workshop,
 STRICT NEGATIVES: no people speaking, no voice, no narration, no music, no black bars, no letterbox, no fade, no dissolve, no double exposure, no cut, no split-screen, no title card, no subtitles, no captions, no readable text, no labels, no logos, no watermark, no flicker, no warping, no morphing.
 ```
 
-## Clip 44 · 4.6 · PODCAST · 7 s
+## Clip 47 · 4.6 · PODCAST · 7 s
 
 ```
-OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no zoom, no title, no subtitle.
+OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
 
-REFERENCE LOCK / IDENTITY LOCK (highest priority): the only visible person and only speaker is Bách (bach_can_canh.png): adult Vietnamese man, short neat side-parted black hair, red uniform polo with white trim and 'Ngư Quỳnh Foods' chest logo, seated on the left. Use bach_can_canh.png as the sole identity and framing reference. Never exchange identities, faces, hairstyles, seats or clothing.
-STUDIO / WARDROBE LOCK: tight close-up, head and shoulders, matching bach_can_canh.png, seated at the glossy white table with only Bách's own black desktop microphone. Fixed Ngư Quỳnh Foods podcast studio from toan_canh.png: glossy white podcast table, two black desktop microphones on round stands, three-bay warm-LED white shelving with the central red-and-white 'Ngư Quỳnh FOODS' wall logo, white-and-green floral centerpiece, two gold trophies, product boxes/bottles, two framed certificates and a row of red binders on the central shelf, green bonsai on the left. Do not add, remove, or alter any prop, outfit or facial feature. The other host is completely absent from every frame, including reflections.
-SPEAKER LOCK: Bách is the only speaker; accurate Vietnamese lip-sync. (The off-screen listener Lan keeps lips closed, so there is no second voice.)
-EYE LINE: Bách's eyes are on Lan just off-camera to the right of the lens, face turned about 15 to 20 degrees toward the right; brief glances down are fine. NEVER into the lens.
-CAMERA LOCK: camera locked on a tripod; no shake, zoom, pan or reframing.
+REFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.
+STUDIO / WARDROBE LOCK: Fixed Ngư Quỳnh Foods podcast studio from toan_canh.png: glossy white podcast table, two black desktop microphones on round stands, three-bay warm-LED white shelving with the central red-and-white 'Ngư Quỳnh FOODS' wall logo, white-and-green floral centerpiece, two gold trophies, product boxes/bottles, two framed certificates and a row of red binders on the central shelf, green bonsai on the left. Do not add, remove, or alter any prop, outfit or facial feature.
+LEFT: Bách (bach_can_canh.png): adult Vietnamese man, short neat side-parted black hair, red uniform polo with white trim and 'Ngư Quỳnh Foods' chest logo, seated on the left.
+RIGHT: Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, light lavender-purple sheer pussy-bow blouse with a soft bow at the collar, pearl buttons and puffed sleeves (NOT white, NOT blue), seated on the right.
+SPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, gật đầu nhẹ một lần, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Bách's mouth only.
+EYE LINE: Bách looks at Lan, with brief natural glances down at sentence breaks; Lan looks at Bách. Nobody looks into the lens.
+CAMERA: natural documentary two-shot at eye level on a stable tripod, with a barely perceptible slow drift; the hosts sit relaxed at a slight angle toward each other, not stiffly facing the lens; no shake, no pan, no reframing.
 OPENING: the clip starts with the speaker already seated in conversation posture, relaxed, not turning toward the lens.
 
 SCRIPT LOCK: dialogue verbatim from script entry 4.6. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
@@ -1100,14 +1180,15 @@ NATURAL CONVERSATION & EMOTIONAL DELIVERY: this is a real conversation between t
 - Stressed words (lightly, not shouted): “nấu mãi”, “canh lửa suốt”.
 - Beats (guides, not a stopwatch; breathe and let them happen naturally): after “không xong,” a natural beat of roughly 0.28 s.
 - Pace: vừa. Speak at whatever speed feels natural for the emotion. Do NOT rush to fit the clip length; the clip is long enough. No required gesture; stillness is fine.
+- EXPRESSION: a living face, not a recital. Natural micro-expressions that follow the meaning (brows, eyes, small smile or frown), small head movements and nods, natural blinks, shoulders and torso shifting slightly, voice rising and falling with the emotion, softer on asides, a little warmer on key words. Never a flat, monotone, news-reading delivery, never a frozen face or stiff posture.
 - Start speaking within about half a second of the clip opening and let the voice land naturally at the end; no cut-off, no artificial silence padding.
 
 AUDIO / VOICE: exactly ONE adult Vietnamese male voice (Bách), natural Northern Vietnamese accent, spontaneous and warm, like talking to a friend, NOT a news-anchor or narration tone. Quiet studio room tone only. No music, no echo, no other voice, no background speech.
 
-NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
+NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
 ```
 
-## Clip 45 · 4.6-B1 · EVIDENCE · 5 s
+## Clip 48 · 4.6-B1 · EVIDENCE · 5 s
 
 ```
 CREATE ONE PHOTOREALISTIC B-ROLL CLIP. Landscape 16:9, 1920×1080, 24 fps, full-bleed, ONE continuous shot with no cuts, about 5 seconds.
@@ -1121,7 +1202,7 @@ ILLUSTRATIVE RECONSTRUCTION: generic scene, not a specific real place, workshop,
 STRICT NEGATIVES: no people speaking, no voice, no narration, no music, no black bars, no letterbox, no fade, no dissolve, no double exposure, no cut, no split-screen, no title card, no subtitles, no captions, no readable text, no labels, no logos, no watermark, no flicker, no warping, no morphing.
 ```
 
-## Clip 46 · 4.6-B2 · EVIDENCE · 4 s
+## Clip 49 · 4.6-B2 · EVIDENCE · 4 s
 
 ```
 CREATE ONE PHOTOREALISTIC B-ROLL CLIP. Landscape 16:9, 1920×1080, 24 fps, full-bleed, ONE continuous shot with no cuts, about 4 seconds.
@@ -1135,16 +1216,16 @@ ILLUSTRATIVE RECONSTRUCTION: generic scene, not a specific real place, workshop,
 STRICT NEGATIVES: no people speaking, no voice, no narration, no music, no black bars, no letterbox, no fade, no dissolve, no double exposure, no cut, no split-screen, no title card, no subtitles, no captions, no readable text, no labels, no logos, no watermark, no flicker, no warping, no morphing.
 ```
 
-## Clip 47 · 4.7 · PODCAST · 6 s
+## Clip 50 · 4.7 · PODCAST · 6 s
 
 ```
-OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no zoom, no title, no subtitle.
+OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
 
 REFERENCE LOCK / IDENTITY LOCK (highest priority): the only visible person and only speaker is Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, light lavender-purple sheer pussy-bow blouse with a soft bow at the collar, pearl buttons and puffed sleeves (NOT white, NOT blue), seated on the right. Use lan_can_canh.png as the sole identity and framing reference. Never exchange identities, faces, hairstyles, seats or clothing.
 STUDIO / WARDROBE LOCK: tight close-up, head and shoulders, matching lan_can_canh.png, seated at the glossy white table with only Lan's own black desktop microphone. Fixed Ngư Quỳnh Foods podcast studio from toan_canh.png: glossy white podcast table, two black desktop microphones on round stands, three-bay warm-LED white shelving with the central red-and-white 'Ngư Quỳnh FOODS' wall logo, white-and-green floral centerpiece, two gold trophies, product boxes/bottles, two framed certificates and a row of red binders on the central shelf, green bonsai on the left. Do not add, remove, or alter any prop, outfit or facial feature. The other host is completely absent from every frame, including reflections.
 SPEAKER LOCK: Lan is the only speaker; accurate Vietnamese lip-sync. (The off-screen listener Bách keeps lips closed, so there is no second voice.)
 EYE LINE: Lan's eyes are on Bách just off-camera to the left of the lens, face turned about 15 to 20 degrees toward the left; brief glances down are fine. NEVER into the lens.
-CAMERA LOCK: camera locked on a tripod; no shake, zoom, pan or reframing.
+CAMERA: intimate but natural interview-style close-up at eye level, slightly off-axis 3/4 angle (as filmed from beside the partner's seat), shallow depth of field, soft background, a barely perceptible slow push-in of a few percent; shoulders turned a little, not a passport-style front-on pose; no shake or reframing.
 OPENING: the clip starts with the speaker already seated in conversation posture, relaxed, not turning toward the lens.
 
 SCRIPT LOCK: dialogue verbatim from script entry 4.7. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
@@ -1161,14 +1242,15 @@ NATURAL CONVERSATION & EMOTIONAL DELIVERY: this is a real conversation between t
 - Stressed words (lightly, not shouted): “chỉnh lửa”, “đặc hay loãng”.
 - Beats (guides, not a stopwatch; breathe and let them happen naturally): no special pauses.
 - Pace: vừa. Speak at whatever speed feels natural for the emotion. Do NOT rush to fit the clip length; the clip is long enough. No required gesture; stillness is fine.
+- EXPRESSION: a living face, not a recital. Natural micro-expressions that follow the meaning (brows, eyes, small smile or frown), small head movements and nods, natural blinks, shoulders and torso shifting slightly, voice rising and falling with the emotion, softer on asides, a little warmer on key words. Never a flat, monotone, news-reading delivery, never a frozen face or stiff posture.
 - Start speaking within about half a second of the clip opening and let the voice land naturally at the end; no cut-off, no artificial silence padding.
 
 AUDIO / VOICE: exactly ONE adult Vietnamese female voice (Lan), natural Northern Vietnamese accent, spontaneous and warm, like talking to a friend, NOT a news-anchor or narration tone. Quiet studio room tone only. No music, no echo, no other voice, no background speech.
 
-NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
+NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
 ```
 
-## Clip 48 · 4.7-B1 · EVIDENCE · 7 s
+## Clip 51 · 4.7-B1 · EVIDENCE · 7 s
 
 ```
 CREATE ONE PHOTOREALISTIC B-ROLL CLIP. Landscape 16:9, 1920×1080, 24 fps, full-bleed, ONE continuous shot with no cuts, about 7 seconds.
@@ -1182,16 +1264,18 @@ ILLUSTRATIVE RECONSTRUCTION: generic scene, not a specific real place, workshop,
 STRICT NEGATIVES: no people speaking, no voice, no narration, no music, no black bars, no letterbox, no fade, no dissolve, no double exposure, no cut, no split-screen, no title card, no subtitles, no captions, no readable text, no labels, no logos, no watermark, no flicker, no warping, no morphing.
 ```
 
-## Clip 49 · 4.8 · PODCAST · 9 s
+## Clip 52 · 4.8 · PODCAST · 9 s
 
 ```
-OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no zoom, no title, no subtitle.
+OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
 
-REFERENCE LOCK / IDENTITY LOCK (highest priority): the only visible person and only speaker is Bách (bach_can_canh.png): adult Vietnamese man, short neat side-parted black hair, red uniform polo with white trim and 'Ngư Quỳnh Foods' chest logo, seated on the left. Use bach_can_canh.png as the sole identity and framing reference. Never exchange identities, faces, hairstyles, seats or clothing.
-STUDIO / WARDROBE LOCK: tight close-up, head and shoulders, matching bach_can_canh.png, seated at the glossy white table with only Bách's own black desktop microphone. Fixed Ngư Quỳnh Foods podcast studio from toan_canh.png: glossy white podcast table, two black desktop microphones on round stands, three-bay warm-LED white shelving with the central red-and-white 'Ngư Quỳnh FOODS' wall logo, white-and-green floral centerpiece, two gold trophies, product boxes/bottles, two framed certificates and a row of red binders on the central shelf, green bonsai on the left. Do not add, remove, or alter any prop, outfit or facial feature. The other host is completely absent from every frame, including reflections.
-SPEAKER LOCK: Bách is the only speaker; accurate Vietnamese lip-sync. (The off-screen listener Lan keeps lips closed, so there is no second voice.)
-EYE LINE: Bách's eyes are on Lan just off-camera to the right of the lens, face turned about 15 to 20 degrees toward the right; brief glances down are fine. NEVER into the lens.
-CAMERA LOCK: camera locked on a tripod; no shake, zoom, pan or reframing.
+REFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.
+STUDIO / WARDROBE LOCK: Fixed Ngư Quỳnh Foods podcast studio from toan_canh.png: glossy white podcast table, two black desktop microphones on round stands, three-bay warm-LED white shelving with the central red-and-white 'Ngư Quỳnh FOODS' wall logo, white-and-green floral centerpiece, two gold trophies, product boxes/bottles, two framed certificates and a row of red binders on the central shelf, green bonsai on the left. Do not add, remove, or alter any prop, outfit or facial feature.
+LEFT: Bách (bach_can_canh.png): adult Vietnamese man, short neat side-parted black hair, red uniform polo with white trim and 'Ngư Quỳnh Foods' chest logo, seated on the left.
+RIGHT: Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, light lavender-purple sheer pussy-bow blouse with a soft bow at the collar, pearl buttons and puffed sleeves (NOT white, NOT blue), seated on the right.
+SPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, gật đầu nhẹ một lần, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Bách's mouth only.
+EYE LINE: Bách looks at Lan, with brief natural glances down at sentence breaks; Lan looks at Bách. Nobody looks into the lens.
+CAMERA: natural documentary two-shot at eye level on a stable tripod, with a barely perceptible slow drift; the hosts sit relaxed at a slight angle toward each other, not stiffly facing the lens; no shake, no pan, no reframing.
 OPENING: the clip starts with the speaker already seated in conversation posture, relaxed, not turning toward the lens.
 
 SCRIPT LOCK: dialogue verbatim from script entry 4.8. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
@@ -1208,23 +1292,24 @@ NATURAL CONVERSATION & EMOTIONAL DELIVERY: this is a real conversation between t
 - Stressed words (lightly, not shouted): “lưới vải màn”, “Đô Lương”.
 - Beats (guides, not a stopwatch; breathe and let them happen naturally): after “mình nói rồi.” a natural beat of roughly 0.42 s.
 - Pace: vừa. Speak at whatever speed feels natural for the emotion. Do NOT rush to fit the clip length; the clip is long enough. Optional body language, only if it comes naturally: tay mô tả cái vợt.
+- EXPRESSION: a living face, not a recital. Natural micro-expressions that follow the meaning (brows, eyes, small smile or frown), small head movements and nods, natural blinks, shoulders and torso shifting slightly, voice rising and falling with the emotion, softer on asides, a little warmer on key words. Never a flat, monotone, news-reading delivery, never a frozen face or stiff posture.
 - Start speaking within about half a second of the clip opening and let the voice land naturally at the end; no cut-off, no artificial silence padding.
 
 AUDIO / VOICE: exactly ONE adult Vietnamese male voice (Bách), natural Northern Vietnamese accent, spontaneous and warm, like talking to a friend, NOT a news-anchor or narration tone. Quiet studio room tone only. No music, no echo, no other voice, no background speech.
 
-NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
+NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
 ```
 
-## Clip 50 · 4.9 · PODCAST · 4 s
+## Clip 53 · 4.9 · PODCAST · 4 s
 
 ```
-OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no zoom, no title, no subtitle.
+OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
 
 REFERENCE LOCK / IDENTITY LOCK (highest priority): the only visible person and only speaker is Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, light lavender-purple sheer pussy-bow blouse with a soft bow at the collar, pearl buttons and puffed sleeves (NOT white, NOT blue), seated on the right. Use lan_can_canh.png as the sole identity and framing reference. Never exchange identities, faces, hairstyles, seats or clothing.
 STUDIO / WARDROBE LOCK: tight close-up, head and shoulders, matching lan_can_canh.png, seated at the glossy white table with only Lan's own black desktop microphone. Fixed Ngư Quỳnh Foods podcast studio from toan_canh.png: glossy white podcast table, two black desktop microphones on round stands, three-bay warm-LED white shelving with the central red-and-white 'Ngư Quỳnh FOODS' wall logo, white-and-green floral centerpiece, two gold trophies, product boxes/bottles, two framed certificates and a row of red binders on the central shelf, green bonsai on the left. Do not add, remove, or alter any prop, outfit or facial feature. The other host is completely absent from every frame, including reflections.
 SPEAKER LOCK: Lan is the only speaker; accurate Vietnamese lip-sync. (The off-screen listener Bách keeps lips closed, so there is no second voice.)
 EYE LINE: Lan's eyes are on Bách just off-camera to the left of the lens, face turned about 15 to 20 degrees toward the left; brief glances down are fine. NEVER into the lens.
-CAMERA LOCK: camera locked on a tripod; no shake, zoom, pan or reframing.
+CAMERA: intimate but natural interview-style close-up at eye level, slightly off-axis 3/4 angle (as filmed from beside the partner's seat), shallow depth of field, soft background, a barely perceptible slow push-in of a few percent; shoulders turned a little, not a passport-style front-on pose; no shake or reframing.
 OPENING: the clip starts with the speaker already seated in conversation posture, relaxed, not turning toward the lens.
 
 SCRIPT LOCK: dialogue verbatim from script entry 4.9. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
@@ -1240,15 +1325,16 @@ NATURAL CONVERSATION & EMOTIONAL DELIVERY: this is a real conversation between t
 - Why this line is said: Lan thêm lý do vì sao người thợ phải vớt bọt liên tục, nói tiếp ngay câu của Bách.
 - Stressed words (lightly, not shouted): “bẩn”, “bọt nhiều”.
 - Beats (guides, not a stopwatch; breathe and let them happen naturally): no special pauses.
-- Pace: vừa. Speak at whatever speed feels natural for the emotion. Do NOT rush to fit the clip length; the clip is long enough. No required gesture; stillness is fine.
+- Pace: vừa. Speak at whatever speed feels natural for the emotion. Do NOT rush to fit the clip length; the clip is long enough. Optional body language, only if it comes naturally: nhướn mày như vừa nhớ ra.
+- EXPRESSION: a living face, not a recital. Natural micro-expressions that follow the meaning (brows, eyes, small smile or frown), small head movements and nods, natural blinks, shoulders and torso shifting slightly, voice rising and falling with the emotion, softer on asides, a little warmer on key words. Never a flat, monotone, news-reading delivery, never a frozen face or stiff posture.
 - Start speaking within about half a second of the clip opening and let the voice land naturally at the end; no cut-off, no artificial silence padding.
 
 AUDIO / VOICE: exactly ONE adult Vietnamese female voice (Lan), natural Northern Vietnamese accent, spontaneous and warm, like talking to a friend, NOT a news-anchor or narration tone. Quiet studio room tone only. No music, no echo, no other voice, no background speech.
 
-NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
+NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
 ```
 
-## Clip 51 · 4.9-B1 · EVIDENCE · 5 s
+## Clip 54 · 4.9-B1 · EVIDENCE · 5 s
 
 ```
 CREATE ONE PHOTOREALISTIC B-ROLL CLIP. Landscape 16:9, 1920×1080, 24 fps, full-bleed, ONE continuous shot with no cuts, about 5 seconds.
@@ -1262,18 +1348,18 @@ ILLUSTRATIVE RECONSTRUCTION: generic scene, not a specific real place, workshop,
 STRICT NEGATIVES: no people speaking, no voice, no narration, no music, no black bars, no letterbox, no fade, no dissolve, no double exposure, no cut, no split-screen, no title card, no subtitles, no captions, no readable text, no labels, no logos, no watermark, no flicker, no warping, no morphing.
 ```
 
-## Clip 52 · 4.10 · PODCAST · 4 s
+## Clip 55 · 4.10 · PODCAST · 4 s
 
 ```
-OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no zoom, no title, no subtitle.
+OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
 
 REFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.
 STUDIO / WARDROBE LOCK: Fixed Ngư Quỳnh Foods podcast studio from toan_canh.png: glossy white podcast table, two black desktop microphones on round stands, three-bay warm-LED white shelving with the central red-and-white 'Ngư Quỳnh FOODS' wall logo, white-and-green floral centerpiece, two gold trophies, product boxes/bottles, two framed certificates and a row of red binders on the central shelf, green bonsai on the left. Do not add, remove, or alter any prop, outfit or facial feature.
 LEFT: Bách (bach_can_canh.png): adult Vietnamese man, short neat side-parted black hair, red uniform polo with white trim and 'Ngư Quỳnh Foods' chest logo, seated on the left.
 RIGHT: Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, light lavender-purple sheer pussy-bow blouse with a soft bow at the collar, pearl buttons and puffed sleeves (NOT white, NOT blue), seated on the right.
-SPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; quiet attentive face, eyes on the speaker. Accurate Vietnamese lip-sync on Bách's mouth only.
+SPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; quay nhẹ nhìn người nói, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Bách's mouth only.
 EYE LINE: Bách looks at Lan, with brief natural glances down at sentence breaks; Lan looks at Bách. Nobody looks into the lens.
-CAMERA LOCK: camera locked on a tripod; no shake, zoom, pan or reframing.
+CAMERA: natural documentary two-shot at eye level on a stable tripod, with a barely perceptible slow drift; the hosts sit relaxed at a slight angle toward each other, not stiffly facing the lens; no shake, no pan, no reframing.
 OPENING: the clip starts with the speaker already seated in conversation posture, relaxed, not turning toward the lens.
 
 SCRIPT LOCK: dialogue verbatim from script entry 4.10. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
@@ -1290,23 +1376,24 @@ NATURAL CONVERSATION & EMOTIONAL DELIVERY: this is a real conversation between t
 - Stressed words (lightly, not shouted): “bằng mắt”, “bằng tay”.
 - Beats (guides, not a stopwatch; breathe and let them happen naturally): after “làm bằng mắt,” a natural beat of roughly 0.3 s.
 - Pace: chậm vừa. Speak at whatever speed feels natural for the emotion. Do NOT rush to fit the clip length; the clip is long enough. No required gesture; stillness is fine.
+- EXPRESSION: a living face, not a recital. Natural micro-expressions that follow the meaning (brows, eyes, small smile or frown), small head movements and nods, natural blinks, shoulders and torso shifting slightly, voice rising and falling with the emotion, softer on asides, a little warmer on key words. Never a flat, monotone, news-reading delivery, never a frozen face or stiff posture.
 - Start speaking within about half a second of the clip opening and let the voice land naturally at the end; no cut-off, no artificial silence padding.
 
 AUDIO / VOICE: exactly ONE adult Vietnamese male voice (Bách), natural Northern Vietnamese accent, spontaneous and warm, like talking to a friend, NOT a news-anchor or narration tone. Quiet studio room tone only. No music, no echo, no other voice, no background speech.
 
-NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
+NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
 ```
 
-## Clip 53 · 4.11 · PODCAST · 10 s
+## Clip 56 · 4.11 · PODCAST · 10 s
 
 ```
-OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no zoom, no title, no subtitle.
+OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
 
 REFERENCE LOCK / IDENTITY LOCK (highest priority): the only visible person and only speaker is Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, light lavender-purple sheer pussy-bow blouse with a soft bow at the collar, pearl buttons and puffed sleeves (NOT white, NOT blue), seated on the right. Use lan_can_canh.png as the sole identity and framing reference. Never exchange identities, faces, hairstyles, seats or clothing.
 STUDIO / WARDROBE LOCK: tight close-up, head and shoulders, matching lan_can_canh.png, seated at the glossy white table with only Lan's own black desktop microphone. Fixed Ngư Quỳnh Foods podcast studio from toan_canh.png: glossy white podcast table, two black desktop microphones on round stands, three-bay warm-LED white shelving with the central red-and-white 'Ngư Quỳnh FOODS' wall logo, white-and-green floral centerpiece, two gold trophies, product boxes/bottles, two framed certificates and a row of red binders on the central shelf, green bonsai on the left. Do not add, remove, or alter any prop, outfit or facial feature. The other host is completely absent from every frame, including reflections.
 SPEAKER LOCK: Lan is the only speaker; accurate Vietnamese lip-sync. (The off-screen listener Bách keeps lips closed, so there is no second voice.)
 EYE LINE: Lan's eyes are on Bách just off-camera to the left of the lens, face turned about 15 to 20 degrees toward the left; brief glances down are fine. NEVER into the lens.
-CAMERA LOCK: camera locked on a tripod; no shake, zoom, pan or reframing.
+CAMERA: intimate but natural interview-style close-up at eye level, slightly off-axis 3/4 angle (as filmed from beside the partner's seat), shallow depth of field, soft background, a barely perceptible slow push-in of a few percent; shoulders turned a little, not a passport-style front-on pose; no shake or reframing.
 OPENING: the clip starts with the speaker already seated in conversation posture, relaxed, not turning toward the lens.
 
 SCRIPT LOCK: dialogue verbatim from script entry 4.11. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
@@ -1323,23 +1410,26 @@ NATURAL CONVERSATION & EMOTIONAL DELIVERY: this is a real conversation between t
 - Stressed words (lightly, not shouted): “lâu năm”, “chọn giống”.
 - Beats (guides, not a stopwatch; breathe and let them happen naturally): after “nghề lâu năm,” a natural beat of roughly 0.3 s.
 - Pace: vừa. Speak at whatever speed feels natural for the emotion. Do NOT rush to fit the clip length; the clip is long enough. No required gesture; stillness is fine.
+- EXPRESSION: a living face, not a recital. Natural micro-expressions that follow the meaning (brows, eyes, small smile or frown), small head movements and nods, natural blinks, shoulders and torso shifting slightly, voice rising and falling with the emotion, softer on asides, a little warmer on key words. Never a flat, monotone, news-reading delivery, never a frozen face or stiff posture.
 - Start speaking within about half a second of the clip opening and let the voice land naturally at the end; no cut-off, no artificial silence padding.
 
 AUDIO / VOICE: exactly ONE adult Vietnamese female voice (Lan), natural Northern Vietnamese accent, spontaneous and warm, like talking to a friend, NOT a news-anchor or narration tone. Quiet studio room tone only. No music, no echo, no other voice, no background speech.
 
-NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
+NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
 ```
 
-## Clip 54 · 4.12 · PODCAST · 8 s
+## Clip 57 · 4.12 · PODCAST · 8 s
 
 ```
-OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no zoom, no title, no subtitle.
+OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
 
-REFERENCE LOCK / IDENTITY LOCK (highest priority): the only visible person and only speaker is Bách (bach_can_canh.png): adult Vietnamese man, short neat side-parted black hair, red uniform polo with white trim and 'Ngư Quỳnh Foods' chest logo, seated on the left. Use bach_can_canh.png as the sole identity and framing reference. Never exchange identities, faces, hairstyles, seats or clothing.
-STUDIO / WARDROBE LOCK: tight close-up, head and shoulders, matching bach_can_canh.png, seated at the glossy white table with only Bách's own black desktop microphone. Fixed Ngư Quỳnh Foods podcast studio from toan_canh.png: glossy white podcast table, two black desktop microphones on round stands, three-bay warm-LED white shelving with the central red-and-white 'Ngư Quỳnh FOODS' wall logo, white-and-green floral centerpiece, two gold trophies, product boxes/bottles, two framed certificates and a row of red binders on the central shelf, green bonsai on the left. Do not add, remove, or alter any prop, outfit or facial feature. The other host is completely absent from every frame, including reflections.
-SPEAKER LOCK: Bách is the only speaker; accurate Vietnamese lip-sync. (The off-screen listener Lan keeps lips closed, so there is no second voice.)
-EYE LINE: Bách's eyes are on Lan just off-camera to the right of the lens, face turned about 15 to 20 degrees toward the right; brief glances down are fine. NEVER into the lens.
-CAMERA LOCK: camera locked on a tripod; no shake, zoom, pan or reframing.
+REFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.
+STUDIO / WARDROBE LOCK: Fixed Ngư Quỳnh Foods podcast studio from toan_canh.png: glossy white podcast table, two black desktop microphones on round stands, three-bay warm-LED white shelving with the central red-and-white 'Ngư Quỳnh FOODS' wall logo, white-and-green floral centerpiece, two gold trophies, product boxes/bottles, two framed certificates and a row of red binders on the central shelf, green bonsai on the left. Do not add, remove, or alter any prop, outfit or facial feature.
+LEFT: Bách (bach_can_canh.png): adult Vietnamese man, short neat side-parted black hair, red uniform polo with white trim and 'Ngư Quỳnh Foods' chest logo, seated on the left.
+RIGHT: Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, light lavender-purple sheer pussy-bow blouse with a soft bow at the collar, pearl buttons and puffed sleeves (NOT white, NOT blue), seated on the right.
+SPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, gật đầu nhẹ một lần, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Bách's mouth only.
+EYE LINE: Bách looks at Lan, with brief natural glances down at sentence breaks; Lan looks at Bách. Nobody looks into the lens.
+CAMERA: natural documentary two-shot at eye level on a stable tripod, with a barely perceptible slow drift; the hosts sit relaxed at a slight angle toward each other, not stiffly facing the lens; no shake, no pan, no reframing.
 OPENING: the clip starts with the speaker already seated in conversation posture, relaxed, not turning toward the lens.
 
 SCRIPT LOCK: dialogue verbatim from script entry 4.12. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
@@ -1356,23 +1446,24 @@ NATURAL CONVERSATION & EMOTIONAL DELIVERY: this is a real conversation between t
 - Stressed words (lightly, not shouted): “cây cứng”, “nhiều nước ngọt”.
 - Beats (guides, not a stopwatch; breathe and let them happen naturally): after “mía cây cứng,” a natural beat of roughly 0.28 s; after “cứng, ít đổ,” a natural beat of roughly 0.28 s.
 - Pace: vừa. Speak at whatever speed feels natural for the emotion. Do NOT rush to fit the clip length; the clip is long enough. No required gesture; stillness is fine.
+- EXPRESSION: a living face, not a recital. Natural micro-expressions that follow the meaning (brows, eyes, small smile or frown), small head movements and nods, natural blinks, shoulders and torso shifting slightly, voice rising and falling with the emotion, softer on asides, a little warmer on key words. Never a flat, monotone, news-reading delivery, never a frozen face or stiff posture.
 - Start speaking within about half a second of the clip opening and let the voice land naturally at the end; no cut-off, no artificial silence padding.
 
 AUDIO / VOICE: exactly ONE adult Vietnamese male voice (Bách), natural Northern Vietnamese accent, spontaneous and warm, like talking to a friend, NOT a news-anchor or narration tone. Quiet studio room tone only. No music, no echo, no other voice, no background speech.
 
-NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
+NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
 ```
 
-## Clip 55 · 4.13 · PODCAST · 8 s
+## Clip 58 · 4.13 · PODCAST · 8 s
 
 ```
-OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no zoom, no title, no subtitle.
+OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
 
 REFERENCE LOCK / IDENTITY LOCK (highest priority): the only visible person and only speaker is Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, light lavender-purple sheer pussy-bow blouse with a soft bow at the collar, pearl buttons and puffed sleeves (NOT white, NOT blue), seated on the right. Use lan_can_canh.png as the sole identity and framing reference. Never exchange identities, faces, hairstyles, seats or clothing.
 STUDIO / WARDROBE LOCK: tight close-up, head and shoulders, matching lan_can_canh.png, seated at the glossy white table with only Lan's own black desktop microphone. Fixed Ngư Quỳnh Foods podcast studio from toan_canh.png: glossy white podcast table, two black desktop microphones on round stands, three-bay warm-LED white shelving with the central red-and-white 'Ngư Quỳnh FOODS' wall logo, white-and-green floral centerpiece, two gold trophies, product boxes/bottles, two framed certificates and a row of red binders on the central shelf, green bonsai on the left. Do not add, remove, or alter any prop, outfit or facial feature. The other host is completely absent from every frame, including reflections.
 SPEAKER LOCK: Lan is the only speaker; accurate Vietnamese lip-sync. (The off-screen listener Bách keeps lips closed, so there is no second voice.)
 EYE LINE: Lan's eyes are on Bách just off-camera to the left of the lens, face turned about 15 to 20 degrees toward the left; brief glances down are fine. NEVER into the lens.
-CAMERA LOCK: camera locked on a tripod; no shake, zoom, pan or reframing.
+CAMERA: intimate but natural interview-style close-up at eye level, slightly off-axis 3/4 angle (as filmed from beside the partner's seat), shallow depth of field, soft background, a barely perceptible slow push-in of a few percent; shoulders turned a little, not a passport-style front-on pose; no shake or reframing.
 OPENING: the clip starts with the speaker already seated in conversation posture, relaxed, not turning toward the lens.
 
 SCRIPT LOCK: dialogue verbatim from script entry 4.13. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
@@ -1389,17 +1480,18 @@ NATURAL CONVERSATION & EMOTIONAL DELIVERY: this is a real conversation between t
 - Stressed words (lightly, not shouted): “lửa đều”, “làm hoài mới thạo”.
 - Beats (guides, not a stopwatch; breathe and let them happen naturally): after “Mía tốt,” a natural beat of roughly 0.3 s; after “tốt, lửa đều,” a natural beat of roughly 0.3 s; after “tay quen.” a natural beat of roughly 0.5 s; after “tay quen” a natural beat of roughly 0.5 s.
 - Pace: vừa. Speak at whatever speed feels natural for the emotion. Do NOT rush to fit the clip length; the clip is long enough. No required gesture; stillness is fine.
+- EXPRESSION: a living face, not a recital. Natural micro-expressions that follow the meaning (brows, eyes, small smile or frown), small head movements and nods, natural blinks, shoulders and torso shifting slightly, voice rising and falling with the emotion, softer on asides, a little warmer on key words. Never a flat, monotone, news-reading delivery, never a frozen face or stiff posture.
 - Start speaking within about half a second of the clip opening and let the voice land naturally at the end; no cut-off, no artificial silence padding.
 
 AUDIO / VOICE: exactly ONE adult Vietnamese female voice (Lan), natural Northern Vietnamese accent, spontaneous and warm, like talking to a friend, NOT a news-anchor or narration tone. Quiet studio room tone only. No music, no echo, no other voice, no background speech.
 
-NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
+NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
 ```
 
-## Clip 56 · 4.13-B1 · EVIDENCE · 6 s
+## Clip 59 · 4.13-B1 · EVIDENCE · 4 s
 
 ```
-CREATE ONE PHOTOREALISTIC B-ROLL CLIP. Landscape 16:9, 1920×1080, 24 fps, full-bleed, ONE continuous shot with no cuts, about 6 seconds.
+CREATE ONE PHOTOREALISTIC B-ROLL CLIP. Landscape 16:9, 1920×1080, 24 fps, full-bleed, ONE continuous shot with no cuts, about 4 seconds.
 
 VISUAL SUBJECT (must match the spoken moment “tay quen”):
 Bàn tay người thợ cầm cán gỗ đã sờn màu
@@ -1410,16 +1502,32 @@ ILLUSTRATIVE RECONSTRUCTION: generic scene, not a specific real place, workshop,
 STRICT NEGATIVES: no people speaking, no voice, no narration, no music, no black bars, no letterbox, no fade, no dissolve, no double exposure, no cut, no split-screen, no title card, no subtitles, no captions, no readable text, no labels, no logos, no watermark, no flicker, no warping, no morphing.
 ```
 
-## Clip 57 · 5.1 · PODCAST · 8 s
+## Clip 60 · 4.13-B2 · EVIDENCE · 4 s
 
 ```
-OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no zoom, no title, no subtitle.
+CREATE ONE PHOTOREALISTIC B-ROLL CLIP. Landscape 16:9, 1920×1080, 24 fps, full-bleed, ONE continuous shot with no cuts, about 4 seconds.
 
-REFERENCE LOCK / IDENTITY LOCK (highest priority): the only visible person and only speaker is Bách (bach_can_canh.png): adult Vietnamese man, short neat side-parted black hair, red uniform polo with white trim and 'Ngư Quỳnh Foods' chest logo, seated on the left. Use bach_can_canh.png as the sole identity and framing reference. Never exchange identities, faces, hairstyles, seats or clothing.
-STUDIO / WARDROBE LOCK: tight close-up, head and shoulders, matching bach_can_canh.png, seated at the glossy white table with only Bách's own black desktop microphone. Fixed Ngư Quỳnh Foods podcast studio from toan_canh.png: glossy white podcast table, two black desktop microphones on round stands, three-bay warm-LED white shelving with the central red-and-white 'Ngư Quỳnh FOODS' wall logo, white-and-green floral centerpiece, two gold trophies, product boxes/bottles, two framed certificates and a row of red binders on the central shelf, green bonsai on the left. Do not add, remove, or alter any prop, outfit or facial feature. The other host is completely absent from every frame, including reflections.
-SPEAKER LOCK: Bách is the only speaker; accurate Vietnamese lip-sync. (The off-screen listener Lan keeps lips closed, so there is no second voice.)
-EYE LINE: Bách's eyes are on Lan just off-camera to the right of the lens, face turned about 15 to 20 degrees toward the right; brief glances down are fine. NEVER into the lens.
-CAMERA LOCK: camera locked on a tripod; no shake, zoom, pan or reframing.
+VISUAL SUBJECT (must match the spoken moment “Mía tốt”):
+Người nông dân chặt gốc mía, từng cây ngả xuống ruộng (không thấy mặt)
+CAMERA: one slow, restrained move (very gentle, stable handheld feel); natural real-world motion in the scene. Not a still image.
+AUDIO: quiet natural ambient sound only. Nobody speaks.
+ILLUSTRATIVE RECONSTRUCTION: generic scene, not a specific real place, workshop, artisan or person; no recognizable face; no readable text.
+
+STRICT NEGATIVES: no people speaking, no voice, no narration, no music, no black bars, no letterbox, no fade, no dissolve, no double exposure, no cut, no split-screen, no title card, no subtitles, no captions, no readable text, no labels, no logos, no watermark, no flicker, no warping, no morphing.
+```
+
+## Clip 61 · 5.1 · PODCAST · 8 s
+
+```
+OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
+
+REFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.
+STUDIO / WARDROBE LOCK: Fixed Ngư Quỳnh Foods podcast studio from toan_canh.png: glossy white podcast table, two black desktop microphones on round stands, three-bay warm-LED white shelving with the central red-and-white 'Ngư Quỳnh FOODS' wall logo, white-and-green floral centerpiece, two gold trophies, product boxes/bottles, two framed certificates and a row of red binders on the central shelf, green bonsai on the left. Do not add, remove, or alter any prop, outfit or facial feature.
+LEFT: Bách (bach_can_canh.png): adult Vietnamese man, short neat side-parted black hair, red uniform polo with white trim and 'Ngư Quỳnh Foods' chest logo, seated on the left.
+RIGHT: Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, light lavender-purple sheer pussy-bow blouse with a soft bow at the collar, pearl buttons and puffed sleeves (NOT white, NOT blue), seated on the right.
+SPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, gật đầu nhẹ một lần, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Bách's mouth only.
+EYE LINE: Bách looks at Lan, with brief natural glances down at sentence breaks; Lan looks at Bách. Nobody looks into the lens.
+CAMERA: natural documentary two-shot at eye level on a stable tripod, with a barely perceptible slow drift; the hosts sit relaxed at a slight angle toward each other, not stiffly facing the lens; no shake, no pan, no reframing.
 OPENING: the clip starts with the speaker already seated in conversation posture, relaxed, not turning toward the lens.
 
 SCRIPT LOCK: dialogue verbatim from script entry 5.1. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
@@ -1436,23 +1544,24 @@ NATURAL CONVERSATION & EMOTIONAL DELIVERY: this is a real conversation between t
 - Stressed words (lightly, not shouted): “vẫn còn”, “nhiều hộ”.
 - Beats (guides, not a stopwatch; breathe and let them happen naturally): after “báo còn ghi,” a natural beat of roughly 0.3 s; after “hộ nấu mật,” a natural beat of roughly 0.3 s.
 - Pace: vừa. Speak at whatever speed feels natural for the emotion. Do NOT rush to fit the clip length; the clip is long enough. No required gesture; stillness is fine.
+- EXPRESSION: a living face, not a recital. Natural micro-expressions that follow the meaning (brows, eyes, small smile or frown), small head movements and nods, natural blinks, shoulders and torso shifting slightly, voice rising and falling with the emotion, softer on asides, a little warmer on key words. Never a flat, monotone, news-reading delivery, never a frozen face or stiff posture.
 - Start speaking within about half a second of the clip opening and let the voice land naturally at the end; no cut-off, no artificial silence padding.
 
 AUDIO / VOICE: exactly ONE adult Vietnamese male voice (Bách), natural Northern Vietnamese accent, spontaneous and warm, like talking to a friend, NOT a news-anchor or narration tone. Quiet studio room tone only. No music, no echo, no other voice, no background speech.
 
-NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
+NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
 ```
 
-## Clip 58 · 5.2 · PODCAST · 4 s
+## Clip 62 · 5.2 · PODCAST · 4 s
 
 ```
-OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no zoom, no title, no subtitle.
+OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
 
 REFERENCE LOCK / IDENTITY LOCK (highest priority): the only visible person and only speaker is Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, light lavender-purple sheer pussy-bow blouse with a soft bow at the collar, pearl buttons and puffed sleeves (NOT white, NOT blue), seated on the right. Use lan_can_canh.png as the sole identity and framing reference. Never exchange identities, faces, hairstyles, seats or clothing.
 STUDIO / WARDROBE LOCK: tight close-up, head and shoulders, matching lan_can_canh.png, seated at the glossy white table with only Lan's own black desktop microphone. Fixed Ngư Quỳnh Foods podcast studio from toan_canh.png: glossy white podcast table, two black desktop microphones on round stands, three-bay warm-LED white shelving with the central red-and-white 'Ngư Quỳnh FOODS' wall logo, white-and-green floral centerpiece, two gold trophies, product boxes/bottles, two framed certificates and a row of red binders on the central shelf, green bonsai on the left. Do not add, remove, or alter any prop, outfit or facial feature. The other host is completely absent from every frame, including reflections.
 SPEAKER LOCK: Lan is the only speaker; accurate Vietnamese lip-sync. (The off-screen listener Bách keeps lips closed, so there is no second voice.)
 EYE LINE: Lan's eyes are on Bách just off-camera to the left of the lens, face turned about 15 to 20 degrees toward the left; brief glances down are fine. NEVER into the lens.
-CAMERA LOCK: camera locked on a tripod; no shake, zoom, pan or reframing.
+CAMERA: intimate but natural interview-style close-up at eye level, slightly off-axis 3/4 angle (as filmed from beside the partner's seat), shallow depth of field, soft background, a barely perceptible slow push-in of a few percent; shoulders turned a little, not a passport-style front-on pose; no shake or reframing.
 OPENING: the clip starts with the speaker already seated in conversation posture, relaxed, not turning toward the lens.
 
 SCRIPT LOCK: dialogue verbatim from script entry 5.2. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
@@ -1468,24 +1577,27 @@ NATURAL CONVERSATION & EMOTIONAL DELIVERY: this is a real conversation between t
 - Why this line is said: Bách vui khi nghe nghề vẫn tiếp nối.
 - Stressed words (lightly, not shouted): “vẫn còn”.
 - Beats (guides, not a stopwatch; breathe and let them happen naturally): no special pauses.
-- Pace: vừa. Speak at whatever speed feels natural for the emotion. Do NOT rush to fit the clip length; the clip is long enough. No required gesture; stillness is fine.
+- Pace: vừa. Speak at whatever speed feels natural for the emotion. Do NOT rush to fit the clip length; the clip is long enough. Optional body language, only if it comes naturally: mỉm cười nhẹ, gật.
+- EXPRESSION: a living face, not a recital. Natural micro-expressions that follow the meaning (brows, eyes, small smile or frown), small head movements and nods, natural blinks, shoulders and torso shifting slightly, voice rising and falling with the emotion, softer on asides, a little warmer on key words. Never a flat, monotone, news-reading delivery, never a frozen face or stiff posture.
 - Start speaking within about half a second of the clip opening and let the voice land naturally at the end; no cut-off, no artificial silence padding.
 
 AUDIO / VOICE: exactly ONE adult Vietnamese female voice (Lan), natural Northern Vietnamese accent, spontaneous and warm, like talking to a friend, NOT a news-anchor or narration tone. Quiet studio room tone only. No music, no echo, no other voice, no background speech.
 
-NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
+NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
 ```
 
-## Clip 59 · 5.3 · PODCAST · 6 s
+## Clip 63 · 5.3 · PODCAST · 6 s
 
 ```
-OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no zoom, no title, no subtitle.
+OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
 
-REFERENCE LOCK / IDENTITY LOCK (highest priority): the only visible person and only speaker is Bách (bach_can_canh.png): adult Vietnamese man, short neat side-parted black hair, red uniform polo with white trim and 'Ngư Quỳnh Foods' chest logo, seated on the left. Use bach_can_canh.png as the sole identity and framing reference. Never exchange identities, faces, hairstyles, seats or clothing.
-STUDIO / WARDROBE LOCK: tight close-up, head and shoulders, matching bach_can_canh.png, seated at the glossy white table with only Bách's own black desktop microphone. Fixed Ngư Quỳnh Foods podcast studio from toan_canh.png: glossy white podcast table, two black desktop microphones on round stands, three-bay warm-LED white shelving with the central red-and-white 'Ngư Quỳnh FOODS' wall logo, white-and-green floral centerpiece, two gold trophies, product boxes/bottles, two framed certificates and a row of red binders on the central shelf, green bonsai on the left. Do not add, remove, or alter any prop, outfit or facial feature. The other host is completely absent from every frame, including reflections.
-SPEAKER LOCK: Bách is the only speaker; accurate Vietnamese lip-sync. (The off-screen listener Lan keeps lips closed, so there is no second voice.)
-EYE LINE: Bách's eyes are on Lan just off-camera to the right of the lens, face turned about 15 to 20 degrees toward the right; brief glances down are fine. NEVER into the lens.
-CAMERA LOCK: camera locked on a tripod; no shake, zoom, pan or reframing.
+REFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.
+STUDIO / WARDROBE LOCK: Fixed Ngư Quỳnh Foods podcast studio from toan_canh.png: glossy white podcast table, two black desktop microphones on round stands, three-bay warm-LED white shelving with the central red-and-white 'Ngư Quỳnh FOODS' wall logo, white-and-green floral centerpiece, two gold trophies, product boxes/bottles, two framed certificates and a row of red binders on the central shelf, green bonsai on the left. Do not add, remove, or alter any prop, outfit or facial feature.
+LEFT: Bách (bach_can_canh.png): adult Vietnamese man, short neat side-parted black hair, red uniform polo with white trim and 'Ngư Quỳnh Foods' chest logo, seated on the left.
+RIGHT: Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, light lavender-purple sheer pussy-bow blouse with a soft bow at the collar, pearl buttons and puffed sleeves (NOT white, NOT blue), seated on the right.
+SPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, gật đầu nhẹ một lần, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Bách's mouth only.
+EYE LINE: Bách looks at Lan, with brief natural glances down at sentence breaks; Lan looks at Bách. Nobody looks into the lens.
+CAMERA: natural documentary two-shot at eye level on a stable tripod, with a barely perceptible slow drift; the hosts sit relaxed at a slight angle toward each other, not stiffly facing the lens; no shake, no pan, no reframing.
 OPENING: the clip starts with the speaker already seated in conversation posture, relaxed, not turning toward the lens.
 
 SCRIPT LOCK: dialogue verbatim from script entry 5.3. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
@@ -1502,23 +1614,24 @@ NATURAL CONVERSATION & EMOTIONAL DELIVERY: this is a real conversation between t
 - Stressed words (lightly, not shouted): “học sinh”, “phụ nhà”.
 - Beats (guides, not a stopwatch; breathe and let them happen naturally): no special pauses.
 - Pace: vừa. Speak at whatever speed feels natural for the emotion. Do NOT rush to fit the clip length; the clip is long enough. No required gesture; stillness is fine.
+- EXPRESSION: a living face, not a recital. Natural micro-expressions that follow the meaning (brows, eyes, small smile or frown), small head movements and nods, natural blinks, shoulders and torso shifting slightly, voice rising and falling with the emotion, softer on asides, a little warmer on key words. Never a flat, monotone, news-reading delivery, never a frozen face or stiff posture.
 - Start speaking within about half a second of the clip opening and let the voice land naturally at the end; no cut-off, no artificial silence padding.
 
 AUDIO / VOICE: exactly ONE adult Vietnamese male voice (Bách), natural Northern Vietnamese accent, spontaneous and warm, like talking to a friend, NOT a news-anchor or narration tone. Quiet studio room tone only. No music, no echo, no other voice, no background speech.
 
-NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
+NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
 ```
 
-## Clip 60 · 5.4 · PODCAST · 4 s
+## Clip 64 · 5.4 · PODCAST · 4 s
 
 ```
-OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no zoom, no title, no subtitle.
+OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
 
 REFERENCE LOCK / IDENTITY LOCK (highest priority): the only visible person and only speaker is Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, light lavender-purple sheer pussy-bow blouse with a soft bow at the collar, pearl buttons and puffed sleeves (NOT white, NOT blue), seated on the right. Use lan_can_canh.png as the sole identity and framing reference. Never exchange identities, faces, hairstyles, seats or clothing.
 STUDIO / WARDROBE LOCK: tight close-up, head and shoulders, matching lan_can_canh.png, seated at the glossy white table with only Lan's own black desktop microphone. Fixed Ngư Quỳnh Foods podcast studio from toan_canh.png: glossy white podcast table, two black desktop microphones on round stands, three-bay warm-LED white shelving with the central red-and-white 'Ngư Quỳnh FOODS' wall logo, white-and-green floral centerpiece, two gold trophies, product boxes/bottles, two framed certificates and a row of red binders on the central shelf, green bonsai on the left. Do not add, remove, or alter any prop, outfit or facial feature. The other host is completely absent from every frame, including reflections.
 SPEAKER LOCK: Lan is the only speaker; accurate Vietnamese lip-sync. (The off-screen listener Bách keeps lips closed, so there is no second voice.)
 EYE LINE: Lan's eyes are on Bách just off-camera to the left of the lens, face turned about 15 to 20 degrees toward the left; brief glances down are fine. NEVER into the lens.
-CAMERA LOCK: camera locked on a tripod; no shake, zoom, pan or reframing.
+CAMERA: intimate but natural interview-style close-up at eye level, slightly off-axis 3/4 angle (as filmed from beside the partner's seat), shallow depth of field, soft background, a barely perceptible slow push-in of a few percent; shoulders turned a little, not a passport-style front-on pose; no shake or reframing.
 OPENING: the clip starts with the speaker already seated in conversation posture, relaxed, not turning toward the lens.
 
 SCRIPT LOCK: dialogue verbatim from script entry 5.4. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
@@ -1535,25 +1648,40 @@ NATURAL CONVERSATION & EMOTIONAL DELIVERY: this is a real conversation between t
 - Stressed words (lightly, not shouted): “việc nhỏ”.
 - Beats (guides, not a stopwatch; breathe and let them happen naturally): no special pauses.
 - Pace: chậm vừa. Speak at whatever speed feels natural for the emotion. Do NOT rush to fit the clip length; the clip is long enough. No required gesture; stillness is fine.
+- EXPRESSION: a living face, not a recital. Natural micro-expressions that follow the meaning (brows, eyes, small smile or frown), small head movements and nods, natural blinks, shoulders and torso shifting slightly, voice rising and falling with the emotion, softer on asides, a little warmer on key words. Never a flat, monotone, news-reading delivery, never a frozen face or stiff posture.
 - Start speaking within about half a second of the clip opening and let the voice land naturally at the end; no cut-off, no artificial silence padding.
 
 AUDIO / VOICE: exactly ONE adult Vietnamese female voice (Lan), natural Northern Vietnamese accent, spontaneous and warm, like talking to a friend, NOT a news-anchor or narration tone. Quiet studio room tone only. No music, no echo, no other voice, no background speech.
 
-NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
+NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
 ```
 
-## Clip 61 · 5.7 · PODCAST · 7 s
+## Clip 65 · 5.4-B1 · EVIDENCE · 4 s
 
 ```
-OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no zoom, no title, no subtitle.
+CREATE ONE PHOTOREALISTIC B-ROLL CLIP. Landscape 16:9, 1920×1080, 24 fps, full-bleed, ONE continuous shot with no cuts, about 4 seconds.
+
+VISUAL SUBJECT (must match the spoken moment “những việc nhỏ”):
+Bó mía vừa thu hoạch xếp cạnh ruộng, tay người buộc dây rơm (không thấy mặt)
+CAMERA: one slow, restrained move (locked-off static frame); natural real-world motion in the scene. Not a still image.
+AUDIO: quiet natural ambient sound only. Nobody speaks.
+ILLUSTRATIVE RECONSTRUCTION: generic scene, not a specific real place, workshop, artisan or person; no recognizable face; no readable text.
+
+STRICT NEGATIVES: no people speaking, no voice, no narration, no music, no black bars, no letterbox, no fade, no dissolve, no double exposure, no cut, no split-screen, no title card, no subtitles, no captions, no readable text, no labels, no logos, no watermark, no flicker, no warping, no morphing.
+```
+
+## Clip 66 · 5.7 · PODCAST · 7 s
+
+```
+OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
 
 REFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.
 STUDIO / WARDROBE LOCK: Fixed Ngư Quỳnh Foods podcast studio from toan_canh.png: glossy white podcast table, two black desktop microphones on round stands, three-bay warm-LED white shelving with the central red-and-white 'Ngư Quỳnh FOODS' wall logo, white-and-green floral centerpiece, two gold trophies, product boxes/bottles, two framed certificates and a row of red binders on the central shelf, green bonsai on the left. Do not add, remove, or alter any prop, outfit or facial feature.
 LEFT: Bách (bach_can_canh.png): adult Vietnamese man, short neat side-parted black hair, red uniform polo with white trim and 'Ngư Quỳnh Foods' chest logo, seated on the left.
 RIGHT: Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, light lavender-purple sheer pussy-bow blouse with a soft bow at the collar, pearl buttons and puffed sleeves (NOT white, NOT blue), seated on the right.
-SPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; quiet attentive face, eyes on the speaker. Accurate Vietnamese lip-sync on Bách's mouth only.
+SPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; quay nhẹ nhìn người nói, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Bách's mouth only.
 EYE LINE: Bách looks at Lan, with brief natural glances down at sentence breaks; Lan looks at Bách. Nobody looks into the lens.
-CAMERA LOCK: camera locked on a tripod; no shake, zoom, pan or reframing.
+CAMERA: natural documentary two-shot at eye level on a stable tripod, with a barely perceptible slow drift; the hosts sit relaxed at a slight angle toward each other, not stiffly facing the lens; no shake, no pan, no reframing.
 OPENING: the clip starts with the speaker already seated in conversation posture, relaxed, not turning toward the lens.
 
 SCRIPT LOCK: dialogue verbatim from script entry 5.7. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
@@ -1570,25 +1698,26 @@ NATURAL CONVERSATION & EMOTIONAL DELIVERY: this is a real conversation between t
 - Stressed words (lightly, not shouted): “quý nhất”, “cả một xóm”.
 - Beats (guides, not a stopwatch; breathe and let them happen naturally): after “Với anh,” a natural beat of roughly 0.3 s.
 - Pace: chậm vừa. Speak at whatever speed feels natural for the emotion. Do NOT rush to fit the clip length; the clip is long enough. No required gesture; stillness is fine.
+- EXPRESSION: a living face, not a recital. Natural micro-expressions that follow the meaning (brows, eyes, small smile or frown), small head movements and nods, natural blinks, shoulders and torso shifting slightly, voice rising and falling with the emotion, softer on asides, a little warmer on key words. Never a flat, monotone, news-reading delivery, never a frozen face or stiff posture.
 - Start speaking within about half a second of the clip opening and let the voice land naturally at the end; no cut-off, no artificial silence padding.
 
 AUDIO / VOICE: exactly ONE adult Vietnamese male voice (Bách), natural Northern Vietnamese accent, spontaneous and warm, like talking to a friend, NOT a news-anchor or narration tone. Quiet studio room tone only. No music, no echo, no other voice, no background speech.
 
-NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
+NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
 ```
 
-## Clip 62 · 5.8 · PODCAST · 9 s
+## Clip 67 · 5.8 · PODCAST · 9 s
 
 ```
-OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no zoom, no title, no subtitle.
+OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
 
 REFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.
 STUDIO / WARDROBE LOCK: Fixed Ngư Quỳnh Foods podcast studio from toan_canh.png: glossy white podcast table, two black desktop microphones on round stands, three-bay warm-LED white shelving with the central red-and-white 'Ngư Quỳnh FOODS' wall logo, white-and-green floral centerpiece, two gold trophies, product boxes/bottles, two framed certificates and a row of red binders on the central shelf, green bonsai on the left. Do not add, remove, or alter any prop, outfit or facial feature.
 LEFT: Bách (bach_can_canh.png): adult Vietnamese man, short neat side-parted black hair, red uniform polo with white trim and 'Ngư Quỳnh Foods' chest logo, seated on the left.
 RIGHT: Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, light lavender-purple sheer pussy-bow blouse with a soft bow at the collar, pearl buttons and puffed sleeves (NOT white, NOT blue), seated on the right.
-SPEAKER LOCK: Lan is the ONLY person who speaks. Bách is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; quiet attentive face, eyes on the speaker. Accurate Vietnamese lip-sync on Lan's mouth only.
+SPEAKER LOCK: Lan is the ONLY person who speaks. Bách is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; quay nhẹ nhìn người nói, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Lan's mouth only.
 EYE LINE: Lan looks at Bách, with brief natural glances down at sentence breaks; Bách looks at Lan. Nobody looks into the lens.
-CAMERA LOCK: camera locked on a tripod; no shake, zoom, pan or reframing.
+CAMERA: natural documentary two-shot at eye level on a stable tripod, with a barely perceptible slow drift; the hosts sit relaxed at a slight angle toward each other, not stiffly facing the lens; no shake, no pan, no reframing.
 OPENING: the clip starts with the speaker already seated in conversation posture, relaxed, not turning toward the lens.
 
 SCRIPT LOCK: dialogue verbatim from script entry 5.8. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
@@ -1604,15 +1733,16 @@ NATURAL CONVERSATION & EMOTIONAL DELIVERY: this is a real conversation between t
 - Why this line is said: Lan trả lời bằng cảm nhận của riêng mình; kết lại cả phần kinh nghiệm.
 - Stressed words (lightly, not shouted): “sự kiên nhẫn”, “không để cháy”.
 - Beats (guides, not a stopwatch; breathe and let them happen naturally): after “sự kiên nhẫn.” a natural beat of roughly 0.5 s; after “Không vội,” a natural beat of roughly 0.3 s; after “để cháy,” a natural beat of roughly 0.3 s; after “sự kiên nhẫn” a natural beat of roughly 0.7 s.
-- Pace: chậm. Speak at whatever speed feels natural for the emotion. Do NOT rush to fit the clip length; the clip is long enough. No required gesture; stillness is fine.
+- Pace: chậm. Speak at whatever speed feels natural for the emotion. Do NOT rush to fit the clip length; the clip is long enough. Optional body language, only if it comes naturally: đặt tay lên ngực rất nhẹ, nhìn xa nghĩ ngợi.
+- EXPRESSION: a living face, not a recital. Natural micro-expressions that follow the meaning (brows, eyes, small smile or frown), small head movements and nods, natural blinks, shoulders and torso shifting slightly, voice rising and falling with the emotion, softer on asides, a little warmer on key words. Never a flat, monotone, news-reading delivery, never a frozen face or stiff posture.
 - Start speaking within about half a second of the clip opening and let the voice land naturally at the end; no cut-off, no artificial silence padding.
 
 AUDIO / VOICE: exactly ONE adult Vietnamese female voice (Lan), natural Northern Vietnamese accent, spontaneous and warm, like talking to a friend, NOT a news-anchor or narration tone. Quiet studio room tone only. No music, no echo, no other voice, no background speech.
 
-NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
+NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
 ```
 
-## Clip 63 · 5.8-B1 · EVIDENCE · 7 s
+## Clip 68 · 5.8-B1 · EVIDENCE · 7 s
 
 ```
 CREATE ONE PHOTOREALISTIC B-ROLL CLIP. Landscape 16:9, 1920×1080, 24 fps, full-bleed, ONE continuous shot with no cuts, about 7 seconds.
@@ -1626,18 +1756,16 @@ ILLUSTRATIVE RECONSTRUCTION: generic scene, not a specific real place, workshop,
 STRICT NEGATIVES: no people speaking, no voice, no narration, no music, no black bars, no letterbox, no fade, no dissolve, no double exposure, no cut, no split-screen, no title card, no subtitles, no captions, no readable text, no labels, no logos, no watermark, no flicker, no warping, no morphing.
 ```
 
-## Clip 64 · 5.9 · PODCAST · 4 s
+## Clip 69 · 5.9 · PODCAST · 4 s
 
 ```
-OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no zoom, no title, no subtitle.
+OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
 
-REFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.
-STUDIO / WARDROBE LOCK: Fixed Ngư Quỳnh Foods podcast studio from toan_canh.png: glossy white podcast table, two black desktop microphones on round stands, three-bay warm-LED white shelving with the central red-and-white 'Ngư Quỳnh FOODS' wall logo, white-and-green floral centerpiece, two gold trophies, product boxes/bottles, two framed certificates and a row of red binders on the central shelf, green bonsai on the left. Do not add, remove, or alter any prop, outfit or facial feature.
-LEFT: Bách (bach_can_canh.png): adult Vietnamese man, short neat side-parted black hair, red uniform polo with white trim and 'Ngư Quỳnh Foods' chest logo, seated on the left.
-RIGHT: Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, light lavender-purple sheer pussy-bow blouse with a soft bow at the collar, pearl buttons and puffed sleeves (NOT white, NOT blue), seated on the right.
-SPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; quiet attentive face, eyes on the speaker. Accurate Vietnamese lip-sync on Bách's mouth only.
-EYE LINE: Bách looks at Lan, with brief natural glances down at sentence breaks; Lan looks at Bách. Nobody looks into the lens.
-CAMERA LOCK: camera locked on a tripod; no shake, zoom, pan or reframing.
+REFERENCE LOCK / IDENTITY LOCK (highest priority): the only visible person and only speaker is Bách (bach_can_canh.png): adult Vietnamese man, short neat side-parted black hair, red uniform polo with white trim and 'Ngư Quỳnh Foods' chest logo, seated on the left. Use bach_can_canh.png as the sole identity and framing reference. Never exchange identities, faces, hairstyles, seats or clothing.
+STUDIO / WARDROBE LOCK: tight close-up, head and shoulders, matching bach_can_canh.png, seated at the glossy white table with only Bách's own black desktop microphone. Fixed Ngư Quỳnh Foods podcast studio from toan_canh.png: glossy white podcast table, two black desktop microphones on round stands, three-bay warm-LED white shelving with the central red-and-white 'Ngư Quỳnh FOODS' wall logo, white-and-green floral centerpiece, two gold trophies, product boxes/bottles, two framed certificates and a row of red binders on the central shelf, green bonsai on the left. Do not add, remove, or alter any prop, outfit or facial feature. The other host is completely absent from every frame, including reflections.
+SPEAKER LOCK: Bách is the only speaker; accurate Vietnamese lip-sync. (The off-screen listener Lan keeps lips closed, so there is no second voice.)
+EYE LINE: Bách's eyes are on Lan just off-camera to the right of the lens, face turned about 15 to 20 degrees toward the right; brief glances down are fine. NEVER into the lens.
+CAMERA: intimate but natural interview-style close-up at eye level, slightly off-axis 3/4 angle (as filmed from beside the partner's seat), shallow depth of field, soft background, a barely perceptible slow push-in of a few percent; shoulders turned a little, not a passport-style front-on pose; no shake or reframing.
 OPENING: the clip starts with the speaker already seated in conversation posture, relaxed, not turning toward the lens.
 
 SCRIPT LOCK: dialogue verbatim from script entry 5.9. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
@@ -1654,14 +1782,15 @@ NATURAL CONVERSATION & EMOTIONAL DELIVERY: this is a real conversation between t
 - Stressed words (lightly, not shouted): “những đôi tay”.
 - Beats (guides, not a stopwatch; breathe and let them happen naturally): no special pauses.
 - Pace: chậm. Speak at whatever speed feels natural for the emotion. Do NOT rush to fit the clip length; the clip is long enough. No required gesture; stillness is fine.
+- EXPRESSION: a living face, not a recital. Natural micro-expressions that follow the meaning (brows, eyes, small smile or frown), small head movements and nods, natural blinks, shoulders and torso shifting slightly, voice rising and falling with the emotion, softer on asides, a little warmer on key words. Never a flat, monotone, news-reading delivery, never a frozen face or stiff posture.
 - Start speaking within about half a second of the clip opening and let the voice land naturally at the end; no cut-off, no artificial silence padding.
 
 AUDIO / VOICE: exactly ONE adult Vietnamese male voice (Bách), natural Northern Vietnamese accent, spontaneous and warm, like talking to a friend, NOT a news-anchor or narration tone. Quiet studio room tone only. No music, no echo, no other voice, no background speech.
 
-NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
+NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
 ```
 
-## Clip 65 · 5.9-B1 · EVIDENCE · 4 s
+## Clip 70 · 5.9-B1 · EVIDENCE · 4 s
 
 ```
 CREATE ONE PHOTOREALISTIC B-ROLL CLIP. Landscape 16:9, 1920×1080, 24 fps, full-bleed, ONE continuous shot with no cuts, about 4 seconds.
@@ -1675,16 +1804,18 @@ ILLUSTRATIVE RECONSTRUCTION: generic scene, not a specific real place, workshop,
 STRICT NEGATIVES: no people speaking, no voice, no narration, no music, no black bars, no letterbox, no fade, no dissolve, no double exposure, no cut, no split-screen, no title card, no subtitles, no captions, no readable text, no labels, no logos, no watermark, no flicker, no warping, no morphing.
 ```
 
-## Clip 66 · 6.1 · PODCAST · 9 s
+## Clip 71 · 6.1 · PODCAST · 9 s
 
 ```
-OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no zoom, no title, no subtitle.
+OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
 
-REFERENCE LOCK / IDENTITY LOCK (highest priority): the only visible person and only speaker is Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, light lavender-purple sheer pussy-bow blouse with a soft bow at the collar, pearl buttons and puffed sleeves (NOT white, NOT blue), seated on the right. Use lan_can_canh.png as the sole identity and framing reference. Never exchange identities, faces, hairstyles, seats or clothing.
-STUDIO / WARDROBE LOCK: tight close-up, head and shoulders, matching lan_can_canh.png, seated at the glossy white table with only Lan's own black desktop microphone. Fixed Ngư Quỳnh Foods podcast studio from toan_canh.png: glossy white podcast table, two black desktop microphones on round stands, three-bay warm-LED white shelving with the central red-and-white 'Ngư Quỳnh FOODS' wall logo, white-and-green floral centerpiece, two gold trophies, product boxes/bottles, two framed certificates and a row of red binders on the central shelf, green bonsai on the left. Do not add, remove, or alter any prop, outfit or facial feature. The other host is completely absent from every frame, including reflections.
-SPEAKER LOCK: Lan is the only speaker; accurate Vietnamese lip-sync. (The off-screen listener Bách keeps lips closed, so there is no second voice.)
-EYE LINE: for this line ONLY, Lan speaks warmly to the camera lens, as to one viewer; relaxed, soft blinks, no stare.
-CAMERA LOCK: camera locked on a tripod; no shake, zoom, pan or reframing.
+REFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.
+STUDIO / WARDROBE LOCK: Fixed Ngư Quỳnh Foods podcast studio from toan_canh.png: glossy white podcast table, two black desktop microphones on round stands, three-bay warm-LED white shelving with the central red-and-white 'Ngư Quỳnh FOODS' wall logo, white-and-green floral centerpiece, two gold trophies, product boxes/bottles, two framed certificates and a row of red binders on the central shelf, green bonsai on the left. Do not add, remove, or alter any prop, outfit or facial feature.
+LEFT: Bách (bach_can_canh.png): adult Vietnamese man, short neat side-parted black hair, red uniform polo with white trim and 'Ngư Quỳnh Foods' chest logo, seated on the left.
+RIGHT: Lan (lan_can_canh.png): adult Vietnamese woman, half-up long dark hair, pearl drop earrings, light lavender-purple sheer pussy-bow blouse with a soft bow at the collar, pearl buttons and puffed sleeves (NOT white, NOT blue), seated on the right.
+SPEAKER LOCK: Lan is the ONLY person who speaks. Bách is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; mỉm cười, gật đầu nhẹ, miệng vẫn khép. Accurate Vietnamese lip-sync on Lan's mouth only.
+EYE LINE: Lan looks at Bách, with brief natural glances down at sentence breaks; Bách looks at Lan. Nobody looks into the lens.
+CAMERA: natural documentary two-shot at eye level on a stable tripod, with a barely perceptible slow drift; the hosts sit relaxed at a slight angle toward each other, not stiffly facing the lens; no shake, no pan, no reframing.
 OPENING: the clip starts with the speaker already seated in conversation posture, relaxed, not turning toward the lens.
 
 SCRIPT LOCK: dialogue verbatim from script entry 6.1. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
@@ -1700,11 +1831,12 @@ NATURAL CONVERSATION & EMOTIONAL DELIVERY: this is a real conversation between t
 - Why this line is said: Lan chuyển sang tập sau và chào kết, nhìn thẳng vào camera (câu duy nhất).
 - Stressed words (lightly, not shouted): “gian bếp của người Việt”, “hẹn gặp lại”.
 - Beats (guides, not a stopwatch; breathe and let them happen naturally): after “Tập sau,” a natural beat of roughly 0.22 s; after “Việt thế nào.” a natural beat of roughly 0.35 s.
-- Pace: vừa. Speak at whatever speed feels natural for the emotion. Do NOT rush to fit the clip length; the clip is long enough. Optional body language, only if it comes naturally: gật chào nhẹ.
+- Pace: vừa. Speak at whatever speed feels natural for the emotion. Do NOT rush to fit the clip length; the clip is long enough. Optional body language, only if it comes naturally: mỉm cười, gật nhẹ khi chào kết.
+- EXPRESSION: a living face, not a recital. Natural micro-expressions that follow the meaning (brows, eyes, small smile or frown), small head movements and nods, natural blinks, shoulders and torso shifting slightly, voice rising and falling with the emotion, softer on asides, a little warmer on key words. Never a flat, monotone, news-reading delivery, never a frozen face or stiff posture.
 - Start speaking within about half a second of the clip opening and let the voice land naturally at the end; no cut-off, no artificial silence padding.
 
 AUDIO / VOICE: exactly ONE adult Vietnamese female voice (Lan), natural Northern Vietnamese accent, spontaneous and warm, like talking to a friend, NOT a news-anchor or narration tone. Quiet studio room tone only. No music, no echo, no other voice, no background speech.
 
-NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, zoom, flicker, frozen-person effect.
+NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
 ```
 

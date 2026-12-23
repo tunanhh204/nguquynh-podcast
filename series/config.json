@@ -47,7 +47,7 @@
     }
   },
   "studio": "Fixed Ngư Quỳnh Foods podcast studio from toan_canh.png: glossy white podcast table, two black desktop microphones on round stands, three-bay warm-LED white shelving with the central red-and-white 'Ngư Quỳnh FOODS' wall logo, white-and-green floral centerpiece, two gold trophies, product boxes/bottles, two framed certificates and a row of red binders on the central shelf, green bonsai on the left. Do not add, remove, or alter any prop, outfit or facial feature.",
-  "negative_podcast": "NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.",
+  "negative_podcast": "NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.",
   "negative_broll": "STRICT NEGATIVES: no people speaking, no voice, no narration, no music, no black bars, no letterbox, no fade, no dissolve, no double exposure, no cut, no split-screen, no title card, no subtitles, no captions, no readable text, no labels, no logos, no watermark, no flicker, no warping, no morphing.",
   "post": {
     "asr_model": "medium",
@@ -187,6 +187,6 @@
       "eyes follow the speaker, a faint closed-mouth smile"
     ]
   },
-  "negative_podcast_cam": "NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, zoom, flicker, frozen-person effect.",
+  "negative_podcast_cam": "NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect.",
   "website": "nguquynh.com.vn"
 }
