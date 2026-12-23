@@ -13,6 +13,8 @@ import build_episode as BE
 
 CFG = BE.CFG
 STUDIO = ("Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face.")
+CLEAN = ("CLEAN FRAME: lower-right corner shows only the plain set. Any faint star or mark there in the start image is an overlay, not scenery: do not redraw it. "
+         "Only the wall and sweater logos exist.")
 PURPOSE = {
  'tò mò': 'genuinely curious: asks a real question and truly wants the partner\'s answer; slight natural rise at the end of the question; eyebrows lightly raised',
  'phản ứng': 'a spontaneous, light reaction: thinking aloud, voice a little lower in energy and softer than an explanation, not a performed "wow"',
@@ -70,7 +72,7 @@ def podcast(l):
     sp = CFG['speakers'][l['spk']]; other = CFG['speakers']['B' if l['spk'] == 'A' else 'A']; V = CFG['video']
     cam = l.get('gaze') == 'camera'
     neg = CFG['negative_podcast_cam'] if cam else CFG['negative_podcast']
-    out = (f"OUTPUT CONTRACT: ONE continuous take, landscape 16:9, {V['width']}×{V['height']}, {V['fps']} fps, full-bleed, no cut, no title, no subtitle.\n\n")
+    out = (f"OUTPUT CONTRACT: ONE continuous take, landscape 16:9, {V['width']}×{V['height']}, {V['fps']} fps, full-bleed, no cut, no title, no subtitle.\n" + CLEAN + "\n\n")
     if l['shot'] == 'wide':
         out += ("REFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.\n"
                 f"STUDIO / WARDROBE LOCK: {STUDIO}\nLEFT: {CFG['speakers']['A']['identity']}\nRIGHT: {CFG['speakers']['B']['identity']}\n"
