@@ -511,7 +511,7 @@ VERBATIM LINE:
 
 CONVERSATION CONTEXT (for acting only. NEVER speak, show or caption these two lines):
   before: Lan: Mình cứ nghĩ đứng bên chảo mật nóng suốt mấy giờ liền là cực nhất.
-  after: Bách: Ở Anh Sơn, các gia đình thường tự ép mía hay thuê người ép hả Lan?
+  after: Bách: Các gia đình thường tự ép mía hay thuê người ép hả Lan?
 
 NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation between colleagues, NOT a recital.
 - Communicative purpose: telling something they read or heard: relaxed storytelling rhythm, gentle emphasis on the surprising detail.
@@ -527,7 +527,7 @@ AUDIO / VOICE: exactly ONE adult Vietnamese female voice (Lan), natural Northern
 NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
 ```
 
-## Clip 17 · 11 · PODCAST · 6 s
+## Clip 17 · 11 · PODCAST · 5 s
 
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
@@ -543,17 +543,17 @@ OPENING: starts already seated mid-conversation, relaxed.
 
 SCRIPT LOCK: dialogue verbatim from script entry 11. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
-“Ở Anh Sơn, các gia đình thường tự ép mía hay thuê người ép hả Lan?”
+“Các gia đình thường tự ép mía hay thuê người ép hả Lan?”
 
 CONVERSATION CONTEXT (for acting only. NEVER speak, show or caption these two lines):
   before: Lan: … lại thấy người dân ở đây kể rằng ép mía mới là khâu vất vả nhất.
-  after: Lan: Có người chuyên đi ép mía thuê cho cả xóm đấy Bách. Điều thú vị là …
+  after: Lan: Ở Đô Lương có người chuyên đi ép mía thuê cho cả xóm đấy Bách. Điều …
 
 NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation between colleagues, NOT a recital.
 - Communicative purpose: genuinely curious: asks a real question and truly wants the partner's answer; slight natural rise at the end of the question; eyebrows lightly raised.
 - Why: Bách hỏi vì muốn nghe Lan kể tiếp.
 - Stressed words (lightly, not shouted): “tự ép”, “thuê người ép”.
-- Beats (guides, breathe naturally): after “Ở Anh Sơn,” a natural beat of roughly 0.22 s.
+- Beats (guides, breathe naturally): no special pauses.
 - Pace: vừa. Natural speed for the emotion; do not rush. No required gesture; stillness is fine.
 - EXPRESSION: a living face, not a recital: micro-expressions that follow the meaning, small nods and head movements, natural blinks, slight body shifts, voice rising and falling with emotion. Never flat, monotone, news-reading or frozen.
 - Start speaking within ~0.5 s; end naturally, no cut-off, no silence padding.
@@ -577,10 +577,10 @@ OPENING: starts already seated mid-conversation, relaxed.
 
 SCRIPT LOCK: dialogue verbatim from script entry 12. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
-“Có người chuyên đi ép mía thuê cho cả xóm đấy Bách. Điều thú vị là tiền công được tính theo từng nồi nước mía ép ra.”
+“Ở Đô Lương có người chuyên đi ép mía thuê cho cả xóm đấy Bách. Điều thú vị là tiền công được tính theo từng nồi nước mía ép ra.”
 
 CONVERSATION CONTEXT (for acting only. NEVER speak, show or caption these two lines):
-  before: Bách: Ở Anh Sơn, các gia đình thường tự ép mía hay thuê người ép hả Lan?
+  before: Bách: Các gia đình thường tự ép mía hay thuê người ép hả Lan?
   after: Bách: Nước mía vừa ép ra vẫn còn lẫn bã vụn. Có nơi người ta phải lọc …
 
 NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation between colleagues, NOT a recital.
@@ -1432,7 +1432,7 @@ VERBATIM LINE:
 
 CONVERSATION CONTEXT (for acting only. NEVER speak, show or caption these two lines):
   before: Bách: … đây, ở xã Nghĩa Hưng vẫn có nhiều hộ nấu mật mía và làm đường phên.
-  after: Bách: Có đấy! Bài báo có kể về một bạn học sinh, cứ được nghỉ học là …
+  after: Bách: Có đấy! Có bài báo kể về một bạn học sinh, cứ được nghỉ học là …
 
 NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation between colleagues, NOT a recital.
 - Communicative purpose: genuinely curious: asks a real question and truly wants the partner's answer; slight natural rise at the end of the question; eyebrows lightly raised.
@@ -1464,7 +1464,7 @@ OPENING: starts already seated mid-conversation, relaxed.
 
 SCRIPT LOCK: dialogue verbatim from script entry 37. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
-“Có đấy! Bài báo có kể về một bạn học sinh, cứ được nghỉ học là lại ở nhà phụ gia đình nấu mật.”
+“Có đấy! Có bài báo kể về một bạn học sinh, cứ được nghỉ học là lại ở nhà phụ gia đình nấu mật.”
 
 CONVERSATION CONTEXT (for acting only. NEVER speak, show or caption these two lines):
   before: Lan: Các bạn nhỏ ở đấy có phụ bố mẹ nấu mật không Bách?

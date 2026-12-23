@@ -1,6 +1,6 @@
 """Tập 3 V3: chuyển kịch bản anh Tuấn Anh sửa (TAP3/kich_ban_anh_tuan_anh_v3.txt, 41 lượt thoại) thành script JSON.
 
-Lời thoại giữ NGUYÊN VĂN. Lượt dài hơn một clip 10 giây được tách ở cuối câu thành a/b/c; ghép lại phải trùng khít bản gốc.
+Lời thoại giữ NGUYÊN VĂN, trừ 3 chỗ trong FIX. Lượt dài hơn một clip 10 giây được tách ở cuối câu thành a/b/c; ghép lại phải trùng khít bản gốc.
     python3 tools/build_script_tap3_v3.py
     python3 tools/script_v2.py derive TAP3/script_tap3_v3.json
     python3 tools/prompt_v2.py TAP3/script_tap3_v3.json --all --voiceover --out TAP3/FULL
@@ -9,6 +9,15 @@ import json, os, re
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 T = lambda p: os.path.join(ROOT, 'TAP3', p)
 turns = [re.match(r'(\d+)\. (\S+): (.*)', x.strip()).groups() for x in open(T('kich_ban_anh_tuan_anh_v3.txt'), encoding='utf-8') if x.strip()]
+# Ba chỗ sửa cho đúng nguồn báo (bản gốc của anh vẫn ở file .txt; muốn trả lại nguyên văn thì xóa dòng tương ứng)
+FIX = {
+ 11: ('Ở Anh Sơn, các gia đình', 'Các gia đình'),                       # ép thuê: nguồn [3][10] viết về Đô Lương, không phải Anh Sơn
+ 12: ('Có người chuyên đi ép', 'Ở Đô Lương có người chuyên đi ép'),
+ 37: ('Bài báo có kể', 'Có bài báo kể'),                               # nguồn [8] là bài 2016, khác bài "gần đây" ở lượt 35
+}
+for k, (a, b) in FIX.items():
+    n, spk, t = turns[k - 1]; assert int(n) == k and t.count(a) == 1, k
+    turns[k - 1] = (n, spk, t.replace(a, b))
 # số câu nằm trong từng clip của lượt thoại phải tách
 SPLIT = {1: [1, 1], 2: [2, 2], 3: [1, 1], 7: [1, 2], 9: [1, 1], 10: [1, 1], 17: [2, 1], 18: [1, 1], 31: [1, 1], 34: [2, 1], 39: [2, 1], 40: [2, 1], 41: [1, 1, 2]}
 HOI, PU, GT, KE, DC, SN, CD = 'tò mò', 'phản ứng', 'giải thích', 'kể chuyện', 'đồng cảm', 'suy ngẫm', 'chuyển chủ đề'
@@ -30,7 +39,7 @@ M = {
  '9b': ('close', GT, ['rửa sạch', 'chuốt vỏ'], 'Bách kể các bước trước khi ép', [1], 0, None),
  '10a': ('wide', PU, ['cực nhất'], 'Lan thú nhận mình từng nghĩ sai', [], 0, None),
  '10b': ('close', KE, ['ép mía', 'vất vả nhất'], 'Lan kể điều bất ngờ đọc được', [1], 1, None),
- '11': ('wide', HOI, ['tự ép', 'thuê người ép'], 'Bách hỏi vì muốn nghe Lan kể tiếp', [], 1, None),
+ '11': ('wide', HOI, ['tự ép', 'thuê người ép'], 'Bách hỏi vì muốn nghe Lan kể tiếp', [], 0, None),
  '12': ('close', KE, ['ép mía thuê', 'từng nồi nước mía'], 'Lan kể chi tiết thú vị về nghề ép thuê', [3, 10], 1, None),
  '13': ('close', GT, ['bã vụn', 'nhiều lớp'], 'Bách giải thích vì sao phải lọc', [2, 8, 10], 0, None),
  '14': ('close', HOI, ['hôm sau'], 'Lan hỏi đúng điều người xem cũng thắc mắc', [], 0, None),
@@ -107,7 +116,7 @@ assert not M, M
 lines[-1]['outro'] = True
 lines[-1]['proven_clip'] = 'Tập 2 clip 40: đúng câu này, 33 từ, tạo được trong 9 giây'
 old = json.load(open(T('script_tap3_v2_1_CHOT.json'), encoding='utf-8'))
-d = dict(episode=3, version='V3-KICH-BAN-ANH-SUA', status='Kịch bản anh Tuấn Anh sửa 23/12/2026, giữ nguyên văn 41 lượt thoại', title=old['title'], next_episode=4, summary=old['summary'],
+d = dict(episode=3, version='V3-KICH-BAN-ANH-SUA', status='Kịch bản anh Tuấn Anh sửa 23/12/2026, giữ nguyên văn 41 lượt thoại, trừ 3 chỗ sửa theo nguồn (lượt 11, 12, 37)', title=old['title'], next_episode=4, summary=old['summary'],
          user_verbatim=True, principles=dict(old['principles'], wps_estimate=3.4, note='3,4 từ/giây: nhịp clip Tập 2 (31–35 từ trong 9–10 giây); chỉ để ước tính.'),
          sources=old['sources'], verification=old['verification'], lines=lines)
 json.dump(d, open(T('script_tap3_v3.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
