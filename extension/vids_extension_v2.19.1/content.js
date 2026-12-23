@@ -1,0 +1,2237 @@
+// Podcast Studio - Vids Helper v2.0.0 (content script chạy trong tab Google Vids)
+// v2.0: JSON phải qua RÀ SOÁT (validate.js) trước khi tạo · mọi clip vào KHO TẠM (vault) kể cả bản bị loại ·
+//       kiểm duyệt thật (qc.js) quyết định đạt / đạt có điều kiện / chưa đạt · lỗi lặp 2 lần -> đổi chiến lược hoặc dừng (policy.js) ·
+//       chỉ clip được duyệt mới ghi ra thư mục Downloads (Podcast Studio dùng để dựng).
+// Mỗi câu: mở panel Veo -> chọn chế độ ảnh động -> gắn ảnh -> chỉnh thời lượng -> dán prompt -> Tạo
+//          -> xác nhận Veo ĐÃ bắt đầu tạo -> chờ clip mới thật sự xuất hiện -> tải về Downloads/<thư mục>/line_NNN.mp4
+//          -> xác nhận file đã nằm trên đĩa -> mới tích ✔.
+(() => {
+  if (window.__psvids_loaded) return;
+  window.__psvids_loaded = true;
+
+  // ------------------------------------------------------------------ nhãn nút (EN + VI)
+  const L = {
+    veo: [/^video ai$/i, /^veo/i, /generate video/i, /^tạo video$/i],
+    modeImage: [/^tạo ảnh động$/i, /^animate (an )?image$/i, /ảnh động/i],
+    modeText: [/^tạo$/i, /^create$/i, /create from scratch/i, /tạo từ đầu/i],
+    addImage: [/thêm hình ảnh/i, /thêm ảnh/i, /add (an )?(image|photo|picture)/i, /(tải|upload).*(ảnh|hình|image|photo)/i,
+               /^(tải lên|upload)$/i, /khung hình đầu|first frame|start(ing)? frame/i, /chọn (ảnh|hình)|choose (an )?image/i,
+               /^(\+|add|thêm|attach|đính kèm)$/i],
+    uploadItem: [/tải.*lên|upload/i, /từ (máy tính|thiết bị)|from (your )?(computer|device)/i, /máy tính|computer|device/i],
+    generate: [/^(tạo|generate|create|submit|send|gửi)( (video|ảnh động|animation|clip))?$/i, /^(tạo|generate|create).*(video|ảnh động|animation)$/i],
+    error: /couldn.t generate|can.t generate|something went wrong|try again|prohibited|không thể tạo|đã xảy ra lỗi|vi phạm|điều khoản|terms|policy|chính sách/i,
+    busy: /đang tạo|generating|creating|đang xử lý|processing|đang chuẩn bị|in progress/i,
+  };
+  const CLICKABLE = "button,[role=button],[role=tab],[role=menuitem],[role=option],[role=combobox],[role=listitem],[role=radio],a";
+  const DEF = { imageMode: "first", chain: "prev", adopt: true, episode: "", sessionHours: 8, durMode: "auto", timeoutSec: 300, gapMs: 2000, folder: "PodcastVideo", concurrency: 2, orderedV: 3, orient: "landscape", res: "1080p", fmtV: 3, projTitle: "", autoTitle: true, autoSaveSingle: false,
+    qc: false, qcRetries: 3, qcForever: true, takes: 4, qcMin: 95, qcCond: 85, qcStrict: false, qcKeep: false, qcVideo: false, aSide: "L",
+    };   // shot*: tự chia cỡ cảnh (toàn / trung / cận) cho từng câu   // qc*: rà soát chất lượng clip trước khi tải   // Google Vids: chạy tối đa 2 prompt cùng lúc
+
+  const S = {
+    items: [], i: 0, running: false, stop: false, cfg: { ...DEF },
+    imageDataUrl: "", imageName: "", imageDone: false, imgs: {}, imgKey: "", modeDone: false, lastErrCode: "", savedSrc: {}, rejected: {}, sessCount: 0,   // sessCount chỉ nằm trong bộ nhớ: tải lại trang / mở Vids mới = phiên mới
+    review: null, reviewAck: false, raw: null, proj: "", cast: {},   // v2.0: kết quả rà soát JSON, đã xác nhận cảnh báo chưa, JSON gốc, mã dự án (kho), giới tính A/B
+  };
+  const PL = window.__psPolicy, PV = window.__psValidate;
+  window.__psvids_api = S;
+
+  // ------------------------------------------------------------------ tiện ích
+  // ------------------------------------------------------------------ cầu nối với Side Panel
+  let logs = [], pushT = 0;
+  function pushLive() {
+    clearTimeout(pushT);
+    pushT = setTimeout(() => {
+      try {
+        chrome.storage.local.set({ ps_live: {
+          waitForScene:S.waitForScene||null, quota, parallel: S.running ? S.effConc : null, running: S.running, i: S.i, cfg: S.cfg, imageName: S.imageName, logs, ts: Date.now(),
+          review: S.review, reviewAck: S.reviewAck, proj: S.proj, cast: S.cast,
+          items: S.items.map((x) => ({ n: x.n, text: x.text, plannedSec: x.secOverride || x.seconds, seconds: x.seconds, compareNote:x.compareNote||"", status:S.comparing===x?"qc":x.status || "pending", err: x.err || "", file: x.file || "",
+          attempt: x.attempt || 0, runTries: x.runTries || 0, qc: x.qc || null, grade: x.grade || "", codes: x.codes || [], strategy: x.strategy || null,
+          versions: (x.versions || []).map((v) => ({ id: v.id, a: v.a, ts: v.ts, fails:v.fails,warnings:v.warnings,s: v.s, g: v.g, c: v.c, st: v.st, shot: v.shot, slot: v.slot, saved: v.saved, disk: v.disk })),
+          pickedVid: x.pickedVid || "", stopReason: x.stopReason || "", cands: x.cands || [], takeInfo: x.takeInfo || null, variants: x.variants==null?null:takeCount(x.variants),
+          submittedAt: S.running && !S.stop && x.status==="running" ? x.submittedAt||0 : 0,
+          spoken:x.spoken, displayName:x.displayName, sceneTitle:x.sceneTitle, scene_id:x.scene_id, shot_id:x.shot_id, speaker: x.speaker || "", kind: x.kind || "PODCAST", shotSel: x.shotSel || "", plan: x.plan || null })),
+        } });
+      } catch (_) {}
+    }, 120);
+  }
+  const render = pushLive;
+  function log(m) {
+    logs.push({ t: new Date().toLocaleTimeString("vi-VN"), m });
+    if (logs.length > 300) logs = logs.slice(-300);
+    console.log("[PS]", m);
+    pushLive();
+  }
+  const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+  const stopCheck = () => { if (S.stop) throw new Error("STOP"); };
+  const err = (msg, code) => Object.assign(new Error(msg), { code: code || "" });
+
+  const visible = (el) => {
+    if (!el || !el.getBoundingClientRect) return false;
+    const r = el.getBoundingClientRect();
+    if (r.width < 4 || r.height < 4) return false;
+    const cs = getComputedStyle(el);
+    return cs.visibility !== "hidden" && cs.display !== "none";
+  };
+  const isOurs = () => false;   // giao diện nằm trong Side Panel, không còn chèn vào trang
+  // v1.2.1: Side Panel của extension làm trang Vids bị thu hẹp (~1000px) nên panel Veo nằm ở ~36% chiều rộng,
+  // ngưỡng cũ 45% loại nhầm ô prompt, nút ảnh, thumbnail và nút thời lượng. Nay dùng vị trí thật của panel Veo.
+  const rawRight = (el) => el.getBoundingClientRect().left > innerWidth * 0.30;
+  let _pr = null, _prT = 0;
+  function panelRect() {
+    if (_pr && Date.now() - _prT < 400) return _pr;
+    const p = veoPanel();
+    _pr = p ? p.getBoundingClientRect() : null; _prT = Date.now();
+    return _pr;
+  }
+  const onRight = (el) => { const pr = panelRect(); return el.getBoundingClientRect().left >= (pr ? pr.left - 8 : innerWidth * 0.30); };
+  const notSide = (el) => { const pr = panelRect(); return el.getBoundingClientRect().left < (pr ? pr.right - 4 : innerWidth * 0.90); };   // loại thanh biểu tượng bên phải (Video AI, Ảnh/video...)
+  const labelsOf = (el) => {
+    const a = ((el.getAttribute && el.getAttribute("aria-label")) || "").normalize("NFC").replace(/\s+/g, " ").trim();
+    const t = (el.innerText || el.textContent || "").normalize("NFC").replace(/\s+/g, " ").trim();
+    return [a, t].filter((x, i, arr) => x && arr.indexOf(x) === i);
+  };
+  const labelOf = (el) => labelsOf(el).join(" | ");
+  const matches = (el, pats) => labelsOf(el).some((l) => l.length <= 70 && pats.some((p) => p.test(l)));
+  const disabled = (b) => b.disabled || b.getAttribute("aria-disabled") === "true";
+
+  function find(patterns, selector, opts = {}) {
+    const els = [...document.querySelectorAll(selector || CLICKABLE + ",[aria-label]")]
+      .filter((e) => visible(e) && !isOurs(e) && (!opts.right || (opts.raw ? rawRight(e) : onRight(e))));
+    for (const p of patterns) {
+      const el = els.find((e) => labelsOf(e).some((l) => l.length <= 70 && p.test(l)));
+      if (el) return el;
+    }
+    return null;
+  }
+
+  function findAbove(patterns, box) {
+    const top = box.getBoundingClientRect().top;
+    const c = [...document.querySelectorAll(CLICKABLE + ",[aria-label]")]
+      .filter((e) => visible(e) && !isOurs(e) && matches(e, patterns) && e.getBoundingClientRect().bottom <= top + 4);
+    c.sort((a, b) => b.getBoundingClientRect().bottom - a.getBoundingClientRect().bottom);
+    return c[0] || null;
+  }
+
+  function click(el) {
+    const t = el.closest(CLICKABLE) || el;
+    t.scrollIntoView({ block: "center" });
+    for (const type of ["pointerdown", "mousedown", "pointerup", "mouseup", "click"]) {
+      const Ctor = type.startsWith("pointer") && window.PointerEvent ? PointerEvent : MouseEvent;
+      t.dispatchEvent(new Ctor(type, { bubbles: true, cancelable: true, view: window }));
+    }
+  }
+  const pressKey = (el, key) => ["keydown", "keyup"].forEach((t) =>
+    el.dispatchEvent(new KeyboardEvent(t, { key, code: key, bubbles: true, cancelable: true })));
+
+  async function waitFor(fn, ms, what, code) {
+    const t0 = Date.now();
+    for (;;) {
+      stopCheck();
+      const v = fn();
+      if (v) return v;
+      if (Date.now() - t0 > ms) throw err("Hết thời gian chờ: " + what, code);
+      await sleep(400);
+    }
+  }
+
+  // ô được chọn có thể chỉ là khung bọc (role=textbox); ô gõ thật là contenteditable/textarea bên trong
+  function editableOf(box) {
+    if (box.tagName === "TEXTAREA" || box.tagName === "INPUT" || box.isContentEditable) return box;
+    return box.querySelector("textarea,[contenteditable='true'],[contenteditable='plaintext-only']") || box;
+  }
+  function selectAllIn(ed) {   // chỉ chọn nội dung TRONG ô (execCommand('selectAll') đơn thuần có thể chọn cả trang)
+    const sel = getSelection(), rg = document.createRange();
+    rg.selectNodeContents(ed); sel.removeAllRanges(); sel.addRange(rg);
+  }
+  function setText(box, text) {
+    const ed = editableOf(box);
+    ed.focus();
+    if (ed.tagName === "TEXTAREA" || ed.tagName === "INPUT") {
+      const proto = ed.tagName === "TEXTAREA" ? HTMLTextAreaElement.prototype : HTMLInputElement.prototype;
+      Object.getOwnPropertyDescriptor(proto, "value").set.call(ed, text);
+      ed.dispatchEvent(new Event("input", { bubbles: true }));
+      ed.dispatchEvent(new Event("change", { bubbles: true }));
+    } else {
+      selectAllIn(ed);
+      document.execCommand("insertText", false, text);
+    }
+  }
+  const boxText = (b) => {
+    const e = editableOf(b);
+    const t = (e.value != null && e.tagName !== "DIV" ? e.value : e.innerText || e.textContent || "").trim();
+    const ph = ((b.getAttribute("placeholder") || "") + "|" + (b.getAttribute("aria-label") || "") + "|" + (e.getAttribute("placeholder") || "") + "|" + (e.getAttribute("aria-label") || "")).split("|");
+    return ph.includes(t) ? "" : t;    // chữ gợi ý (placeholder) không tính là đã dán
+  };
+
+  // ------------------------------------------------------------------ tìm phần tử trong panel Veo
+  // Khung chứa các tab chế độ (Tạo | Chỉnh sửa | Tạo ảnh động | Mở rộng), ô prompt và nút cài đặt
+  let recentPanel=null, panelCheck=0;
+  function veoPanel() {
+    if(recentPanel?.isConnected && visible(recentPanel))return recentPanel;
+    if(Date.now()-panelCheck>600){
+    panelCheck=Date.now();
+    // In narrow layouts the AI panel can extend to the left edge.
+    const title = [...document.querySelectorAll('h1,h2,h3,[role=heading],span,div')]
+      .find(e => e.childElementCount===0 && /^(đoạn video do ai tạo|ai video clips?|ai-generated video clips?)$/i.test(e.textContent.trim()) && visible(e));
+    for(let el=title?.parentElement; el && el!==document.body; el=el.parentElement){
+      if(el.querySelector('textarea,[role=textbox],[contenteditable=true]') &&
+         /720p|1080p|480p|Omni|Veo/i.test(el.textContent)) return recentPanel=el;
+    }
+    }
+    const tab = find(L.modeImage, null, { right: true, raw: true }) || find(L.modeText, null, { right: true, raw: true });
+    if (!tab) return null;
+    for (let n = tab.parentElement; n; n = n.parentElement) {
+      const r = n.getBoundingClientRect();
+      if (r.width >= 300 && r.height >= 160) return n;
+    }
+    return null;
+  }
+  const NOT_PROMPT = /tìm kiếm|search|tên|title/i;
+  function findPromptBox() {
+    const panel = veoPanel();
+    const cands = [...document.querySelectorAll("textarea,[contenteditable='true'],[role=textbox],input[type=text]")]
+      .filter((e) => visible(e) && !isOurs(e) && notSide(e) && !NOT_PROMPT.test((e.getAttribute("placeholder") || "") + " " + (e.getAttribute("aria-label") || "")) &&
+                     (!panel || panel.contains(e)));
+    if (!cands.length) return null;
+    const hint = /prompt|describe|mô tả|nhập|video/i;
+    const hinted = cands.filter((c) => hint.test((c.getAttribute("placeholder") || "") + " " + (c.getAttribute("aria-label") || "")));
+    const pool = hinted.length ? hinted : cands.filter(onRight);
+    if (!pool.length) return null;
+    pool.sort((a, b) => b.getBoundingClientRect().width * b.getBoundingClientRect().height -
+                        a.getBoundingClientRect().width * a.getBoundingClientRect().height);
+    return pool[0];
+  }
+
+  function findGenerate(box) {
+    const br = box.getBoundingClientRect();
+    let n = box;
+    for (let up = 0; up < 10 && n; up++, n = n.parentElement) {
+      const c = [...n.querySelectorAll(CLICKABLE)].filter((b) => {
+        if (!visible(b) || disabled(b) || isOurs(b)) return false;
+        if (b.getAttribute("role") === "tab") return false;
+        if (b.getBoundingClientRect().bottom <= br.top + 4) return false;
+        return matches(b, L.generate);
+      });
+      c.sort((a, b2) => Math.abs(a.getBoundingClientRect().top - br.bottom) - Math.abs(b2.getBoundingClientRect().top - br.bottom));
+      if (c[0]) return c[0];
+    }
+    return null;
+  }
+
+  async function openVeoPanel() {
+    if (findPromptBox()) return;
+    const el = find(L.veo);
+    if (!el) throw err("Không tìm thấy nút Veo / Tạo video. Hãy mở panel Veo thủ công rồi bấm Tiếp tục.", "PANEL");
+    click(el);
+    await sleep(1500);
+  }
+
+  // Panel Veo có 2 trạng thái: thu gọn (chỉ tab + ô prompt, nút "Mở rộng") và mở rộng (có vùng thêm ảnh, nút "Cài đặt tạo video", nút "Thu gọn").
+  // Các nút cần thiết chỉ tồn tại khi đã mở rộng.
+  const expandBtn = () => [...document.querySelectorAll("button,[role=button]")].find((e) => visible(e) && !isOurs(e) && e.getAttribute("role") !== "tab" &&
+    /^(mở rộng|expand)$/i.test(((e.getAttribute("aria-label") || e.innerText || "")).trim()) && onRight(e) && notSide(e));
+  const collapseBtn = () => [...document.querySelectorAll("button,[role=button]")].find((e) => visible(e) && !isOurs(e) && e.getAttribute("role") !== "tab" &&
+    /^(thu gọn|collapse)$/i.test(((e.getAttribute("aria-label") || e.innerText || "")).trim()));
+  // v1.8.0: bấm giả lập thường không mở rộng được panel Veo -> kiểm tra kết quả, không được thì bấm chuột thật (chrome.debugger)
+  async function ensureExpanded() {
+    let did = false;
+    for (let k = 0; k < 3; k++) {
+      const b = expandBtn();
+      if (!b) return did || !!collapseBtn();
+      did = true;
+      if (k === 0) click(b); else { const r = await realClick(b); if (!r.ok) log("⚠ Bấm chuột thật (Mở rộng) không được: " + r.err); }
+      await sleep(1100);
+    }
+    return did && !expandBtn();
+  }
+  async function selectMode(kind) {
+    const pats = kind === "image" ? L.modeImage : L.modeText;
+    const tab0 = [...document.querySelectorAll("[role=tab]")].filter((e) => visible(e) && !isOurs(e) && matches(e, pats))[0];
+    if (tab0) {
+      if (tab0.getAttribute("aria-selected") === "true") return true;
+      click(tab0); S.imageDone = false; S.imgKey = ""; await sleep(1000); return true;      // đổi chế độ thì ảnh cũ không còn
+    }
+    const bx = findPromptBox();
+    let el = (bx && findAbove(pats, bx)) || (kind === "image" ? find(pats) : null);
+    if (!el && kind === "text") return true;
+    if (!el) {
+      const dds = [...document.querySelectorAll("[role=combobox],[aria-haspopup=listbox],[aria-haspopup=menu]")].filter((e) => visible(e) && !isOurs(e));
+      for (const dd of dds) { click(dd); await sleep(500); el = find(pats); if (el) break; }
+    }
+    if (el) { click(el); await sleep(900); return true; }
+    return false;
+  }
+
+  // ------------------------------------------------------------------ CỠ CẢNH -> ẢNH KHUNG ĐẦU (toàn cảnh 2 nhân vật / cận cảnh từng nhân vật)
+  // <<SHOTS
+  // Ô ảnh: wide | closeA closeB   (A/B = người nói)
+  // Cỡ cảnh của câu: wide (cả 2 nhân vật) | close (cận cảnh người đang nói)
+  // v2.0.1: đã bỏ trung cảnh (midA/midB/midAB) và cận cảnh nhiều người (closeAB). Thiếu ảnh cận thì lùi về toàn cảnh.
+  const SLOT_NAME = { wide: "Toàn cảnh", closeA: "Cận cảnh · người A", closeB: "Cận cảnh · người B" };
+  const SHOT_CHAIN = (spk) => ({
+    wide: ["wide"],
+    close: ["close" + spk, "wide"],
+  });
+  // cỡ cảnh cũ (đã lưu trong phiên / file JSON cũ) -> cỡ cảnh còn dùng: trung -> cận người nói; cảnh nhiều người -> toàn cảnh
+  const LEGACY_SHOT = { mid: "close", mcu: "close", cu: "close", mid2: "wide", close2: "wide" };
+  const normShot = (v) => LEGACY_SHOT[v] || v;
+  const hasImg = (k) => !!(S.imgs[k] && S.imgs[k].url);
+  const spkOf = (it) => (String(it.speaker || "A").toUpperCase() === "B" ? "B" : "A");
+  const slotLevel = (k) => (k.startsWith("close") ? "close" : "wide");
+  const slotSingle = (k) => /^close[AB]$/.test(k);                // ảnh chỉ có 1 người
+  function slotFor(it) {
+    const chain = SHOT_CHAIN(spkOf(it))[(it.plan && it.plan.shot) || "wide"] || ["wide"];
+    return { want: chain[0], slot: chain.find(hasImg) || "" };
+  }
+  function planShots() {
+    // v2.2.4: KHÔNG tự chia cỡ cảnh. Cỡ cảnh của mỗi câu lấy đúng từ prompts.json ("shot": "wide" | "close"), hoặc do bạn chọn tay trong danh sách.
+    S.items.forEach((it) => {
+      if (it.shotSel) it.shotSel = normShot(it.shotSel);
+      if (it.kind === "EVIDENCE") { it.plan = { shot: "", why: "Câu dẫn chứng: tạo từ chữ, không dùng ảnh", slot: "", want: "" }; return; }
+      const shot = it.shotSel === "wide" || it.shotSel === "close" ? it.shotSel : "";
+      it.plan = { shot, why: shot ? "cỡ cảnh ghi trong prompts.json / bạn chọn" : "THIẾU cỡ cảnh: prompts.json phải ghi 'shot' là wide hoặc close" };
+      if (shot) { const r = slotFor(it); it.plan.slot = r.slot; it.plan.want = r.want; } else { it.plan.slot = ""; it.plan.want = ""; }
+    });
+  }
+  // v2.0: prompt theo cỡ cảnh (policy.js): khung 1 người -> SINGLE-SPEAKER; khung 2 người -> bỏ SINGLE-SPEAKER, ghi rõ NGƯỜI NÓI / NGƯỜI NGHE / khẩu hình
+  function adaptPrompt(p, slot, it) {
+    return PL.adaptPrompt(p, { slot, spk: spkOf(it || {}), cast: S.cast, side: S.cfg.aSide });
+  }
+  // SHOTS>>
+
+  // ------------------------------------------------------------------ gắn ảnh khung đầu (nhiều cách, có kiểm tra)
+  function dataUrlToFile(url, name) {
+    const [head, b64] = url.split(",");
+    const mime = (head.match(/:(.*?);/) || [])[1] || "image/png";
+    const bin = atob(b64);
+    const u8 = new Uint8Array(bin.length);
+    for (let i = 0; i < bin.length; i++) u8[i] = bin.charCodeAt(i);
+    return new File([u8], name || "frame.png", { type: mime });
+  }
+  const fileInputs = () => [...document.querySelectorAll("input[type=file]")].filter((i) => !isOurs(i));
+  const imgOk = (i) => !i.accept || /image|png|jpe?g|webp|\*/i.test(i.accept);
+  // "thumbnail" nhỏ ở nửa phải = dấu hiệu ảnh đã được gắn
+  const thumbCount = () => [...document.querySelectorAll("img,canvas,[style*='background-image']")]
+    .filter((e) => { if (!visible(e) || isOurs(e) || !onRight(e)) return false; const r = e.getBoundingClientRect(); return r.width <= 260 && r.height <= 260 && r.width >= 24; }).length;
+  const nameShown = () => S.imageName && [...document.querySelectorAll("*")].some((e) => !isOurs(e) && e.children.length === 0 && visible(e) && (e.textContent || "").includes(S.imageName));
+
+  // v1.8.1: khi đã có ảnh trong panel thì nút "Thêm hình ảnh" biến mất (thay bằng "Xoá hình ảnh"),
+  // nên đổi sang ảnh khác (vd. trung cảnh -> cận cảnh) phải xoá ảnh cũ trước.
+  const RM_IMG = /^(xoá|xóa|remove|delete)\s+(hình ảnh|hình|ảnh|image|photo|picture)/i;
+  const removeImgBtn = () => [...document.querySelectorAll("button,[role=button]")].find((e) => visible(e) && !isOurs(e) && onRight(e) && matches(e, [RM_IMG]));
+  async function clearAttachedImage() {
+    let n = 0;
+    for (let k = 0; k < 4; k++) {
+      const b = removeImgBtn();
+      if (!b) { if (n) log("Ảnh: đã xoá ảnh cũ trong panel."); return true; }
+      n++;
+      if (k === 0) click(b); else { const r = await realClick(b); if (!r.ok) log("⚠ Bấm chuột thật (Xoá hình ảnh) không được: " + r.err); }
+      const t0 = Date.now();
+      while (Date.now() - t0 < 1800 && removeImgBtn()) await sleep(250);
+    }
+    return !removeImgBtn();
+  }
+
+  async function attachImage(strict=false) {
+    if (!S.imageDataUrl) throw err("Chưa nạp ảnh khung đầu trong panel (mục Cài đặt).", "IMAGE");
+    const file = dataUrlToFile(S.imageDataUrl, S.imageName);
+    await ensureExpanded();
+    if (!(await clearAttachedImage()) && strict)throw err("Chưa gỡ được ảnh cũ để nối khung.","CHAIN");
+    if (!strict && removeImgBtn()) log("⚠ Chưa xoá được ảnh cũ trong panel, vẫn thử gắn ảnh mới.");
+    await sleep(400);
+    const box = findPromptBox();
+    const base = thumbCount();
+    const seen = new Set(fileInputs());
+    const attached = async (ms) => {
+      const t0 = Date.now();
+      while (Date.now() - t0 < ms) { if (removeImgBtn() || thumbCount() > base || nameShown()) return true; await sleep(400); }
+      if(strict && ms>=6000)throw err("Vids chưa xác nhận ảnh nối khung. Đã dừng trước khi gửi.","CHAIN");
+      return false;
+    };
+    const inject = (inp) => {
+      const dt = new DataTransfer(); dt.items.add(file);
+      inp.files = dt.files;
+      inp.dispatchEvent(new Event("input", { bubbles: true }));
+      inp.dispatchEvent(new Event("change", { bubbles: true }));
+    };
+    const tryInputs = async (label) => {
+      const inp = fileInputs().find((i) => !seen.has(i) && imgOk(i)) || fileInputs().find(imgOk);
+      if (!inp) return false;
+      inject(inp); seen.add(inp);
+      const ok = await attached(6000);
+      log("Ảnh: " + label + (ok ? " ✔ đã thấy ảnh gắn." : " (đã đưa file vào, chưa thấy hiện thumbnail)"));
+      return true;      // đã đưa file vào ô chọn file thật: chấp nhận
+    };
+
+    // lên đạn cho inject.js: mọi lần trang mở hộp thoại chọn file sẽ nhận ảnh của mình
+    S._delivered = false;
+    window.postMessage({ __ps: "arm", url: S.imageDataUrl, name: S.imageName, ms: 40000 }, "*");
+    const disarm = () => window.postMessage({ __ps: "disarm" }, "*");
+    try {
+    // Cách 1: ô chọn file đã có sẵn
+    if (await tryInputs("ô chọn file có sẵn")) return;
+
+    // Cách 2: bấm nút thêm ảnh (và mục "Tải lên" nếu mở menu)
+    const near = (el) => !box || Math.abs(el.getBoundingClientRect().top - box.getBoundingClientRect().top) < 520;
+    await ensureExpanded();
+    const addBtns = [];
+    const SKIP_ICON = /đề xuất|tắt tiếng|thao tác|tạo lại|chèn|kéo dài|chỉnh sửa|tăng độ|cài đặt|mở rộng|thu gọn|xóa|delete|close|đóng|phát|chia sẻ|nhận xét|hoàn tác|làm lại|thu phóng|phóng to|thu nhỏ/i;
+    for (const p of L.addImage) {
+      for (const e of document.querySelectorAll(CLICKABLE + ",[aria-label]")) {
+        if (visible(e) && !isOurs(e) && onRight(e) && near(e) && matches(e, [p]) && !addBtns.includes(e) && !matches(e, L.generate) && e !== box && !(box && (box.contains(e) || e.contains(box))) && !e.matches("textarea,[contenteditable],[role=textbox]")) addBtns.push(e);
+      }
+    }
+    // nút chỉ có biểu tượng (+, ảnh) nằm sát phía trên/bên trái ô prompt (không có nhãn chữ)
+    if (box && panelRect()) {
+      const br0 = box.getBoundingClientRect();
+      const icons = [...document.querySelectorAll("button,[role=button]")].filter((e) => visible(e) && !isOurs(e) && onRight(e) && notSide(e) &&
+        e.getAttribute("role") !== "tab" && !addBtns.includes(e) && !(box.contains(e) || e.contains(box)) && !matches(e, L.generate) &&
+        !(e.innerText || "").trim() && !SKIP_ICON.test(labelOf(e)) && e.getBoundingClientRect().width <= 96 && e.getBoundingClientRect().height <= 96 &&
+        e.getBoundingClientRect().bottom <= br0.bottom + 6 && e.getBoundingClientRect().top >= br0.top - 220);
+      icons.sort((a, b) => Math.abs(a.getBoundingClientRect().top - br0.top) - Math.abs(b.getBoundingClientRect().top - br0.top));
+      addBtns.push(...icons.slice(0, 3));
+    }
+    // 2a) thả file thẳng lên vùng "Thêm hình ảnh"
+    for (const b of addBtns.slice(0, 3)) {
+      let n = b;
+      for (let k = 0; k < 3 && n; k++, n = n.parentElement) {
+        const dt = new DataTransfer(); dt.items.add(file);
+        for (const type of ["dragenter", "dragover", "drop"]) n.dispatchEvent(new DragEvent(type, { bubbles: true, cancelable: true, dataTransfer: dt }));
+        if (await attached(1200)) { log("Ảnh: thả file vào '" + labelOf(b).slice(0, 30) + "' ✔"); return; }
+      }
+    }
+    for (const b of addBtns.slice(0, 4)) {
+      click(b); await sleep(800);
+      if (S._delivered) { await attached(6000); log("Ảnh: bắt hộp thoại chọn file ✔ (sau khi bấm '" + labelOf(b).slice(0, 30) + "')"); return; }
+      if (await tryInputs("sau khi bấm '" + labelOf(b).slice(0, 30) + "'")) return;
+      if (!popupDump() && !find(L.uploadItem, null, { right: false })) {          // bấm giả lập không có tác dụng -> bấm chuột thật
+        const rr = await realClick(b); await sleep(1000);
+        if (!rr.ok) log("⚠ Bấm chuột thật không được: " + rr.err);
+        if (S._delivered) { await attached(6000); log("Ảnh: bắt hộp thoại chọn file ✔ (bấm thật '" + labelOf(b).slice(0, 30) + "')"); return; }
+        if (await tryInputs("sau khi bấm thật '" + labelOf(b).slice(0, 30) + "'")) return;
+      }
+      const up = find(L.uploadItem, null, { right: false });
+      if (up && up !== b) {
+        log("Ảnh: menu có mục '" + labelOf(up).slice(0, 40) + "', bấm vào.");
+        click(up); await sleep(900);
+        if (S._delivered) { await attached(6000); log("Ảnh: bắt hộp thoại chọn file ✔"); return; }
+        if (await tryInputs("mục Tải lên")) return;
+        await realClick(up); await sleep(1000);
+        if (S._delivered) { await attached(6000); log("Ảnh: bắt hộp thoại chọn file ✔ (bấm thật mục Tải lên)"); return; }
+        if (await tryInputs("mục Tải lên (bấm thật)")) return;
+      } else log("Ảnh: bấm '" + labelOf(b).slice(0, 30) + "' nhưng chưa thấy mục tải lên. Menu: " + (popupDump() || "(trống)"));
+      pressKey(document.body, "Escape"); await sleep(300);
+    }
+
+    // Cách 3: kéo-thả file vào vùng panel
+    if (box) {
+      const targets = []; let n = box;
+      for (let k = 0; k < 7 && n; k++, n = n.parentElement) targets.push(n);
+      for (const t of targets) {
+        const dt = new DataTransfer(); dt.items.add(file);
+        for (const type of ["dragenter", "dragover", "drop"]) t.dispatchEvent(new DragEvent(type, { bubbles: true, cancelable: true, dataTransfer: dt }));
+        if (await attached(1200)) { log("Ảnh: gắn bằng kéo-thả ✔"); return; }
+      }
+      // Cách 4: dán ảnh vào ô prompt
+      box.focus();
+      const dt2 = new DataTransfer(); dt2.items.add(file);
+      box.dispatchEvent(new ClipboardEvent("paste", { bubbles: true, cancelable: true, clipboardData: dt2 }));
+      if (await attached(2500)) { log("Ảnh: gắn bằng dán ✔"); return; }
+    }
+    log("Ảnh (chẩn đoán tự động): panel " + (collapseBtn() ? "đã mở rộng" : expandBtn() ? "VẪN THU GỌN" : "không rõ") + "; ảnh cũ " + (removeImgBtn() ? "VẪN CÒN" : "không còn") + "; nút thêm ảnh thấy " + addBtns.length + "; ô file " + fileInputs().length + "; menu: " + (popupDump() || "(trống)"));
+    throw err("Không gắn được ảnh tự động. Hãy bấm 'Chẩn đoán' (copy kết quả gửi lại) hoặc gắn ảnh thủ công rồi bấm Tiếp tục.", "IMAGE");
+    } finally { disarm(); }
+  }
+  window.addEventListener("message", (e) => { if (e.source === window && e.data && e.data.__ps === "delivered") S._delivered = true; });
+
+  // ------------------------------------------------------------------ chỉnh thời lượng clip
+  // Tìm các mốc thời lượng thật có trong panel (nút/tùy chọn "5s", "8 giây"...) hoặc <select>
+  const DURRE = /^\s*(\d{1,2})\s*(s|sec|secs|second|seconds|giây)\s*$/i;
+  function durOptions() {
+    const out = [];
+    for (const e of document.querySelectorAll(CLICKABLE + ",[aria-label],[role=option],[role=radio],[role=menuitemradio]")) {
+      if (!visible(e) || isOurs(e) || !onRight(e) || !notSide(e)) continue;
+      for (const l of labelsOf(e)) { const m = l.match(DURRE); if (m) { out.push({ el: e, v: +m[1] }); break; } }
+    }
+    return out.filter((o, i, a) => a.findIndex((x) => x.el === o.el) === i);
+  }
+  function durSelects() {
+    return [...document.querySelectorAll("select")].filter((e) => !isOurs(e) && visible(e) && onRight(e) &&
+      [...e.options].some((o) => DURRE.test(o.text.trim())));
+  }
+  const nearest = (list, sec) => {
+    const up = list.filter((o) => o.v >= sec).sort((a, b) => a.v - b.v)[0];
+    return up || list.slice().sort((a, b) => Math.abs(a.v - sec) - Math.abs(b.v - sec))[0];
+  };
+  // các nút nằm cùng hàng với các tab chế độ (Tạo | Chỉnh sửa | Tạo ảnh động | Mở rộng | ^), từ phải sang trái
+  function tabRowButtons() {
+    const tab = find(L.modeImage, null, { right: true, raw: true }) || find(L.modeText, null, { right: true, raw: true });
+    const panel = veoPanel();
+    if (!tab || !panel) return [];
+    const r = tab.getBoundingClientRect(), cy = r.top + r.height / 2;
+    return [...panel.querySelectorAll(CLICKABLE + ",[aria-label],[aria-expanded]")]
+      .filter((e) => { if (!visible(e) || isOurs(e) || !onRight(e) || !notSide(e) || e.getAttribute("role") === "tab" || /ảnh\/video|video ai|hình|âm nhạc|lồng tiếng|tài sản|phụ đề|văn bản|mẫu|chuyển cảnh|nền|tạo đoạn|mở rộng|thu gọn|expand|collapse/i.test(labelOf(e))) return false;
+        if (!(e.hasAttribute("aria-expanded") || e.hasAttribute("aria-haspopup") || /cài đặt|setting|thời lượng|duration/i.test(labelOf(e)))) return false;
+        const q = e.getBoundingClientRect(); return Math.abs(q.top + q.height / 2 - cy) < 28 && q.width < 140; })
+      .sort((x, y) => y.getBoundingClientRect().left - x.getBoundingClientRect().left);
+  }
+  async function applyDur(sec) {
+    const sels = durSelects();
+    if (sels.length) {
+      const sl = sels[0], opts = [...sl.options].map((o) => ({ o, v: +(o.text.match(/\d+/) || [0])[0] })).filter((x) => x.v);
+      const pick = nearest(opts.map((x) => ({ el: x.o, v: x.v })), sec);
+      if (pick) { sl.value = pick.el.value; sl.dispatchEvent(new Event("input", { bubbles: true })); sl.dispatchEvent(new Event("change", { bubbles: true })); await sleep(400); return pick.v; }
+    }
+    const opts = durOptions();
+    if (opts.length) {
+      const pick = nearest(opts, sec);
+      const sel = pick.el.getAttribute("aria-checked") === "true" || pick.el.getAttribute("aria-selected") === "true";
+      if (!sel) click(pick.el);
+      await sleep(500);
+      return pick.v;
+    }
+    return 0;
+  }
+
+  // Nút gộp cài đặt dưới ô prompt, vd "Omni • 720p • ▭ • 10s ▾"
+  function durChip() {
+    const byAria = [...document.querySelectorAll("button,[role=button]")].find((e) => visible(e) && !isOurs(e) && /cài đặt tạo video|video (generation )?settings/i.test(e.getAttribute("aria-label") || ""));
+    if (byAria) return byAria;
+    const panel = veoPanel();
+    const c = [...(panel || document).querySelectorAll(CLICKABLE + ",[aria-label],[aria-haspopup],div,span")]
+      .filter((e) => visible(e) && !isOurs(e) && onRight(e) && notSide(e) &&
+        labelsOf(e).some((l) => l.length <= 90 && /(^|[^\d:])\d{1,2}\s*(s|giây|sec)\b/i.test(l) && /[•·]|720p|1080p|480p|omni|veo|fast|quality/i.test(l)));
+    c.sort((a, b) => { const A = a.getBoundingClientRect(), B = b.getBoundingClientRect(); return A.width * A.height - B.width * B.height; });
+    return c[0] || null;
+  }
+  const chipSec = (chip) => { const m = labelOf(chip).match(/(?:^|[^\d:])(\d{1,2})\s*(?:s|giây|sec)\b/i); return m ? +m[1] : 0; };
+
+  // Bấm chuột thật qua chrome.debugger (Input.dispatchMouseEvent) khi bấm giả lập không mở được menu
+  async function realClick(el) {
+    const t = el.closest(CLICKABLE) || el;
+    t.scrollIntoView({ block: "center" }); await sleep(150);
+    const r = t.getBoundingClientRect();
+    return bg({ type: "click", x: Math.round(r.left + r.width / 2), y: Math.round(r.top + r.height / 2) });
+  }
+  const snapVisible = () => new Set([...document.querySelectorAll("*")].filter((e) => visible(e)));
+  function newStuff(before) {
+    return [...document.querySelectorAll("*")].filter((e) => visible(e) && !before.has(e) && e.children.length <= 2 && (e.innerText || "").trim() && (e.innerText || "").length < 50)
+      .map((e) => e.tagName.toLowerCase() + (e.getAttribute("role") ? "[" + e.getAttribute("role") + "]" : "") + ": " + (e.innerText || "").replace(/\s+/g, " ").trim()).slice(0, 40);
+  }
+  async function openChip(chip) {
+    const before = snapVisible();
+    click(chip); await sleep(800);
+    if (chip.getAttribute("aria-expanded") !== "true" && !durOptions().length && !durSlider() && !variantButtons().size) {
+      const r = await realClick(chip); await sleep(900);
+      if (!r.ok) log("⚠ Bấm chuột thật không được: " + r.err);
+    }
+    return before;
+  }
+  function popupDump() {
+    return [...document.querySelectorAll("[role=menu],[role=listbox],[role=dialog],[role=radiogroup],[role=group],[aria-modal=true]")]
+      .filter((e) => visible(e) && !isOurs(e) && onRight(e) && (e.innerText || "").trim().length && (e.innerText || "").length < 400)
+      .map((e) => (e.getAttribute("role") || e.tagName) + ": " + (e.innerText || "").replace(/\s+/g, " ").trim().slice(0, 160)).slice(0, 6).join(" || ");
+  }
+  // ---- Khổ video (ngang/dọc) và độ phân giải: đọc từ nhãn nút "Cài đặt tạo video: Omni, 720p, Khổ ngang, 10 giây"
+  const chipState = () => {
+    const c = durChip(); const a = c ? (c.getAttribute("aria-label") || "").normalize("NFC") : "";
+    return { chip: c, o: /dọc|portrait/i.test(a) ? "portrait" : /ngang|landscape/i.test(a) ? "landscape" : "", r: (a.match(/(\d{3,4})p/i) || [])[1] || "" };
+  };
+  const ORI = { landscape: [/^\s*(khổ )?ngang\b/i, /landscape/i, /16\s*:\s*9/], portrait: [/^\s*(khổ )?dọc\b/i, /portrait/i, /9\s*:\s*16/] };
+  async function pickOption(pats, chip) {
+    const cands = () => [...document.querySelectorAll(CLICKABLE + ",[aria-label],label,span,div")]
+      .filter((e) => visible(e) && !isOurs(e) && onRight(e) && notSide(e) && e !== chip && !(chip && (chip.contains(e) || e.contains(chip))) &&
+        e.getAttribute("role") !== "tab" && e.children.length <= 3 && labelsOf(e).some((l) => l.length <= 40 && pats.some((p) => p.test(l))))
+      .sort((a, b) => { const A = a.getBoundingClientRect(), B = b.getBoundingClientRect(); return A.width * A.height - B.width * B.height; });
+    let el = cands()[0];
+    if (!el && chip && chip.getAttribute("aria-expanded") !== "true") { await openChip(chip); el = cands()[0]; }
+    return el || null;
+  }
+  // Menu cài đặt (đã xác nhận qua chẩn đoán): dropdown "Omni", dropdown "720p" (aria-haspopup=menu), radiogroup "Tỷ lệ khung hình" (Khổ ngang/Khổ dọc),
+  // và <input type=range aria-label="Thời lượng video">.
+  async function setResolution(want) {
+    const wn = String(want).replace(/p$/i, "");
+    const dd = [...document.querySelectorAll("button[aria-haspopup],[role=button][aria-haspopup]")].find((b) => visible(b) && !isOurs(b) && /^\s*\d{3,4}\s*p\s*$/i.test(b.innerText || ""));
+    if (!dd) return false;
+    const before = snapVisible();
+    await realClick(dd); await sleep(800);
+    const re = new RegExp("^\\s*" + wn + "\\s*p?\\b", "i");
+    const opts = [...document.querySelectorAll("*")].filter((e) => visible(e) && !isOurs(e) && e !== dd && !dd.contains(e) && !before.has(e) &&
+      e.children.length <= 3 && (e.innerText || "").length < 40 && re.test(e.innerText || ""))
+      .sort((a, b) => { const A = a.getBoundingClientRect(), B = b.getBoundingClientRect(); return A.width * A.height - B.width * B.height; });
+    if (!opts[0]) { log("⚠ Menu độ phân giải: " + (newStuff(before).join(" | ") || "(trống)")); pressKey(document.body, "Escape"); return false; }
+    await realClick(opts[0]); await sleep(900);
+    return chipState().r === wn;
+  }
+  const durSlider = () => {
+    const all = [...document.querySelectorAll("input[type=range],[role=slider]")].filter((e) => visible(e) && !isOurs(e));
+    const byLabel = all.find((e) => /thời\s*lượng|duration/i.test((e.getAttribute("aria-label") || "").normalize("NFC")));
+    return byLabel || (all.length === 1 ? all[0] : null);
+  };
+  const slNum = (e, a, b, d) => { const v = e.getAttribute(a) != null ? e.getAttribute(a) : e.getAttribute(b); return v != null && v !== "" && isFinite(+v) ? +v : d; };
+  async function setDurSlider(sec) {
+    let sl = durSlider();
+    if (!sl) { const c = durChip(); if (c && c.getAttribute("aria-expanded") !== "true") await openChip(c); sl = durSlider(); }
+    if (!sl) return 0;
+    const min = slNum(sl, "min", "aria-valuemin", 1), max = slNum(sl, "max", "aria-valuemax", 10), step = slNum(sl, "step", "aria-valuestep", 1) || 1;
+    const target = Math.min(max, Math.max(min, Math.round((sec - min) / step) * step + min));
+    const cur = () => { const c = durChip(); return (c && chipSec(c)) || +(sl.value || sl.getAttribute("aria-valuenow")) || 0; };
+    if (cur() !== target) {                          // phím mũi tên thật (qua debugger) để trình soạn thảo ghi nhận giá trị
+      sl.focus();
+      const diff = Math.round((target - cur()) / step);
+      if (diff) { const r = await bg({ type: "keys", key: diff > 0 ? "ArrowRight" : "ArrowLeft", times: Math.abs(diff) }); if (!r.ok) log("⚠ Gửi phím không được: " + r.err); }
+      await sleep(600);
+    }
+    if (cur() !== target && sl.tagName === "INPUT") {   // dự phòng: gán giá trị trực tiếp
+      Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, "value").set.call(sl, String(target));
+      sl.dispatchEvent(new Event("input", { bubbles: true })); sl.dispatchEvent(new Event("change", { bubbles: true }));
+      await sleep(600);
+    }
+    log("Thanh thời lượng (" + min + "–" + max + "s, bước " + step + "): cần " + target + "s, nút cài đặt hiện " + cur() + "s.");
+    return cur();
+  }
+  // One native Vids request per line, independent of the number of concurrent lines.
+  const takeCount = v => Math.max(1, Math.min(4, Number.isFinite(+v) ? Math.floor(+v) : 4));
+  const lineCount = it => takeCount(it.variants ?? S.cfg.takes);
+  function chipVariants(chip) {
+    if (!chip) return 0;
+    const a = labelOf(chip);
+    const m = a.match(/(?:^|[^\da-z])[x×✕]\s*(\d+)(?!\d)/i)
+           || a.match(/(?:^|[^\d])(\d+)\s*(?:[x×✕](?!\s*\d)|biến thể|variants?|variations?|outputs?|videos?\b)/i)
+           || a.match(/(?:biến thể|variants?|variations?|outputs?)\s*:?\s*(\d+)/i);
+    return m ? +m[1] : 0;
+  }
+  function variantButtons() {
+    const controls = [...document.querySelectorAll("button,[role=radio],[role=button],[role=option],[role=tab],label,[role=menuitemradio]")];
+    const entries = [];
+    for (const el of controls) {
+      const m = labelsOf(el).map(s=>s.match(/^(?:[x×✕]\s*([1-4])|([1-4])\s*(?:[x×✕]|biến thể|variants?|variations?|outputs?)|([1-4]))$/i)).find(Boolean);
+      if (m && visible(el)) entries.push([el, +(m[1]||m[2]||m[3])]);
+    }
+    // Other parts of the page can have × buttons too. Only use a local variant group.
+    for (const [el] of entries) {
+      for(let group=el.parentElement; group && group!==document.body;group=group.parentElement) {
+        if ((group.textContent||"").length>850) break;
+        const opts = new Map(entries.filter(([b])=>group.contains(b)).map(([b,n])=>[n,b]));
+        if (!opts.size) continue;
+        const title = (group.getAttribute("aria-label")||"")+" "+(group.innerText||"");
+        if (/số lượng biến thể|biến thể|variations?|variants?|outputs? per prompt|number of (?:videos?|results?)/i.test(title) ||
+            (opts.size===4 && [...opts.values()].every(b=>/^\s*[x×✕]\s*[1-4]\s*$/i.test(b.innerText||"")))) return opts;
+      }
+    }
+    return new Map();
+  }
+  const variantSelected = b => !!b && (b.matches('[aria-checked="true"],[aria-pressed="true"],[aria-selected="true"],[data-state="checked"],[data-state="on"]') || !!b.querySelector('input:checked'));
+  async function chooseVariants(want) {
+    const chip=durChip();
+    const unable=()=>err("Chưa xác nhận được ×"+want+" trong Số lượng biến thể trên Google Vids. Hãy kiểm tra cài đặt video rồi thử lại. Chưa gửi yêu cầu.", "VARIANTS");
+    if (!chip) throw unable();
+    let verified = chipVariants(chip) === want;
+    if (!verified) {
+      let opts = variantButtons();
+      if (!opts.size && chip.getAttribute("aria-expanded")!=="true") {
+        await openChip(chip);
+        opts = variantButtons();
+      }
+      const b=opts.get(want);
+      if (b && !disabled(b)) {
+        if (!variantSelected(b)) { click(b); await sleep(450); }
+        const confirmed=()=>{
+          const n=chipVariants(durChip());
+          return n ? n===want : variantSelected(variantButtons().get(want));
+        };
+        if (!confirmed() && b.isConnected && visible(b)) {
+          await realClick(b); await sleep(550);
+        }
+        verified=confirmed();
+      }
+    }
+    const current=durChip();
+    if (current && (current.getAttribute("aria-expanded")==="true" || variantButtons().size)) {
+      pressKey(document.activeElement||document.body,"Escape"); await sleep(280);
+      const c=durChip();
+      if(c && c.getAttribute("aria-expanded")==="true") {click(c);await sleep(280);}
+    }
+    const final=chipVariants(durChip());
+    if (!verified || (final && final!==want)) throw unable();
+  }
+
+  async function applyFormat(n) {
+    const want = { o: S.cfg.orient || "keep", r: S.cfg.res || "keep" };
+    let st = chipState();
+    if (!st.chip) { log("⚠ Câu " + n + ": không thấy nút cài đặt video (Khổ/độ phân giải)."); return; }
+    const jobs = [];
+    if (want.o !== "keep" && st.o && st.o !== want.o) jobs.push({ name: "khổ " + (want.o === "portrait" ? "dọc" : "ngang"), pats: ORI[want.o], ok: () => chipState().o === want.o });
+    if (want.r !== "keep" && st.r && st.r !== want.r.replace(/p$/i, "")) jobs.push({ name: want.r, custom: () => setResolution(want.r), ok: () => chipState().r === want.r.replace(/p$/i, "") });
+    for (const j of jobs) {
+      if (j.custom) {
+        const c0 = chipState().chip; if (c0 && c0.getAttribute("aria-expanded") !== "true") await openChip(c0);
+        await j.custom();
+        log(j.ok() ? "Câu " + n + ": đã đặt " + j.name + "." : "⚠ Câu " + n + ": chưa đặt được " + j.name + " (nút hiện: " + ((chipState().chip || { getAttribute: () => "?" }).getAttribute("aria-label")) + ").");
+        continue;
+      }
+      const before = snapVisible();
+      let el = await pickOption(j.pats, chipState().chip);
+      if (!el) { log("⚠ Câu " + n + ": không thấy mục '" + j.name + "'. Menu: " + (newStuff(before).join(" | ") || "(trống)")); continue; }
+      click(el); await sleep(700);
+      if (!j.ok()) { await realClick(el); await sleep(800); }
+      if (!j.ok()) {   // menu có thể đóng sau mỗi lần chọn: mở lại rồi thử lần nữa
+        const c = chipState().chip; if (c && c.getAttribute("aria-expanded") !== "true") await openChip(c);
+        const el2 = await pickOption(j.pats, chipState().chip);
+        if (el2) { await realClick(el2); await sleep(800); }
+      }
+      log(j.ok() ? "Câu " + n + ": đã đặt " + j.name + "." : "⚠ Câu " + n + ": chưa đặt được " + j.name + " (nút hiện: " + ((chipState().chip || { getAttribute: () => "?" }).getAttribute("aria-label")) + ").");
+      const c3 = chipState().chip; if (c3 && c3.getAttribute("aria-expanded") === "true") { pressKey(document.body, "Escape"); await sleep(300); }
+    }
+  }
+  async function setDuration(sec) {
+    if (!sec) return 0;
+    const sv = await setDurSlider(sec);
+    if (sv) return sv;
+    let v = await applyDur(sec);
+    if (v) return v;
+    // 0) mở nút cài đặt gộp (Omni • 720p • 10s) rồi chọn mốc trong menu
+    const chip = durChip();
+    if (chip) {
+      const before = await openChip(chip);
+      v = await applyDur(sec);
+      if (v) {
+        await sleep(500);
+        const c2 = durChip();
+        if (c2 && c2.getAttribute("aria-expanded") === "true") { pressKey(document.body, "Escape"); await sleep(300); }
+        const now = c2 ? chipSec(c2) : 0;
+        if (now && now !== v) log("⚠ Đã chọn " + v + "s nhưng nút cài đặt đang hiện " + now + "s.");
+        return v;
+      }
+      log("Menu cài đặt video mở ra: " + (newStuff(before).join(" | ") || popupDump() || "(không đọc được nội dung)"));
+      const cur = chipSec(chip);                         // menu không có mốc dạng "5s": giữ mốc hiện tại nếu có
+      pressKey(document.body, "Escape"); await sleep(300);
+      if (cur) return cur;
+    }
+    // 1) mở các nút cùng hàng với tab (mũi tên ^ ở cuối hàng), thử từng nút
+    for (const b of tabRowButtons().slice(0, 4)) {
+      if (matches(b, L.modeImage) || matches(b, L.modeText) || /chỉnh sửa|edit|mở rộng|extend/i.test(labelOf(b))) continue;
+      click(b); await sleep(800);
+      v = await applyDur(sec);
+      if (v) return v;
+    }
+    // 2) menu thả xuống có nhãn thời lượng
+    const durHint = /(thời lượng|độ dài|duration|length)/i;
+    for (const dd of [...document.querySelectorAll(CLICKABLE + ",[aria-haspopup]")]
+      .filter((e) => visible(e) && !isOurs(e) && onRight(e) && labelsOf(e).some((l) => l.length <= 60 && durHint.test(l))).slice(0, 4)) {
+      click(dd); await sleep(700);
+      v = await applyDur(sec);
+      if (v) return v;
+      pressKey(document.body, "Escape"); await sleep(200);
+    }
+    return 0;
+  }
+
+  // ---- Tự kiểm tra: thử đổi thanh trượt / khổ / độ phân giải bằng từng cách, ghi kết quả, rồi trả lại như cũ
+  async function selfTest() {
+    const rep = { phienBan: (chrome.runtime.getManifest() || {}).version, buoc: [] };
+    const L0 = logs.length;
+    const step = (name, data) => rep.buoc.push({ name, ...data });
+    const chipLabel = () => { const c = durChip(); return c ? (c.getAttribute("aria-label") || "").normalize("NFC") : "(không thấy nút cài đặt)"; };
+    try {
+      await openVeoPanel();
+      await selectMode("image"); await ensureExpanded();
+      const c0 = durChip();
+      if (!c0) { rep.loi = "Không thấy nút Cài đặt tạo video. Hãy mở tab 'Tạo ảnh động' rồi thử lại."; return JSON.stringify(rep, null, 1); }
+      if (c0.getAttribute("aria-expanded") !== "true") await openChip(c0);
+      rep.nutCaiDatBanDau = chipLabel();
+
+      // 1) thanh trượt thời lượng
+      let sl = durSlider();
+      if (!sl) { step("thanh trượt", { ketQua: "KHÔNG TÌM THẤY", ungVien: [...document.querySelectorAll("input,[role=slider]")].filter(visible).slice(0, 8).map((e) => e.outerHTML.slice(0, 250)) }); }
+      else {
+        const info = { tag: sl.tagName, type: sl.type, min: sl.min || sl.getAttribute("aria-valuemin"), max: sl.max || sl.getAttribute("aria-valuemax"), step: sl.step || sl.getAttribute("aria-valuestep"),
+                       value: sl.value || sl.getAttribute("aria-valuenow"), disabled: !!sl.disabled, html: sl.outerHTML.slice(0, 300) };
+        const min = +info.min || 1, max = +info.max || 10, st = +info.step || 1;
+        const orig = chipSec(durChip());
+        const target = orig <= min + st ? Math.min(max, min + 2 * st) : Math.max(min, orig - 2 * st);
+        const read = () => ({ nut: chipSec(durChip()), thanh: +(sl.value || sl.getAttribute("aria-valuenow")) || 0 });
+        step("thanh trượt: thông tin", info);
+        step("thanh trượt: giá trị ban đầu / mục tiêu", { banDau: read(), mucTieu: target });
+        // cách A: phím mũi tên thật
+        sl.focus();
+        const diff = Math.round((target - read().nut) / st);
+        const rk = await bg({ type: "keys", key: diff > 0 ? "ArrowRight" : "ArrowLeft", times: Math.abs(diff) });
+        await sleep(700);
+        const a = read(); step("cách A (phím mũi tên thật)", { guiPhim: rk, ketQua: a, DAT: a.nut === target });
+        let worked = a.nut === target ? "A" : "";
+        if (!worked) {   // cách B: gán giá trị + sự kiện
+          Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, "value").set.call(sl, String(target));
+          sl.dispatchEvent(new Event("input", { bubbles: true })); sl.dispatchEvent(new Event("change", { bubbles: true }));
+          await sleep(700);
+          const b = read(); step("cách B (gán giá trị trực tiếp)", { ketQua: b, DAT: b.nut === target });
+          if (b.nut === target) worked = "B";
+        }
+        if (!worked) {   // cách C: bấm chuột thật lên thanh theo tỉ lệ
+          const r = sl.getBoundingClientRect(), frac = (target - min) / Math.max(1, max - min);
+          const rc = await bg({ type: "click", x: Math.round(r.left + 8 + (r.width - 16) * frac), y: Math.round(r.top + r.height / 2) });
+          await sleep(700);
+          const c = read(); step("cách C (bấm chuột thật lên thanh)", { guiClick: rc, rect: { x: Math.round(r.left), y: Math.round(r.top), w: Math.round(r.width), h: Math.round(r.height) }, ketQua: c, DAT: c.nut === target });
+          if (c.nut === target) worked = "C";
+        }
+        rep.camThoiLuongDungCach = worked || "KHÔNG CÁCH NÀO ĐƯỢC";
+        // trả lại giá trị cũ
+        if (worked === "A") { sl.focus(); const d = Math.round((orig - read().nut) / st); if (d) await bg({ type: "keys", key: d > 0 ? "ArrowRight" : "ArrowLeft", times: Math.abs(d) }); }
+        else if (worked === "B") { Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, "value").set.call(sl, String(orig)); sl.dispatchEvent(new Event("input", { bubbles: true })); sl.dispatchEvent(new Event("change", { bubbles: true })); }
+        await sleep(600);
+        step("đã trả thời lượng về", { nut: read().nut, banDau: orig });
+      }
+
+      // 2) khổ video và độ phân giải: đổi sang giá trị khác rồi trả lại
+      const keepCfg = { o: S.cfg.orient, r: S.cfg.res };
+      const st0 = chipState();
+      try {
+        S.cfg.orient = st0.o === "portrait" ? "landscape" : "portrait"; S.cfg.res = st0.r === "1080" ? "720p" : "1080p";
+        await applyFormat(0);
+        const st1 = chipState();
+        step("đổi khổ + độ phân giải", { truoc: { khoVideo: st0.o, phanGiai: st0.r }, sau: { khoVideo: st1.o, phanGiai: st1.r }, DATKho: st1.o === S.cfg.orient, DATPhanGiai: st1.r === S.cfg.res.replace(/p$/i, "") });
+        S.cfg.orient = st0.o || keepCfg.o; S.cfg.res = (st0.r ? st0.r + "p" : keepCfg.r);
+        await applyFormat(0);
+        const st2 = chipState(); step("đã trả khổ + độ phân giải về", { khoVideo: st2.o, phanGiai: st2.r });
+      } finally { S.cfg.orient = keepCfg.o; S.cfg.res = keepCfg.r; persist(); }
+      rep.nutCaiDatCuoi = chipLabel();
+    } catch (e) { rep.loi = e.message; }
+    rep.nhatKy = logs.slice(L0).map((x) => x.m);
+    log("Đã tự kiểm tra cài đặt (xem kết quả trong ô chẩn đoán).");
+    return JSON.stringify(rep, null, 1);
+  }
+
+  // Chẩn đoán riêng cho thời lượng: mở thử phần cài đặt rồi liệt kê mọi nút bên phải
+  async function diagDuration() {
+    await ensureExpanded();
+    const before = durOptions().map((o) => o.v);
+    let opened = [];
+    const chip = durChip();
+    let snap = null;
+    if (chip && !before.length) { opened.push("chip: " + labelOf(chip)); snap = await openChip(chip); opened.push("aria-expanded sau khi bấm: " + chip.getAttribute("aria-expanded")); }
+    if (!before.length && !durOptions().length) for (const b of tabRowButtons().slice(0, 4)) {
+      if (matches(b, L.modeImage) || matches(b, L.modeText)) continue;
+      opened.push(labelOf(b) || b.tagName); click(b); await sleep(900);
+      if (durOptions().length) break;
+    }
+    const all = [...document.querySelectorAll("*")].filter((e) => visible(e) && !isOurs(e) && onRight(e) && e.getBoundingClientRect().top > innerHeight * 0.3 &&
+      (e.matches(CLICKABLE + ",select,[aria-label],[aria-haspopup],[aria-expanded]") || (e.children.length === 0 && /\d/.test(e.textContent || "") && (e.textContent || "").length < 25)))
+      .map((e) => ({ tag: e.tagName.toLowerCase(), role: e.getAttribute("role"), t: labelOf(e).slice(0, 50), aria: e.getAttribute("aria-label"), exp: e.getAttribute("aria-expanded"),
+                     y: Math.round(e.getBoundingClientRect().top), x: Math.round(e.getBoundingClientRect().left) })).slice(0, 150);
+    const _sl = durSlider();
+    const sliderInfo = _sl ? { tag: _sl.tagName, min: _sl.min || _sl.getAttribute("aria-valuemin"), max: _sl.max || _sl.getAttribute("aria-valuemax"), step: _sl.step || _sl.getAttribute("aria-valuestep"), value: _sl.value || _sl.getAttribute("aria-valuenow"), chip: (durChip() || { getAttribute: () => "" }).getAttribute("aria-label") } : null;
+    const out = { thanhThoiLuong: sliderInfo, phanTuMoiXuatHien: snap ? newStuff(snap) : [], menuSauKhiMo: popupDump(), moThu: opened, mocThoiLuongTruoc: before, mocThoiLuongSau: durOptions().map((o) => o.v), selects: durSelects().length, items: all };
+    log("Chẩn đoán thời lượng: thấy mốc " + (out.mocThoiLuongSau.join(", ") || "không có") + ".");
+    return JSON.stringify(out, null, 1);
+  }
+
+  // ------------------------------------------------------------------ nhận clip mới & tải về
+  const srcOf = (v) => v.currentSrc || v.src || "";
+  const videoSet = () => new Set([...document.querySelectorAll("video")].filter((v) => !isOurs(v)).map(srcOf));
+  const cardCount = () => [...document.querySelectorAll("*")].filter((e) => !isOurs(e) && e.children.length === 0 && visible(e) &&
+    /^\d{3,4}p\s*[·•.]\s*\d+:\d{2}$/.test((e.textContent || "").trim())).length;
+
+  function anchorDownload(blob, name) {
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = name;
+    document.body.appendChild(a);
+    a.click();
+    setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 15000);
+  }
+
+  async function recordVideo(video, name) {
+    const stream = video.captureStream ? video.captureStream() : null;
+    if (!stream || typeof MediaRecorder === "undefined") throw err("Không ghi được clip (trình duyệt không hỗ trợ).", "SAVE");
+    const mime = ["video/webm;codecs=vp9,opus", "video/webm;codecs=vp8,opus", "video/webm"].find((m) => MediaRecorder.isTypeSupported(m));
+    const rec = new MediaRecorder(stream, { mimeType: mime, videoBitsPerSecond: 8e6 });
+    const chunks = [];
+    rec.ondataavailable = (e) => e.data && e.data.size && chunks.push(e.data);
+    const stopped = new Promise((r) => (rec.onstop = r));
+    video.loop = false; video.muted = true; video.currentTime = 0;
+    const ended = new Promise((r) => (video.onended = r));
+    await video.play();
+    rec.start(500);
+    await Promise.race([ended, sleep(((video.duration || 8) + 6) * 1000)]);
+    rec.stop();
+    await stopped;
+    return new Blob(chunks, { type: "video/webm" });
+  }
+
+  const bg = (msg) => new Promise((res) => { try { chrome.runtime.sendMessage(msg, (r) => res(r || { ok: false, err: (chrome.runtime.lastError || {}).message || "không có phản hồi" })); } catch (e) { res({ ok: false, err: e.message }); } });
+
+  // Lấy dữ liệu clip về bộ nhớ (chưa lưu ra đĩa) để còn rà soát trước khi tải.
+  async function fetchClip(video) {
+    const src = srcOf(video);
+    try {
+      const r = await fetch(src, { credentials: "include" });
+      if (!r.ok) throw new Error("http " + r.status);
+      const b = await r.blob();
+      if (b.size < 20000) throw new Error("file quá nhỏ");
+      return { how: "fetch", blob: b, ext: "mp4", src };
+    } catch (_) { /* thử cách khác */ }
+    if (/^https?:/.test(src)) {                  // v2.0: tab không fetch được -> service worker tải hộ rồi trả dữ liệu về để VẪN rà soát được
+      const g = await bg({ type: "grab", url: src });
+      if (g.ok) {
+        try { const blob = await readChunks(g.key); bg({ type: "tmp:drop", key: g.key }); return { how: "bg-fetch", blob, ext: "mp4", src }; }
+        catch (e) { log("⚠ Không đọc lại được clip tải hộ: " + e.message); }
+      } else log("⚠ Service worker không tải hộ được clip: " + g.err);
+      return { how: "bg", blob: null, ext: "mp4", src };
+    }
+    const blob = await recordVideo(video);
+    return { how: "record", blob, ext: "webm", src };
+  }
+
+  // Ghi clip ra đĩa và CHỈ trả về khi Chrome báo file đã nằm trên đĩa.
+  // v2.3.21: danh sách clip đã chọn cho bước hậu kỳ: bản nào, prompt thật đã gửi, biến thể, nối khung từ câu nào
+  async function writeManifest() {
+    const lines = S.items.map((x) => {
+      const v = (x.versions || []).find((q) => q.id === x.pickedVid) || null;
+      return { n: x.n, entry: x.entry || "", scene_id: x.scene_id || "", kind: x.kind, speaker: x.speaker || "", shot: x.kind === "EVIDENCE" ? "" : (x.shotSel || (x.plan && x.plan.shot) || ""),
+        status: x.status || "pending", file: x.file ? String(x.file).split(/[\\/]/).pop() : "", version: x.pickedVid || "", attempt: v ? v.a : 0,
+        takes: (x.versions || []).length, variant: v ? v.vn || 0 : 0, chain_from: v ? v.ch || 0 : 0, slot: v ? v.slot : "", seconds: v ? v.sec : (x.secUsed || x.seconds || 0),
+        prompt_sent: v ? v.p || "" : "", text: x.text };
+    });
+    const man = { ver: "2.3.21", proj: S.proj, episode: S.cfg.episode || "", at: new Date().toISOString(), cfg: { orient: S.cfg.orient, res: S.cfg.res, takes: S.cfg.takes, chain: S.cfg.chain }, lines };
+    const r = await bg({ type: "note", base: "_manifest", overwrite: true, text: JSON.stringify(man, null, 1) });
+    if (!r.ok) throw new Error(r.err);
+    return { have: lines.filter((l) => l.file).length, total: lines.length };
+  }
+  async function commitClip(got, n) {
+    const base = "line_" + String(n).padStart(3, "0");
+    const since = new Date(Date.now() - 1500).toISOString();
+    let how = got.how;
+    if (got.blob) anchorDownload(got.blob, "PodcastStudio_" + base + "." + got.ext);
+    else { const res = await bg({ type: "dl", url: got.src, base }); if (!res.ok) throw err("Không tải được clip: " + res.err, "SAVE"); }
+    const v = await bg({ type: "verify", base, since, timeoutMs: how === "record" ? 120000 : 90000 });
+    if (!v.ok) throw err("Chưa xác nhận được file đã tải về: " + v.err, "SAVE");
+    S.savedSrc[got.src] = n;
+    return { how, path: v.path, size: v.size };
+  }
+
+  async function saveVideo(video, n) { return commitClip(await fetchClip(video), n); }
+
+  // ---- v2.0: KHO LƯU TRỮ TẠM (background + IndexedDB của extension). Truyền theo mảnh 2 MB base64.
+  const CHUNK = 2 * 1024 * 1024;
+  const blobToB64 = (b) => new Promise((res, rej) => { const r = new FileReader(); r.onload = () => res(String(r.result).split(",")[1] || ""); r.onerror = () => rej(r.error); r.readAsDataURL(b); });
+  async function vaultPut(blob, meta) {
+    const count = Math.max(1, Math.ceil(blob.size / CHUNK));
+    let r = await bg({ type: "vault:begin", id: meta.id, meta, mime: blob.type || "video/mp4" });
+    if (!r.ok) throw new Error(r.err);
+    for (let i = 0; i < count; i++) {
+      r = await bg({ type: "vault:chunk", id: meta.id, i, b64: await blobToB64(blob.slice(i * CHUNK, (i + 1) * CHUNK)) });
+      if (!r.ok) throw new Error(r.err);
+    }
+    r = await bg({ type: "vault:end", id: meta.id, count });
+    if (!r.ok) throw new Error(r.err);
+    return r;
+  }
+  const vaultPatch = (id, patch) => bg({ type: "vault:patch", id, patch });
+  async function readChunks(id) {              // đọc lại clip (trong kho hoặc tạm) thành Blob trong trang
+    const parts = []; let count = 1, mime = "video/mp4";
+    for (let i = 0; i < count; i++) {
+      const r = await bg({ type: "vault:read", id, i });
+      if (!r.ok) throw new Error(r.err);
+      count = r.count; mime = r.mime || mime;
+      const bin = atob(r.b64), u8 = new Uint8Array(bin.length); for (let k = 0; k < bin.length; k++) u8[k] = bin.charCodeAt(k);
+      parts.push(u8);
+    }
+    return new Blob(parts, { type: mime });
+  }
+  // tạo bản ghi phiên bản + lưu clip vào kho NGAY khi lấy được (trước cả khi rà soát) để không bao giờ mất bản nào
+  async function archive(it, got, extra) {
+    { const P0 = it._parent || it; P0.attempt = (P0.attempt || 0) + 1; it.attempt = P0.attempt; }
+    const ts = Date.now(), id = (S.proj || "p") + "_" + String(it.n).padStart(3, "0") + "_" + it.attempt + "_" + ts.toString(36);
+    const st = (it.strategy && it.strategy.id) || "base";
+    const v = { id, a: it.attempt, ts, st, shot: it.sentShot || (it.plan && it.plan.shot) || "", slot: it.sentSlot || it.imgSlot || "", saved: false, disk: false, g: "qc", s: null, c: [],
+      p: it.sent || "", vn: it.varN || 0, ch: it.chainFrom || 0, sec: it.secUsed || it.seconds || 0 };   // v2.3.21: prompt thật đã gửi, biến thể, nối khung (cho manifest)
+    (it.versions = it.versions || []).push(v);
+    if (got && got.blob) {
+      const meta = Object.assign({ id, proj: S.proj, n: it.n, attempt: it.attempt, ts, prompt: it.sent || "", hint: it.hint || "", strategy: st, shot: v.shot, slot: v.slot,
+        sec: it.secUsed || it.seconds || 0, src: (got.src || "").slice(0, 300), how: got.how, grade: "qc" }, extra || {});
+      try { await vaultPut(got.blob, meta); v.saved = true; log("Câu " + it.n + ": đã lưu bản #" + it.attempt + " vào kho tạm (" + Math.round(got.blob.size / 1024) + " KB)."); }
+      catch (e) { log("⚠ Câu " + it.n + ": không lưu được vào kho tạm (" + e.message + ")."); }
+    } else log("⚠ Câu " + it.n + ": bản #" + it.attempt + " không lấy được dữ liệu clip nên không lưu vào kho / không rà soát được.");
+    persist(); render();
+    return v;
+  }
+  function gradeVersion(it, v, rep, compare=false) {
+    const g = compare ? PL.grade(rep,{...S.cfg,qcVideo:true}) : S.cfg.qc === false ? "unverified" : PL.grade(rep, S.cfg);
+    v.g = g; v.s = rep ? rep.score : null; v.c = rep ? PL.codes(rep) : ["noqc"];
+    if (v.saved) vaultPatch(v.id, { grade: g, score: v.s, codes: v.c, verdict: rep && rep.verdict, issues: rep ? rep.issues.filter((i) => i.lvl !== "info").map((i) => ({ l: i.lvl, id: i.id, m: i.m })) : [],
+      checks: rep ? rep.checks : [], M: rep ? rep.M : {}, notes: rep ? rep.notes : [] });
+    return g;
+  }
+
+  // ---- RÀ SOÁT CHẤT LƯỢNG trước khi tải
+  async function runQC(it, blob, frameRef) {
+    if (!window.__psQC) throw new Error("chưa nạp qc.js");
+    // câu Dẫn chứng = cảnh thực tế + giọng đọc: không có người nói/ảnh khung đầu nên chỉ rà soát tiếng
+    // ảnh gốc để so khớp = đúng ảnh khung đầu của cỡ cảnh câu này; khung 1 người thì không xét "đúng người nói" theo nửa trái/phải
+    const sl = it.imgSlot || (it.plan && it.plan.slot) || "wide", ref = (S.imgs[sl] && S.imgs[sl].url) || (S.imgs.wide && S.imgs.wide.url) || S.imageDataUrl;
+    const ctx = { gender: genderOf(it), text: it.text, words: it.words || 0, speaker: slotSingle(sl) || it.kind === "EVIDENCE" ? "" : spkOf(it), side: S.cfg.aSide, refUrl: frameRef||ref,
+      video: (!!frameRef || S.cfg.qcVideo !== false) && it.kind !== "EVIDENCE", seconds: +(it.secUsed || it.seconds) || 0, single: slotSingle(sl) && it.kind !== "EVIDENCE" };
+    return window.__psQC.analyzeBlob(blob, ctx, (m) => log("Câu " + it.n + ": " + m));
+  }
+  const qcMinScore = () => Math.max(0, Math.min(100, +S.cfg.qcMin || 0));
+  // v1.8: clip chỉ đạt khi KHÔNG có lỗi nặng và điểm >= ngưỡng (mặc định 95/100)
+  // Giới tính người nói theo CHÍNH PROMPT của câu: "(FEMALE voice)", "the female speaker", "male voice"... ("" = prompt không nói rõ -> không kiểm tra)
+  function genderOf(it) { return PL.genderOf(it.prompt) || (it.kind !== "EVIDENCE" && S.cast[spkOf(it)]) || ""; }
+  const qcBad = (r) => !PL.isApproved(PL.grade(r, S.cfg));
+  const qcBrief = (r) => ({ v: r.verdict, s: r.score, a: r.attempts || 1, ms: r.ms, notes: r.notes || [], g: PL.grade(r, S.cfg), codes: PL.codes(r),
+    issues: r.issues.filter((i) => i.lvl !== "info").map((i) => ({ l: i.lvl, m: i.m })), M: r.M, checks: r.checks || [] });
+  function qcLog(it, r) {
+    const g = PL.grade(r, S.cfg), cs = PL.codes(r);
+    log((g === "pass" ? "✔" : g === "cond" ? "⚠" : "✖") + " Câu " + it.n + " kiểm duyệt: " + r.score + "/100 → " + PL.GRADE_TEXT[g] + (cs.length ? " [" + cs.join(", ") + "]" : "") + " (" + r.fails + " lỗi nặng, " + r.warns + " lưu ý, " + Math.round(r.ms / 100) / 10 + "s)");
+    r.issues.filter((i) => i.lvl !== "info").forEach((i) => log("   " + (i.lvl === "fail" ? "✖ " : "⚠ ") + i.m));
+    if ((r.checks || []).length) log("   Đối chiếu prompt ↔ clip: " + r.checks.map((c) => (c.ok === true ? "✔ " : c.ok === false ? "✖ " : "? ") + c.k + (c.d ? " (" + c.d + ")" : "")).join(" · "));
+    (r.notes || []).forEach((n) => log("   ℹ " + n));
+  }
+
+  // ------------------------------------------------------------------ xử lý một câu
+  function busyNodes(){
+    return [...document.querySelectorAll("[role=progressbar],[aria-busy=true],[aria-live],[role=status]")].filter(e=>
+      visible(e)&&!isOurs(e)&&onRight(e)&&(e.matches("[role=progressbar],[aria-busy=true]")||L.busy.test(e.innerText||"")));
+  }
+  async function startedEvidence(box, gen, baseCards, alreadyBusy) {
+    const t0 = Date.now();
+    while (Date.now() - t0 < 25000) {
+      stopCheck();
+      if (boxText(box).trim().length < 15) return true;                           // ô prompt đã được làm trống
+      if (gen && (!document.contains(gen) || disabled(gen))) return true;          // nút Tạo chuyển sang vô hiệu
+      if (cardCount() > baseCards) return true;                                    // xuất hiện thẻ clip mới
+      if(busyNodes().some(el=>!alreadyBusy.has(el)))return true;
+      await sleep(500);
+    }
+    return false;
+  }
+
+
+  // ------------------------------------------------------------------ v2.3.17: NỐI KHUNG — cảnh sau lấy FRAME CUỐI của cảnh trước làm ảnh khung đầu
+  // chain: "off" (luôn dùng ảnh tham chiếu) | "same" (frame cuối của clip đã chọn gần nhất CÙNG ô ảnh: cùng cỡ cảnh + cùng người) | "prev" (frame cuối của câu liền trước, nếu là cảnh người)
+  // Cảnh nào chưa có nguồn nối (cảnh đầu tiên, hoặc chưa từng có cảnh cùng loại trước đó) thì dùng ảnh tham chiếu như cũ.
+  S.chainCache = {};
+  function chainSource(it) {
+    const P = it._parent || it, mode = S.cfg.chain || "prev";
+    if (mode === "off" || P.kind === "EVIDENCE") return null;
+    const idx = S.items.indexOf(P); if (idx <= 0) return null;
+    if (mode === "prev") {
+      for(let k=idx-1;k>=0;k--){
+        const c=S.items[k];
+        if(c.kind!=="EVIDENCE" && c.status!=="skipped")return c;
+      }
+      return null;
+    }
+    const slot = P.plan && P.plan.slot; if (!slot) return null;
+    for (let k = idx - 1; k >= 0; k--) { const c = S.items[k]; if (c.status!=="skipped" && c.kind !== "EVIDENCE" && c.plan && c.plan.slot === slot) return c; }
+    return null;
+  }
+  // true = phải chờ vì cảnh nguồn chưa được chọn xong (đang tạo / chờ bạn chọn bản)
+  function chainBlocked(it) {
+    const src = chainSource(it); if (!src) return false;
+    if (src.status === "skipped" || src.status === "fail" || src.status === "error") return false;   // nguồn bỏ/lỗi: dùng ảnh tham chiếu
+    return !(src.status === "done");
+  }
+  // Correct only the temporary continuation image. Locate the translucent
+  // four-point overlay by matching its outline against the local background.
+  function cleanJoinCorner(canvas){
+    const W=canvas.width,H=canvas.height;
+    if(W<H || H<240)return 0;
+    const g=canvas.getContext("2d"), x0=Math.floor(W*.79), y0=Math.floor(H*.67);
+    const im=g.getImageData(x0,y0,W-x0,H-y0),w=im.width,h=im.height,p=im.data;
+    const gray=new Float32Array(w*h);
+    function refresh(){
+      for(let i=0;i<gray.length;i++)gray[i]=(p[i*4]+2*p[i*4+1]+p[i*4+2])/4;
+    }
+    const patterns=[.68,.82,1].map(power=>{
+      const border=[];
+      for(let i=0;i<32;i++){
+        const a=(i+.5)*Math.PI/16,dx=Math.cos(a),dy=Math.sin(a);
+        const r=Math.pow(Math.abs(dx)**power+Math.abs(dy)**power,-1/power);
+        border.push([dx,dy,r]);
+      }
+      return {power,border};
+    });
+    const found=[];
+    function match(x,y,r,shape,fine){
+      if(x<r*1.22||y<r*1.22||x+r*1.22>=w-1||y+r*1.22>=h-1)return null;
+      const d=fine ? Math.max(.85,r*.035) : Math.max(1.4,r*.12);
+      let score=0,hits=0,mask=0;
+      for(let i=0;i<32;i++){
+        const [dx,dy,k]=shape.border[i];
+        const inner=gray[Math.round(y+dy*(r*k-d))*w+Math.round(x+dx*(r*k-d))];
+        const outer=gray[Math.round(y+dy*(r*k+d))*w+Math.round(x+dx*(r*k+d))];
+        const delta=inner-outer;
+        if(delta>9){hits++;mask|=1<<(i>>3);}
+        score+=Math.min(60,Math.max(-40,delta));
+        if(i===15 && hits<7)return null;
+      }
+      if(hits<23||mask!==15||score<32*12)return null;
+      return {x,y,r,shape,score:score+hits*20};
+    }
+    const step=Math.max(1,Math.round(H/280));
+    for(let pass=0;pass<2;pass++){
+      refresh();
+      let best=null;
+      function consider(x,y,r,shape,fine=false){
+        if(found.some(b=>Math.hypot(x-b.x,y-b.y)<Math.max(r,b.r)*.92))return;
+        const m=match(x,y,r,shape,fine);
+        if(m&&(!best||m.score>best.score))best=m;
+      }
+      for(let y=Math.floor(H*.775)-y0;y<H*.935-y0;y+=step)
+        for(let x=Math.floor(W*.865)-x0;x<W*.965-x0;x+=step)
+          for(let r=H*.028;r<=H*.056;r+=step)
+            for(const shape of patterns)consider(x,y,r,shape);
+      if(!best)break;
+      const seed=best; best=null;
+      for(let y=seed.y-step;y<=seed.y+step;y++)
+        for(let x=seed.x-step;x<=seed.x+step;x++)
+          for(let r=seed.r-step;r<=seed.r+step;r++)
+            for(const shape of patterns)consider(x,y,r,shape,true);
+      if(!best)best=seed;
+      const {x,y,r,shape}=best,alpha=[];
+      for(const [dx,dy,k] of shape.border){
+        const d=Math.max(2,r*.17);
+        const inside=gray[Math.round(y+dy*(r*k-d))*w+Math.round(x+dx*(r*k-d))];
+        const outside=gray[Math.round(y+dy*(r*k+d))*w+Math.round(x+dx*(r*k+d))];
+        if(outside<227)alpha.push((inside-outside)/(255-outside));
+      }
+      alpha.sort((a,b)=>a-b);
+      const opacity=alpha[Math.floor(alpha.length/2)];
+      if(alpha.length<16||opacity<.065||opacity>.67)break;
+      const power=shape.power;
+      for(let j=-Math.ceil(r);j<=r+1;j++)
+        for(let i=-Math.ceil(r);i<=r+1;i++){
+          const dist=(Math.abs(i)**power+Math.abs(j)**power)**(1/power);
+          const a=opacity*Math.max(0,Math.min(1,.5+(r-dist)/Math.max(1.6,r*.065)));
+          if(!a)continue;
+          const off=4*((y+j)*w+x+i);
+          for(let k=0;k<3;k++)p[off+k]=(p[off+k]-255*a)/(1-a);
+        }
+      found.push(best);
+    }
+    if(found.length)g.putImageData(im,x0,y0);
+    return found.length;
+  }
+  async function lastFrameOf(blob,clean=false) {
+    const url = URL.createObjectURL(blob), v = document.createElement("video");
+    v.muted = true; v.preload = "auto"; v.playsInline = true; v.src = url;
+    const wait = (ev, ms, what) => new Promise((res, rej) => { const t = setTimeout(() => rej(new Error("hết thời gian " + what)), ms); v.addEventListener(ev, () => { clearTimeout(t); res(); }, { once: true }); v.addEventListener("error", () => { clearTimeout(t); rej(new Error("không mở được clip (" + what + ")")); }, { once: true }); });
+    try {
+      await wait("loadedmetadata", 20000, "mở clip");
+      if (!isFinite(v.duration)) { v.currentTime = 1e9; await sleep(500); }      // webm ghi bằng MediaRecorder chưa có độ dài
+      const d = v.duration; if (!isFinite(d) || d <= 0) throw new Error("clip không có độ dài");
+      const c = document.createElement("canvas"); let dataUrl = "", tried = [];
+      for (const back of [0.001, 0.05, 0.12, 0.25, 0.5]) {           // lùi dần nếu frame cuối đen / chưa giải mã
+        const t = Math.max(0, d - back), sk = wait("seeked", 8000, "tua tới frame cuối"); v.currentTime = t; await sk; await sleep(150);
+        c.width = v.videoWidth; c.height = v.videoHeight; const g = c.getContext("2d"); g.drawImage(v, 0, 0, c.width, c.height);
+        const px = g.getImageData(0, 0, c.width, c.height).data; let sum = 0, n = 0; for (let i = 0; i < px.length; i += 4 * 97) { sum += px[i] + px[i + 1] + px[i + 2]; n += 3; }
+        tried.push(t.toFixed(2)+"s:"+Math.round(sum/n));
+        if(sum/n>12){
+          const corrected=clean?cleanJoinCorner(c):0;
+          return {url:c.toDataURL("image/png"),t,w:c.width,h:c.height,corrected};
+        }
+      }
+      throw new Error("frame cuối đen (" + tried.join(", ") + ")");
+    } finally { URL.revokeObjectURL(url); }
+  }
+  async function chainFrame(it) {
+    const src = chainSource(it); if (!src) return null;
+    const id=src.pickedVid;
+    if(src.status!=="done" || !id)throw err("Cần chọn bản đã lưu trong kho cho câu "+src.n+" để nối khung.","CHAIN");
+    const clean=S.cfg.cleanCorner!==false, key=id+"-"+clean;
+    let f = S.chainCache[key];
+    if (!f) {
+      const blob = await readChunks(id);
+      f = await lastFrameOf(blob,clean); S.chainCache[key] = f;
+      const ks = Object.keys(S.chainCache); if (ks.length > 8) delete S.chainCache[ks[0]];
+    }
+    if(clean)log("Nối khung câu "+it.n+" · "+(f.corrected?"Đã giảm "+f.corrected+" dấu lấp lánh trên ảnh nối.":"Không nhận diện được dấu lấp lánh, giữ nguyên ảnh nối."));
+    return {src,f,id};
+
+  }
+
+  // A comparison belongs to one generation only. Never mix earlier retries.
+  const frameRefs=new WeakMap();
+  function rankCandidates(rows){
+    return rows.filter(x=>x.rep?.audioOk && x.rep.videoOk && !x.rep.fails &&
+      PL.isApproved(x.grade) && !x.rep.issues.some(i=>i.id==="end_black"&&i.lvl!=="info"))
+      .sort((a,b)=>a.rep.warns-b.rep.warns || b.rep.score-a.rep.score ||
+        (a.rep.M.headRef??Infinity)-(b.rep.M.headRef??Infinity) ||
+        (a.rep.M.tailRef??Infinity)-(b.rep.M.tailRef??Infinity) || a.v.a-b.v.a);
+  }
+  async function selectForChain(it){
+    const ids=it.cands||[], batch=ids.map(id=>it.versions.find(v=>v.id===id&&v.saved));
+    const info=it.takeInfo;
+    if(!info||info.total<2||info.done!==info.total||batch.length!==info.total||
+      new Set(ids).size!==ids.length||batch.some(v=>!v)){
+      it.compareNote="Chưa đủ bản để so sánh. Hãy chọn thủ công.";return;
+    }
+    const rows=[];
+    S.comparing=it; S.i=S.items.indexOf(it);
+    try{
+      let ref=frameRefs.get(it);
+      if(!ref&&it.chainFrom){
+        const source=S.items.find(x=>x.n===it.chainFrom);
+        if(!it.sourceVid||source?.pickedVid!==it.sourceVid)throw Error("Không xác định được khung nguồn ban đầu.");
+        ref=(await lastFrameOf(await readChunks(it.sourceVid),it.cleanUsed===true)).url;
+      }
+      if(!ref&&it.sentSlot)ref=S.imgs[it.sentSlot]?.url;
+      if(!ref)throw Error("Thiếu ảnh khung đầu để đối chiếu.");
+      for(const [j,v] of batch.entries()){
+        stopCheck();
+        it.compareNote="Đang so sánh bản "+(j+1)+"/"+batch.length;
+        render();
+        try{
+          const rep=await runQC(it,await readChunks(v.id),ref);
+          if(!rep.audioOk||!rep.videoOk||!Number.isFinite(rep.M.headRef)){
+            gradeVersion(it,v,null);
+            v.warnings=v.fails=null;
+            log("Câu "+it.n+" · Bản "+(j+1)+" thiếu dữ liệu chấm hình hoặc tiếng.");
+            continue;
+          }
+          const grade=gradeVersion(it,v,rep,true);
+          v.warnings=rep.warns; v.fails=rep.fails;
+          rows.push({v,rep,grade,index:j+1});
+          log("Câu "+it.n+" · Bản "+(j+1)+" · "+rep.score+"/100 · "+rep.fails+" lỗi nặng · "+rep.warns+" cảnh báo.");
+        }catch(e){log("Không chấm được bản "+(j+1)+": "+e.message);}
+      }
+      stopCheck();
+      const ranked=rankCandidates(rows);
+      for(const best of ranked){
+        const {v,rep,grade,index}=best;
+        let blob;
+        try{blob=await readChunks(v.id);await lastFrameOf(blob);}
+        catch(e){log("Bản "+index+" không dùng được khung cuối. "+e.message);continue;}
+        stopCheck();
+        if(it.status!=="review"||!S.items.includes(it))return;
+        const saved=await commitClip({how:"vault",blob,ext:/webm/.test(blob.type)?"webm":"mp4",src:"vault:"+v.id},it.n);
+        v.disk=true;
+        Object.assign(it,{pickedVid:v.id,file:saved.path,size:saved.size,how:"vault",status:"done",grade,
+          codes:v.c,qc:{...qcBrief(rep),g:grade},err:"",stopReason:"",
+          compareNote:"Tự chọn bản "+index+"/"+batch.length+" · "+rep.score+"/100 · "+rep.warns+" cảnh báo"});
+        vaultPatch(v.id,{picked:true,disk:true,path:saved.path});
+        writeManifest().catch(e=>log(e.message));
+        return;
+      }
+      it.compareNote="Không có bản đủ điều kiện nối khung. Hãy kiểm tra và chọn thủ công.";
+    }catch(e){
+      it.compareNote=e.message==="STOP"?"Đã dừng so sánh.":"Cần chọn thủ công. "+e.message;
+    }finally{
+      S.comparing=null;
+      log("Câu "+it.n+" · "+it.compareNote);
+      persist();render();
+    }
+  }
+  async function submitItem(it) {
+    it.compareNote=""; it.qc=null;
+    const count=lineCount(it);
+    it.overlapped=false;
+    it.submittedAt=0; it.takeInfo={total:count,done:0}; it.stopReason="";
+    it.status = "running"; it.err = ""; render();
+    await openVeoPanel();
+    const source=chainSource(it);
+    const imgMode = source?"each":it.kind === "EVIDENCE" ? "off" : S.cfg.imageMode;       // câu Dẫn chứng: tạo từ chữ, không dùng ảnh khung đầu
+    if (it.kind !== "EVIDENCE" && !(it.plan && it.plan.shot)) throw err("Câu " + it.n + " thiếu cỡ cảnh: prompts.json phải ghi \"shot\": \"wide\" hoặc \"close\".", "SHOT");
+    let slot = "";
+    if (imgMode !== "off") {                                                   // chọn ảnh theo cỡ cảnh của câu (toàn cảnh / cận cảnh người nói)
+      const r = slotFor(it); slot = r.slot; it.imgSlot = slot;
+      if (!slot && !source) throw err("Câu " + it.n + " cần ảnh " + SLOT_NAME[r.want] + " nhưng chưa nạp ảnh nào dùng được. Nạp ảnh ở Cài đặt, hoặc đổi cỡ cảnh của câu này bằng nút ⋯.", "IMAGE");
+      if (!source && slot !== r.want) log("⚠ Câu " + it.n + ": chưa có ảnh " + SLOT_NAME[r.want] + ", dùng tạm ảnh " + SLOT_NAME[slot] + ".");
+    }
+    if (!(await selectMode(imgMode === "off" ? "text" : "image"))) log("⚠ Câu " + it.n + ": không thấy tab chế độ (Tạo / Tạo ảnh động).");
+    if (await ensureExpanded()) log("Câu " + it.n + ": đã mở rộng panel Veo.");
+    let chain = null;
+    if (imgMode !== "off") {
+      try { chain = await chainFrame(it); }
+      catch (e) { throw err("Không thể nối khung câu "+it.n+". "+e.message,"CHAIN"); }
+    }
+    frameRefs.set(it,chain?.f.url||S.imgs[slot]?.url||"");
+    it.cleanUsed=!!chain && S.cfg.cleanCorner!==false;
+    it.sourceVid=chain?.id||"";
+    it.chainFrom = chain ? chain.src.n : 0;
+    if (chain) {
+      S.imageDataUrl = chain.f.url; S.imageName = "noi_khung_tu_cau_" + String(chain.src.n).padStart(3, "0") + ".png";
+      await attachImage(true); S.imageDone = true; S.imgKey = "chain:" + it.n;
+      log("Câu " + it.n + ": ✔ NỐI KHUNG — đã gắn frame cuối của câu " + chain.src.n + " (" + chain.f.w + "×" + chain.f.h + ", tại " + chain.f.t.toFixed(2) + "s) làm khung đầu.");
+    } else if (imgMode !== "off" && (imgMode === "each" || !S.imageDone || S.imgKey !== slot || !removeImgBtn())) {
+      S.imageDataUrl = S.imgs[slot].url; S.imageName = S.imgs[slot].name;
+      await attachImage(); S.imageDone = true; S.imgKey = slot;
+      log("Câu " + it.n + ": đã gắn ảnh khung đầu · " + SLOT_NAME[slot] + " (" + S.imgs[slot].name + ").");
+    }
+
+    await applyFormat(it.n);
+
+    const wantSec = +(it.secOverride || it.seconds) || 0;                      // v2.0: chiến lược 'refit' có thể chỉnh thời lượng
+    it.secUsed = wantSec;
+    if (S.cfg.durMode !== "off" && wantSec) {
+      const got = await setDuration(wantSec);
+      if (got) it.secUsed = got;
+      log(got ? "Câu " + it.n + ": đã chọn thời lượng " + got + "s (câu cần ~" + wantSec + "s" + (it.secOverride ? ", đã chỉnh theo chiến lược" : "") + ")." : "⚠ Câu " + it.n + ": không thấy ô chọn thời lượng. Bấm 'Chẩn đoán thời lượng' rồi gửi kết quả.");
+    }
+
+    await chooseVariants(count);
+    stopCheck();
+    const box = await waitFor(findPromptBox, 15000, "ô nhập prompt", "PANEL");
+    let prompt = (PL.isInsert(it) ? PL.insertPrompt(it,S.items,S.cast) : adaptPrompt(it.prompt, imgMode === "off" ? textSlot(it) : slot, it)) + (it.hint ? "\n" + it.hint : "");
+    if (imgMode === "off") prompt = prompt.replace(/^Use the attached image as the first frame\.\s*/i, "");
+    if (chain) prompt = "CONTINUATION: the attached image is the exact LAST FRAME of the previous take of this scene. Start from precisely this frame — same framing, camera position, lighting, pose, clothing and set — and continue naturally from it with no cut and no reframing.\n" + prompt;
+    {   // v2.3.9: KHÔNG gửi lại đúng prompt đã gửi cho câu này (tốn credit mà kết quả giống cũ) -> thêm biến thể khác
+      const hk = (s) => { let h = 5381; for (let i = 0; i < s.length; i++) h = ((h << 5) + h + s.charCodeAt(i)) >>> 0; return h.toString(36); };
+      it.usedKeys = it.usedKeys || [];
+      const keyOf = (p) => hk(p + "|" + (it.secOverride || it.secUsed || it.seconds || "") + "|" + (slot || ""));
+      let key = keyOf(prompt), k0 = it.varN || 0, base = prompt, added = 0;
+      while (it.usedKeys.includes(key) && added < 300) {
+        it.varN = (it.varN || 0) + 1; added++;
+        prompt = base + "\n" + PL.variantHint(it.codes || [], it.varN, { gender: genderOf(it) });
+        key = keyOf(prompt);
+      }
+      it.usedKeys.push(key); if (it.usedKeys.length > 400) it.usedKeys.shift();
+      if (added) log("✎ Câu " + it.n + ": prompt này đã gửi trước đó nên đổi cách diễn đạt (biến thể " + it.varN + ") để Veo không ra lại kết quả cũ.");
+    }
+    setText(box, prompt);
+    await sleep(700);
+    if (boxText(box).trim().length < 15) {            // thử cách khác: click rồi dán bằng sự kiện paste
+      click(box); box.focus(); await sleep(200);
+      const dt = new DataTransfer(); dt.setData("text/plain", prompt);
+      box.dispatchEvent(new ClipboardEvent("paste", { bubbles: true, cancelable: true, clipboardData: dt }));
+      await sleep(600);
+    }
+    if (boxText(box).trim().length < 15) {
+      const ed = editableOf(box); ed.focus(); selectAllIn(ed); document.execCommand("insertText", false, prompt); await sleep(500);
+    }
+    if (boxText(box).trim().length < 15) {            // cách cuối: gõ bằng chrome.debugger (Input.insertText) như bàn phím thật
+      const ed = editableOf(box); click(ed); ed.focus(); selectAllIn(ed); await sleep(200);
+      const r = await bg({ type: "type", text: prompt });
+      if (!r.ok) log("⚠ Gõ bằng debugger không được: " + r.err);
+      await sleep(700);
+    }
+    if (boxText(box).trim().length < 15) throw err("Dán prompt không thành công (ô nhập trống). Ô đang chọn: " + (box.getAttribute("aria-label") || box.getAttribute("placeholder") || box.tagName), "PANEL");
+
+    it.sent = prompt; it.baseline = videoSet(); it.sentSlot = slot; it.sentShot = (it.plan && it.plan.shot) || "";
+    const baseCards = cardCount();
+    let gen = await waitFor(() => findGenerate(box), 10000, "nút Tạo/Generate", "PANEL");
+    stopCheck();
+    const settingsChip=durChip();
+    const onChip=chipVariants(settingsChip);
+    const chargedSeconds=(settingsChip && chipSec(settingsChip)) || it.secUsed || 10;
+    if(onChip && onChip!==count)throw err("Số lượng biến thể trên Vids đã thay đổi. Hãy kiểm tra lại trước khi tạo.","VARIANTS");
+    if(chain && (chain.src.pickedVid!==chain.id || chain.src.status!=="done"))
+      throw err("Bản nguồn đã thay đổi. Hãy thử lại để lấy khung mới.","CHAIN");
+    const alreadyBusy=new Set(busyNodes());
+    const clickedAt=Date.now();
+    click(gen);
+    log("Câu " + it.n + ": đã bấm Tạo ×"+count+", chờ Google Vids xác nhận.");
+    const started = await startedEvidence(box, gen, baseCards, alreadyBusy);
+    if (!started) {                                   // v4: Vids báo lỗi/từ chối -> nói rõ, KHÔNG tìm cách lách
+      const msgEl = [...document.querySelectorAll("[role=alert],[aria-live],[role=status],[role=dialog]")].find((e) => !isOurs(e) && L.error.test(e.innerText || ""));
+      if (msgEl) {
+        const m = (msgEl.innerText || "").replace(/\s+/g, " ").trim().slice(0, 200);
+        if (/prohibited|policy|vi phạm|chính sách|không được phép|not allowed|điều khoản|terms/i.test(m))
+          throw err("[CHÍNH SÁCH] Vids từ chối prompt: " + m + ". Trong Podcast Studio: Phòng điều hành → Shot → 'Vids từ chối (chính sách)'.", "POLICY");
+        throw err("Vids báo lỗi: " + m, "GEN");
+      }
+    }
+    if (!started) throw err("Đã bấm Tạo nhưng Veo chưa bắt đầu tạo clip. Hãy tự bấm Tạo rồi bấm 'Tiếp tục/Thử lại' hoặc 'Lấy clip đang hiện'.", "GEN");
+
+    it.submittedAt=clickedAt;
+    if(Number.isFinite(quota.seconds)){
+      quota.seconds=Math.max(0,quota.seconds-chargedSeconds*count);
+      quota.estimated=true;
+    }
+    nextProbe=0;
+    it.cands=[]; it.pickedVid="";
+    if(count>1)it._rnd=(it._rnd||0)+1;
+    render();
+    log("Câu " + it.n + ": Veo đã nhận prompt, đang tạo clip (đang chạy cùng lúc: " + (S.inflightN + 1) + ").");
+  }
+
+  // chế độ không dùng ảnh: chiến lược đổi cỡ cảnh vẫn áp dụng qua prompt (cận cảnh 1 người)
+  const textSlot = (it) => (it.stratShot === "close" ? "close" + spkOf(it) : "");
+
+  // ---- ghép clip với câu bằng nhãn thẻ "Video được tạo: <prompt>, 720p, 10 giây"
+  const norm = (x) => (x || "").replace(/\s+/g, "").toLowerCase();
+  const CARDSEL = "[aria-label^='Video được tạo'],[aria-label^='Generated video']";
+  function cardsFor(it) {
+    const key = norm(it.sent || it.prompt), tk = norm(it.spoken || it.text).slice(0, 30);
+    const all=[...document.querySelectorAll(CARDSEL)];
+    const label=bt=>norm(bt.getAttribute("aria-label"));
+    const exact=all.filter(bt=>key && label(bt).includes(key));
+    if (exact.length || tk.length<15) return exact;
+    return all.filter(bt=>label(bt).includes(tk) && !S.items.some(other=>other!==it && other.sent && label(bt).includes(norm(other.sent))));
+  }
+  const clipReady = (v) => v && v.readyState >= 1 && isFinite(v.duration) && v.duration > 0.5;
+
+  // ---- v2.0: chiến lược khả thi với ảnh đang có (cận cảnh 1 người cần ảnh cận cảnh của người nói)
+  function feasible(it, id) {
+    if (it.kind === "EVIDENCE") return id === "refit";
+    const spk = spkOf(it), imgOn = S.cfg.imageMode !== "off";
+    // v2.2.2: KHÔNG BAO GIỜ tự đổi cỡ cảnh khi tạo lại: cỡ cảnh do kịch bản/người dùng quyết định. Chiến lược đổi sang cận cảnh bị tắt;
+    // chiến lược "khoá toàn cảnh" chỉ dùng được cho câu vốn là toàn cảnh (không đổi cỡ cảnh).
+    const curShot = (it.plan && it.plan.shot) || "wide";
+    if (id === "solo-close") return false;
+    if (id === "wide-lock" && curShot !== "wide") return false;
+    if (id === "wide-lock") return !imgOn || hasImg("wide");
+    return true;
+  }
+  function applyStrategy(it, st, rep) {
+    it.strategy = st;
+    it.stratShot = st.shot || "";
+    if (st.sec) it.secOverride = st.sec;
+    const solo = st.shot === "close";
+    const iss = rep ? rep.issues.filter((i) => !(solo && ["lips", "settle"].includes(i.hint))) : [];
+    const qh = rep && window.__psQC ? window.__psQC.hintsFor(iss, false) : "";
+    it.hint = [qh || (st.id === "hint" && window.__psQC ? window.__psQC.HINTS.stable : ""), PL.strategyHint(st, { gender: genderOf(it) })].filter(Boolean).join(" ");
+    planShots();
+  }
+  const verRows = (vs) => vs.filter((x) => x.g && x.g !== "qc").map((x) => ({ codes: x.c || [], grade: x.g, strategy: x.st || "base" }));
+
+  async function acceptClip(it, got, v, g, queue, note) {
+    let r;
+    try { r = await commitClip(got, it.n); }
+    catch (e) {   // clip ĐÃ ĐẠT và đã nằm trong kho: không tạo lại (tốn credit), chỉ cần ghi lại từ kho
+      if (v && v.saved) { it.status = "fail"; it.grade = g; it.stopReason = "Bản #" + v.a + " đã " + (PL.GRADE_TEXT[g] || g) + " nhưng chưa ghi được ra thư mục (" + e.message + ")."; it.err = it.stopReason + " Bấm 'Lịch sử phiên bản' → 'Chọn bản này' để ghi lại từ kho, KHÔNG tốn credit."; log("✖ Câu " + it.n + ": " + it.err); persist(); render(); return; }
+      throw e;
+    }
+    if (v) { v.disk = true; if (v.saved) vaultPatch(v.id, { disk: true, path: r.path }); it.pickedVid = v.id; }
+    it.how = r.how; it.file = r.path; it.size = r.size; it.status = "done"; it.grade = g; it.best = null; it.hint = ""; it.err = ""; if (PL.isApproved(g)) it.stopReason = "";
+    persist();
+    it.takes = (it.takes || 0) + 1;
+    if (PL.isApproved(g) && (it.take_target || 1) > 1 && it.takes < it.take_target) {     // v4: beat đỉnh -> tạo thêm take để bạn chọn trong Podcast Studio
+      it.status = "pending"; it.sent = ""; it.runTries = 0; queue.unshift(it);
+      log("★ Câu " + it.n + " (beat đỉnh): đã lưu take " + it.takes + "/" + it.take_target + ", tạo thêm take."); persist(); render(); return;
+    }
+    log((PL.isApproved(g) ? "✔" : "⚠") + " Câu " + it.n + ": " + (PL.GRADE_TEXT[g] || g) + (note ? " · " + note : "") + " · đã lưu (" + r.how + ", " + Math.round((r.size || 0) / 1024) + " KB): " + String(r.path || "").split(/[\\/]/).slice(-2).join("/"));
+  }
+
+  // Chỉ đưa các biến thể của lượt này ra màn hình duyệt. Lượt cũ vẫn có trong lịch sử.
+  function finalizeParent(p) {
+    const cs=(p.versions||[]).filter(v=>v.rnd===p._rnd && v.saved);
+    if(!cs.length) return false;
+    p.cands=cs.map(v=>v.id); p.status="review"; p.grade=""; p.err=""; p.stopReason="";
+    log("Câu "+p.n+" · Có "+cs.length+" biến thể chờ duyệt.");
+    return true;
+  }
+
+  async function handleClip(it, got, queue) {
+    if (got.src) S.rejected[got.src] = true;              // clip này đã thuộc về một lần tạo, không bao giờ gán lại cho lần khác
+    const v = await archive(it, got);
+    it.status = "qc"; render();
+    let rep = null;
+    if (S.cfg.qc !== false && got.blob && window.__psQC) {
+      try { rep = await runQC(it, got.blob); } catch (e) { log("⚠ Câu " + it.n + ": không rà soát được (" + e.message + ")."); }
+    } else if (S.cfg.qc !== false && !got.blob) log("⚠ Câu " + it.n + ": không lấy được dữ liệu clip → không thể kiểm duyệt.");
+    it.runTries = (it.runTries || 0) + 1;
+    if (rep) { rep.attempts = it.attempt; qcLog(it, rep); it.qc = qcBrief(rep); }
+    const g = gradeVersion(it, v, rep);
+    it.grade = g; it.codes = v.c;
+    if (rep && (!it.best || rep.score > it.best.rep.score)) it.best = { got, rep, v };
+    // v2.8.1: KHÔNG tự ghi ra thư mục khi bạn chưa chọn. Clip từ "Thử 1 câu", câu dẫn chứng, hay chế độ 1 bản/câu đều vào hàng "chờ chọn";
+    // chỉ khi bạn bấm "Dùng" (ngăn ★ Chọn) hoặc "Chọn bản này" mới ghi line_NNN.mp4. Muốn kiểu cũ: Cài đặt › Số bản mỗi câu › tự lưu khi chỉ có 1 bản.
+    if (S.cfg.autoSaveSingle !== true && v && v.saved) {
+      it._rnd = (it._rnd || 0) + 1; v.rnd = it._rnd; it.best = null; it.sent = "";
+      if (finalizeParent(it)) { persist(); render(); return; }
+    }
+    if (S.cfg.qc === false) return acceptClip(it, got, v, "unverified", queue, "đang TẮT kiểm duyệt: cần duyệt tay trước khi tổng hợp");
+    const dec = PL.decide({ history: verRows((it.versions || []).slice(-it.runTries)), all: verRows(it.versions || []), maxRetries: S.cfg.qcRetries | 0, forever: S.cfg.qcForever !== false,
+      feasible: (id) => feasible(it, id), words: it.words || PV.words(it.spoken || it.text), seconds: it.seconds });
+    if (dec.action === "accept") return acceptClip(it, got, v, g, queue, "điểm " + (rep ? rep.score : "?") + "/100" + (it.runTries > 1 ? " sau " + it.runTries + " lần" : ""));
+    if (dec.action === "retry") {
+      applyStrategy(it, dec.strategy, rep);
+      it.status = "pending"; it.sent = ""; queue.unshift(it);
+      log("↻ Câu " + it.n + ": " + dec.reason + " Tạo lại lần " + (it.runTries + 1) + (S.cfg.qcForever !== false ? " (tạo đến khi đạt)" : "/" + ((S.cfg.qcRetries | 0) + 1)) + (it.secOverride ? " · thời lượng " + it.secOverride + "s" : "") + ".");
+      persist(); render(); return;
+    }
+    // dừng: giữ mọi bản trong kho; mặc định KHÔNG ghi bản chưa đạt ra thư mục dựng
+    it.stopReason = dec.reason;
+    const b = it.best;
+    if (S.cfg.qcKeep && b && b.got && (b.got.blob || b.got.src)) {
+      await acceptClip(it, b.got, b.v, b.v ? b.v.g : g, queue, "CHƯA ĐẠT (" + b.rep.score + "/100), đã lưu bản điểm cao nhất theo cài đặt");
+      it.err = dec.reason;
+    } else {
+      it.status = "fail"; it.best = null;
+      it.err = dec.reason + " Mã lỗi: " + ((v.c || []).join(", ") || "-") + ". Mọi bản đã nằm trong kho: bấm 'Lịch sử phiên bản' để chọn tay hoặc 'Làm lại câu dưới ngưỡng'.";
+      log("✖ Câu " + it.n + ": " + it.err);
+    }
+    persist(); render();
+  }
+
+  // A single card may contain several videos, or each variant may have its own card.
+  function freshClips(it, inflight) {
+    const matches = new Set(), grouped = new Set();
+    const fresh = v => {
+      const src=srcOf(v);
+      return src && !S.savedSrc[src] && !S.rejected[src] && !it.baseline?.has(src) && clipReady(v);
+    };
+    const cards = cardsFor(it);
+    for (const card of cards) {
+      for (let p=card; p && p!==document.body; p=p.parentElement) {
+        const all = [...p.querySelectorAll(CARDSEL)];
+        if (all.some(e=>!cards.includes(e))) break;
+        const clips = [...p.querySelectorAll("video")];
+        if (!clips.length) continue;
+        for (const v of clips) { grouped.add(v); if (fresh(v)) matches.add(v); }
+        break;
+      }
+    }
+    // Older layouts have no accessible card title. Never borrow another prompt's labelled video.
+    if (!matches.size && !it.overlapped && inflight.length===1 && it.baseline) {
+      for(const v of document.querySelectorAll("video")) {
+        if(!fresh(v) || grouped.has(v))continue;
+        let p=v.parentElement;
+        while(p && p!==document.body && !p.querySelector(CARDSEL)) p=p.parentElement;
+        if(!p || p===document.body || [...p.querySelectorAll(CARDSEL)].every(c=>cards.includes(c)))matches.add(v);
+      }
+    }
+    return [...matches];
+  }
+  function endBatch(it, message) {
+    it.submittedAt=0;
+    if (it.takeInfo?.done && finalizeParent(it)) {
+      it.err=message;
+      log("⚠ Câu "+it.n+": "+message);
+    } else {
+      it.status="error"; it.err=message;
+      log("✖ Câu "+it.n+": "+message);
+    }
+  }
+  async function collectReady(inflight, queue) {
+    for (const it of [...inflight]) {
+      stopCheck();
+      const info=it.takeInfo;
+      const release=()=>{
+        const idx=inflight.indexOf(it);
+        if(idx>=0)inflight.splice(idx,1);
+        S.inflightN=inflight.length;
+        it.submittedAt=0;
+      };
+      try {
+        for (const video of freshClips(it,inflight)) {
+          stopCheck();
+          if (!video.isConnected || !clipReady(video) || S.rejected[srcOf(video)] || it.baseline?.has(srcOf(video))) continue;
+          const got=await fetchClip(video);
+          if (info.total===1) {
+            release();
+            await handleClip(it,got,queue);
+            info.done=1;
+            break;
+          }
+          if (got.src) S.rejected[got.src]=true;
+          const v=await archive(it,got);
+          if(!v.saved) throw new Error("Không lưu được biến thể vào kho tạm.");
+          gradeVersion(it,v,null);
+          v.rnd=it._rnd;
+          info.done++;
+          log("Câu "+it.n+" · Đã lưu "+info.done+"/"+info.total+" biến thể.");
+          if(info.done>=info.total) {
+            release();
+            finalizeParent(it);
+            persist(); render();
+            break;
+          }
+          persist();render();
+        }
+        if (it.submittedAt && Date.now()-it.submittedAt>S.cfg.timeoutSec*1000) {
+          release();
+          endBatch(it,"Quá thời gian chờ ("+S.cfg.timeoutSec+" giây). Đã nhận "+info.done+"/"+info.total+" biến thể.");
+          persist();render();
+        }
+      } catch(e) {
+        if(e.message==="STOP") throw e;
+        release(); endBatch(it,e.message); persist();render();
+      }
+    }
+  }
+
+  // ---- chạy nhiều prompt cùng lúc: gửi tối đa N câu, clip nào xong thì tải về và nhường chỗ cho câu kế tiếp
+  async function pipeline(list, conc) {
+    const checked=new Set();
+    const queue = list.filter(x=>!["done","skipped","review"].includes(x.status));
+    S.waitForScene=null;
+    const inflight = [];
+    S.effConc = Math.min(2,conc); S.inflightN = 0;
+    let fatal = false;
+    try {
+      while ((queue.length && !fatal) || inflight.length) {
+        stopCheck();
+        while (!fatal && queue.length && inflight.length < S.effConc) {
+          // Only the head may be submitted. Later independent inserts must wait too.
+          const it=queue[0];
+          if(it.status==="fail"){
+            S.i=S.items.indexOf(it);
+            log("Dừng ở câu "+it.n+" chưa đạt. Hãy chọn bản đã lưu, tạo lại hoặc bỏ qua.");
+            fatal=true;break;
+          }
+          if(chainBlocked(it)){
+            const src=chainSource(it);
+            if(!inflight.includes(src) && src.status!=="review"){
+              log("Chưa thể tạo câu "+it.n+". Hãy hoàn thành câu "+src.n+" trước.");
+              fatal=true;break;
+            }
+            if(src.status==="review" && S.cfg.autoChainPick!==false && src.takeInfo?.total>1 && !checked.has(src)){
+              checked.add(src);
+              await selectForChain(src);
+              stopCheck();
+              if(src.status==="done")continue;
+            }
+            if(src.status==="review" && !S.waitForScene){
+              S.waitForScene={source:src.n,next:it.n};
+              S.i=S.items.indexOf(src);
+              log("Chờ duyệt câu "+src.n+" để nối sang câu "+it.n+".");
+              render();
+            }
+            break;
+          }
+          S.waitForScene=null;
+          S.i = S.items.indexOf(it._parent || it); render();
+          try {
+            S.inflightN = inflight.length;
+            await submitItem(it);
+            if(inflight.length){it.overlapped=true; for(const active of inflight)active.overlapped=true;}
+            queue.splice(queue.indexOf(it), 1); it.status = "running"; inflight.push(it); S.inflightN = inflight.length; render();
+            await sleep(S.cfg.gapMs);
+          } catch (e) {
+            if (e.message === "STOP") throw e;
+            it.status = "pending";
+            if (e.code === "GEN" && inflight.length) {          // nhiều khả năng Vids đang đầy hạn mức chạy cùng lúc: chờ có chỗ trống
+              S.effConc = Math.max(1, inflight.length);
+              log("⚠ Câu " + it.n + ": Vids chưa nhận thêm prompt, giảm số chạy cùng lúc xuống " + S.effConc + " và chờ clip xong.");
+              break;
+            }
+            queue.splice(queue.indexOf(it), 1); it.status = "error"; it.err = e.message; S.lastErrCode = e.code || "";
+            log("✖ Câu " + it.n + ": " + e.message); persist();
+            if (e.code === "POLICY") {                   
+              await notePolicy(it, e.message);
+              const bx = findPromptBox(); if (bx) { setText(bx, ""); }
+            }
+            fatal = true; break;
+          }
+        }
+        const submitted=inflight.slice();
+        await collectReady(inflight, queue);
+        if(submitted.some(x=>["error","fail"].includes(x.status)))fatal=true;
+        if(fatal&&!inflight.length)break;
+        if (inflight.length || queue.length) await sleep(1500);
+      }
+    } catch (e) {
+      if (e.message !== "STOP") throw e;
+      for(const x of list) {
+        if (x.status!=="running") continue;
+        x.submittedAt=0;
+        if(!x.takeInfo?.done || !finalizeParent(x)) x.status="pending";
+      }
+      persist();render();
+      log("Đã tạm dừng." + (inflight.length ? " (" + inflight.length + " câu đã gửi cho Veo nhưng chưa tải; bấm 'Kiểm tra clip' sau khi có clip.)" : ""));
+    } finally { S.inflightN = 0; S.waitForScene=null; }
+  }
+
+  async function runLoop(list) {          // list: chỉ chạy các câu này (vd. 'Làm lại câu dưới ngưỡng'); mặc định mọi câu chưa xong
+    if (S.running) return;
+    S.running = true; S.stop = false; render();
+    const conc = S.cfg.concurrency===1?1:2;
+    try {
+      await pipeline(list || S.items, conc);   // pipeline tự bỏ qua câu đã xong/bỏ qua, nên không sót câu chưa làm ở phía trước
+      const k = S.items.findIndex((x) => x.status !== "done" && x.status !== "skipped" && x.status !== "review");
+      S.i = k < 0 ? Math.max(0, S.items.length - 1) : k; persist();
+      const fin = finalState();
+      if (S.items.length && fin.ok) log("✔ Tất cả câu đã ĐẠT kiểm duyệt. Bấm 'Ghi danh sách cho hậu kỳ' rồi gửi thư mục tập cho bước hậu kỳ.");
+      else if (S.items.length) log("⚠ Chạy xong lượt này nhưng CHƯA thể tổng hợp: " + fin.why);
+    } finally { S.running = false; render(); }
+  }
+
+  // ------------------------------------------------------------------ đối chiếu trạng thái với file thật
+  async function reconcile(markFound) {
+    const res = await bg({ type: "list" });
+    if (!res.ok) { log("✖ Không kiểm tra được: " + (res.err || "")); return; }
+    let up = 0, down = 0;
+    for (const it of S.items) {
+      const f = res.files[it.n];
+      if (it.status === "done" && !f) { it.status = (it.versions || []).some((v) => v.saved) ? "fail" : "pending"; it.file = ""; it.grade = it.status === "fail" ? (it.grade || "fail") : ""; down++; }
+      else if (f && markFound && S.cfg.adopt !== false && it.status !== "done" && it.status !== "skipped") { it.status = "done"; it.file = f.path; it.grade = it.grade && PL.isApproved(it.grade) ? it.grade : "manual"; up++; }
+      else if (f && it.status === "done") it.file = f.path;
+    }
+    S.i = Math.max(0, S.items.findIndex((x) => x.status !== "done" && x.status !== "skipped"));
+    persist(); render();
+    log("Kiểm tra: " + Object.keys(res.files).length + " clip có trong thư mục; +" + up + " câu xác nhận đã có, " + down + " câu bị bỏ tích vì không còn file.");
+  }
+
+  // ------------------------------------------------------------------ lưu trạng thái
+  // v2.3.0: SỔ CÁC CÂU ĐÃ ĐẠT. Khoá = nội dung câu (loại + người nói + cỡ cảnh + lời thoại), KHÔNG phụ thuộc số thứ tự hay prompt.
+  // Nạp lại JSON (kể cả đã đánh lại số thứ tự) thì câu nào đã đạt và file còn trong Downloads/PodcastVideo sẽ được dùng lại, không tạo lại.
+  const fpOf = (x) => {
+    const str = [x.kind === "EVIDENCE" ? "E" : "P", String(x.speaker || "").toUpperCase(), x.kind === "EVIDENCE" ? "" : (x.shotSel || (x.plan && x.plan.shot) || ""),
+      String(x.text || "").normalize("NFC").toLowerCase().replace(/\s+/g, " ").trim()].join("|");
+    let h = 5381; for (let i = 0; i < str.length; i++) h = ((h << 5) + h + str.charCodeAt(i)) >>> 0;
+    return "f" + h.toString(36);
+  };
+  function noteDone() {
+    S.doneReg = S.doneReg || {};
+    S.items.forEach((x) => { if (x.status === "done" && x.file && PL.isApproved(x.grade)) S.doneReg[fpOf(x)] = { n: x.n, file: x.file, grade: x.grade, t: x.text.slice(0, 40), sp: String(x.speaker || ""), sh: x.kind === "EVIDENCE" ? "ev" : (x.shotSel || (x.plan && x.plan.shot) || ""), tx: String(x.text || "").slice(0, 70) }; });
+  }
+  // v2.3.14: ĐỐI CHIẾU CLIP CÓ SẴN VỚI KỊCH BẢN, KHÔNG phân tích video/tiếng (bạn tự duyệt nội dung).
+  // - Câu đã có ghi nhận (loại cảnh + người nói + lời thoại khớp kịch bản hiện tại) và file còn trong thư mục -> dùng lại, không tạo lại.
+  // - Câu có file nhưng kịch bản ĐÃ ĐỔI so với lúc tạo (cỡ cảnh / người nói nam-nữ / lời thoại) -> báo rõ khác chỗ nào và TẠO LẠI.
+  // - File có sẵn nhưng extension chưa từng ghi nhận -> không kiểm được bằng kịch bản: coi là đã có (duyệt tay), liệt kê để bạn tự xem.
+  const epClean = (x) => String(x || "").replace(/[^A-Za-z0-9_-]/g, "").slice(0, 24);
+  const dirShown = () => "Downloads/" + (S.cfg.folder || "PodcastVideo") + (epClean(S.cfg.episode) ? "/" + epClean(S.cfg.episode) : "");
+  function detectEpisode(arr) {      // scene_id "T3_SCENE_01" / shot_id "t3_1.1" -> TAP3
+    for (const x of arr || []) { const m = String((x && (x.scene_id || x.shot_id)) || "").match(/^[Tt](\d{1,3})_/); if (m) return "TAP" + m[1]; }
+    return "";
+  }
+  async function adoptExisting() {
+    if (S.cfg.adopt === false) { log("Đang TẮT 'dùng lại clip có sẵn': bỏ qua các file line_NNN trong " + dirShown() + " (tập mới tạo tất cả, file cùng tên sẽ bị ghi đè khi bạn chọn bản)."); return []; }
+    const res = await bg({ type: "list" });
+    if (!res || !res.ok) { log("Không đọc được thư mục " + dirShown() + " để đối chiếu clip đã có (bấm 'Kiểm tra clip' sau)."); return []; }
+    const reg = S.doneReg || {}, byN = {}; Object.values(reg).forEach((r) => { (byN[r.n] = byN[r.n] || []).push(r); });
+    const SH = { wide: "toàn cảnh", close: "cận cảnh", ev: "dẫn chứng" }; const same = [], changed = [], unknown = [];
+    for (const it of S.items) {
+      if (it.status === "done" || it.status === "skipped" || it.status === "review") continue;
+      const r = reg[fpOf(it)], f = r && res.files[r.n];
+      if (r && f) { it.status = "done"; it.file = f.path; it.grade = r.grade; it.err = ""; it.reused = true; same.push(it.n); continue; }
+      const g = res.files[it.n]; if (!g) continue;
+      const olds = byN[it.n] || [];
+      if (olds.length) {
+        const o = olds[olds.length - 1], d = [], cur = it.kind === "EVIDENCE" ? "ev" : (it.shotSel || (it.plan && it.plan.shot) || "");
+        if (o.sh !== undefined && o.sh !== cur) d.push("cỡ cảnh " + (SH[o.sh] || o.sh || "?") + " → " + (SH[cur] || cur || "?"));
+        if (o.sp !== undefined && String(o.sp).toUpperCase() !== String(it.speaker || "").toUpperCase()) d.push("người nói " + o.sp + " → " + it.speaker);
+        if (o.tx !== undefined && o.tx !== String(it.text || "").slice(0, 70)) d.push("lời thoại đã sửa");
+        changed.push(it.n + (d.length ? " (" + d.join("; ") + ")" : " (nội dung khác lần tạo trước)"));
+      } else { it.status = "done"; it.file = g.path; it.grade = "manual"; it.err = ""; it.reused = true; unknown.push(it.n); }
+    }
+    if (same.length) log("♻ " + same.length + " câu đã tạo ĐÚNG kịch bản hiện tại (cỡ cảnh + người nói + lời thoại khớp), giữ nguyên, KHÔNG tạo lại.");
+    if (changed.length) log("↻ " + changed.length + " câu có file nhưng kịch bản đã đổi → sẽ tạo lại và ghi đè: " + changed.join(" · "));
+    if (unknown.length) log("ℹ " + unknown.length + " câu có file line_NNN (câu " + unknown.slice(0, 25).join(", ") + (unknown.length > 25 ? "…" : "") + ") nhưng extension chưa từng ghi nhận nên không đối chiếu được với kịch bản: tạm coi là đã có (duyệt tay), bạn tự xem file. Câu nào sai thì chọn câu đó rồi bấm 'Tạo lại câu này'.");
+    if (!same.length && !changed.length && !unknown.length) log("Đối chiếu thư mục " + dirShown() + ": chưa có clip nào khớp số câu, sẽ tạo tất cả.");
+    return changed;
+  }
+  // v2.3.7: RÀ SOÁT CÁC CLIP CÓ SẴN TRONG THƯ MỤC TRƯỚC KHI TẠO. Đọc từng file line_NNN, chạy đúng bộ kiểm duyệt (cỡ cảnh so với ảnh khung đầu của câu,
+  // số từ/lời thoại, giọng, khẩu hình, thời lượng...). Đạt -> giữ; sai -> đưa về "chờ tạo" (bản mới tải về sẽ GHI ĐÈ file cũ).
+  async function auditExisting() {
+    const res = await bg({ type: "list" });
+    if (!res || !res.ok) { log("✖ Không đọc được thư mục Downloads/" + S.cfg.folder); return { blocked: true }; }
+    const todo = S.items.filter((x) => x.status !== "skipped" && x.status !== "done" && x.status !== "review" && res.files[x.n]);
+    if (!todo.length) { log("🔎 Không có clip cũ nào cần rà soát."); return { blocked: false }; }
+    log("🔎 Rà soát " + todo.length + " clip có sẵn (cỡ cảnh, lời thoại, giọng…) trước khi tạo. Chờ chút…");
+    S.running = true; S.stop = false; render();
+    let keep = 0, redo = 0, blocked = false; const redoList = [];
+    try {
+      for (const it of todo) {
+        if (S.stop) { blocked = true; log("Đã dừng rà soát."); break; }
+        const f = res.files[it.n];
+        let p = String(f.path).replace(/\\/g, "/"); if (!p.startsWith("/")) p = "/" + p;
+        const g = await bg({ type: "grab", url: "file://" + encodeURI(p) });
+        if (!g.ok) {
+          log("✖ Không đọc được file " + p.split("/").pop() + ": " + (g.err || "") + ". Vào chrome://extensions → Podcast Studio → Chi tiết → bật 'Cho phép truy cập URL tệp', rồi bấm Bắt đầu lại. (Chưa tạo gì để khỏi tốn credit.)");
+          blocked = true; break;
+        }
+        let blob; try { blob = await readChunks(g.key); } finally { bg({ type: "tmp:drop", key: g.key }); }
+        let rep; try { rep = await runQC(it, blob); } catch (e) { log("⚠ Câu " + it.n + ": không rà soát được (" + e.message + "), sẽ tạo lại."); redo++; redoList.push(it.n); it.status = "pending"; continue; }
+        const gr = PL.grade(rep, S.cfg); rep.attempts = 1; qcLog(it, rep); it.qc = qcBrief(rep);
+        if (PL.isApproved(gr)) { it.status = "done"; it.file = f.path; it.grade = gr; it.err = ""; it.reused = true; keep++; }
+        else { it.status = "pending"; it.file = ""; it.grade = ""; it.runTries = 0; if (S.doneReg) delete S.doneReg[fpOf(it)]; redo++; redoList.push(it.n); }
+        persist(); render();
+      }
+    } finally { S.running = false; render(); }
+    if (!blocked) log("🔎 Rà soát xong: GIỮ " + keep + " clip đạt" + (redo ? " · TẠO LẠI " + redo + " clip sai (câu " + redoList.join(", ") + "), bản mới sẽ ghi đè file cũ" : "") + ".");
+    S.i = Math.max(0, S.items.findIndex((x) => x.status !== "done" && x.status !== "skipped"));
+    persist(); render(); return { blocked };
+  }
+  function persist() {
+    noteDone();
+    try { chrome.storage.local.set({ ps_done: S.doneReg || {} }); } catch (_) {}
+    try { chrome.storage.local.set({ ps_state: { items: S.items.map((x) => { const { best, baseline, ...rest } = x; return rest; }), i: S.i, cfg: S.cfg, review: S.review, reviewAck: S.reviewAck, proj: S.proj, cast: S.cast, ts: Date.now() } }); } catch (_) {}
+  }
+  // mã dự án cho kho tạm: băm nội dung JSON (cùng file nạp lại -> cùng kho, thấy lại các bản cũ)
+  function projId(items) {
+    let h = 5381; const str = items.map((x) => x.n + "|" + x.text + "|" + x.prompt).join("\n");
+    for (let i = 0; i < str.length; i++) h = ((h << 5) + h + str.charCodeAt(i)) >>> 0;
+    return "p" + h.toString(36);
+  }
+  const rawOf = (x) => ({ n: x.n, text: x.text, prompt: x.prompt, seconds: x.seconds, speaker: x.speaker, words: x.words, spoken: x.spoken, kind: x.kind, take_target: x.take_target, intensity: x.intensity || undefined });
+  // điều kiện sang bước tổng hợp: mọi câu (trừ câu bỏ qua) đã lưu ra thư mục VÀ được duyệt (đạt chuẩn / đạt có điều kiện / duyệt tay)
+  function finalState() {
+    const bad = S.items.filter((x) => x.status !== "skipped" && !(x.status === "done" && PL.isApproved(x.grade)));
+    return { ok: S.items.length > 0 && !bad.length, bad, why: bad.length ? bad.length + " câu chưa đạt/chưa xong (" + bad.slice(0, 8).map((x) => x.n).join(", ") + (bad.length > 8 ? "…" : "") + ")" : "" };
+  }
+  // cổng bắt buộc trước khi tạo: JSON phải hết lỗi và đã xác nhận cảnh báo
+  function gate() {
+    if (!S.review) throw new Error("Chưa rà soát prompts.json. Hãy nạp lại file.");
+    if (!S.review.ok) throw new Error("prompts.json còn " + S.review.errors.length + " lỗi: sửa (hoặc bấm 'Tự sửa lỗi an toàn') rồi mới tạo video.");
+    if (S.review.warnings.length && !S.reviewAck) throw new Error("prompts.json có " + S.review.warnings.length + " cảnh báo: xem và bấm 'Đã xem cảnh báo, cho phép tạo' trước.");
+  }
+  async function restore() {
+    try {
+      const d = await chrome.storage.local.get(["ps_state", "ps_img", "ps_imgs", "ps_done"]);
+      S.doneReg = d.ps_done || {};
+      if (d.ps_state) {
+        S.items = (d.ps_state.items || []).map((x) => (x.status === "running" || x.status === "qc" ? { ...x, status: "pending" } : x));
+        S.review = d.ps_state.review || null; S.reviewAck = !!d.ps_state.reviewAck; S.proj = d.ps_state.proj || ""; S.cast = d.ps_state.cast || {};
+        S.i = d.ps_state.i || 0;
+        S.cfg = { ...DEF, ...(d.ps_state.cfg || {}) }; if(d.ps_state.cfg?.orderedV!==3)Object.assign(S.cfg,{concurrency:2,chain:"prev"}); S.cfg.takes=takeCount(S.cfg.takes); S.cfg.timeoutSec=Math.max(60,+S.cfg.timeoutSec||300); S.cfg.folder = "PodcastVideo"; S.cfg.qc = false; S.cfg.qcVideo = false;   // v2.3.14: không phân tích video/tiếng, bạn tự duyệt
+        {   // v2.3.20: PHIÊN CŨ KHÔNG TỰ DÍNH SANG NGÀY SAU. Quá N giờ kể từ lần lưu cuối (hoặc đã xong hết và quá 1 giờ) -> mở lên là phiên mới, danh sách trống.
+          const age = Date.now() - (d.ps_state.ts || 0), hrs = +S.cfg.sessionHours;
+          const allDone = S.items.length && S.items.every((x) => x.status === "done" || x.status === "skipped");
+          if (S.items.length && ((hrs > 0 && age > hrs * 3600e3) || (allDone && age > 3600e3))) {
+            const h = d.ps_state.ts ? Math.round(age / 360000) / 10 : "?";
+            S.items = []; S.review = null; S.reviewAck = false; S.proj = ""; S.cast = {}; S.i = 0; S.raw = null; S.doneReg = {}; S.cfg.episode = "";
+            try { chrome.storage.local.set({ ps_done: {}, ps_state: { items: [], i: 0, cfg: S.cfg, review: null, reviewAck: false, proj: "", cast: {}, ts: Date.now() } }); } catch (_) {}
+            S.freshNote = "🆕 Phiên làm việc cũ (lưu cách đây " + h + " giờ) đã được dọn: mở phiên mới, danh sách trống. Nạp prompts.json của tập cần làm. (Clip trong Downloads và kho tạm không bị xoá.)";
+            return restoreImgs(d);
+          }
+        }
+        if (!S.cfg.fmtV) { S.cfg.orient = "keep"; S.cfg.res = "keep"; S.cfg.fmtV = 2; }
+        if (S.cfg.fmtV < 3) { S.cfg.orient = "landscape"; S.cfg.res = "1080p"; S.cfg.fmtV = 3; }   // v2.3.21: series podcast mặc định ngang 16:9, 1080p   // bản cũ ép 720p/ngang mỗi câu: chuyển về "giữ nguyên cài đặt trên Vids"
+        // v2.0: dữ liệu từ bản 1.9 chưa có xếp loại -> suy từ điểm QC cũ; chưa có kết quả rà soát JSON -> rà soát lại ngay
+        S.items.forEach((x) => { if (x.status === "done" && !x.grade) x.grade = x.qc ? (x.qc.v !== "fail" && x.qc.s >= qcMinScore() ? "pass" : "fail") : "unverified"; });
+        if (!S.review && S.items.length) { S.review = PV.review(S.items.map(rawOf)); S.cast = (S.review.info && S.review.info.cast) || {}; S.reviewAck = S.review.ok && !S.review.warnings.length; }
+        if (!S.proj && S.items.length) S.proj = projId(S.items);
+      }
+      await restoreImgs(d);
+    } catch (_) {}
+  }
+  async function restoreImgs(d) {     // ảnh tham chiếu giữ nguyên qua các phiên
+    S.imgs = d.ps_imgs || (d.ps_img ? { wide: { url: d.ps_img.url, name: d.ps_img.name } } : {});    // bản cũ chỉ có 1 ảnh = ảnh toàn cảnh
+    if (S.imgs.wide) { S.imageDataUrl = S.imgs.wide.url; S.imageName = S.imgs.wide.name; }
+    planShots(); noteDone();
+    await bg({ type: "folder", folder: S.cfg.folder, episode: S.cfg.episode || "" });
+  }
+
+  // ------------------------------------------------------------------ chẩn đoán
+  function diagnose() {
+    const out = {
+      url: location.href,
+      buttons: [...document.querySelectorAll(CLICKABLE)].filter((e) => visible(e) && !isOurs(e))
+        .map((e) => { const r = e.getBoundingClientRect();
+          return { t: labelOf(e).slice(0, 70), role: e.getAttribute("role") || e.tagName.toLowerCase(), x: Math.round(r.left), y: Math.round(r.top),
+                   expanded: e.getAttribute("aria-expanded"), popup: e.getAttribute("aria-haspopup") }; })
+        .filter((b) => b.t).slice(0, 250),
+      textboxes: [...document.querySelectorAll("textarea,[contenteditable='true'],[role=textbox],input[type=text]")].filter((e) => visible(e) && !isOurs(e))
+        .map((e) => ({ tag: e.tagName, ph: e.getAttribute("placeholder"), aria: e.getAttribute("aria-label"),
+                       w: Math.round(e.getBoundingClientRect().width), x: Math.round(e.getBoundingClientRect().left) })),
+      videos: [...document.querySelectorAll("video")].filter((v) => !isOurs(v)).map((v) => ({ src: srcOf(v).slice(0, 90), dur: v.duration, visible: visible(v) })),
+      fileInputs: fileInputs().map((i) => ({ accept: i.accept || "(any)", hidden: !visible(i) })),
+      smallImages: thumbCount(), clipCards: cardCount(),
+      iconOnly: [...document.querySelectorAll("[aria-label]")].filter((e) => visible(e) && !isOurs(e) && onRight(e) && !(e.innerText || "").trim())
+        .map((e) => e.getAttribute("aria-label")).slice(0, 80),
+    };
+    log("Đã chẩn đoán: " + out.buttons.length + " nút, " + out.videos.length + " video, " + out.fileInputs.length + " ô file.");
+    return JSON.stringify(out, null, 1);
+  }
+
+  // ------------------------------------------------------------------ lệnh từ Side Panel
+  async function grabCurrent() {
+    const it = S.items[S.i];
+    if (!it) { log("Chưa chọn câu nào."); return; }
+    const vs = [...document.querySelectorAll("video")].filter((v) => srcOf(v) && visible(v));
+    if (!vs.length) { log("Không thấy video nào đang hiện."); return; }
+    vs.sort((a, b) => b.getBoundingClientRect().width * b.getBoundingClientRect().height -
+                      a.getBoundingClientRect().width * a.getBoundingClientRect().height);
+    const v = vs[0], used = S.savedSrc[srcOf(v)];
+    if (used && used !== it.n) { log("✖ Clip đang hiện đã được lưu cho câu " + used + ", không gán lại cho câu " + it.n + ". Hãy chọn đúng clip mới rồi thử lại."); return; }
+    try {
+      const got = await fetchClip(v);
+      if (got.src) S.rejected[got.src] = true;
+      it.sent = it.sent || ""; const ver = await archive(it, got, { manual: "grab" });
+      let rep = null;
+      if (S.cfg.qc !== false && got.blob && window.__psQC) { try { rep = await runQC(it, got.blob); rep.attempts = it.attempt; qcLog(it, rep); it.qc = qcBrief(rep); } catch (e) { log("⚠ Không rà soát được: " + e.message); } }
+      const g = gradeVersion(it, ver, rep); it.codes = ver.c;
+      // bạn chủ động lấy clip này: vẫn lưu ra thư mục, nhưng nếu chưa đạt thì hiện màu cam và chặn bước tổng hợp cho tới khi duyệt tay
+      await acceptClip(it, got, ver, S.cfg.qc === false ? "unverified" : g, [], "lấy thủ công");
+      persist(); render();
+    } catch (e) { log("✖ " + e.message); }
+  }
+
+  function logReview() {
+    const r = S.review; if (!r) return;
+    const inf = r.info || {};
+    log((r.ok ? (r.warnings.length ? "⚠" : "✔") : "✖") + " Rà soát prompts.json: " + (inf.count || 0) + " câu, ~" + (inf.totalSec || 0) + "s, " + r.errors.length + " lỗi, " + r.warnings.length + " cảnh báo" +
+      (inf.cast && Object.keys(inf.cast).length ? " · nhân vật: " + Object.keys(inf.cast).map((k) => k + "=" + (inf.cast[k] === "F" ? "nữ" : "nam")).join(", ") : "") + ".");
+    r.errors.slice(0, 40).forEach((e) => log("   ✖ " + (e.n != null ? "Câu " + e.n + ": " : "") + e.m + (e.fix ? " [tự sửa được]" : "")));
+    r.warnings.slice(0, 40).forEach((e) => log("   ⚠ " + (e.n != null ? "Câu " + e.n + ": " : "") + e.m + (e.fix ? " [tự sửa được]" : "")));
+    if (!r.ok) log("✖ Chưa thể tạo video: hãy sửa lỗi (hoặc 'Tự sửa lỗi an toàn') rồi kiểm tra lại.");
+  }
+
+  async function notePolicy(it, msg) {
+    const r = await bg({ type: "note", base: "_policy_line_" + String(it.n).padStart(3, "0"), text: JSON.stringify({ n: it.n, message: msg, at: new Date().toISOString() }) });
+    log(r.ok ? "ℹ Câu " + it.n + ": đã báo Podcast Studio để Agent Tuân thủ đề xuất cách sửa hợp lệ." : "⚠ Không ghi được ghi chú chính sách: " + r.err);
+  }
+
+  async function runOne() {
+    const it = S.items[S.i]; if (!it || S.running) return;
+    gate();
+    if (it.status === "fail" || it.status === "error" || it.status === "review" || it.status === "skipped") { it.status = "pending"; it.runTries = 0; }   // review: thêm 1 bản, các bản cũ vẫn để chọn
+    S.running = true; S.stop = false; render();
+    try { await pipeline([it], 1); persist(); }
+    catch (e) { it.status = "error"; it.err = e.message; S.lastErrCode = e.code || ""; log("✖ " + e.message); if (e.code === "POLICY") await notePolicy(it, e.message); }
+    finally { S.running = false; render(); }
+  }
+
+  // ------------------------------------------------------------------ v2.4.0: đặt tiêu đề dự án Google Vids
+  // Ô tiêu đề nằm góc trên bên trái ("Video không có tiêu đề"). Tìm ô nhập trong dải trên cùng, bên trái trang.
+  const TITLE_PATS = [/không có tiêu đề/i, /untitled/i, /^(đổi tên|rename|tiêu đề|title|tên tệp|file name)/i];
+  function titleField() {
+    const inTop = (e) => { const r = e.getBoundingClientRect(); return r.top >= 0 && r.bottom <= 130 && r.left < innerWidth * 0.6; };
+    const cands = [...document.querySelectorAll("input[type=text],input:not([type]),[contenteditable='true'],[contenteditable='plaintext-only'],[role=textbox]")]
+      .filter((e) => visible(e) && inTop(e));
+    const score = (e) => {
+      const lab = [(e.getAttribute("aria-label") || ""), (e.getAttribute("placeholder") || ""), (e.value != null ? e.value : e.innerText || "")].join(" | ");
+      return TITLE_PATS.some((p) => p.test(lab)) ? 2 : (/title|tieu-de|name/i.test(e.className || "") ? 1 : 0);
+    };
+    cands.sort((a, b) => score(b) - score(a) || a.getBoundingClientRect().left - b.getBoundingClientRect().left);
+    return cands[0] || null;
+  }
+  // Có bản Vids hiện tiêu đề dạng nút/chữ, bấm vào mới thành ô nhập
+  function titleTrigger() {
+    const els = [...document.querySelectorAll(CLICKABLE + ",[aria-label],span,div")].filter((e) => {
+      if (!visible(e) || e.children.length > 3) return false;
+      const r = e.getBoundingClientRect();
+      return r.top >= 0 && r.bottom <= 130 && r.left < innerWidth * 0.6 && r.width < 600;
+    });
+    const hit = els.filter((e) => labelsOf(e).some((l) => l.length <= 120 && TITLE_PATS.some((p) => p.test(l))));
+    // ưu tiên phần tử bấm được, rồi phần tử trong cùng (khung bọc ngoài cũng chứa cùng chữ)
+    return hit.find((e) => e.matches(CLICKABLE)) || hit.find((e) => !hit.some((o) => o !== e && e.contains(o))) || null;
+  }
+  const fieldText = (e) => String(e.value != null && e.tagName === "INPUT" ? e.value : e.innerText || e.textContent || "").replace(/\s+/g, " ").trim();
+  async function setVidsTitle(title) {
+    title = String(title || "").replace(/\s+/g, " ").trim().slice(0, 200);
+    if (!title) throw new Error("Chưa có tiêu đề: nhập ở Cài đặt › Tiêu đề dự án, hoặc thêm \"title\" vào prompts.json.");
+    let f = titleField();
+    if (f && fieldText(f) === title) { log("🏷 Tiêu đề dự án đã đúng: " + title); return { ok: true, same: true }; }
+    if (!f) {
+      const t = titleTrigger();
+      if (!t) throw new Error("Không tìm thấy ô tiêu đề ở góc trên trái trang Vids. Hãy mở dự án (trang chỉnh sửa) rồi thử lại.");
+      click(t); await sleep(500);
+      f = titleField() || (document.activeElement && document.activeElement !== document.body ? document.activeElement : null);
+      if (!f) { await realClick(t); await sleep(600); f = titleField(); }
+      if (!f) throw new Error("Bấm vào tiêu đề nhưng không thấy ô nhập hiện ra.");
+    }
+    click(f); f.focus(); await sleep(200);
+    if (f.tagName === "INPUT") { f.select && f.select(); setText(f, title); }
+    else { selectAllIn(f); document.execCommand("insertText", false, title); }
+    await sleep(200);
+    pressKey(f, "Enter"); f.blur && f.blur();
+    await sleep(900);
+    const shown = () => [...document.querySelectorAll("input,[contenteditable],[role=button],[aria-label],span,div")].find((e) => {
+      if (!visible(e) || e.children.length > 3) return false;
+      const r = e.getBoundingClientRect(); return r.top >= 0 && r.bottom <= 130 && r.left < innerWidth * 0.6 && fieldText(e) === title;
+    });
+    const g = titleField(), now = g ? fieldText(g) : shown() ? title : (document.title || "");
+    const ok = now === title || (document.title || "").includes(title);
+    log(ok ? "🏷 Đã đặt tiêu đề dự án: " + title : "⚠ Đã gõ tiêu đề nhưng chưa xác nhận được (đang thấy: \"" + now.slice(0, 60) + "\"). Kiểm tra góc trên trái trang Vids.");
+    return { ok, now };
+  }
+
+  // Keep readings local to this Vids document. Never reuse a manually saved balance.
+  const quota={seconds:null,estimated:false,busy:false,failed:false};
+  let quotaTask=null, nextProbe=0;
+  function parseQuota(text){
+    const s=(text||"").normalize("NFC").replace(/\s+/g," ").trim();
+    const m=s.match(/^(?:bạn còn|you have)\s+([\d., ]+)\s*(?:giây|seconds?)\b/i)
+      ||s.match(/^([\d., ]+)\s+seconds?\s+(?:remaining|left)\b/i);
+    if(!m || !/^(?:\d+|\d{1,3}(?:[., ]\d{3})+)$/.test(m[1].trim()))return null;
+    const n=Number(m[1].replace(/\D/g,""));
+    return Number.isSafeInteger(n)?n:null;
+  }
+  function readQuota(root){
+    if(!root)return null;
+    const nodes=[root,...root.querySelectorAll("[aria-label],[title],[data-tooltip],[aria-describedby]")];
+    for(const el of nodes){
+      const ref=document.getElementById(el.getAttribute("aria-describedby")||"");
+      for(const t of [el.getAttribute("aria-label"),el.title,el.getAttribute("data-tooltip"),ref?.textContent,el.textContent]){
+        if(typeof t!=="string")continue;
+        const n=parseQuota(t);
+        if(n!==null)return n;
+      }
+    }
+    return null;
+  }
+  function quotaRow(){
+    const label=[...document.querySelectorAll("div,span,p,label")].find(e=>
+      e.childElementCount<=4 && e.textContent.length<140 &&
+      /^(?:quá trình tạo sẽ tốn|generation will cost|this generation will cost|generating will cost)/i.test(e.textContent.trim()) && visible(e));
+    if(!label)return null;
+    let row=label;
+    for(let i=0;i<3 && row.parentElement && row.parentElement.textContent.length<200;i++){
+      if(row.querySelector("button,[role=button],[data-tooltip],[aria-describedby],svg,i,[tabindex]"))break;
+      row=row.parentElement;
+    }
+    return row;
+  }
+  function visibleTip(){
+    for(const e of document.querySelectorAll('[role=tooltip],[class*="tooltip" i],div,span')){
+      if(e.childElementCount>2 || e.textContent.length>120 || !/(?:bạn còn|you have|seconds? (?:remaining|left))/i.test(e.textContent) || e.closest("[contenteditable=true],textarea") || !visible(e))continue;
+      const n=parseQuota(e.textContent);
+      if(n!==null)return n;
+    }
+    return null;
+  }
+  async function probeQuota(){
+    let opened=null, icon=null;
+    try{
+      let row=quotaRow();
+      if(!row){
+        const chip=durChip() || [...document.querySelectorAll("button,[role=button],[aria-haspopup]")].find(e=>
+          visible(e) && chipSec(e) && chipVariants(e) && /720p|1080p|480p|omni|veo/i.test(labelOf(e)));
+        if(!chip || (!chipSec(chip) && !/cài đặt tạo video|video (generation )?settings/i.test(chip.getAttribute("aria-label")||"")) || chip.getAttribute("aria-expanded")==="true" || variantButtons().size)return null;
+        opened=chip;
+        click(chip);
+        for(let i=0;i<12&&!row;i++){await sleep(100);row=quotaRow();}
+      }
+      if(!row)return null;
+      const direct=readQuota(row)??visibleTip();
+      if(direct!==null)return direct;
+      icon=row.querySelector("button,[role=button],[data-tooltip],[aria-describedby],[tabindex]")||
+        row.querySelector("svg,i")?.parentElement||row.lastElementChild||row;
+      const r=icon.getBoundingClientRect();
+      for(const type of ["pointerover","pointerenter","mouseover","mouseenter","mousemove"]){
+        const EventType=type.startsWith("pointer")?PointerEvent:MouseEvent;
+        icon.dispatchEvent(new EventType(type,{bubbles:!type.endsWith("enter"),view:window,
+          clientX:r.left+r.width/2,clientY:r.top+r.height/2,pointerType:"mouse"}));
+      }
+      for(let i=0;i<10;i++){
+        await sleep(150);
+        const n=readQuota(row)??visibleTip();
+        if(n!==null)return n;
+      }
+      return null;
+    }finally{
+      if(icon)for(const type of ["pointerout","pointerleave","mouseout","mouseleave"])
+        icon.dispatchEvent(new MouseEvent(type,{bubbles:!type.endsWith("leave")}));
+      if(opened?.isConnected && (opened.getAttribute("aria-expanded")==="true"||quotaRow()||variantButtons().size)){
+        click(opened);await sleep(200);
+      }
+    }
+  }
+  // Also capture a native tooltip when Vids requires real pointer movement.
+  let tipTimer;
+  document.addEventListener("mouseover",e=>{
+    if(!quota.failed || quotaTask || S.running || !e.isTrusted)return;
+    const local=e.target.closest("button,[role=button],svg,span,div");
+    if(!local)return;
+    clearTimeout(tipTimer);
+    tipTimer=setTimeout(()=>{
+      if(quotaTask || S.running || !quotaRow())return;
+      const n=visibleTip();
+      if(n===null)return;
+      Object.assign(quota,{seconds:n,estimated:false,failed:false});
+      nextProbe=Date.now()+300000;
+      render();
+    },850);
+  },true);
+  function refreshQuota(force=false){
+    if(quotaTask||S.running||document.hidden||(!force&&Date.now()<nextProbe))return;
+    quota.busy=true;
+    quotaTask=probeQuota().catch(()=>null).then(n=>{
+      quota.failed=n===null;
+      if(n!==null){quota.seconds=n;quota.estimated=false;}
+      nextProbe=Date.now()+(quota.failed?30000:300000);
+      quota.busy=false;quotaTask=null;
+      render();
+    });
+  }
+
+  async function handle(msg) {
+    if(msg.cmd!=="ping" && msg.cmd!=="stop" && quotaTask)await quotaTask;
+    switch (msg.cmd) {
+      case "ping":
+        if(msg.checkQuota && S.items.length)refreshQuota(msg.forceQuota);
+        return { quota, url: location.href, running: S.running };
+      case "load": {         nextProbe=0;
+        const arr = msg.items;
+        if (S.running) throw new Error("Đang chạy, hãy Dừng trước khi nạp file khác.");
+        if (!Array.isArray(arr) || !arr.length) throw new Error("File không đúng định dạng (cần danh sách câu).");
+        // v2.0: RÀ SOÁT toàn bộ JSON trước. Vẫn hiện danh sách để bạn xem, nhưng KHÔNG cho tạo khi còn lỗi.
+        { const ep = detectEpisode(arr); if (ep) { S.cfg.episode = ep; await bg({ type: "folder", folder: "PodcastVideo", episode: ep }); log("📁 Tập nhận từ kịch bản: clip sẽ lưu vào " + dirShown() + "/line_NNN.mp4"); } else await bg({ type: "folder", folder: "PodcastVideo", episode: S.cfg.episode || "" }); }
+        S.raw = arr; S.review = PV.review(arr); S.cast = (S.review.info && S.review.info.cast) || {};
+        S.reviewAck = S.review.ok && !S.review.warnings.length;
+        logReview();
+        if (!arr.every((x) => x && typeof x === "object")) { S.items = []; persist(); render(); return {}; }
+        S.items = arr.map((x) => ({ n: x.n, text: x.text, prompt: x.prompt, seconds: x.seconds, speaker: x.speaker, words: x.words, spoken: x.spoken, voiceover:x.voiceover, voice_over:x.voice_over, narration:x.narration, kind: x.kind || "PODCAST", status: "pending",
+          displayName:[x.speaker_name,x.character_name,x.speakerName,x.characterName,x.character].find(v=>typeof v==="string"&&v.trim())?.trim()||"",
+          sceneTitle:[x.scene_title,x.scene_name,x.sceneTitle].find(v=>typeof v==="string"&&v.trim())?.trim()||"",
+          take_target: Math.min(4, Math.max(1, +x.take_target || 1)), is_peak: !!x.is_peak, shot_id: x.shot_id || "", scene_id: x.scene_id || "", entry: x.entry || "", filename: x.filename || "",   // v4: beat đỉnh nhiều take
+          intensity: +x.intensity || 0, shotSel: ({ wide: "wide", mcu: "close", cu: "close", mid: "close", close: "close" })[String(x.shot || "").toLowerCase()] || "" }));       // cường độ cảm xúc + cỡ cảnh app đã chọn (nếu có)
+        S.items.forEach((x) => { if (!(+x.seconds > 0)) x.seconds = 0; x.speaker = x.kind === "EVIDENCE" ? x.speaker : (String(x.speaker || "").trim().toUpperCase() || x.speaker); });
+        S.proj = projId(S.items);
+        S.rejected = {}; planShots();
+        S.i = 0; S.imageDone = false; S.imgKey = ""; S.modeDone = false; S.savedSrc = {};
+        await adoptExisting(); S.i = Math.max(0, S.items.findIndex((x) => x.status !== "done" && x.status !== "skipped")); persist(); render();
+        log("Đã nạp " + S.items.length + " câu (" + S.items.filter((x) => x.status === "done").length + " câu đã có sẵn, " + S.items.filter((x) => x.status !== "done").length + " câu cần tạo).");
+        if (typeof msg.title === "string" && msg.title.trim()) { S.cfg.projTitle = msg.title.trim(); persist(); }
+        if (msg.title !== undefined && S.cfg.autoTitle !== false && S.cfg.projTitle) {
+          try { await setVidsTitle(S.cfg.projTitle); } catch (e) { log("⚠ Tiêu đề dự án: " + e.message); }
+        }
+        return {};
+      }
+      case "fixjson": {          // v2.0: tự sửa các lỗi an toàn rồi nạp & rà soát lại
+        if (S.running) throw new Error("Đang chạy, hãy Dừng trước.");
+        const src = S.raw || S.items.map(rawOf);
+        const fx = PV.autofix(src);
+        if (!fx.applied.length) { log("Không có lỗi nào sửa tự động được: hãy sửa trong Podcast Studio rồi nạp lại."); return { applied: [] }; }
+        fx.applied.forEach((m) => log("🔧 " + m));
+        const keep = {}; S.items.forEach((x) => { keep[x.n] = x; });
+        const r = await handle({ cmd: "load", items: fx.items });
+        S.items.forEach((x) => { const o = keep[x.n]; if (o && o.prompt === x.prompt && (o.versions || []).length) Object.assign(x, { status: o.status, grade: o.grade, versions: o.versions, attempt: o.attempt, file: o.file, qc: o.qc, codes: o.codes, pickedVid: o.pickedVid }); });
+        persist(); render();
+        return Object.assign(r, { applied: fx.applied });
+      }
+      case "ackreview": {
+        if (!S.review) throw new Error("Chưa có kết quả rà soát.");
+        if (!S.review.ok) throw new Error("Còn lỗi, không thể bỏ qua: hãy sửa lỗi trước.");
+        S.reviewAck = true; log("Đã xác nhận " + S.review.warnings.length + " cảnh báo của prompts.json: cho phép tạo video."); persist(); render(); return {};
+      }
+      case "redo": {             // v2.0: làm lại các câu dưới ngưỡng / chưa kiểm duyệt (giữ nguyên mọi bản cũ trong kho)
+        gate();
+        const list = S.items.filter((x) => (x.status === "fail" || x.status === "done") && !PL.isApproved(x.grade));
+        if (!list.length) { log("Không có câu nào dưới ngưỡng."); return { count: 0 }; }
+        list.forEach((x) => {
+          x.status = "pending"; x.runTries = 0; x.err = ""; x.stopReason = "";
+          const st = PL.redoStrategy(verRows(x.versions || []), (id) => feasible(x, id), x.words, x.seconds);
+          applyStrategy(x, st, null);
+          log("↻ Câu " + x.n + ": làm lại với chiến lược " + (PL.STRAT_TEXT[st.id] || st.id) + ".");
+        });
+        persist(); render(); runLoop(list); return { count: list.length };
+      }
+      case "pick": {             // v2.0: bạn chọn tay phiên bản đạt yêu cầu trong kho -> ghi ra thư mục dựng
+        const it = S.items.find((x) => x.n === msg.n);   // v2.3.15: chọn được ngay cả khi đang tạo câu khác
+ if (!it) throw new Error("Không thấy câu " + msg.n);
+        if(S.comparing===it)throw Error("Đang so sánh các bản của câu này.");
+        const v = (it.versions || []).find((x) => x.id === msg.vid);
+        const blob = await readChunks(msg.vid);
+        const r = await commitClip({ how: "vault", blob, ext: /webm/.test(blob.type) ? "webm" : "mp4", src: "vault:" + msg.vid }, it.n);
+        if (v) v.disk = true;
+        vaultPatch(msg.vid, { picked: true, disk: true, path: r.path });
+        if(it.pickedVid!==msg.vid)it.qc=null;
+        it.compareNote=""; it.pickedVid = msg.vid; it.file = r.path; it.size = r.size; it.how = "vault"; it.status = "done"; it.grade = v && v.g === "pass" ? "pass" : "manual"; it.err = ""; it.stopReason = "";
+        log("✔ Câu " + it.n + ": bạn đã chọn tay bản #" + (v ? v.a : "?") + (v && v.s != null ? " (" + v.s + "/100)" : "") + " → " + String(r.path).split(/[\\/]/).slice(-2).join("/"));
+        persist(); render(); writeManifest().catch((e) => log("⚠ Chưa ghi được _manifest.json: " + e.message)); return {};
+      }
+      case "finalize": {         // v2.3.21: ghi _manifest.json bất cứ lúc nào (bước tiếp nhận hậu kỳ đọc file này); _final_manifest.json chỉ khi mọi câu đã xong
+        const m = await writeManifest();
+        log("✔ Đã ghi " + dirShown() + "/_manifest.json: " + m.have + "/" + m.total + " câu đã có clip.");
+        const f = finalState();
+        if (!f.ok) { log("ℹ Chưa ghi _final_manifest.json: " + f.why + "."); return {}; }
+        const man = { ver: "2.0.0", proj: S.proj, at: new Date().toISOString(), folder: S.cfg.folder,
+          lines: S.items.map((x) => ({ n: x.n, status: x.status, grade: x.grade, score: x.qc ? x.qc.s : null, file: x.file ? x.file.split(/[\\/]/).pop() : "", version: x.pickedVid || "" })) };
+        const r = await bg({ type: "note", base: "_final_manifest", text: JSON.stringify(man, null, 1) });
+        if (!r.ok) throw new Error("Không ghi được danh sách tổng hợp: " + r.err);
+        log("✔ Đã chốt danh sách tổng hợp (" + S.items.length + " câu) → Downloads/" + S.cfg.folder + "/_final_manifest.json. Sang Podcast Studio dựng video.");
+        return {};
+      }
+      case "image": {
+        const sl = msg.slot || "wide";
+        if (msg.url) { S.imgs[sl] = { url: msg.url, name: msg.name }; log("Đã nạp ảnh khung đầu · " + SLOT_NAME[sl] + ": " + msg.name); }
+        else { delete S.imgs[sl]; log("Đã xóa ảnh khung đầu · " + SLOT_NAME[sl]); }
+        if (S.imgKey === sl || !S.imgKey) { S.imageDone = false; S.imgKey = ""; }
+        if (S.imgs.wide) { S.imageDataUrl = S.imgs.wide.url; S.imageName = S.imgs.wide.name; }
+        planShots(); persist(); render(); return {};
+      }
+      case "shot": {
+        const it = S.items[msg.k]; if (!it) return {};
+        it.shotSel = ["wide", "close"].includes(normShot(msg.v)) ? normShot(msg.v) : "";
+        it.stratShot = "";   // bạn chọn tay cỡ cảnh -> bỏ cỡ cảnh do chiến lược tự đổi
+        planShots(); persist(); render(); return {};
+      }
+      case "variants": {
+        const it=S.items[msg.k];
+        if (!it || it.n!==msg.n || S.proj!==msg.proj || S.running) throw new Error("Chưa thể đổi biến thể cho câu này.");
+        if (msg.count==null) delete it.variants;
+        else it.variants=takeCount(msg.count);
+        persist(); render(); return {};
+      }
+      case "cfg":
+        if(S.running && msg.patch && "takes" in msg.patch) throw new Error("Hãy dừng tạo trước khi đổi số biến thể.");
+        const patch=msg.patch||{};
+        if(S.running && ("concurrency" in patch||"chain" in patch))throw new Error("Hãy dừng trước khi đổi chế độ tạo.");
+        Object.assign(S.cfg, patch);
+
+        if("concurrency" in patch){
+          S.cfg.concurrency=Number(patch.concurrency)===1?1:2;
+
+        }
+        S.cfg.takes=takeCount(S.cfg.takes);
+        S.cfg.timeoutSec=Math.max(60,+S.cfg.timeoutSec||300); S.cfg.qc = false; S.cfg.qcVideo = false;
+                if (msg.patch && msg.patch.imageMode) S.modeDone = false;
+        if (msg.patch && "episode" in msg.patch) { S.cfg.episode = epClean(msg.patch.episode); await bg({ type: "folder", folder: "PodcastVideo", episode: S.cfg.episode }); log("📁 Thư mục lưu: " + dirShown() + (S.cfg.episode ? "" : " (không chia theo tập)") + ". Nạp lại prompts.json để đối chiếu clip trong thư mục này."); }
+        if (msg.patch && "folder" in msg.patch) msg.patch.folder = "PodcastVideo";   // v2.2.3: tên thư mục cố định, không cho đổi
+        if (msg.patch && msg.patch.folder) {
+          S.cfg.folder = (S.cfg.folder || "PodcastVideo").normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/đ/g, "d").replace(/Đ/g, "D")
+            .replace(/[\\/:*?"<>|]/g, "").replace(/[^\x20-\x7e]/g, "").trim() || "PodcastVideo";   // giống background.js: Chrome từ chối tên có dấu
+          await bg({ type: "folder", folder: S.cfg.folder, episode: S.cfg.episode || "" });
+          log("Clip sẽ lưu vào Downloads/" + S.cfg.folder + " (đặt cùng thư mục này trong Podcast Studio).");
+        }
+        persist(); render(); return {};
+      case "select": if (!S.running && msg.k >= 0 && msg.k < S.items.length) { S.i = msg.k; persist(); render(); } return {};
+      case "start": gate(); if (!S.running) { await adoptExisting(); S.i = Math.max(0, S.items.findIndex((x) => x.status !== "done" && x.status !== "skipped" && x.status !== "review")); persist(); render(); } S.items.forEach((x) => { if (x.status === "error") { x.status = "pending"; x.runTries = 0; } }); runLoop(); return {};
+      case "retry": {
+        const it = S.items[S.i];
+        gate();
+        if (it && it.status === "error") { if (S.lastErrCode === "IMAGE") { S.imageDone = true; S.imgKey = slotFor(it).slot; } it.status = "pending"; it.runTries = 0; }
+        runLoop(); return {};
+      }
+      case "stop": S.stop = true; render(); return {};
+      case "newsession": {    // v2.3.20: xoá danh sách + trạng thái phiên, giữ ảnh tham chiếu và cài đặt; KHÔNG xoá clip
+        if (S.running) throw new Error("Đang chạy, hãy Dừng trước.");
+        S.items = []; S.review = null; S.reviewAck = false; S.proj = ""; S.cast = {}; S.i = 0; S.raw = null; S.doneReg = {}; S.chainCache = {}; S.savedSrc = {}; S.rejected = {}; S.cfg.episode = ""; S.imageDone = false; S.imgKey = "";
+        await bg({ type: "folder", folder: "PodcastVideo", episode: "" }); persist(); render();
+        log("🆕 Phiên mới: danh sách trống. Nạp prompts.json của tập cần làm (clip trong Downloads và kho tạm không bị xoá)."); return {};
+      }
+      case "resetall": {       // v2.3.18: đưa MỌI câu về "chưa tạo" (không xoá file, không xoá kho tạm)
+        if (S.running) throw new Error("Đang chạy, hãy Dừng trước.");
+        S.items.forEach((x) => { x.status = "pending"; x.file = ""; x.grade = ""; x.err = ""; x.reused = false; x.runTries = 0; x.best = null; x.hint = ""; x.pickedVid = ""; x.cands = []; x.versions = []; x.attempt = 0; x.takeInfo = null; x.qc = null; x.codes = []; x.stopReason = ""; x.usedKeys = []; x.varN = 0; });
+        S.doneReg = {}; S.chainCache = {}; S.i = 0; persist(); render();
+        log("↺ Đã đặt lại: " + S.items.length + " câu về trạng thái CHƯA TẠO (file cũ trong thư mục không bị xoá)."); return {};
+      }
+      case "skip": {
+        const it = S.items[S.i]; if (!it || S.running) return {};
+        it.status = "skipped"; S.i = Math.min(S.i + 1, Math.max(0, S.items.length - 1)); persist(); render(); return {};
+      }
+      case "regen": {          // v2.3.6: tạo lại đúng câu đang chọn dù đã có file; bản mới tải về GHI ĐÈ file cũ
+        const it = S.items[S.i]; if (!it || S.running) return {};
+        if (S.doneReg) delete S.doneReg[fpOf(it)];
+        it.status = "pending"; it.file = ""; it.grade = ""; it.err = ""; it.reused = false; it.runTries = 0; it.best = null; it.hint = "";
+        log("↻ Câu " + it.n + ": tạo lại theo yêu cầu, file line_" + String(it.n).padStart(3, "0") + ".mp4 cũ sẽ bị ghi đè khi bản mới đạt.");
+        persist(); render(); gate(); runOne().catch((e) => log("✖ " + e.message)); return {};
+      }
+      case "audit": gate(); await adoptExisting(); S.i = Math.max(0, S.items.findIndex((x) => x.status !== "done" && x.status !== "skipped" && x.status !== "review")); persist(); render(); return {};
+      case "one": gate(); runOne().catch((e) => log("✖ " + e.message)); return {};
+      case "grab": await grabCurrent(); return {};
+      case "check": await reconcile(true); return {};
+      case "qcnow": {            // chỉ rà soát clip đang hiện cho câu đang chọn, KHÔNG tải
+        const it = S.items[S.i]; if (!it) throw new Error("Chưa chọn câu nào.");
+        const vs = [...document.querySelectorAll("video")].filter((v) => srcOf(v) && visible(v));
+        if (!vs.length) throw new Error("Không thấy video nào đang hiện.");
+        vs.sort((a, b) => b.getBoundingClientRect().width * b.getBoundingClientRect().height - a.getBoundingClientRect().width * a.getBoundingClientRect().height);
+        const got = await fetchClip(vs[0]); if (!got.blob) throw new Error("Clip này ở dạng liên kết, không rà soát được.");
+        if (got.src) S.rejected[got.src] = true;
+        const ver = await archive(it, got, { manual: "qcnow" });
+        const rep = await runQC(it, got.blob); rep.attempts = it.attempt; qcLog(it, rep); it.qc = qcBrief(rep);
+        gradeVersion(it, ver, rep); it.codes = ver.c;
+        if (it.status !== "done") it.grade = ver.g;
+        log("ℹ Câu " + it.n + ": bản này đã vào kho (#" + ver.a + "). Muốn dùng nó: 'Lịch sử phiên bản' → 'Chọn bản này'.");
+        persist(); render(); return {};
+      }
+      case "diag": return { text: diagnose() };
+      case "diagdur": return { text: await diagDuration() };
+      case "selftest": return { text: await selfTest() };
+      case "title": return setVidsTitle(msg.title != null ? msg.title : S.cfg.projTitle);
+      case "clearlog": logs = []; pushLive(); return {};
+    }
+    return {};
+  }
+
+  chrome.runtime.onMessage.addListener((msg, _s, send) => {
+    if (!msg || msg.type !== "ps:cmd") return;
+    handle(msg).then((r) => send({ ok: true, ...r }), (e) => send({ ok: false, err: e.message }));
+    return true;
+  });
+
+  (async () => {
+    await restore();
+    if (S.freshNote) { log(S.freshNote); S.freshNote = ""; }
+    pushLive();
+    if (S.items.length) { log("Khôi phục " + S.items.length + " câu. Đang đối chiếu với clip đã tải..."); reconcile(false); }
+    else log("Sẵn sàng. Nạp prompts.json ở Side Panel.");
+  })();
+})();
