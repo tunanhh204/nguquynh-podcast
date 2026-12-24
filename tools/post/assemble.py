@@ -74,6 +74,32 @@ def trigger_time(words, text, trigger, first, last):
     return first + (last - first) * k / max(1, len(tk))
 
 
+def best_join(pa, pb, a_said, b_starts, ta, tb, max_pause=1.2):
+    """Tìm cặp khung giống nhau nhất: sau lời của câu trước và trước lời của câu này. None nếu không hơn chỗ nối (ta, tb) ít nhất 10%."""
+    def gray(p, ss, t):
+        r = subprocess.run(['ffmpeg', '-v', 'error', '-ss', f'{ss:.3f}', '-t', f'{t:.3f}', '-i', p, '-vf', f'fps={FPS},scale=320:180', '-f', 'rawvideo', '-pix_fmt', 'gray', '-'], capture_output=True)
+        return np.frombuffer(r.stdout, np.uint8).reshape(-1, 180, 320).astype(np.int16)
+    a0 = max(0, round((a_said + 0.05) * FPS))
+    A = gray(pa, a0 / FPS, 9)
+    B = gray(pb, 0, max(2 / FPS, b_starts - 0.05))
+    if not len(A) or not len(B):
+        return None
+    def diff(x, y):                      # người đứng trên phông tĩnh: chỉ lấy 14 ô khác nhiều nhất của mỗi nửa khung
+        c = np.abs(x - y).reshape(18, 10, 32, 10).mean((1, 3))
+        return sum(np.sort(h.ravel())[-14:].mean() for h in (c[:, :16], c[:, 16:]))
+    i0, j0 = min(max(round(ta * FPS) - a0, 0), len(A) - 1), min(round(tb * FPS), len(B) - 1)
+    best = None
+    for i in range(len(A)):
+        for j in range(len(B)):
+            if (a0 + i) / FPS - a_said + b_starts - j / FPS <= max_pause:
+                d = diff(A[i], B[j])
+                if best is None or d < best[0]:
+                    best = (d, i, j)
+    if best is None or best[0] > diff(A[i0], B[j0]) * 0.9:
+        return None
+    return round((a0 + best[1]) / FPS, 3), round(best[2] / FPS, 3)
+
+
 def plan(ep, allow_missing):
     segs, notes = [], []
     pod = [it for it in ep.items if it['kind'] == 'PODCAST' or it.get('voiceover')]
@@ -101,6 +127,9 @@ def plan(ep, allow_missing):
             if pt == tk.get('chain_version'):
                 prev['b'] = round(min(tk['chain_cut'] + 1 / FPS, ep.intake(prev['item'])['probe']['vdur']), 3)
                 a = 1 / FPS
+                pair = best_join(ep.clip(prev['item']), ep.clip(it), prev['last'], first, prev['b'] - 1 / FPS, a)
+                if pair:
+                    prev['b'], a = round(pair[0] + 1 / FPS, 3), pair[1]
             else:
                 notes.append(f"Câu {it['entry']} nối từ bản cũ của câu {prev['item']['entry']}: khung hình có thể không khớp, nên tạo lại.")
         seg = dict(item=it, words=words, a=round(a, 3), b=round(b, 3), first=first, last=last, broll=[])
