@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><title>Xem clip · Podcast Studio</title>
+<style>
+html,body{margin:0;height:100%;background:#000;color:#cbd5e1;font:14px system-ui,sans-serif}
+#bar{position:fixed;top:0;left:0;right:0;padding:8px 14px;background:rgba(0,0,0,.6);z-index:2;display:flex;gap:12px;align-items:center}
+#bar button{background:#1e293b;color:#e2e8f0;border:1px solid #334155;border-radius:8px;padding:6px 12px;cursor:pointer}
+video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#000}
+#msg{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
+</style></head><body>
+<div id="bar"><span id="ttl">Đang tải clip…</span><button id="fs">⛶ Toàn màn hình (F)</button></div>
+<div id="msg"></div>
+<video id="v" controls autoplay playsinline hidden></video>
+<script src="vault.js"></script>
+<script src="viewer.js"></script>
+</body></html>
