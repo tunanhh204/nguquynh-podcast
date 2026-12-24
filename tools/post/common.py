@@ -20,6 +20,9 @@ class Episode:
         self.n = int(re.search(r'\d+', js[0]).group())
         self.meta = json.load(open(self.prompts_path, encoding='utf-8'))
         self.items = self.meta['items']
+        # tiếng thu riêng ở phòng thu cho cảnh dẫn chứng (prompt_v2.py sinh giong_dan_chung_tapN.json)
+        vp = os.path.join(self.dir, f'giong_dan_chung_tap{self.n}.json')
+        self.voices = json.load(open(vp, encoding='utf-8'))['items'] if os.path.exists(vp) else []
         self.clips = os.path.join(self.dir, 'clips')
         self.work = os.path.join(self.dir, 'post')
         for d in ('intake', 'clean', 'render'):

@@ -167,15 +167,38 @@ def broll(b, l):
 NEG_VO = ("STRICT NEGATIVES: no visible person speaking, no second voice, no repeated or skipped words, no music, no black bars, no letterbox, no fade, no dissolve, no cut, no split-screen, "
           "no title card, no subtitles, no captions, no readable text, no logos, no watermark, no flicker, no warping, no morphing.")
 
+def vo_lock(sp):
+    """Giọng đọc cảnh dẫn chứng: cùng một người với cảnh đối thoại, tả giọng cố định theo số đo clip thật (series/config.json › speakers › voice)."""
+    return (f"VOICE-OVER LOCK: exactly ONE adult Vietnamese {sp['gender']} voice: {sp['name']}, the podcast host, off-screen. It is the SAME voice as when {sp['name']} talks with the co-host in the studio scenes: "
+            f"{sp['voice']}. Natural Northern Vietnamese accent, spontaneous and warm, NOT a narrator, documentary or news-anchor voice.")
+
+def voice_items(d, first=100):
+    """Cảnh thu giọng: mỗi câu dẫn chứng nói lại ở phòng thu (cận cảnh đúng người dẫn). Khi dựng chỉ lấy TIẾNG, hình vẫn là cảnh dẫn chứng.
+    Đánh số từ 101 (line_101.mp4...) nên không đè lên clip của tập; `voice_for` là số cảnh dẫn chứng tương ứng.
+    Xếp xen kẽ hai người dẫn để extension không cảnh báo một người nói quá nhiều câu liền."""
+    out, N = [], d['episode']
+    todo, order = [(n, l) for n, l in enumerate(d['lines'], 1) if l.get('voiceover')], []
+    while todo:
+        run = {l['spk'] for _, l in order[-2:]} if len(order) > 1 else set()
+        nxt = next((x for x in todo if run != {x[1]['spk']}), todo[0])
+        order.append(nxt); todo.remove(nxt)
+    for k, (n, l) in enumerate(order, first + 1):
+        sp = CFG['speakers'][l['spk']]; l = dict(l, shot='close')
+        ACT[l['e']] = dict(start='face', end='face', eyes='to {o} for the whole line', gesture='none', listener='')
+        out.append(dict(n=k, scene_id=f'T{N}_SCENE_{k}', shot_id=f"t{N}_{l['e']}_voice", entry=l['e'], voice_for=n, kind='PODCAST', shot='close', shot_label=f"THU GIỌNG {sp['name']} cho cảnh {n}",
+                        speaker=l['spk'], speaker_name=sp['name'], speaker_gender=sp['gender'], text=l['text'], spoken=l['text'], words=l['words'], seconds=min(10, max(4, math.ceil(l['source_clip_sec']))),
+                        filename=f'line_{k:03d}.mp4', prompt=podcast(l)))
+    return out
+
 def voiceover(l):
     """Cảnh dẫn chứng: hình thực tế + giọng nhân vật đọc trọn câu (một câu = một cảnh)."""
     sp = CFG['speakers'][l['spk']]; V = CFG['video']; st = ', '.join(f'“{s}”' for s in l['stress'])
     return (f"CREATE ONE PHOTOREALISTIC DOCUMENTARY CLIP WITH VOICE-OVER. Landscape 16:9, {V['width']}×{V['height']}, {V['fps']} fps, full-bleed, ONE continuous shot, no cuts. No podcast host, studio or microphone visible.\n\n"
-            f"VOICE-OVER LOCK: exactly ONE adult Vietnamese {sp['gender']} voice ({sp['name']}), off-screen, natural Northern Vietnamese accent. Start within ~0.5 s. Speak the line exactly once, in full; no added, omitted, repeated or reordered word.\n"
+            f"{vo_lock(sp)} Start within ~0.5 s. Speak the line exactly once, in full; no added, omitted, repeated or reordered word.\n"
             f"EXACT LINE:\n“{l['text']}”\n\n"
             f"DELIVERY: a real conversation with a colleague across the table, warm and spontaneous, NOT a narrator or news-reader. Purpose: {PURPOSE[l['purpose']]}. Lightly stressed: {st}. Natural pauses at commas and full stops, voice rising and falling with the meaning; do not rush.\n\n"
             f"VISUAL (must match the spoken line):\n{l['voiceover']['subject_en']}\nNatural real-world motion; one slow, restrained camera move. Not a still image.\n\n"
-            "AUDIO: the voice is clear and in front, as recorded in a quiet studio; very quiet natural ambience under it. No music, no echo.\n"
+            "AUDIO: the voice is close to the microphone, clear and in front, recorded in the same quiet podcast studio; never outdoors or distant. Very quiet natural ambience under it. No music, no echo.\n"
             "ILLUSTRATIVE RECONSTRUCTION: generic scene, not a specific real place, workshop or person; no recognizable face.\n\n" + NEG_VO)
 
 def main():
@@ -208,7 +231,7 @@ def main():
         if a.voiceover and l.get('voiceover'):
             items[-1].update(kind='EVIDENCE', shot='', shot_label=f"DẪN CHỨNG + giọng {sp['name']}", voiceover=True, evidence_subject=l['voiceover']['subject_en'], caption='Hình ảnh minh họa', prompt=voiceover(l))
             if l['voiceover'].get('image_en'):
-                items[-1]['prompt_image'] = (l['voiceover']['image_en'] + f"\n\nVOICE-OVER LOCK: exactly ONE adult Vietnamese {sp['gender']} voice ({sp['name']}), off-screen, natural Northern Vietnamese accent, warm and conversational, NOT a news-reader. Start within 0.5 s. Speak the line exactly once, word for word.\n"
+                items[-1]['prompt_image'] = (l['voiceover']['image_en'] + f"\n\n{vo_lock(sp)} Start within 0.5 s. Speak the line exactly once, word for word.\n"
                                              f"EXACT LINE:\n“{l['text']}”\n\nAUDIO: the voice is clear and in front; very quiet natural ambience and action sounds. No music, no subtitles, no text, no logo.")
         for k, b in enumerate(l.get('broll', []), 1):
             if b['shot_id'] not in a.broll: continue
@@ -221,6 +244,11 @@ def main():
                 episode=N, episode_title=d['title'], next_episode=None, note=(f"Prompt cả tập Standard V2 từ {os.path.basename(a.script)} ({d['version']}). Màn kết 10 s riêng và logo/nhạc series làm ở hậu kỳ, không phải clip Vids." if a.all else f"Prompt thử nghiệm Standard V2 từ {os.path.basename(a.script)} ({d['version']}). KHÔNG sản xuất cả tập."),
                 speaker_map={k: v['identity'] for k, v in CFG['speakers'].items()}, images=dict(imgs(), **ev_imgs(items, os.path.join(os.path.dirname(a.script), 'refs'))), items=items)
     json.dump(meta, open(os.path.join(a.out, f'prompts_tap{N}_thu.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    vi = voice_items(d) if a.all and a.voiceover else []
+    if vi:
+        V = dict(meta, title=f"Ngư Quỳnh Foods – Tập {N} – THU GIỌNG CẢNH DẪN CHỨNG", project_title=f"Ngư Quỳnh Foods – Tập {N}: thu giọng cảnh dẫn chứng", images=imgs(), items=vi,
+                 note='Chỉ để lấy tiếng của Bách và Lan cho các cảnh dẫn chứng; hình không dùng trong video. assemble.py tự ghép theo voice_for.')
+        json.dump(V, open(os.path.join(a.out, f'giong_dan_chung_tap{N}.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     with open(os.path.join(a.out, f'prompts_tap{N}_thu.md'), 'w', encoding='utf-8') as f:
         f.write(f"# {'Prompt cả tập' if a.all else 'Prompt thử nghiệm'} Tập {N}: {', '.join(a.lines)}\n\nPhiên bản kịch bản: {d['version']}. Mỗi clip chờ anh bấm “Dùng”.\n\n")
         for it in items: f.write(f"## Clip {it['n']} · {it['entry']} · {it['kind']} · {it['seconds']} s\n\n```\n{it['prompt']}\n```\n\n")

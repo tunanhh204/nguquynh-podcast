@@ -67,3 +67,8 @@ Khi tập hoàn thành, bổ sung lỗi mới vào `series/bai_hoc.md` và đán
 ## Bộ khung chuẩn (extension từ v2.20.0)
 - Cảnh thoại tạo ở "Tạo ảnh động", mỗi cảnh mở bằng một ảnh gốc nét đúng tư thế: nhìn ống kính (`wide/A/B`) hoặc nhìn nhau (`wideF/closeAF/closeBF` trong `series/config.json`). Không cắt khung từ clip trước, vì clip nối sau mất nét dần.
 - Tư thế đầu/cuối lấy từ `dien_xuat_tapN.json`; khung cuối cảnh trước phải cùng tư thế với ảnh mở cảnh sau.
+
+## Giọng cảnh dẫn chứng phải là giọng Bách/Lan (user, 24/12/2026)
+- Vids tự chọn giọng cho mỗi lần tạo, nên prompt chỉ làm giọng gần hơn, không bảo đảm giống hẳn. Tả giọng cố định của từng người nằm ở `series/config.json` › `speakers` › `voice` (theo số đo clip đối thoại thật); `prompt_v2.py` tự đưa vào mọi cảnh dẫn chứng.
+- Cách chắc hơn: `prompt_v2.py --all --voiceover` sinh thêm `giong_dan_chung_tapN.json`: cùng những câu đó, nói ở phòng thu, cận cảnh đúng người dẫn, lưu thành `line_101.mp4` trở đi. Chỉ lấy tiếng, không đổi phân cảnh.
+- Khi dựng: đặt `giong_dan_chung_tapN.json` cạnh `prompts_tapN.json` trong `TAPn/`, chép `line_1NN.mp4` vào `TAPn/clips/`, chạy `intake.py` rồi `assemble.py`. Cảnh nào có tiếng thu riêng thì dùng tiếng đó trên hình dẫn chứng; cảnh nào thiếu thì giữ giọng cũ và ghi lưu ý.

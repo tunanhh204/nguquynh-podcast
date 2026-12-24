@@ -105,7 +105,7 @@ def main():
     mpath = os.path.join(ep.clips, '_manifest.json')          # extension v2.3.21+: bản đã chọn, prompt thật đã gửi
     man = {l['n']: l for l in json.load(open(mpath, encoding='utf-8')).get('lines', [])} if os.path.exists(mpath) else {}
     done, todo = {}, []
-    for it in ep.items:
+    for it in ep.items + ep.voices:
         if a.only and it['n'] not in a.only:
             continue
         if not os.path.exists(ep.clip(it)):

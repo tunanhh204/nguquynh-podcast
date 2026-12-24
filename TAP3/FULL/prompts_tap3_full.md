@@ -285,7 +285,7 @@ NEGATIVE: speaker swap, second voice, listener lip movement, extra people, extra
 ```
 CREATE ONE PHOTOREALISTIC DOCUMENTARY CLIP WITH VOICE-OVER. Landscape 16:9, 1920×1080, 24 fps, full-bleed, ONE continuous shot, no cuts. No podcast host, studio or microphone visible.
 
-VOICE-OVER LOCK: exactly ONE adult Vietnamese male voice (Bách), off-screen, natural Northern Vietnamese accent. Start within ~0.5 s. Speak the line exactly once, in full; no added, omitted, repeated or reordered word.
+VOICE-OVER LOCK: exactly ONE adult Vietnamese male voice: Bách, the podcast host, off-screen. It is the SAME voice as when Bách talks with the co-host in the studio scenes: a man in his thirties, medium-low pitch (around 120 to 145 Hz), warm chest tone, clear and relaxed, unhurried everyday talking; not deep, not booming, not elderly. Natural Northern Vietnamese accent, spontaneous and warm, NOT a narrator, documentary or news-anchor voice. Start within ~0.5 s. Speak the line exactly once, in full; no added, omitted, repeated or reordered word.
 EXACT LINE:
 “Vào dịp giáp Tết, Lan ạ. Khoảng tháng Mười một âm lịch, bà con bắt đầu vào vụ. Đến giữa tháng Chạp là lúc nấu mật rộ nhất.”
 
@@ -295,7 +295,7 @@ VISUAL (must match the spoken line):
 One farmer harvests one ripe sugarcane stalk, low three-quarter back view, face hidden by a conical hat; both hands, the blade and the foot of the stalk stay clearly in frame. Action in this order: (1) bending low, the left hand grips the stalk at knee height; the right hand holds a short, heavy, razor-sharp cane knife with a straight broad blade, not a sickle. (2) ONE fast decisive chop, slightly slanted, right at the foot of the stalk just above the soil: the blade passes fully through, leaving a clean slanted cut and a very low stump; no second hit, no sawing, no bent or torn cane. (3) The farmer straightens and turns the cut stalk end for end: the left hand holds it by the bare lower part, and the leafy top now points down and forward, away from the body, on the knife side. Only then, with the left hand far from the cut, at least one arm length away, one clean downward chop removes the leafy top exactly where the hard purple joints turn into soft pale-green ones. (4) The bare purple stalk is laid on the pile of clean stalks; the green top drops aside. The blade always moves away from the hands and body.
 Natural real-world motion; one slow, restrained camera move. Not a still image.
 
-AUDIO: the voice is clear and in front, as recorded in a quiet studio; very quiet natural ambience under it. No music, no echo.
+AUDIO: the voice is close to the microphone, clear and in front, recorded in the same quiet podcast studio; never outdoors or distant. Very quiet natural ambience under it. No music, no echo.
 ILLUSTRATIVE RECONSTRUCTION: generic scene, not a specific real place, workshop or person; no recognizable face.
 
 STRICT NEGATIVES: no visible person speaking, no second voice, no repeated or skipped words, no music, no black bars, no letterbox, no fade, no dissolve, no cut, no split-screen, no title card, no subtitles, no captions, no readable text, no logos, no watermark, no flicker, no warping, no morphing.
@@ -382,7 +382,7 @@ NEGATIVE: speaker swap, second voice, listener lip movement, extra people, extra
 ```
 CREATE ONE PHOTOREALISTIC DOCUMENTARY CLIP WITH VOICE-OVER. Landscape 16:9, 1920×1080, 24 fps, full-bleed, ONE continuous shot, no cuts. No podcast host, studio or microphone visible.
 
-VOICE-OVER LOCK: exactly ONE adult Vietnamese male voice (Bách), off-screen, natural Northern Vietnamese accent. Start within ~0.5 s. Speak the line exactly once, in full; no added, omitted, repeated or reordered word.
+VOICE-OVER LOCK: exactly ONE adult Vietnamese male voice: Bách, the podcast host, off-screen. It is the SAME voice as when Bách talks with the co-host in the studio scenes: a man in his thirties, medium-low pitch (around 120 to 145 Hz), warm chest tone, clear and relaxed, unhurried everyday talking; not deep, not booming, not elderly. Natural Northern Vietnamese accent, spontaneous and warm, NOT a narrator, documentary or news-anchor voice. Start within ~0.5 s. Speak the line exactly once, in full; no added, omitted, repeated or reordered word.
 EXACT LINE:
 “Ngày trước, mật mía được dùng rất phổ biến ở miền Trung. Đến nay, ở Nghệ An vẫn còn nhiều nơi giữ nghề.”
 
@@ -392,7 +392,7 @@ VISUAL (must match the spoken line):
 Wide view over a ripe sugarcane field in soft morning light, tall cane leaves swaying in the breeze; the camera pans slowly along the rows.
 Natural real-world motion; one slow, restrained camera move. Not a still image.
 
-AUDIO: the voice is clear and in front, as recorded in a quiet studio; very quiet natural ambience under it. No music, no echo.
+AUDIO: the voice is close to the microphone, clear and in front, recorded in the same quiet podcast studio; never outdoors or distant. Very quiet natural ambience under it. No music, no echo.
 ILLUSTRATIVE RECONSTRUCTION: generic scene, not a specific real place, workshop or person; no recognizable face.
 
 STRICT NEGATIVES: no visible person speaking, no second voice, no repeated or skipped words, no music, no black bars, no letterbox, no fade, no dissolve, no cut, no split-screen, no title card, no subtitles, no captions, no readable text, no logos, no watermark, no flicker, no warping, no morphing.
@@ -480,7 +480,7 @@ NEGATIVE: speaker swap, second voice, listener lip movement, extra people, extra
 ```
 CREATE ONE PHOTOREALISTIC DOCUMENTARY CLIP WITH VOICE-OVER. Landscape 16:9, 1920×1080, 24 fps, full-bleed, ONE continuous shot, no cuts. No podcast host, studio or microphone visible.
 
-VOICE-OVER LOCK: exactly ONE adult Vietnamese male voice (Bách), off-screen, natural Northern Vietnamese accent. Start within ~0.5 s. Speak the line exactly once, in full; no added, omitted, repeated or reordered word.
+VOICE-OVER LOCK: exactly ONE adult Vietnamese male voice: Bách, the podcast host, off-screen. It is the SAME voice as when Bách talks with the co-host in the studio scenes: a man in his thirties, medium-low pitch (around 120 to 145 Hz), warm chest tone, clear and relaxed, unhurried everyday talking; not deep, not booming, not elderly. Natural Northern Vietnamese accent, spontaneous and warm, NOT a narrator, documentary or news-anchor voice. Start within ~0.5 s. Speak the line exactly once, in full; no added, omitted, repeated or reordered word.
 EXACT LINE:
 “Mía chặt về phải rửa sạch, chuốt vỏ, rồi mới đem ép.”
 
@@ -490,7 +490,7 @@ VISUAL (must match the spoken line):
 Close-up of weathered hands scraping the skin of a freshly washed sugarcane stalk with a curved knife; thin peelings fall away, water drops glisten on the stalk, a stack of cane behind.
 Natural real-world motion; one slow, restrained camera move. Not a still image.
 
-AUDIO: the voice is clear and in front, as recorded in a quiet studio; very quiet natural ambience under it. No music, no echo.
+AUDIO: the voice is close to the microphone, clear and in front, recorded in the same quiet podcast studio; never outdoors or distant. Very quiet natural ambience under it. No music, no echo.
 ILLUSTRATIVE RECONSTRUCTION: generic scene, not a specific real place, workshop or person; no recognizable face.
 
 STRICT NEGATIVES: no visible person speaking, no second voice, no repeated or skipped words, no music, no black bars, no letterbox, no fade, no dissolve, no cut, no split-screen, no title card, no subtitles, no captions, no readable text, no logos, no watermark, no flicker, no warping, no morphing.
@@ -653,7 +653,7 @@ NEGATIVE: speaker swap, second voice, listener lip movement, extra people, extra
 ```
 CREATE ONE PHOTOREALISTIC DOCUMENTARY CLIP WITH VOICE-OVER. Landscape 16:9, 1920×1080, 24 fps, full-bleed, ONE continuous shot, no cuts. No podcast host, studio or microphone visible.
 
-VOICE-OVER LOCK: exactly ONE adult Vietnamese male voice (Bách), off-screen, natural Northern Vietnamese accent. Start within ~0.5 s. Speak the line exactly once, in full; no added, omitted, repeated or reordered word.
+VOICE-OVER LOCK: exactly ONE adult Vietnamese male voice: Bách, the podcast host, off-screen. It is the SAME voice as when Bách talks with the co-host in the studio scenes: a man in his thirties, medium-low pitch (around 120 to 145 Hz), warm chest tone, clear and relaxed, unhurried everyday talking; not deep, not booming, not elderly. Natural Northern Vietnamese accent, spontaneous and warm, NOT a narrator, documentary or news-anchor voice. Start within ~0.5 s. Speak the line exactly once, in full; no added, omitted, repeated or reordered word.
 EXACT LINE:
 “Nước mía vừa ép ra vẫn còn lẫn bã vụn. Có nơi người ta phải lọc qua nhiều lớp rồi mới đổ vào chảo nấu.”
 
@@ -663,7 +663,7 @@ VISUAL (must match the spoken line):
 Close-up of fresh pale-green cane juice poured through layers of white cloth stretched over a large pot; fibre and foam stay on the cloth, clearer juice drips below.
 Natural real-world motion; one slow, restrained camera move. Not a still image.
 
-AUDIO: the voice is clear and in front, as recorded in a quiet studio; very quiet natural ambience under it. No music, no echo.
+AUDIO: the voice is close to the microphone, clear and in front, recorded in the same quiet podcast studio; never outdoors or distant. Very quiet natural ambience under it. No music, no echo.
 ILLUSTRATIVE RECONSTRUCTION: generic scene, not a specific real place, workshop or person; no recognizable face.
 
 STRICT NEGATIVES: no visible person speaking, no second voice, no repeated or skipped words, no music, no black bars, no letterbox, no fade, no dissolve, no cut, no split-screen, no title card, no subtitles, no captions, no readable text, no logos, no watermark, no flicker, no warping, no morphing.
@@ -711,7 +711,7 @@ NEGATIVE: speaker swap, second voice, listener lip movement, extra people, extra
 ```
 CREATE ONE PHOTOREALISTIC DOCUMENTARY CLIP WITH VOICE-OVER. Landscape 16:9, 1920×1080, 24 fps, full-bleed, ONE continuous shot, no cuts. No podcast host, studio or microphone visible.
 
-VOICE-OVER LOCK: exactly ONE adult Vietnamese male voice (Bách), off-screen, natural Northern Vietnamese accent. Start within ~0.5 s. Speak the line exactly once, in full; no added, omitted, repeated or reordered word.
+VOICE-OVER LOCK: exactly ONE adult Vietnamese male voice: Bách, the podcast host, off-screen. It is the SAME voice as when Bách talks with the co-host in the studio scenes: a man in his thirties, medium-low pitch (around 120 to 145 Hz), warm chest tone, clear and relaxed, unhurried everyday talking; not deep, not booming, not elderly. Natural Northern Vietnamese accent, spontaneous and warm, NOT a narrator, documentary or news-anchor voice. Start within ~0.5 s. Speak the line exactly once, in full; no added, omitted, repeated or reordered word.
 EXACT LINE:
 “Nước mía để sang hôm sau rất dễ lên men, Lan ạ. Vì vậy, mía ép ngày nào thì người ta nấu ngay ngày ấy.”
 
@@ -721,7 +721,7 @@ VISUAL (must match the spoken line):
 Freshly pressed cane juice being poured from a bucket into a very wide cast-iron pan on a brick wood-fired stove, flames starting underneath, first wisps of steam.
 Natural real-world motion; one slow, restrained camera move. Not a still image.
 
-AUDIO: the voice is clear and in front, as recorded in a quiet studio; very quiet natural ambience under it. No music, no echo.
+AUDIO: the voice is close to the microphone, clear and in front, recorded in the same quiet podcast studio; never outdoors or distant. Very quiet natural ambience under it. No music, no echo.
 ILLUSTRATIVE RECONSTRUCTION: generic scene, not a specific real place, workshop or person; no recognizable face.
 
 STRICT NEGATIVES: no visible person speaking, no second voice, no repeated or skipped words, no music, no black bars, no letterbox, no fade, no dissolve, no cut, no split-screen, no title card, no subtitles, no captions, no readable text, no logos, no watermark, no flicker, no warping, no morphing.
@@ -808,7 +808,7 @@ NEGATIVE: speaker swap, second voice, listener lip movement, extra people, extra
 ```
 CREATE ONE PHOTOREALISTIC DOCUMENTARY CLIP WITH VOICE-OVER. Landscape 16:9, 1920×1080, 24 fps, full-bleed, ONE continuous shot, no cuts. No podcast host, studio or microphone visible.
 
-VOICE-OVER LOCK: exactly ONE adult Vietnamese male voice (Bách), off-screen, natural Northern Vietnamese accent. Start within ~0.5 s. Speak the line exactly once, in full; no added, omitted, repeated or reordered word.
+VOICE-OVER LOCK: exactly ONE adult Vietnamese male voice: Bách, the podcast host, off-screen. It is the SAME voice as when Bách talks with the co-host in the studio scenes: a man in his thirties, medium-low pitch (around 120 to 145 Hz), warm chest tone, clear and relaxed, unhurried everyday talking; not deep, not booming, not elderly. Natural Northern Vietnamese accent, spontaneous and warm, NOT a narrator, documentary or news-anchor voice. Start within ~0.5 s. Speak the line exactly once, in full; no added, omitted, repeated or reordered word.
 EXACT LINE:
 “Mỗi nơi có một cách nấu, mà ngay cả mẻ trước với mẻ sau cũng có thể khác nhau.”
 
@@ -818,7 +818,7 @@ VISUAL (must match the spoken line):
 Several wide cast-iron pans of cane juice simmering side by side on a long brick wood-fired stove, each at a different stage from pale to deep amber, thick steam drifting.
 Natural real-world motion; one slow, restrained camera move. Not a still image.
 
-AUDIO: the voice is clear and in front, as recorded in a quiet studio; very quiet natural ambience under it. No music, no echo.
+AUDIO: the voice is close to the microphone, clear and in front, recorded in the same quiet podcast studio; never outdoors or distant. Very quiet natural ambience under it. No music, no echo.
 ILLUSTRATIVE RECONSTRUCTION: generic scene, not a specific real place, workshop or person; no recognizable face.
 
 STRICT NEGATIVES: no visible person speaking, no second voice, no repeated or skipped words, no music, no black bars, no letterbox, no fade, no dissolve, no cut, no split-screen, no title card, no subtitles, no captions, no readable text, no logos, no watermark, no flicker, no warping, no morphing.
@@ -906,7 +906,7 @@ NEGATIVE: speaker swap, second voice, listener lip movement, extra people, extra
 ```
 CREATE ONE PHOTOREALISTIC DOCUMENTARY CLIP WITH VOICE-OVER. Landscape 16:9, 1920×1080, 24 fps, full-bleed, ONE continuous shot, no cuts. No podcast host, studio or microphone visible.
 
-VOICE-OVER LOCK: exactly ONE adult Vietnamese male voice (Bách), off-screen, natural Northern Vietnamese accent. Start within ~0.5 s. Speak the line exactly once, in full; no added, omitted, repeated or reordered word.
+VOICE-OVER LOCK: exactly ONE adult Vietnamese male voice: Bách, the podcast host, off-screen. It is the SAME voice as when Bách talks with the co-host in the studio scenes: a man in his thirties, medium-low pitch (around 120 to 145 Hz), warm chest tone, clear and relaxed, unhurried everyday talking; not deep, not booming, not elderly. Natural Northern Vietnamese accent, spontaneous and warm, NOT a narrator, documentary or news-anchor voice. Start within ~0.5 s. Speak the line exactly once, in full; no added, omitted, repeated or reordered word.
 EXACT LINE:
 “Người thợ nhìn màu mật, xem mật đã sánh đến đâu, rồi còn ngửi nữa, Lan ạ. Mật vừa tới thì đặc mịn, có màu nâu vàng và thơm mùi mía.”
 
@@ -916,7 +916,7 @@ VISUAL (must match the spoken line):
 Macro close-up of a wooden ladle lifted from thick cane syrup: the smooth golden-brown syrup clings to the ladle and falls in a slow, thick, glossy ribbon, faint steam.
 Natural real-world motion; one slow, restrained camera move. Not a still image.
 
-AUDIO: the voice is clear and in front, as recorded in a quiet studio; very quiet natural ambience under it. No music, no echo.
+AUDIO: the voice is close to the microphone, clear and in front, recorded in the same quiet podcast studio; never outdoors or distant. Very quiet natural ambience under it. No music, no echo.
 ILLUSTRATIVE RECONSTRUCTION: generic scene, not a specific real place, workshop or person; no recognizable face.
 
 STRICT NEGATIVES: no visible person speaking, no second voice, no repeated or skipped words, no music, no black bars, no letterbox, no fade, no dissolve, no cut, no split-screen, no title card, no subtitles, no captions, no readable text, no logos, no watermark, no flicker, no warping, no morphing.
@@ -964,7 +964,7 @@ NEGATIVE: speaker swap, second voice, listener lip movement, extra people, extra
 ```
 CREATE ONE PHOTOREALISTIC DOCUMENTARY CLIP WITH VOICE-OVER. Landscape 16:9, 1920×1080, 24 fps, full-bleed, ONE continuous shot, no cuts. No podcast host, studio or microphone visible.
 
-VOICE-OVER LOCK: exactly ONE adult Vietnamese male voice (Bách), off-screen, natural Northern Vietnamese accent. Start within ~0.5 s. Speak the line exactly once, in full; no added, omitted, repeated or reordered word.
+VOICE-OVER LOCK: exactly ONE adult Vietnamese male voice: Bách, the podcast host, off-screen. It is the SAME voice as when Bách talks with the co-host in the studio scenes: a man in his thirties, medium-low pitch (around 120 to 145 Hz), warm chest tone, clear and relaxed, unhurried everyday talking; not deep, not booming, not elderly. Natural Northern Vietnamese accent, spontaneous and warm, NOT a narrator, documentary or news-anchor voice. Start within ~0.5 s. Speak the line exactly once, in full; no added, omitted, repeated or reordered word.
 EXACT LINE:
 “Nếu để lửa quá to, mật rất dễ cháy. Lúc ấy, mật chuyển sang màu đen và mất đi mùi thơm đặc trưng.”
 
@@ -974,7 +974,7 @@ VISUAL (must match the spoken line):
 Close-up of the edge of a cast-iron pan of cane syrup over a fire that is too strong: the syrup at the rim burns black, bubbles violently, thin dark smoke rises.
 Natural real-world motion; one slow, restrained camera move. Not a still image.
 
-AUDIO: the voice is clear and in front, as recorded in a quiet studio; very quiet natural ambience under it. No music, no echo.
+AUDIO: the voice is close to the microphone, clear and in front, recorded in the same quiet podcast studio; never outdoors or distant. Very quiet natural ambience under it. No music, no echo.
 ILLUSTRATIVE RECONSTRUCTION: generic scene, not a specific real place, workshop or person; no recognizable face.
 
 STRICT NEGATIVES: no visible person speaking, no second voice, no repeated or skipped words, no music, no black bars, no letterbox, no fade, no dissolve, no cut, no split-screen, no title card, no subtitles, no captions, no readable text, no logos, no watermark, no flicker, no warping, no morphing.
@@ -1025,7 +1025,7 @@ NEGATIVE: speaker swap, second voice, listener lip movement, extra people, extra
 ```
 CREATE ONE PHOTOREALISTIC DOCUMENTARY CLIP WITH VOICE-OVER. Landscape 16:9, 1920×1080, 24 fps, full-bleed, ONE continuous shot, no cuts. No podcast host, studio or microphone visible.
 
-VOICE-OVER LOCK: exactly ONE adult Vietnamese male voice (Bách), off-screen, natural Northern Vietnamese accent. Start within ~0.5 s. Speak the line exactly once, in full; no added, omitted, repeated or reordered word.
+VOICE-OVER LOCK: exactly ONE adult Vietnamese male voice: Bách, the podcast host, off-screen. It is the SAME voice as when Bách talks with the co-host in the studio scenes: a man in his thirties, medium-low pitch (around 120 to 145 Hz), warm chest tone, clear and relaxed, unhurried everyday talking; not deep, not booming, not elderly. Natural Northern Vietnamese accent, spontaneous and warm, NOT a narrator, documentary or news-anchor voice. Start within ~0.5 s. Speak the line exactly once, in full; no added, omitted, repeated or reordered word.
 EXACT LINE:
 “Lửa nhỏ quá thì nấu rất lâu. Cái khó của việc canh lửa là suốt cả mẻ mật, người thợ phải biết lúc nào cần thêm lửa, lúc nào cần bớt.”
 
@@ -1035,7 +1035,7 @@ VISUAL (must match the spoken line):
 At the mouth of a brick wood-fired stove, the hands of a craftsman, face not visible, push in and pull back firewood to control the flames under a wide pan of simmering syrup.
 Natural real-world motion; one slow, restrained camera move. Not a still image.
 
-AUDIO: the voice is clear and in front, as recorded in a quiet studio; very quiet natural ambience under it. No music, no echo.
+AUDIO: the voice is close to the microphone, clear and in front, recorded in the same quiet podcast studio; never outdoors or distant. Very quiet natural ambience under it. No music, no echo.
 ILLUSTRATIVE RECONSTRUCTION: generic scene, not a specific real place, workshop or person; no recognizable face.
 
 STRICT NEGATIVES: no visible person speaking, no second voice, no repeated or skipped words, no music, no black bars, no letterbox, no fade, no dissolve, no cut, no split-screen, no title card, no subtitles, no captions, no readable text, no logos, no watermark, no flicker, no warping, no morphing.
@@ -1046,7 +1046,7 @@ STRICT NEGATIVES: no visible person speaking, no second voice, no repeated or sk
 ```
 CREATE ONE PHOTOREALISTIC DOCUMENTARY CLIP WITH VOICE-OVER. Landscape 16:9, 1920×1080, 24 fps, full-bleed, ONE continuous shot, no cuts. No podcast host, studio or microphone visible.
 
-VOICE-OVER LOCK: exactly ONE adult Vietnamese female voice (Lan), off-screen, natural Northern Vietnamese accent. Start within ~0.5 s. Speak the line exactly once, in full; no added, omitted, repeated or reordered word.
+VOICE-OVER LOCK: exactly ONE adult Vietnamese female voice: Lan, the podcast host, off-screen. It is the SAME voice as when Lan talks with the co-host in the studio scenes: a woman in her late twenties, medium-high pitch (around 230 to 240 Hz), bright, clear and soft, lively everyday talking; not childish, not breathy, not elderly. Natural Northern Vietnamese accent, spontaneous and warm, NOT a narrator, documentary or news-anchor voice. Start within ~0.5 s. Speak the line exactly once, in full; no added, omitted, repeated or reordered word.
 EXACT LINE:
 “Mình còn đọc thấy ở một số nơi, người ta có thể điều chỉnh lửa để nấu mật đặc hơn hay loãng hơn tùy ý.”
 
@@ -1056,7 +1056,7 @@ VISUAL (must match the spoken line):
 One craftsman beside one wide cast-iron pan of cane syrup on a brick wood-fired stove, seen from the side, face out of frame. The camera starts on the stove mouth, where a low steady wood fire glows under the pan, then tilts up slowly to the syrup. There, ONE right hand holding ONE long-handled wooden ladle dips into the amber syrup, lifts it once, and tilts it so the syrup runs back into the pan in a single smooth glossy ribbon, checking how thick it has become. Only one hand, one arm and one ladle in the whole shot; no second ladle, no hand entering from the other side. Gentle small bubbles, light steam.
 Natural real-world motion; one slow, restrained camera move. Not a still image.
 
-AUDIO: the voice is clear and in front, as recorded in a quiet studio; very quiet natural ambience under it. No music, no echo.
+AUDIO: the voice is close to the microphone, clear and in front, recorded in the same quiet podcast studio; never outdoors or distant. Very quiet natural ambience under it. No music, no echo.
 ILLUSTRATIVE RECONSTRUCTION: generic scene, not a specific real place, workshop or person; no recognizable face.
 
 STRICT NEGATIVES: no visible person speaking, no second voice, no repeated or skipped words, no music, no black bars, no letterbox, no fade, no dissolve, no cut, no split-screen, no title card, no subtitles, no captions, no readable text, no logos, no watermark, no flicker, no warping, no morphing.
@@ -1220,7 +1220,7 @@ NEGATIVE: speaker swap, second voice, listener lip movement, extra people, extra
 ```
 CREATE ONE PHOTOREALISTIC DOCUMENTARY CLIP WITH VOICE-OVER. Landscape 16:9, 1920×1080, 24 fps, full-bleed, ONE continuous shot, no cuts. No podcast host, studio or microphone visible.
 
-VOICE-OVER LOCK: exactly ONE adult Vietnamese male voice (Bách), off-screen, natural Northern Vietnamese accent. Start within ~0.5 s. Speak the line exactly once, in full; no added, omitted, repeated or reordered word.
+VOICE-OVER LOCK: exactly ONE adult Vietnamese male voice: Bách, the podcast host, off-screen. It is the SAME voice as when Bách talks with the co-host in the studio scenes: a man in his thirties, medium-low pitch (around 120 to 145 Hz), warm chest tone, clear and relaxed, unhurried everyday talking; not deep, not booming, not elderly. Natural Northern Vietnamese accent, spontaneous and warm, NOT a narrator, documentary or news-anchor voice. Start within ~0.5 s. Speak the line exactly once, in full; no added, omitted, repeated or reordered word.
 EXACT LINE:
 “Khi lọc, người ta loại được phần bã vụn. Còn một số tạp chất nhỏ vẫn lẫn trong nước mía. Đến khi nước mía sôi, chúng mới nổi lên theo lớp bọt.”
 
@@ -1230,7 +1230,7 @@ VISUAL (must match the spoken line):
 Close-up of cane juice coming to a boil in a wide pan: bubbles rise and dark thick foam with tiny plant residue gathers on the surface, steam drifting.
 Natural real-world motion; one slow, restrained camera move. Not a still image.
 
-AUDIO: the voice is clear and in front, as recorded in a quiet studio; very quiet natural ambience under it. No music, no echo.
+AUDIO: the voice is close to the microphone, clear and in front, recorded in the same quiet podcast studio; never outdoors or distant. Very quiet natural ambience under it. No music, no echo.
 ILLUSTRATIVE RECONSTRUCTION: generic scene, not a specific real place, workshop or person; no recognizable face.
 
 STRICT NEGATIVES: no visible person speaking, no second voice, no repeated or skipped words, no music, no black bars, no letterbox, no fade, no dissolve, no cut, no split-screen, no title card, no subtitles, no captions, no readable text, no logos, no watermark, no flicker, no warping, no morphing.
@@ -1431,7 +1431,7 @@ NEGATIVE: speaker swap, second voice, listener lip movement, extra people, extra
 ```
 CREATE ONE PHOTOREALISTIC DOCUMENTARY CLIP WITH VOICE-OVER. Landscape 16:9, 1920×1080, 24 fps, full-bleed, ONE continuous shot, no cuts. No podcast host, studio or microphone visible.
 
-VOICE-OVER LOCK: exactly ONE adult Vietnamese female voice (Lan), off-screen, natural Northern Vietnamese accent. Start within ~0.5 s. Speak the line exactly once, in full; no added, omitted, repeated or reordered word.
+VOICE-OVER LOCK: exactly ONE adult Vietnamese female voice: Lan, the podcast host, off-screen. It is the SAME voice as when Lan talks with the co-host in the studio scenes: a woman in her late twenties, medium-high pitch (around 230 to 240 Hz), bright, clear and soft, lively everyday talking; not childish, not breathy, not elderly. Natural Northern Vietnamese accent, spontaneous and warm, NOT a narrator, documentary or news-anchor voice. Start within ~0.5 s. Speak the line exactly once, in full; no added, omitted, repeated or reordered word.
 EXACT LINE:
 “Thú vị thật, Bách nhỉ? Mình hỏi về chảo mật trên bếp, vậy mà câu chuyện lại đưa chúng ta trở về tận ruộng mía.”
 
@@ -1441,7 +1441,7 @@ VISUAL (must match the spoken line):
 Close-up gliding slowly up a ripe sugarcane stalk in the field: firm purple joints with natural white powdery bloom, then sunlit leaves and rows of cane behind.
 Natural real-world motion; one slow, restrained camera move. Not a still image.
 
-AUDIO: the voice is clear and in front, as recorded in a quiet studio; very quiet natural ambience under it. No music, no echo.
+AUDIO: the voice is close to the microphone, clear and in front, recorded in the same quiet podcast studio; never outdoors or distant. Very quiet natural ambience under it. No music, no echo.
 ILLUSTRATIVE RECONSTRUCTION: generic scene, not a specific real place, workshop or person; no recognizable face.
 
 STRICT NEGATIVES: no visible person speaking, no second voice, no repeated or skipped words, no music, no black bars, no letterbox, no fade, no dissolve, no cut, no split-screen, no title card, no subtitles, no captions, no readable text, no logos, no watermark, no flicker, no warping, no morphing.
@@ -1604,7 +1604,7 @@ NEGATIVE: speaker swap, second voice, listener lip movement, extra people, extra
 ```
 CREATE ONE PHOTOREALISTIC DOCUMENTARY CLIP WITH VOICE-OVER. Landscape 16:9, 1920×1080, 24 fps, full-bleed, ONE continuous shot, no cuts. No podcast host, studio or microphone visible.
 
-VOICE-OVER LOCK: exactly ONE adult Vietnamese female voice (Lan), off-screen, natural Northern Vietnamese accent. Start within ~0.5 s. Speak the line exactly once, in full; no added, omitted, repeated or reordered word.
+VOICE-OVER LOCK: exactly ONE adult Vietnamese female voice: Lan, the podcast host, off-screen. It is the SAME voice as when Lan talks with the co-host in the studio scenes: a woman in her late twenties, medium-high pitch (around 230 to 240 Hz), bright, clear and soft, lively everyday talking; not childish, not breathy, not elderly. Natural Northern Vietnamese accent, spontaneous and warm, NOT a narrator, documentary or news-anchor voice. Start within ~0.5 s. Speak the line exactly once, in full; no added, omitted, repeated or reordered word.
 EXACT LINE:
 “Có lẽ những kinh nghiệm canh lửa, canh mật cũng được truyền lại từ những lần đứng bên bếp, phụ ông bà, bố mẹ như thế, Bách nhỉ?”
 
@@ -1614,7 +1614,7 @@ VISUAL (must match the spoken line):
 Beside a wide steaming pan of cane syrup, an elderly pair of hands gently guides a younger pair of hands holding a long wooden ladle, stirring slowly together; no faces visible.
 Natural real-world motion; one slow, restrained camera move. Not a still image.
 
-AUDIO: the voice is clear and in front, as recorded in a quiet studio; very quiet natural ambience under it. No music, no echo.
+AUDIO: the voice is close to the microphone, clear and in front, recorded in the same quiet podcast studio; never outdoors or distant. Very quiet natural ambience under it. No music, no echo.
 ILLUSTRATIVE RECONSTRUCTION: generic scene, not a specific real place, workshop or person; no recognizable face.
 
 STRICT NEGATIVES: no visible person speaking, no second voice, no repeated or skipped words, no music, no black bars, no letterbox, no fade, no dissolve, no cut, no split-screen, no title card, no subtitles, no captions, no readable text, no logos, no watermark, no flicker, no warping, no morphing.
@@ -1702,7 +1702,7 @@ NEGATIVE: speaker swap, second voice, listener lip movement, extra people, extra
 ```
 CREATE ONE PHOTOREALISTIC DOCUMENTARY CLIP WITH VOICE-OVER. Landscape 16:9, 1920×1080, 24 fps, full-bleed, ONE continuous shot, no cuts. No podcast host, studio or microphone visible.
 
-VOICE-OVER LOCK: exactly ONE adult Vietnamese female voice (Lan), off-screen, natural Northern Vietnamese accent. Start within ~0.5 s. Speak the line exactly once, in full; no added, omitted, repeated or reordered word.
+VOICE-OVER LOCK: exactly ONE adult Vietnamese female voice: Lan, the podcast host, off-screen. It is the SAME voice as when Lan talks with the co-host in the studio scenes: a woman in her late twenties, medium-high pitch (around 230 to 240 Hz), bright, clear and soft, lively everyday talking; not childish, not breathy, not elderly. Natural Northern Vietnamese accent, spontaneous and warm, NOT a narrator, documentary or news-anchor voice. Start within ~0.5 s. Speak the line exactly once, in full; no added, omitted, repeated or reordered word.
 EXACT LINE:
 “Ừ, hũ mật mía bà mình vẫn để ở góc bếp đấy! Hồi bé, mình chỉ thấy mỗi lần kho cá, bà lại múc ra một ít.”
 
@@ -1712,7 +1712,7 @@ VISUAL (must match the spoken line):
 A small old brown earthenware jar of cane syrup in the corner of a rustic Vietnamese countryside kitchen; elderly hands, face not visible, scoop a little dark syrup toward a clay pot of braised fish on a wood fire.
 Natural real-world motion; one slow, restrained camera move. Not a still image.
 
-AUDIO: the voice is clear and in front, as recorded in a quiet studio; very quiet natural ambience under it. No music, no echo.
+AUDIO: the voice is close to the microphone, clear and in front, recorded in the same quiet podcast studio; never outdoors or distant. Very quiet natural ambience under it. No music, no echo.
 ILLUSTRATIVE RECONSTRUCTION: generic scene, not a specific real place, workshop or person; no recognizable face.
 
 STRICT NEGATIVES: no visible person speaking, no second voice, no repeated or skipped words, no music, no black bars, no letterbox, no fade, no dissolve, no cut, no split-screen, no title card, no subtitles, no captions, no readable text, no logos, no watermark, no flicker, no warping, no morphing.

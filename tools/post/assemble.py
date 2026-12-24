@@ -110,10 +110,19 @@ def plan(ep, allow_missing):
                 notes.append(f"Bỏ qua câu {it['entry']}: chưa có clip {it['filename']}.")
                 continue
             raise SystemExit(f"Thiếu clip hoặc chưa tiếp nhận: {it['filename']} (câu {it['entry']}). Dùng --allow-missing để dựng thử.")
+        pic = None
+        if it.get('voiceover') and ep.voices:
+            v = next((x for x in ep.voices if x['voice_for'] == it['n']), None)
+            vr = v and ep.intake(v)
+            if vr:                       # tiếng lấy từ clip phòng thu cùng câu, hình giữ của cảnh dẫn chứng
+                pic, src, rec = rec, v, vr
+            else:
+                notes.append(f"Câu {it['entry']} ({it['filename']}): chưa có tiếng thu riêng, dùng tạm giọng trong clip dẫn chứng (có thể khác giọng người dẫn).")
+        src = src if pic else it
         if rec.get('pass') is False:
-            notes.append(f"Câu {it['entry']} ({it['filename']}) có lỗi: {'; '.join(rec['issues'])}")
+            notes.append(f"Câu {it['entry']} ({src['filename']}) có lỗi: {'; '.join(rec['issues'])}")
         words = rec.get('words') or []
-        first, last = (words[0]['s'], words[-1]['e']) if words else tuple(rec.get('span') or speech_span(ep.clip(it)))
+        first, last = (words[0]['s'], words[-1]['e']) if words else tuple(rec.get('span') or speech_span(ep.clip(src)))
         vdur = rec['probe']['vdur']
         a = max(0.0, first - POST['pad_in'])
         if first - POST['pad_in'] >= POST['head_skip']:
@@ -133,6 +142,12 @@ def plan(ep, allow_missing):
             else:
                 notes.append(f"Câu {it['entry']} nối từ bản cũ của câu {prev['item']['entry']}: khung hình có thể không khớp, nên tạo lại.")
         seg = dict(item=it, words=words, a=round(a, 3), b=round(b, 3), first=first, last=last, broll=[])
+        if pic:
+            room = pic['probe']['vdur'] - 1 / FPS
+            pa = max(0.0, min(POST['head_skip'], room - (b - a)))
+            seg.update(voice=src, pic_a=round(pa, 3), stretch=round(max(1.0, min(1.25, (b - a) / (room - pa))), 4))
+            if (b - a) / (room - pa) > 1.25:
+                notes.append(f"Câu {it['entry']}: tiếng dài hơn hình nhiều, khung cuối cảnh dẫn chứng phải đứng yên một lúc.")
         cand = []
         for ev in ep.items:
             if ev['kind'] == 'EVIDENCE' and ev.get('parent_entry') == it['entry']:
@@ -161,13 +176,20 @@ def render_seg(ep, k, seg):
     dur = seg['b'] - seg['a']
     inputs = ['-ss', f"{seg['a']:.3f}", '-t', f'{dur:.3f}', '-i', src]
     fc = [f'[0:v]setpts=PTS-STARTPTS,fps={FPS},format=yuv420p[v0]']
+    aud = 0
+    if seg.get('voice'):                 # hình dẫn chứng (chậm lại chút nếu ngắn hơn lời) + tiếng phòng thu
+        inputs = ['-ss', f"{seg['pic_a']:.3f}", '-i', src]
+        fc = [f"[0:v]setpts=(PTS-STARTPTS)*{seg['stretch']},fps={FPS},tpad=stop_mode=clone:stop_duration={dur:.3f},trim=0:{dur:.3f},format=yuv420p[v0]"]
+        aud = 1 + len(seg['broll'])
     last = 'v0'
     for j, br in enumerate(seg['broll'], 1):
         inputs += ['-t', f"{br['d']:.3f}", '-i', ep.clean(br['item'])]
         fc.append(f"[{j}:v]setpts=PTS-STARTPTS+{br['t']:.3f}/TB,fps={FPS},format=yuv420p[b{j}]")
         fc.append(f"[{last}][b{j}]overlay=enable='between(t,{br['t']:.3f},{br['t'] + br['d']:.3f})':eof_action=pass[v{j}]")
         last = f'v{j}'
-    fc.append(f'[0:a]asetpts=PTS-STARTPTS,afade=t=in:d=0.015,afade=t=out:st={max(0, dur - 0.03):.3f}:d=0.03[a]')
+    if aud:
+        inputs += ['-ss', f"{seg['a']:.3f}", '-t', f'{dur:.3f}', '-i', ep.clip(seg['voice'])]
+    fc.append(f'[{aud}:a]asetpts=PTS-STARTPTS,afade=t=in:d=0.015,afade=t=out:st={max(0, dur - 0.03):.3f}:d=0.03[a]')
     sh(['ffmpeg', '-v', 'error', '-y', *inputs, '-filter_complex', ';'.join(fc), '-map', f'[{last}]', '-map', '[a]',
         *ENC, *AENC, '-t', f'{dur:.3f}', out])
     return out
@@ -295,7 +317,7 @@ def main():
         f = render_seg(ep, k, s_)
         d = probe(f)['vdur']
         files.append(f)
-        timeline.append(dict(entry=s_['item']['entry'], file=s_['item']['filename'], text=s_['item']['text'], a=s_['a'], b=s_['b'],
+        timeline.append(dict(entry=s_['item']['entry'], file=s_['item']['filename'], text=s_['item']['text'], voice=(s_.get('voice') or {}).get('filename'), a=s_['a'], b=s_['b'],
                              first=s_['first'], last=s_['last'], start=round(t, 3), end=round(t + d, 3), hook=bool(s_['item'].get('hook')),
                              broll=[dict(file=b_['item']['filename'], at=round(t + b_['t'], 3), d=b_['d'], view=b_['item'].get('view')) for b_ in s_['broll']]))
         t += d
