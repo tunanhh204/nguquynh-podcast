@@ -54,3 +54,12 @@ Logo nằm ở `series/refs/logo.png` (bản trắng nền trong suốt, tách t
 `python3 tools/post/endcard.py outro VIDEO.mp4 --episode 1 --out VIDEO_moi.mp4` thêm đúng khung 10 giây cuối (kéo dài kết thúc bằng cách thu nhỏ hình, không cắt nội dung) mà không cần clip gốc.
 
 Khi tập hoàn thành, bổ sung lỗi mới vào `series/bai_hoc.md` và đánh dấu tập là đã làm.
+
+## Hướng nhìn, cử chỉ và khuôn kết (Tuấn Anh, 24/12/2026)
+
+- Nói với khán giả (chào, mời xem, cảm ơn, câu gợi mở) thì nhìn ống kính. Nói với bạn dẫn (gọi tên, hỏi, trả lời, cảm ơn bạn dẫn) thì nhìn bạn dẫn. Một câu có cả hai phần thì chuyển hướng nhìn đúng ở cụm từ đó.
+- Cử chỉ phải có lý do và gắn với một cụm từ: gật khi chào hoặc đồng ý, mở bàn tay khi mời, liếc xuống khi nhớ lại. Câu hỏi ngắn thì không cần cử chỉ. Mỗi câu một, hai cử chỉ là đủ.
+- Dứt lời là đứng yên đến khung cuối.
+- Khung đầu đã ở đúng tư thế, không quay đầu hay chớp mắt trước khi nói. Hai câu nối khung: tư thế cuối câu trước = tư thế đầu câu sau.
+- Ghi từng câu trong `TAPn/dien_xuat_tapN.json`; `tools/prompt_v2.py` tự đọc file này, thiếu câu nào thì dừng.
+- Quy tắc này thay cho quy tắc "không nhìn ống kính" trước đây.

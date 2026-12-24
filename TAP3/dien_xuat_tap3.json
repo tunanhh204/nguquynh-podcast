@@ -1,0 +1,333 @@
+{
+ "note": "Hướng nhìn và cử chỉ từng câu (Tuấn Anh, 24/12/2026): nói với khán giả thì nhìn ống kính, nói với bạn dẫn thì nhìn bạn dẫn; mỗi câu tối đa một hai cử chỉ có lý do; dứt lời là đứng yên. start/end: face = nhìn nhau, lens = nhìn ống kính; end của câu trước phải bằng start của câu sau khi hai câu nối khung.",
+ "lines": {
+  "1a": {
+   "start": "lens",
+   "end": "lens",
+   "eyes": "{s} speaks the whole line to the lens, greeting the viewers",
+   "gesture": "a small friendly bow of the head on “Xin chào”",
+   "listener": "{o} also faces the lens with a warm closed-mouth smile",
+   "vi": "Nhìn ống kính cả câu, khẽ cúi đầu ở “Xin chào”. Lan cũng nhìn ống kính, mỉm cười."
+  },
+  "1b": {
+   "start": "lens",
+   "end": "face",
+   "eyes": "“Mình là Bách” to the lens; on “trò chuyện cùng bạn Lan” {s} turns to {o} and stays with her",
+   "gesture": "an open palm toward {o} on “trò chuyện cùng”, back on the table before the last word",
+   "listener": "{o} looks at the lens, turns to {s} when he turns to her, and smiles",
+   "vi": "“Mình là Bách” nhìn ống kính; đến “trò chuyện cùng bạn Lan” quay sang Lan, đưa nhẹ bàn tay mời. Lan quay lại mỉm cười."
+  },
+  "2a": {
+   "start": "face",
+   "end": "face",
+   "eyes": "“Lan xin chào Bách” to {o}; “chào tất cả các bạn” to the lens; from “Bách này” back to {o} until the end",
+   "gesture": "a small nod to {o} on “Bách”, another to the lens on “các bạn”; hands stay folded",
+   "listener": "{o} keeps his eyes on {s} and nods back once at her greeting",
+   "vi": "Chào Bách thì nhìn Bách, “chào tất cả các bạn” nhìn ống kính, từ “Bách này” quay lại nhìn Bách. Bách gật đầu đáp."
+  },
+  "2b": {
+   "start": "face",
+   "end": "face",
+   "eyes": "to {o}; a short thoughtful glance down on “một thắc mắc”, then back to {o} for the question",
+   "gesture": "head tilts slightly on the question",
+   "listener": "{o} listens with eyes on {s}, relaxed, one small nod",
+   "vi": "Nhìn Bách, liếc xuống suy nghĩ ở “một thắc mắc” rồi nhìn lại Bách để hỏi, hơi nghiêng đầu."
+  },
+  "3a": {
+   "start": "face",
+   "end": "lens",
+   "eyes": "“Để trả lời câu hỏi của Lan” to {o}; from “hôm nay chúng ta” to the lens until the end",
+   "gesture": "one open-hand gesture inviting the viewers on “cùng về xứ Nghệ”, then hands rest",
+   "listener": "{o} watches {s}, nods at her name, then turns to the lens after he does",
+   "vi": "“Để trả lời câu hỏi của Lan” nhìn Lan; từ “hôm nay chúng ta” nhìn ống kính, mở nhẹ bàn tay mời khán giả."
+  },
+  "3b": {
+   "start": "lens",
+   "end": "lens",
+   "eyes": "the whole line to the lens, inviting the viewers",
+   "gesture": "a slight nod on “Mời quý vị”; hands stay folded",
+   "listener": "{o} faces the lens with a soft closed-mouth smile",
+   "vi": "Nhìn ống kính cả câu, gật nhẹ ở “Mời quý vị”."
+  },
+  "4": {
+   "start": "lens",
+   "end": "face",
+   "eyes": "{s} turns to {o} on the first word and asks him directly",
+   "gesture": "head tilts a little on “mùa nào”",
+   "listener": "{o} turns to {s} as she begins and listens with interest",
+   "vi": "Quay sang Bách ngay chữ đầu và hỏi thẳng Bách."
+  },
+  "6": {
+   "start": "face",
+   "end": "face",
+   "eyes": "to {o}; a short recalling glance down on “một bài báo”, then back to {o}",
+   "gesture": "eyebrows lift lightly on “cả trăm hộ”; hands stay folded",
+   "listener": "{o} listens with eyes on {s}, relaxed, one small nod",
+   "vi": "Nhìn Bách, liếc xuống nhớ lại ở “một bài báo”, nhướng nhẹ mày ở “cả trăm hộ”."
+  },
+  "7a": {
+   "start": "face",
+   "end": "face",
+   "eyes": "to {o} all through",
+   "gesture": "one small confirming nod on “mấy chục năm”",
+   "listener": "",
+   "vi": "Nhìn Lan, gật nhẹ ở “mấy chục năm”."
+  },
+  "8": {
+   "start": "face",
+   "end": "face",
+   "eyes": "eyes drift aside, picturing the village, until “cuối làng”; back to {o} from “chắc đâu đâu”",
+   "gesture": "a soft smile on “mùi mật mía”",
+   "listener": "",
+   "vi": "Mắt hơi nhìn xa hình dung cảnh làng, từ “chắc đâu đâu” nhìn lại Bách, mỉm cười."
+  },
+  "9a": {
+   "start": "face",
+   "end": "face",
+   "eyes": "to {o} all through",
+   "gesture": "a small slow shake of the head on “khá vất vả”",
+   "listener": "{o} listens with eyes on {s}, relaxed, one small nod",
+   "vi": "Nhìn Lan, khẽ lắc đầu ở “khá vất vả”."
+  },
+  "10a": {
+   "start": "face",
+   "end": "face",
+   "eyes": "to {o}; a brief glance down on “Mình cứ nghĩ”",
+   "gesture": "a small self-correcting smile; hands stay folded",
+   "listener": "{o} listens with eyes on {s}, relaxed, one small nod",
+   "vi": "Nhìn Bách, liếc xuống ở “Mình cứ nghĩ”, cười nhẹ."
+  },
+  "10b": {
+   "start": "face",
+   "end": "face",
+   "eyes": "a recalling glance down on “một bài báo”, back to {o} from “mình lại thấy”",
+   "gesture": "eyebrows lift lightly on “ép mía”",
+   "listener": "",
+   "vi": "Nhớ lại ở “một bài báo”, rồi nhìn Bách, nhướng nhẹ mày ở “ép mía”."
+  },
+  "11": {
+   "start": "face",
+   "end": "face",
+   "eyes": "to {o} all through, a direct question",
+   "gesture": "head tilts slightly on “thuê người ép”",
+   "listener": "{o} listens with eyes on {s}, relaxed, one small nod",
+   "vi": "Nhìn Lan, hỏi thẳng, hơi nghiêng đầu."
+  },
+  "12": {
+   "start": "face",
+   "end": "face",
+   "eyes": "to {o} all through",
+   "gesture": "a small nod on “cả xóm”; brighter smile on “thú vị”",
+   "listener": "",
+   "vi": "Nhìn Bách, gật nhẹ ở “cả xóm”, mắt tươi ở “thú vị”."
+  },
+  "14": {
+   "start": "face",
+   "end": "face",
+   "eyes": "to {o} all through, a direct question",
+   "gesture": "head tilts slightly on “có được không”",
+   "listener": "",
+   "vi": "Nhìn Bách, hỏi thẳng, hơi nghiêng đầu."
+  },
+  "16": {
+   "start": "face",
+   "end": "face",
+   "eyes": "to {o} all through, a direct question",
+   "gesture": "none; hands stay folded",
+   "listener": "{o} listens with eyes on {s}, relaxed, one small nod",
+   "vi": "Nhìn Bách, hỏi thẳng, không cử chỉ."
+  },
+  "17a": {
+   "start": "face",
+   "end": "face",
+   "eyes": "to {o}; a short considering glance aside on “bao nhiêu giờ”, then back",
+   "gesture": "a small shake of the head on “khó nói lắm”",
+   "listener": "",
+   "vi": "Nhìn Lan, thoáng cân nhắc ở “bao nhiêu giờ”, khẽ lắc đầu ở “khó nói lắm”."
+  },
+  "18a": {
+   "start": "face",
+   "end": "face",
+   "eyes": "a recalling glance down on “Mình nhớ”, then to {o}",
+   "gesture": "a small nod toward {o} on “Bách có nói”",
+   "listener": "{o} listens with eyes on {s} and nods once at his name",
+   "vi": "Nhớ lại ở “Mình nhớ”, rồi nhìn Bách, gật về phía Bách ở “Bách có nói”."
+  },
+  "18b": {
+   "start": "face",
+   "end": "face",
+   "eyes": "to {o} all through, a curious question",
+   "gesture": "leans in very slightly on “dựa vào đâu”",
+   "listener": "",
+   "vi": "Nhìn Bách, hơi nghiêng người tới ở “dựa vào đâu”."
+  },
+  "20": {
+   "start": "face",
+   "end": "face",
+   "eyes": "to {o}; a short reasoning glance down on “càng sánh”, then back for the question",
+   "gesture": "eyebrows lift lightly on “to lên”",
+   "listener": "",
+   "vi": "Suy luận, liếc xuống ở “càng sánh”, nhìn lại Bách khi hỏi."
+  },
+  "22": {
+   "start": "face",
+   "end": "face",
+   "eyes": "to {o} all through",
+   "gesture": "head tilts slightly on “thì sao”",
+   "listener": "{o} listens with eyes on {s}, relaxed, one small nod",
+   "vi": "Nhìn Bách, hơi nghiêng đầu ở “thì sao”."
+  },
+  "25": {
+   "start": "face",
+   "end": "face",
+   "eyes": "to {o} all through",
+   "gesture": "a clear nod on “Đúng vậy”; one slow small skimming motion of one hand on “vớt bọt”, then the hand rests",
+   "listener": "{o} listens with eyes on {s}, relaxed, one small nod",
+   "vi": "Nhìn Lan, gật ở “Đúng vậy”, tay làm động tác vớt nhẹ ở “vớt bọt”."
+  },
+  "26": {
+   "start": "face",
+   "end": "face",
+   "eyes": "to {o} all through, a quick curious question",
+   "gesture": "none",
+   "listener": "",
+   "vi": "Nhìn Bách, hỏi nhanh, không cử chỉ."
+  },
+  "27": {
+   "start": "face",
+   "end": "face",
+   "eyes": "to {o} all through",
+   "gesture": "one hand shows a small flat round shape on “chiếc vợt”, then rests before “Vớt càng kỹ”",
+   "listener": "{o} listens with eyes on {s}, relaxed, one small nod",
+   "vi": "Nhìn Lan, một tay tả nhẹ chiếc vợt, rồi đặt tay xuống."
+  },
+  "28": {
+   "start": "face",
+   "end": "face",
+   "eyes": "a short puzzled glance down on “mấy lớp rồi”, then to {o}",
+   "gesture": "brows knit lightly on “sao”",
+   "listener": "",
+   "vi": "Thoáng băn khoăn ở “mấy lớp rồi”, nhìn Bách hỏi."
+  },
+  "30": {
+   "start": "face",
+   "end": "face",
+   "eyes": "to {o}; eyes widen a little on “À, thảo nào”, stay on {o}",
+   "gesture": "a nod of understanding on “Vậy là”",
+   "listener": "",
+   "vi": "Mắt sáng lên ở “À, thảo nào”, gật hiểu ra ở “Vậy là”."
+  },
+  "31a": {
+   "start": "face",
+   "end": "face",
+   "eyes": "to {o} all through",
+   "gesture": "a small knowing smile and one slight shake of the head",
+   "listener": "{o} listens with eyes on {s}, relaxed, one small nod",
+   "vi": "Nhìn Lan, cười nhẹ ý “còn hơn thế”."
+  },
+  "31b": {
+   "start": "face",
+   "end": "face",
+   "eyes": "a recalling glance down on “Một bác thợ”, then to {o}",
+   "gesture": "a respectful small nod on “thật cẩn thận”",
+   "listener": "",
+   "vi": "Nhớ lại ở “Một bác thợ”, gật nhẹ trân trọng ở “thật cẩn thận”."
+  },
+  "32": {
+   "start": "face",
+   "end": "face",
+   "eyes": "to {o} all through, a direct question",
+   "gesture": "none; hands stay folded",
+   "listener": "{o} listens with eyes on {s}, relaxed, one small nod",
+   "vi": "Nhìn Bách, hỏi thẳng, không cử chỉ."
+  },
+  "33": {
+   "start": "face",
+   "end": "face",
+   "eyes": "to {o} all through",
+   "gesture": "a small nod at each quality: “thân cứng”, “nhiều nước”",
+   "listener": "",
+   "vi": "Nhìn Lan, gật nhẹ theo từng ý “thân cứng”, “nhiều nước”."
+  },
+  "34b": {
+   "start": "face",
+   "end": "face",
+   "eyes": "to {o} all through, a caring question",
+   "gesture": "none",
+   "listener": "",
+   "vi": "Nhìn Bách, hỏi quan tâm, không cử chỉ."
+  },
+  "35": {
+   "start": "face",
+   "end": "face",
+   "eyes": "to {o}; a recalling glance down on “một bài báo”, then back",
+   "gesture": "a warm nod on “Vẫn còn”",
+   "listener": "{o} listens with eyes on {s}, relaxed, one small nod",
+   "vi": "Gật ấm áp ở “Vẫn còn”, nhớ lại ở “một bài báo”."
+  },
+  "36": {
+   "start": "face",
+   "end": "face",
+   "eyes": "to {o} all through",
+   "gesture": "a tender smile on “Các bạn nhỏ”",
+   "listener": "",
+   "vi": "Nhìn Bách, cười trìu mến ở “Các bạn nhỏ”."
+  },
+  "37": {
+   "start": "face",
+   "end": "face",
+   "eyes": "to {o} all through",
+   "gesture": "a quick nod on “Có đấy”, a warm smile on “phụ gia đình”",
+   "listener": "{o} listens with eyes on {s}, relaxed, one small nod",
+   "vi": "Nhìn Lan, gật ở “Có đấy”, cười ấm ở “phụ gia đình”."
+  },
+  "39a": {
+   "start": "face",
+   "end": "face",
+   "eyes": "a short reflective glance down on “thật đáng quý”, otherwise on {o}",
+   "gesture": "a slow nod on “Mình cũng nghĩ vậy”",
+   "listener": "{o} listens with eyes on {s}, relaxed, one small nod",
+   "vi": "Gật chậm ở “Mình cũng nghĩ vậy”, trầm ngâm ở “thật đáng quý”."
+  },
+  "39b": {
+   "start": "face",
+   "end": "face",
+   "eyes": "to {o}; a recalling glance aside on “theo bà vào bếp”, then back on “Lan kể”",
+   "gesture": "a warm smile on “chiếc hũ sành nhỏ”",
+   "listener": "",
+   "vi": "Thoáng nhớ ở “theo bà vào bếp”, nhìn Lan và cười ở “chiếc hũ sành nhỏ”."
+  },
+  "40b": {
+   "start": "face",
+   "end": "face",
+   "eyes": "a soft reflective glance down on “một thìa mật”, then to {o}",
+   "gesture": "a small slow nod on “kiên nhẫn”",
+   "listener": "",
+   "vi": "Trầm lắng nhìn xuống ở “một thìa mật”, nhìn Bách, gật chậm ở “kiên nhẫn”."
+  },
+  "41a": {
+   "start": "lens",
+   "end": "lens",
+   "eyes": "the whole question to the lens, leaving it open for the viewers",
+   "gesture": "one open palm on “món ăn gì”, then the hand rests",
+   "listener": "{o} also faces the lens with a soft closed-mouth smile",
+   "vi": "Nhìn ống kính, gợi mở cho khán giả, mở nhẹ bàn tay ở “món ăn gì”."
+  },
+  "41b": {
+   "start": "lens",
+   "end": "lens",
+   "eyes": "the whole line to the lens, inviting the viewers",
+   "gesture": "a slight nod on “Mời quý vị”; hands stay folded",
+   "listener": "{o} also faces the lens with a warm closed-mouth smile",
+   "vi": "Nhìn ống kính mời khán giả, gật nhẹ."
+  },
+  "41c": {
+   "start": "lens",
+   "end": "lens",
+   "eyes": "the whole line to the lens, thanking the viewers",
+   "gesture": "a small bow of the head on “Cảm ơn các bạn”; hands stay folded",
+   "listener": "{o} also faces the lens, warm closed-mouth smile, bows lightly with him",
+   "vi": "Nhìn ống kính cảm ơn khán giả, cả hai khẽ cúi đầu ở “Cảm ơn các bạn”."
+  }
+ }
+}

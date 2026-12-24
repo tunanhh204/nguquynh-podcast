@@ -14,6 +14,30 @@ import build_episode as BE
 CFG = BE.CFG
 OPEN = {'wide': "OPENING: both turn gently toward each other in the first half second, then the line begins.",
         'close': "OPENING: from the pose of Image 1 the eyes move to the partner within the first half second, then the line begins."}
+# Tư thế đầu/cuối cảnh (dien_xuat_tapN.json): 'face' = nhìn nhau, 'lens' = nhìn ống kính. Cảnh nối khung: end câu trước = start câu sau.
+ACT = {}
+def pose(k, l, sp, other):
+    if l['shot'] == 'wide':
+        eyes = 'both hosts face EACH OTHER, heads turned 45 degrees to the partner, eyes on the partner' if k == 'face' else 'both hosts face the LENS, eyes on the lens'
+        return eyes + ', lips closed, soft smile, hands folded on the table'
+    where = f"{other['name']}, off-camera {'right' if sp['seat'] == 'left' else 'left'} of the lens" if k == 'face' else 'the LENS'
+    return f"head and eyes on {where}, lips closed, soft smile"
+
+def acting(l, sp, other):
+    """Nhìn ai, lúc nào, cử chỉ gì: gắn với đúng cụm từ trong lời."""
+    a = ACT[l['e']]; f = lambda t: t.format(s=sp['name'], o=other['name'])
+    ges = f(a['gesture'])
+    t = f"EYE LINE of {sp['name']} (follow exactly): {f(a['eyes'])}. Head and eyes turn together, smoothly.\n"
+    t += "GESTURE: " + ("none; body calm" if ges.startswith('none') else ges) + ". Nothing else; never touch the microphone.\n"
+    if l['shot'] == 'wide': t += f"{other['name'].upper()}: {f(a['listener'])}.\n"
+    return t
+
+def opening(l, sp, other):
+    a = ACT[l['e']]
+    return (f"OPENING: START POSE from the very first frame: {pose(a['start'], l, sp, other)}." + (" Head direction follows this line, not Image 1." if a['start'] == 'face' else '') +
+            " No blink and no head turn before the first word; the line begins within 0.5 second.\n"
+            f"ENDING (fixed rule): by the last words: {'the START POSE again' if a['start'] == a['end'] else pose(a['end'], l, sp, other).replace(', hands folded on the table', '')}. The last word is the end of all action: lips close and everyone holds completely still, like a photo, to the final frame. No nod, gesture, blink, sound or extra word.")
+
 PURPOSE = {
  'tò mò': 'genuinely curious: asks a real question and truly wants the partner\'s answer; slight natural rise at the end of the question; eyebrows lightly raised',
  'phản ứng': 'a spontaneous, light reaction: thinking aloud, voice a little lower in energy and softer than an explanation, not a performed "wow"',
@@ -37,8 +61,12 @@ def perf_block(l):
         i = l['text'].find(a)
         return a.split(' ', 1)[1] if i > 0 and l['text'][i - 1] != ' ' and ' ' in a else a
     pz = '; '.join(f"after “{clean(p['after'])}” a natural beat of roughly {p['sec']} s" for p in l['pauses']) or 'no special pauses'
-    g = f" Optional body language, only if it comes naturally: {l['gesture']}." if l.get('gesture') else ' No required gesture; stillness is fine.'
+    g = '' if ACT else f" Optional body language, only if it comes naturally: {l['gesture']}." if l.get('gesture') else ' No required gesture; stillness is fine.'
     expr = ("EXPRESSION: a living face, not a recital: small nods, natural blinks, slight body shifts, voice rising and falling with the meaning. Never flat, news-reading or frozen.")
+    if ACT:                                    # prompt có khối diễn xuất riêng: phần này viết gọn để không quá 4.000 ký tự
+        return ("NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation, not a recital.\n"
+                f"- Communicative purpose: {pur}.\n- Stressed words (lightly): {st}.\n" + (f"- Beats: {pz}.\n" if l['pauses'] else '') +
+                "- EXPRESSION: a living face while speaking, natural blinks, natural speed, voice rising and falling with the meaning. Never flat or news-reading.")
     return (f"NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation between colleagues, NOT a recital.\n"
             f"- Communicative purpose: {pur}.\n"
             f"- Stressed words (lightly, not shouted): {st}.\n- Beats (guides, breathe naturally): {pz}.\n"
@@ -52,7 +80,7 @@ def brief(t, tail=False, n=16):
 
 def ctx_block(l):
     c = l['context']
-    return ("CONVERSATION CONTEXT (for acting only. NEVER speak, show or caption these two lines):\n"
+    return ("CONVERSATION CONTEXT (" + ("NEVER speak or show these lines" if ACT else "for acting only. NEVER speak, show or caption these two lines") + "):\n"
             f"  before: {brief(c['before'], tail=True)}\n  after: {brief(c['after'])}")
 
 def lock_blocks(l, sp, other):
@@ -63,9 +91,10 @@ def voice(sp):
             "Quiet room tone only. No music, echo or other voice.")
 
 def listener_line(l, other):
+    if ACT: return f"{other['name']} is the LISTENER: lips closed and still for the ENTIRE clip, no mouthing along."
     r = l.get('listener') or 'quiet attentive face, eyes on the speaker'
-    return (f"{other['name']} is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; "
-            f"{r}.")
+    return (f"{other['name']} is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh"
+            + ("." if ACT else f"; {r}."))
 
 def images_block(l, sp):
     """Ảnh gắn trong Vids (Tạo › Thành phần, tối đa 3): khung đầu trước, rồi ảnh nhiều góc (toàn cảnh: hai người; cận cảnh: người đang quay)."""
@@ -93,24 +122,25 @@ def short_ident(sp):
 
 def podcast(l):
     sp = CFG['speakers'][l['spk']]; other = CFG['speakers']['B' if l['spk'] == 'A' else 'A']; V = CFG['video']
-    cam = l.get('gaze') == 'camera'
+    act = ACT.get(l['e']); cam = l.get('gaze') == 'camera' or bool(act and ('lens' in act['eyes'] or 'lens' in (act['start'], act['end'])))
     neg = CFG['negative_podcast_cam'] if cam else CFG['negative_podcast']
+    if act: neg = 'NEGATIVE: speaker swap, second voice, listener lip movement, extra people, extra, repeated or skipped words, any on-screen text, watermark, music, face distortion, camera shake, zoom, flicker, movement after the last word' + ('.' if cam else ', looking into the lens.')
     out = (f"OUTPUT CONTRACT: ONE continuous take, landscape 16:9, {V['width']}×{V['height']}, {V['fps']} fps, full-bleed, no cut, no title, no subtitle.\n" + images_block(l, sp))
     if l['shot'] == 'wide':
         out += ("FRAMING / STUDIO LOCK: the static eye-level two-shot of Image 1, same distance and angle from first to last frame. Change no prop, light or outfit.\n"
                 f"LEFT: {short_ident(CFG['speakers']['A'])}\nRIGHT: {short_ident(CFG['speakers']['B'])}\n"
                 f"SPEAKER LOCK: {sp['name']} is the ONLY person who speaks. {listener_line(l, other)} Accurate Vietnamese lip-sync on {sp['name']}'s mouth only.\n"
-                f"EYE LINE: {sp['name']} looks at {other['name']}, brief natural glances down at sentence breaks; {other['name']} looks at {sp['name']}. Nobody looks into the lens.\n"
-                "CAMERA: locked tripod at eye level; hosts relaxed, angled slightly toward each other; no shake, pan, zoom or reframing.\n")
+                + (acting(l, sp, other) if act else f"EYE LINE: {sp['name']} looks at {other['name']}, brief natural glances down at sentence breaks; {other['name']} looks at {sp['name']}. Nobody looks into the lens.\n") +
+                "CAMERA: locked tripod at eye level; no shake, pan, zoom or reframing.\n")
     else:
         side = 'right' if sp['seat'] == 'left' else 'left'
         out += ("FRAMING / STUDIO LOCK: the close-up of Image 1, head and shoulders, same distance and background from first to last frame. Change no prop, light or outfit.\n"
                 f"ONLY PERSON IN FRAME: {ident(sp)} {other['name']} is never visible, not even in reflections.\n"
                 f"SPEAKER LOCK: {sp['name']} is the only speaker; accurate Vietnamese lip-sync; no second voice.\n"
-                + (f"EYE LINE: for this line ONLY, {sp['name']} speaks warmly to the camera lens, as to one viewer; relaxed, soft blinks, no stare.\n" if cam else
+                + (acting(l, sp, other) if act else f"EYE LINE: for this line ONLY, {sp['name']} speaks warmly to the camera lens, as to one viewer; relaxed, soft blinks, no stare.\n" if cam else
                    f"EYE LINE: {sp['name']}'s eyes are on {other['name']}, just off-camera to the {side} of the lens, face turned about 15 to 20 degrees to the {side}; brief glances down are fine. NEVER into the lens.\n")
                 + "CAMERA: natural interview close-up on a locked tripod at eye level, soft background; no shake, zoom or reframing.\n")
-    return (out + OPEN[l['shot']] + "\n\n" + lock_blocks(l, sp, other) + "\n\n" + ctx_block(l) + "\n\n" + perf_block(l) + "\n\n" + voice(sp) + "\n\n" + neg)
+    return (out + (opening(l, sp, other) if act else OPEN[l['shot']]) + "\n\n" + lock_blocks(l, sp, other) + "\n\n" + ctx_block(l) + "\n\n" + perf_block(l) + "\n\n" + voice(sp) + "\n\n" + neg)
 
 def broll(b, l):
     V = CFG['video']
@@ -143,6 +173,11 @@ def main():
     E, W = S2.check(d, verbose=False)
     if E: sys.exit('Dừng: script_v2.py check còn lỗi.')
     os.makedirs(a.out, exist_ok=True)
+    ap_ = os.path.join(os.path.dirname(a.script), f"dien_xuat_tap{d['episode']}.json")
+    if os.path.exists(ap_):
+        ACT.update(json.load(open(ap_, encoding='utf-8'))['lines'])
+        miss = [l['e'] for l in d['lines'] if l['e'] not in ACT and not (a.voiceover and l.get('voiceover'))]
+        if miss: sys.exit('Thiếu hướng nhìn/cử chỉ cho câu: ' + ', '.join(miss))
     if a.all:
         a.lines = [l['e'] for l in d['lines']]
         # tối đa 2 B-roll AI liền nhau mỗi câu (extension cảnh báo 3 cảnh dẫn chứng liền nhau); cảnh thứ 3 để quay/tìm thật

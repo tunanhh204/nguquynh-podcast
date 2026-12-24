@@ -15,30 +15,30 @@ FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, 
 FRAMING / STUDIO LOCK: the static eye-level two-shot of Image 1, same distance and angle from first to last frame. Change no prop, light or outfit.
 LEFT: Bách: adult Vietnamese man, short neat side-parted black hair, burgundy knit quarter-zip sweater, cream-striped collar.
 RIGHT: Lan: adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket.
-SPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, thỉnh thoảng gật nhẹ, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Bách's mouth only.
-EYE LINE: Bách looks at Lan, brief natural glances down at sentence breaks; Lan looks at Bách. Nobody looks into the lens.
-CAMERA: locked tripod at eye level; hosts relaxed, angled slightly toward each other; no shake, pan, zoom or reframing.
-OPENING: both turn gently toward each other in the first half second, then the line begins.
+SPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips closed and still for the ENTIRE clip, no mouthing along. Accurate Vietnamese lip-sync on Bách's mouth only.
+EYE LINE of Bách (follow exactly): Bách speaks the whole line to the lens, greeting the viewers. Head and eyes turn together, smoothly.
+GESTURE: a small friendly bow of the head on “Xin chào”. Nothing else; never touch the microphone.
+LAN: Lan also faces the lens with a warm closed-mouth smile.
+CAMERA: locked tripod at eye level; no shake, pan, zoom or reframing.
+OPENING: START POSE from the very first frame: both hosts face the LENS, eyes on the lens, lips closed, soft smile, hands folded on the table. No blink and no head turn before the first word; the line begins within 0.5 second.
+ENDING (fixed rule): by the last words: the START POSE again. The last word is the end of all action: lips close and everyone holds completely still, like a photo, to the final frame. No nod, gesture, blink, sound or extra word.
 
 SCRIPT LOCK: dialogue verbatim from script entry 1a. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
 “Xin chào quý vị và các bạn đã quay trở lại với podcast của Ngư Quỳnh Foods!”
 
-CONVERSATION CONTEXT (for acting only. NEVER speak, show or caption these two lines):
+CONVERSATION CONTEXT (NEVER speak or show these lines):
   before: (đầu tập)
   after: Bách: Mình là Bách, và hôm nay mình rất vui khi tiếp tục được trò chuyện cùng …
 
-NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation between colleagues, NOT a recital.
+NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation, not a recital.
 - Communicative purpose: a clear friendly pivot to a new topic, lifted energy, brighter voice.
-- Stressed words (lightly, not shouted): “quay trở lại”.
-- Beats (guides, breathe naturally): no special pauses.
-- Pace: vừa. Natural speed for the emotion; do not rush. Optional body language, only if it comes naturally: gật nhẹ khi chào.
-- EXPRESSION: a living face, not a recital: small nods, natural blinks, slight body shifts, voice rising and falling with the meaning. Never flat, news-reading or frozen.
-- Start speaking within ~0.5 s; end naturally, no cut-off, no silence padding.
+- Stressed words (lightly): “quay trở lại”.
+- EXPRESSION: a living face while speaking, natural blinks, natural speed, voice rising and falling with the meaning. Never flat or news-reading.
 
 AUDIO / VOICE: exactly ONE adult Vietnamese male voice (Bách), natural Northern Vietnamese accent, spontaneous and warm, NOT a news-anchor tone. Quiet room tone only. No music, echo or other voice.
 
-NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
+NEGATIVE: speaker swap, second voice, listener lip movement, extra people, extra, repeated or skipped words, any on-screen text, watermark, music, face distortion, camera shake, zoom, flicker, movement after the last word.
 ```
 
 ## Clip 2 · 1b · PODCAST · 7 s
@@ -54,30 +54,31 @@ FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, 
 FRAMING / STUDIO LOCK: the static eye-level two-shot of Image 1, same distance and angle from first to last frame. Change no prop, light or outfit.
 LEFT: Bách: adult Vietnamese man, short neat side-parted black hair, burgundy knit quarter-zip sweater, cream-striped collar.
 RIGHT: Lan: adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket.
-SPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, thỉnh thoảng gật nhẹ, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Bách's mouth only.
-EYE LINE: Bách looks at Lan, brief natural glances down at sentence breaks; Lan looks at Bách. Nobody looks into the lens.
-CAMERA: locked tripod at eye level; hosts relaxed, angled slightly toward each other; no shake, pan, zoom or reframing.
-OPENING: both turn gently toward each other in the first half second, then the line begins.
+SPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips closed and still for the ENTIRE clip, no mouthing along. Accurate Vietnamese lip-sync on Bách's mouth only.
+EYE LINE of Bách (follow exactly): “Mình là Bách” to the lens; on “trò chuyện cùng bạn Lan” Bách turns to Lan and stays with her. Head and eyes turn together, smoothly.
+GESTURE: an open palm toward Lan on “trò chuyện cùng”, back on the table before the last word. Nothing else; never touch the microphone.
+LAN: Lan looks at the lens, turns to Bách when he turns to her, and smiles.
+CAMERA: locked tripod at eye level; no shake, pan, zoom or reframing.
+OPENING: START POSE from the very first frame: both hosts face the LENS, eyes on the lens, lips closed, soft smile, hands folded on the table. No blink and no head turn before the first word; the line begins within 0.5 second.
+ENDING (fixed rule): by the last words: both hosts face EACH OTHER, heads turned 45 degrees to the partner, eyes on the partner, lips closed, soft smile. The last word is the end of all action: lips close and everyone holds completely still, like a photo, to the final frame. No nod, gesture, blink, sound or extra word.
 
 SCRIPT LOCK: dialogue verbatim from script entry 1b. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
 “Mình là Bách, và hôm nay mình rất vui khi tiếp tục được trò chuyện cùng bạn Lan.”
 
-CONVERSATION CONTEXT (for acting only. NEVER speak, show or caption these two lines):
+CONVERSATION CONTEXT (NEVER speak or show these lines):
   before: Bách: … chào quý vị và các bạn đã quay trở lại với podcast của Ngư Quỳnh Foods!
   after: Lan: Lan xin chào Bách và chào tất cả các bạn! Bách này, ở tập trước, mình …
 
-NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation between colleagues, NOT a recital.
+NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation, not a recital.
 - Communicative purpose: a clear friendly pivot to a new topic, lifted energy, brighter voice.
-- Stressed words (lightly, not shouted): “Bách”, “Lan”.
-- Beats (guides, breathe naturally): after “Mình là Bách,” a natural beat of roughly 0.22 s.
-- Pace: vừa. Natural speed for the emotion; do not rush. Optional body language, only if it comes naturally: quay sang Lan, mỉm cười.
-- EXPRESSION: a living face, not a recital: small nods, natural blinks, slight body shifts, voice rising and falling with the meaning. Never flat, news-reading or frozen.
-- Start speaking within ~0.5 s; end naturally, no cut-off, no silence padding.
+- Stressed words (lightly): “Bách”, “Lan”.
+- Beats: after “Mình là Bách,” a natural beat of roughly 0.22 s.
+- EXPRESSION: a living face while speaking, natural blinks, natural speed, voice rising and falling with the meaning. Never flat or news-reading.
 
 AUDIO / VOICE: exactly ONE adult Vietnamese male voice (Bách), natural Northern Vietnamese accent, spontaneous and warm, NOT a news-anchor tone. Quiet room tone only. No music, echo or other voice.
 
-NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
+NEGATIVE: speaker swap, second voice, listener lip movement, extra people, extra, repeated or skipped words, any on-screen text, watermark, music, face distortion, camera shake, zoom, flicker, movement after the last word.
 ```
 
 ## Clip 3 · 2a · PODCAST · 10 s
@@ -93,30 +94,31 @@ FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, 
 FRAMING / STUDIO LOCK: the static eye-level two-shot of Image 1, same distance and angle from first to last frame. Change no prop, light or outfit.
 LEFT: Bách: adult Vietnamese man, short neat side-parted black hair, burgundy knit quarter-zip sweater, cream-striped collar.
 RIGHT: Lan: adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket.
-SPEAKER LOCK: Lan is the ONLY person who speaks. Bách is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, thỉnh thoảng gật nhẹ, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Lan's mouth only.
-EYE LINE: Lan looks at Bách, brief natural glances down at sentence breaks; Bách looks at Lan. Nobody looks into the lens.
-CAMERA: locked tripod at eye level; hosts relaxed, angled slightly toward each other; no shake, pan, zoom or reframing.
-OPENING: both turn gently toward each other in the first half second, then the line begins.
+SPEAKER LOCK: Lan is the ONLY person who speaks. Bách is the LISTENER: lips closed and still for the ENTIRE clip, no mouthing along. Accurate Vietnamese lip-sync on Lan's mouth only.
+EYE LINE of Lan (follow exactly): “Lan xin chào Bách” to Bách; “chào tất cả các bạn” to the lens; from “Bách này” back to Bách until the end. Head and eyes turn together, smoothly.
+GESTURE: a small nod to Bách on “Bách”, another to the lens on “các bạn”; hands stay folded. Nothing else; never touch the microphone.
+BÁCH: Bách keeps his eyes on Lan and nods back once at her greeting.
+CAMERA: locked tripod at eye level; no shake, pan, zoom or reframing.
+OPENING: START POSE from the very first frame: both hosts face EACH OTHER, heads turned 45 degrees to the partner, eyes on the partner, lips closed, soft smile, hands folded on the table. Head direction follows this line, not Image 1. No blink and no head turn before the first word; the line begins within 0.5 second.
+ENDING (fixed rule): by the last words: the START POSE again. The last word is the end of all action: lips close and everyone holds completely still, like a photo, to the final frame. No nod, gesture, blink, sound or extra word.
 
 SCRIPT LOCK: dialogue verbatim from script entry 2a. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
 “Lan xin chào Bách và chào tất cả các bạn! Bách này, ở tập trước, mình đã biết vì sao nước mía càng đun càng sánh.”
 
-CONVERSATION CONTEXT (for acting only. NEVER speak, show or caption these two lines):
+CONVERSATION CONTEXT (NEVER speak or show these lines):
   before: Bách: … Bách, và hôm nay mình rất vui khi tiếp tục được trò chuyện cùng bạn Lan.
   after: Lan: Nhưng mình vẫn còn một thắc mắc. Làm sao người thợ biết lúc nào thì mật …
 
-NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation between colleagues, NOT a recital.
+NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation, not a recital.
 - Communicative purpose: a clear friendly pivot to a new topic, lifted energy, brighter voice.
-- Stressed words (lightly, not shouted): “ở tập trước”, “càng sánh”.
-- Beats (guides, breathe naturally): after “cả các bạn!” a natural beat of roughly 0.35 s; after “Bách này,” a natural beat of roughly 0.22 s; after “ở tập trước,” a natural beat of roughly 0.22 s.
-- Pace: vừa. Natural speed for the emotion; do not rush. Optional body language, only if it comes naturally: mỉm cười chào.
-- EXPRESSION: a living face, not a recital: small nods, natural blinks, slight body shifts, voice rising and falling with the meaning. Never flat, news-reading or frozen.
-- Start speaking within ~0.5 s; end naturally, no cut-off, no silence padding.
+- Stressed words (lightly): “ở tập trước”, “càng sánh”.
+- Beats: after “cả các bạn!” a natural beat of roughly 0.35 s; after “Bách này,” a natural beat of roughly 0.22 s; after “ở tập trước,” a natural beat of roughly 0.22 s.
+- EXPRESSION: a living face while speaking, natural blinks, natural speed, voice rising and falling with the meaning. Never flat or news-reading.
 
 AUDIO / VOICE: exactly ONE adult Vietnamese female voice (Lan), natural Northern Vietnamese accent, spontaneous and warm, NOT a news-anchor tone. Quiet room tone only. No music, echo or other voice.
 
-NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
+NEGATIVE: speaker swap, second voice, listener lip movement, extra people, extra, repeated or skipped words, any on-screen text, watermark, music, face distortion, camera shake, zoom, flicker, movement after the last word.
 ```
 
 ## Clip 4 · 2b · PODCAST · 7 s
@@ -132,30 +134,31 @@ FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, 
 FRAMING / STUDIO LOCK: the static eye-level two-shot of Image 1, same distance and angle from first to last frame. Change no prop, light or outfit.
 LEFT: Bách: adult Vietnamese man, short neat side-parted black hair, burgundy knit quarter-zip sweater, cream-striped collar.
 RIGHT: Lan: adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket.
-SPEAKER LOCK: Lan is the ONLY person who speaks. Bách is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, thỉnh thoảng gật nhẹ, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Lan's mouth only.
-EYE LINE: Lan looks at Bách, brief natural glances down at sentence breaks; Bách looks at Lan. Nobody looks into the lens.
-CAMERA: locked tripod at eye level; hosts relaxed, angled slightly toward each other; no shake, pan, zoom or reframing.
-OPENING: both turn gently toward each other in the first half second, then the line begins.
+SPEAKER LOCK: Lan is the ONLY person who speaks. Bách is the LISTENER: lips closed and still for the ENTIRE clip, no mouthing along. Accurate Vietnamese lip-sync on Lan's mouth only.
+EYE LINE of Lan (follow exactly): to Bách; a short thoughtful glance down on “một thắc mắc”, then back to Bách for the question. Head and eyes turn together, smoothly.
+GESTURE: head tilts slightly on the question. Nothing else; never touch the microphone.
+BÁCH: Bách listens with eyes on Lan, relaxed, one small nod.
+CAMERA: locked tripod at eye level; no shake, pan, zoom or reframing.
+OPENING: START POSE from the very first frame: both hosts face EACH OTHER, heads turned 45 degrees to the partner, eyes on the partner, lips closed, soft smile, hands folded on the table. Head direction follows this line, not Image 1. No blink and no head turn before the first word; the line begins within 0.5 second.
+ENDING (fixed rule): by the last words: the START POSE again. The last word is the end of all action: lips close and everyone holds completely still, like a photo, to the final frame. No nod, gesture, blink, sound or extra word.
 
 SCRIPT LOCK: dialogue verbatim from script entry 2b. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
 “Nhưng mình vẫn còn một thắc mắc. Làm sao người thợ biết lúc nào thì mật vừa tới?”
 
-CONVERSATION CONTEXT (for acting only. NEVER speak, show or caption these two lines):
+CONVERSATION CONTEXT (NEVER speak or show these lines):
   before: Lan: … Bách này, ở tập trước, mình đã biết vì sao nước mía càng đun càng sánh.
   after: Bách: Để trả lời câu hỏi của Lan, hôm nay chúng ta sẽ cùng về xứ Nghệ, …
 
-NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation between colleagues, NOT a recital.
+NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation, not a recital.
 - Communicative purpose: genuinely curious: asks a real question and truly wants the partner's answer; slight natural rise at the end of the question; eyebrows lightly raised.
-- Stressed words (lightly, not shouted): “thắc mắc”, “vừa tới”.
-- Beats (guides, breathe naturally): after “một thắc mắc.” a natural beat of roughly 0.3 s.
-- Pace: vừa. Natural speed for the emotion; do not rush. Optional body language, only if it comes naturally: hơi nghiêng đầu khi hỏi.
-- EXPRESSION: a living face, not a recital: small nods, natural blinks, slight body shifts, voice rising and falling with the meaning. Never flat, news-reading or frozen.
-- Start speaking within ~0.5 s; end naturally, no cut-off, no silence padding.
+- Stressed words (lightly): “thắc mắc”, “vừa tới”.
+- Beats: after “một thắc mắc.” a natural beat of roughly 0.3 s.
+- EXPRESSION: a living face while speaking, natural blinks, natural speed, voice rising and falling with the meaning. Never flat or news-reading.
 
 AUDIO / VOICE: exactly ONE adult Vietnamese female voice (Lan), natural Northern Vietnamese accent, spontaneous and warm, NOT a news-anchor tone. Quiet room tone only. No music, echo or other voice.
 
-NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
+NEGATIVE: speaker swap, second voice, listener lip movement, extra people, extra, repeated or skipped words, any on-screen text, watermark, music, face distortion, camera shake, zoom, flicker, movement after the last word, looking into the lens.
 ```
 
 ## Clip 5 · 3a · PODCAST · 10 s
@@ -171,30 +174,31 @@ FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, 
 FRAMING / STUDIO LOCK: the static eye-level two-shot of Image 1, same distance and angle from first to last frame. Change no prop, light or outfit.
 LEFT: Bách: adult Vietnamese man, short neat side-parted black hair, burgundy knit quarter-zip sweater, cream-striped collar.
 RIGHT: Lan: adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket.
-SPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, thỉnh thoảng gật nhẹ, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Bách's mouth only.
-EYE LINE: Bách looks at Lan, brief natural glances down at sentence breaks; Lan looks at Bách. Nobody looks into the lens.
-CAMERA: locked tripod at eye level; hosts relaxed, angled slightly toward each other; no shake, pan, zoom or reframing.
-OPENING: both turn gently toward each other in the first half second, then the line begins.
+SPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips closed and still for the ENTIRE clip, no mouthing along. Accurate Vietnamese lip-sync on Bách's mouth only.
+EYE LINE of Bách (follow exactly): “Để trả lời câu hỏi của Lan” to Lan; from “hôm nay chúng ta” to the lens until the end. Head and eyes turn together, smoothly.
+GESTURE: one open-hand gesture inviting the viewers on “cùng về xứ Nghệ”, then hands rest. Nothing else; never touch the microphone.
+LAN: Lan watches Bách, nods at her name, then turns to the lens after he does.
+CAMERA: locked tripod at eye level; no shake, pan, zoom or reframing.
+OPENING: START POSE from the very first frame: both hosts face EACH OTHER, heads turned 45 degrees to the partner, eyes on the partner, lips closed, soft smile, hands folded on the table. Head direction follows this line, not Image 1. No blink and no head turn before the first word; the line begins within 0.5 second.
+ENDING (fixed rule): by the last words: both hosts face the LENS, eyes on the lens, lips closed, soft smile. The last word is the end of all action: lips close and everyone holds completely still, like a photo, to the final frame. No nod, gesture, blink, sound or extra word.
 
 SCRIPT LOCK: dialogue verbatim from script entry 3a. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
 “Để trả lời câu hỏi của Lan, hôm nay chúng ta sẽ cùng về xứ Nghệ, tìm hiểu cách người dân ở đây canh lửa, canh mật.”
 
-CONVERSATION CONTEXT (for acting only. NEVER speak, show or caption these two lines):
+CONVERSATION CONTEXT (NEVER speak or show these lines):
   before: Lan: … vẫn còn một thắc mắc. Làm sao người thợ biết lúc nào thì mật vừa tới?
   after: Bách: Mời quý vị và các bạn cùng lắng nghe tập thứ ba, “Nghề nấu mật và …
 
-NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation between colleagues, NOT a recital.
+NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation, not a recital.
 - Communicative purpose: a clear friendly pivot to a new topic, lifted energy, brighter voice.
-- Stressed words (lightly, not shouted): “xứ Nghệ”, “canh lửa”.
-- Beats (guides, breathe naturally): after “hỏi của Lan,” a natural beat of roughly 0.22 s; after “về xứ Nghệ,” a natural beat of roughly 0.22 s; after “đây canh lửa,” a natural beat of roughly 0.22 s.
-- Pace: vừa. Natural speed for the emotion; do not rush. No required gesture; stillness is fine.
-- EXPRESSION: a living face, not a recital: small nods, natural blinks, slight body shifts, voice rising and falling with the meaning. Never flat, news-reading or frozen.
-- Start speaking within ~0.5 s; end naturally, no cut-off, no silence padding.
+- Stressed words (lightly): “xứ Nghệ”, “canh lửa”.
+- Beats: after “hỏi của Lan,” a natural beat of roughly 0.22 s; after “về xứ Nghệ,” a natural beat of roughly 0.22 s; after “đây canh lửa,” a natural beat of roughly 0.22 s.
+- EXPRESSION: a living face while speaking, natural blinks, natural speed, voice rising and falling with the meaning. Never flat or news-reading.
 
 AUDIO / VOICE: exactly ONE adult Vietnamese male voice (Bách), natural Northern Vietnamese accent, spontaneous and warm, NOT a news-anchor tone. Quiet room tone only. No music, echo or other voice.
 
-NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
+NEGATIVE: speaker swap, second voice, listener lip movement, extra people, extra, repeated or skipped words, any on-screen text, watermark, music, face distortion, camera shake, zoom, flicker, movement after the last word.
 ```
 
 ## Clip 6 · 3b · PODCAST · 7 s
@@ -210,30 +214,31 @@ FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, 
 FRAMING / STUDIO LOCK: the static eye-level two-shot of Image 1, same distance and angle from first to last frame. Change no prop, light or outfit.
 LEFT: Bách: adult Vietnamese man, short neat side-parted black hair, burgundy knit quarter-zip sweater, cream-striped collar.
 RIGHT: Lan: adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket.
-SPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, thỉnh thoảng gật nhẹ, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Bách's mouth only.
-EYE LINE: Bách looks at Lan, brief natural glances down at sentence breaks; Lan looks at Bách. Nobody looks into the lens.
-CAMERA: locked tripod at eye level; hosts relaxed, angled slightly toward each other; no shake, pan, zoom or reframing.
-OPENING: both turn gently toward each other in the first half second, then the line begins.
+SPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips closed and still for the ENTIRE clip, no mouthing along. Accurate Vietnamese lip-sync on Bách's mouth only.
+EYE LINE of Bách (follow exactly): the whole line to the lens, inviting the viewers. Head and eyes turn together, smoothly.
+GESTURE: a slight nod on “Mời quý vị”; hands stay folded. Nothing else; never touch the microphone.
+LAN: Lan faces the lens with a soft closed-mouth smile.
+CAMERA: locked tripod at eye level; no shake, pan, zoom or reframing.
+OPENING: START POSE from the very first frame: both hosts face the LENS, eyes on the lens, lips closed, soft smile, hands folded on the table. No blink and no head turn before the first word; the line begins within 0.5 second.
+ENDING (fixed rule): by the last words: the START POSE again. The last word is the end of all action: lips close and everyone holds completely still, like a photo, to the final frame. No nod, gesture, blink, sound or extra word.
 
 SCRIPT LOCK: dialogue verbatim from script entry 3b. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
 “Mời quý vị và các bạn cùng lắng nghe tập thứ ba, “Nghề nấu mật và bí quyết xưa”.”
 
-CONVERSATION CONTEXT (for acting only. NEVER speak, show or caption these two lines):
+CONVERSATION CONTEXT (NEVER speak or show these lines):
   before: Bách: … sẽ cùng về xứ Nghệ, tìm hiểu cách người dân ở đây canh lửa, canh mật.
   after: Lan: Nếu muốn tận mắt xem người dân nấu mật thì mình nên về Nghệ An vào …
 
-NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation between colleagues, NOT a recital.
+NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation, not a recital.
 - Communicative purpose: a clear friendly pivot to a new topic, lifted energy, brighter voice.
-- Stressed words (lightly, not shouted): “Nghề nấu mật và bí quyết xưa”.
-- Beats (guides, breathe naturally): after “tập thứ ba,” a natural beat of roughly 0.22 s.
-- Pace: vừa. Natural speed for the emotion; do not rush. No required gesture; stillness is fine.
-- EXPRESSION: a living face, not a recital: small nods, natural blinks, slight body shifts, voice rising and falling with the meaning. Never flat, news-reading or frozen.
-- Start speaking within ~0.5 s; end naturally, no cut-off, no silence padding.
+- Stressed words (lightly): “Nghề nấu mật và bí quyết xưa”.
+- Beats: after “tập thứ ba,” a natural beat of roughly 0.22 s.
+- EXPRESSION: a living face while speaking, natural blinks, natural speed, voice rising and falling with the meaning. Never flat or news-reading.
 
 AUDIO / VOICE: exactly ONE adult Vietnamese male voice (Bách), natural Northern Vietnamese accent, spontaneous and warm, NOT a news-anchor tone. Quiet room tone only. No music, echo or other voice.
 
-NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
+NEGATIVE: speaker swap, second voice, listener lip movement, extra people, extra, repeated or skipped words, any on-screen text, watermark, music, face distortion, camera shake, zoom, flicker, movement after the last word.
 ```
 
 ## Clip 7 · 4 · PODCAST · 7 s
@@ -249,30 +254,30 @@ FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, 
 FRAMING / STUDIO LOCK: the static eye-level two-shot of Image 1, same distance and angle from first to last frame. Change no prop, light or outfit.
 LEFT: Bách: adult Vietnamese man, short neat side-parted black hair, burgundy knit quarter-zip sweater, cream-striped collar.
 RIGHT: Lan: adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket.
-SPEAKER LOCK: Lan is the ONLY person who speaks. Bách is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, thỉnh thoảng gật nhẹ, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Lan's mouth only.
-EYE LINE: Lan looks at Bách, brief natural glances down at sentence breaks; Bách looks at Lan. Nobody looks into the lens.
-CAMERA: locked tripod at eye level; hosts relaxed, angled slightly toward each other; no shake, pan, zoom or reframing.
-OPENING: both turn gently toward each other in the first half second, then the line begins.
+SPEAKER LOCK: Lan is the ONLY person who speaks. Bách is the LISTENER: lips closed and still for the ENTIRE clip, no mouthing along. Accurate Vietnamese lip-sync on Lan's mouth only.
+EYE LINE of Lan (follow exactly): Lan turns to Bách on the first word and asks him directly. Head and eyes turn together, smoothly.
+GESTURE: head tilts a little on “mùa nào”. Nothing else; never touch the microphone.
+BÁCH: Bách turns to Lan as she begins and listens with interest.
+CAMERA: locked tripod at eye level; no shake, pan, zoom or reframing.
+OPENING: START POSE from the very first frame: both hosts face the LENS, eyes on the lens, lips closed, soft smile, hands folded on the table. No blink and no head turn before the first word; the line begins within 0.5 second.
+ENDING (fixed rule): by the last words: both hosts face EACH OTHER, heads turned 45 degrees to the partner, eyes on the partner, lips closed, soft smile. The last word is the end of all action: lips close and everyone holds completely still, like a photo, to the final frame. No nod, gesture, blink, sound or extra word.
 
 SCRIPT LOCK: dialogue verbatim from script entry 4. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
 “Nếu muốn tận mắt xem người dân nấu mật thì mình nên về Nghệ An vào mùa nào hả Bách?”
 
-CONVERSATION CONTEXT (for acting only. NEVER speak, show or caption these two lines):
+CONVERSATION CONTEXT (NEVER speak or show these lines):
   before: Bách: … và các bạn cùng lắng nghe tập thứ ba, “Nghề nấu mật và bí quyết xưa”.
   after: Bách: Vào dịp giáp Tết, Lan ạ. Khoảng tháng Mười một âm lịch, bà con bắt đầu …
 
-NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation between colleagues, NOT a recital.
+NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation, not a recital.
 - Communicative purpose: genuinely curious: asks a real question and truly wants the partner's answer; slight natural rise at the end of the question; eyebrows lightly raised.
-- Stressed words (lightly, not shouted): “mùa nào”.
-- Beats (guides, breathe naturally): no special pauses.
-- Pace: vừa. Natural speed for the emotion; do not rush. No required gesture; stillness is fine.
-- EXPRESSION: a living face, not a recital: small nods, natural blinks, slight body shifts, voice rising and falling with the meaning. Never flat, news-reading or frozen.
-- Start speaking within ~0.5 s; end naturally, no cut-off, no silence padding.
+- Stressed words (lightly): “mùa nào”.
+- EXPRESSION: a living face while speaking, natural blinks, natural speed, voice rising and falling with the meaning. Never flat or news-reading.
 
 AUDIO / VOICE: exactly ONE adult Vietnamese female voice (Lan), natural Northern Vietnamese accent, spontaneous and warm, NOT a news-anchor tone. Quiet room tone only. No music, echo or other voice.
 
-NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
+NEGATIVE: speaker swap, second voice, listener lip movement, extra people, extra, repeated or skipped words, any on-screen text, watermark, music, face distortion, camera shake, zoom, flicker, movement after the last word.
 ```
 
 ## Clip 8 · 5 · EVIDENCE · 10 s
@@ -309,30 +314,31 @@ FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, 
 FRAMING / STUDIO LOCK: the static eye-level two-shot of Image 1, same distance and angle from first to last frame. Change no prop, light or outfit.
 LEFT: Bách: adult Vietnamese man, short neat side-parted black hair, burgundy knit quarter-zip sweater, cream-striped collar.
 RIGHT: Lan: adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket.
-SPEAKER LOCK: Lan is the ONLY person who speaks. Bách is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, thỉnh thoảng gật nhẹ, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Lan's mouth only.
-EYE LINE: Lan looks at Bách, brief natural glances down at sentence breaks; Bách looks at Lan. Nobody looks into the lens.
-CAMERA: locked tripod at eye level; hosts relaxed, angled slightly toward each other; no shake, pan, zoom or reframing.
-OPENING: both turn gently toward each other in the first half second, then the line begins.
+SPEAKER LOCK: Lan is the ONLY person who speaks. Bách is the LISTENER: lips closed and still for the ENTIRE clip, no mouthing along. Accurate Vietnamese lip-sync on Lan's mouth only.
+EYE LINE of Lan (follow exactly): to Bách; a short recalling glance down on “một bài báo”, then back to Bách. Head and eyes turn together, smoothly.
+GESTURE: eyebrows lift lightly on “cả trăm hộ”; hands stay folded. Nothing else; never touch the microphone.
+BÁCH: Bách listens with eyes on Lan, relaxed, one small nod.
+CAMERA: locked tripod at eye level; no shake, pan, zoom or reframing.
+OPENING: START POSE from the very first frame: both hosts face EACH OTHER, heads turned 45 degrees to the partner, eyes on the partner, lips closed, soft smile, hands folded on the table. Head direction follows this line, not Image 1. No blink and no head turn before the first word; the line begins within 0.5 second.
+ENDING (fixed rule): by the last words: the START POSE again. The last word is the end of all action: lips close and everyone holds completely still, like a photo, to the final frame. No nod, gesture, blink, sound or extra word.
 
 SCRIPT LOCK: dialogue verbatim from script entry 6. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
 “Mình có đọc một bài báo viết về Giang Sơn Đông, Đô Lương. Có thời điểm, chỉ riêng ở đây đã có đến cả trăm hộ cùng nấu mật mía.”
 
-CONVERSATION CONTEXT (for acting only. NEVER speak, show or caption these two lines):
+CONVERSATION CONTEXT (NEVER speak or show these lines):
   before: Bách: … bà con bắt đầu vào vụ. Đến giữa tháng Chạp là lúc nấu mật rộ nhất.
   after: Bách: Và nghề nấu mật ở Giang Sơn Đông cũng đã có từ mấy chục năm nay.
 
-NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation between colleagues, NOT a recital.
+NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation, not a recital.
 - Communicative purpose: telling something they read or heard: relaxed storytelling rhythm, gentle emphasis on the surprising detail.
-- Stressed words (lightly, not shouted): “cả trăm hộ”.
-- Beats (guides, breathe naturally): after “Sơn Đông,” a natural beat of roughly 0.3 s; after “Đô Lương.” a natural beat of roughly 0.42 s; after “Có thời điểm,” a natural beat of roughly 0.3 s.
-- Pace: vừa. Natural speed for the emotion; do not rush. No required gesture; stillness is fine.
-- EXPRESSION: a living face, not a recital: small nods, natural blinks, slight body shifts, voice rising and falling with the meaning. Never flat, news-reading or frozen.
-- Start speaking within ~0.5 s; end naturally, no cut-off, no silence padding.
+- Stressed words (lightly): “cả trăm hộ”.
+- Beats: after “Sơn Đông,” a natural beat of roughly 0.3 s; after “Đô Lương.” a natural beat of roughly 0.42 s; after “Có thời điểm,” a natural beat of roughly 0.3 s.
+- EXPRESSION: a living face while speaking, natural blinks, natural speed, voice rising and falling with the meaning. Never flat or news-reading.
 
 AUDIO / VOICE: exactly ONE adult Vietnamese female voice (Lan), natural Northern Vietnamese accent, spontaneous and warm, NOT a news-anchor tone. Quiet room tone only. No music, echo or other voice.
 
-NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
+NEGATIVE: speaker swap, second voice, listener lip movement, extra people, extra, repeated or skipped words, any on-screen text, watermark, music, face distortion, camera shake, zoom, flicker, movement after the last word, looking into the lens.
 ```
 
 ## Clip 10 · 7a · PODCAST · 6 s
@@ -347,29 +353,28 @@ FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, 
 FRAMING / STUDIO LOCK: the close-up of Image 1, head and shoulders, same distance and background from first to last frame. Change no prop, light or outfit.
 ONLY PERSON IN FRAME: Bách: adult Vietnamese man, short neat side-parted black hair, burgundy knit quarter-zip sweater, cream-striped collar, cream shirt, white 'Ngư Quỳnh Foods' chest logo, seated on the left. Lan is never visible, not even in reflections.
 SPEAKER LOCK: Bách is the only speaker; accurate Vietnamese lip-sync; no second voice.
-EYE LINE: Bách's eyes are on Lan, just off-camera to the right of the lens, face turned about 15 to 20 degrees to the right; brief glances down are fine. NEVER into the lens.
+EYE LINE of Bách (follow exactly): to Lan all through. Head and eyes turn together, smoothly.
+GESTURE: one small confirming nod on “mấy chục năm”. Nothing else; never touch the microphone.
 CAMERA: natural interview close-up on a locked tripod at eye level, soft background; no shake, zoom or reframing.
-OPENING: from the pose of Image 1 the eyes move to the partner within the first half second, then the line begins.
+OPENING: START POSE from the very first frame: head and eyes on Lan, off-camera right of the lens, lips closed, soft smile. Head direction follows this line, not Image 1. No blink and no head turn before the first word; the line begins within 0.5 second.
+ENDING (fixed rule): by the last words: the START POSE again. The last word is the end of all action: lips close and everyone holds completely still, like a photo, to the final frame. No nod, gesture, blink, sound or extra word.
 
 SCRIPT LOCK: dialogue verbatim from script entry 7a. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
 “Và nghề nấu mật ở Giang Sơn Đông cũng đã có từ mấy chục năm nay.”
 
-CONVERSATION CONTEXT (for acting only. NEVER speak, show or caption these two lines):
+CONVERSATION CONTEXT (NEVER speak or show these lines):
   before: Lan: … thời điểm, chỉ riêng ở đây đã có đến cả trăm hộ cùng nấu mật mía.
   after: Bách: Ngày trước, mật mía được dùng rất phổ biến ở miền Trung. Đến nay, ở Nghệ …
 
-NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation between colleagues, NOT a recital.
+NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation, not a recital.
 - Communicative purpose: telling something they read or heard: relaxed storytelling rhythm, gentle emphasis on the surprising detail.
-- Stressed words (lightly, not shouted): “mấy chục năm”.
-- Beats (guides, breathe naturally): no special pauses.
-- Pace: vừa. Natural speed for the emotion; do not rush. No required gesture; stillness is fine.
-- EXPRESSION: a living face, not a recital: small nods, natural blinks, slight body shifts, voice rising and falling with the meaning. Never flat, news-reading or frozen.
-- Start speaking within ~0.5 s; end naturally, no cut-off, no silence padding.
+- Stressed words (lightly): “mấy chục năm”.
+- EXPRESSION: a living face while speaking, natural blinks, natural speed, voice rising and falling with the meaning. Never flat or news-reading.
 
 AUDIO / VOICE: exactly ONE adult Vietnamese male voice (Bách), natural Northern Vietnamese accent, spontaneous and warm, NOT a news-anchor tone. Quiet room tone only. No music, echo or other voice.
 
-NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
+NEGATIVE: speaker swap, second voice, listener lip movement, extra people, extra, repeated or skipped words, any on-screen text, watermark, music, face distortion, camera shake, zoom, flicker, movement after the last word, looking into the lens.
 ```
 
 ## Clip 11 · 7b · EVIDENCE · 9 s
@@ -405,29 +410,29 @@ FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, 
 FRAMING / STUDIO LOCK: the close-up of Image 1, head and shoulders, same distance and background from first to last frame. Change no prop, light or outfit.
 ONLY PERSON IN FRAME: Lan: adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket, burgundy trim and collar bow, pearl-gold buttons, burgundy skirt, seated on the right. Bách is never visible, not even in reflections.
 SPEAKER LOCK: Lan is the only speaker; accurate Vietnamese lip-sync; no second voice.
-EYE LINE: Lan's eyes are on Bách, just off-camera to the left of the lens, face turned about 15 to 20 degrees to the left; brief glances down are fine. NEVER into the lens.
+EYE LINE of Lan (follow exactly): eyes drift aside, picturing the village, until “cuối làng”; back to Bách from “chắc đâu đâu”. Head and eyes turn together, smoothly.
+GESTURE: a soft smile on “mùi mật mía”. Nothing else; never touch the microphone.
 CAMERA: natural interview close-up on a locked tripod at eye level, soft background; no shake, zoom or reframing.
-OPENING: from the pose of Image 1 the eyes move to the partner within the first half second, then the line begins.
+OPENING: START POSE from the very first frame: head and eyes on Bách, off-camera left of the lens, lips closed, soft smile. Head direction follows this line, not Image 1. No blink and no head turn before the first word; the line begins within 0.5 second.
+ENDING (fixed rule): by the last words: the START POSE again. The last word is the end of all action: lips close and everyone holds completely still, like a photo, to the final frame. No nod, gesture, blink, sound or extra word.
 
 SCRIPT LOCK: dialogue verbatim from script entry 8. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
 “Mình hình dung những ngày giáp Tết, đi từ đầu làng đến cuối làng, chắc đâu đâu cũng ngửi thấy mùi mật mía, Bách nhỉ?”
 
-CONVERSATION CONTEXT (for acting only. NEVER speak, show or caption these two lines):
+CONVERSATION CONTEXT (NEVER speak or show these lines):
   before: Bách: … phổ biến ở miền Trung. Đến nay, ở Nghệ An vẫn còn nhiều nơi giữ nghề.
   after: Bách: Ừ, mà để có được một chảo nước mía đặt lên bếp, người làm mật cũng …
 
-NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation between colleagues, NOT a recital.
+NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation, not a recital.
 - Communicative purpose: a spontaneous, light reaction: thinking aloud, voice a little lower in energy and softer than an explanation, not a performed "wow".
-- Stressed words (lightly, not shouted): “mùi mật mía”.
-- Beats (guides, breathe naturally): after “giáp Tết,” a natural beat of roughly 0.18 s; after “cuối làng,” a natural beat of roughly 0.18 s; after “mùi mật mía,” a natural beat of roughly 0.18 s.
-- Pace: vừa. Natural speed for the emotion; do not rush. Optional body language, only if it comes naturally: mắt sáng lên, hơi mỉm cười.
-- EXPRESSION: a living face, not a recital: small nods, natural blinks, slight body shifts, voice rising and falling with the meaning. Never flat, news-reading or frozen.
-- Start speaking within ~0.5 s; end naturally, no cut-off, no silence padding.
+- Stressed words (lightly): “mùi mật mía”.
+- Beats: after “giáp Tết,” a natural beat of roughly 0.18 s; after “cuối làng,” a natural beat of roughly 0.18 s; after “mùi mật mía,” a natural beat of roughly 0.18 s.
+- EXPRESSION: a living face while speaking, natural blinks, natural speed, voice rising and falling with the meaning. Never flat or news-reading.
 
 AUDIO / VOICE: exactly ONE adult Vietnamese female voice (Lan), natural Northern Vietnamese accent, spontaneous and warm, NOT a news-anchor tone. Quiet room tone only. No music, echo or other voice.
 
-NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
+NEGATIVE: speaker swap, second voice, listener lip movement, extra people, extra, repeated or skipped words, any on-screen text, watermark, music, face distortion, camera shake, zoom, flicker, movement after the last word, looking into the lens.
 ```
 
 ## Clip 13 · 9a · PODCAST · 8 s
@@ -443,30 +448,31 @@ FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, 
 FRAMING / STUDIO LOCK: the static eye-level two-shot of Image 1, same distance and angle from first to last frame. Change no prop, light or outfit.
 LEFT: Bách: adult Vietnamese man, short neat side-parted black hair, burgundy knit quarter-zip sweater, cream-striped collar.
 RIGHT: Lan: adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket.
-SPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, thỉnh thoảng gật nhẹ, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Bách's mouth only.
-EYE LINE: Bách looks at Lan, brief natural glances down at sentence breaks; Lan looks at Bách. Nobody looks into the lens.
-CAMERA: locked tripod at eye level; hosts relaxed, angled slightly toward each other; no shake, pan, zoom or reframing.
-OPENING: both turn gently toward each other in the first half second, then the line begins.
+SPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips closed and still for the ENTIRE clip, no mouthing along. Accurate Vietnamese lip-sync on Bách's mouth only.
+EYE LINE of Bách (follow exactly): to Lan all through. Head and eyes turn together, smoothly.
+GESTURE: a small slow shake of the head on “khá vất vả”. Nothing else; never touch the microphone.
+LAN: Lan listens with eyes on Bách, relaxed, one small nod.
+CAMERA: locked tripod at eye level; no shake, pan, zoom or reframing.
+OPENING: START POSE from the very first frame: both hosts face EACH OTHER, heads turned 45 degrees to the partner, eyes on the partner, lips closed, soft smile, hands folded on the table. Head direction follows this line, not Image 1. No blink and no head turn before the first word; the line begins within 0.5 second.
+ENDING (fixed rule): by the last words: the START POSE again. The last word is the end of all action: lips close and everyone holds completely still, like a photo, to the final frame. No nod, gesture, blink, sound or extra word.
 
 SCRIPT LOCK: dialogue verbatim from script entry 9a. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
 “Ừ, mà để có được một chảo nước mía đặt lên bếp, người làm mật cũng đã khá vất vả rồi.”
 
-CONVERSATION CONTEXT (for acting only. NEVER speak, show or caption these two lines):
+CONVERSATION CONTEXT (NEVER speak or show these lines):
   before: Lan: … đầu làng đến cuối làng, chắc đâu đâu cũng ngửi thấy mùi mật mía, Bách nhỉ?
   after: Bách: Mía chặt về phải rửa sạch, chuốt vỏ, rồi mới đem ép.
 
-NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation between colleagues, NOT a recital.
+NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation, not a recital.
 - Communicative purpose: warm and sympathetic, slightly slower and softer, eyes soft.
-- Stressed words (lightly, not shouted): “khá vất vả”.
-- Beats (guides, breathe naturally): after “Ừ,” a natural beat of roughly 0.28 s; after “đặt lên bếp,” a natural beat of roughly 0.28 s.
-- Pace: vừa. Natural speed for the emotion; do not rush. No required gesture; stillness is fine.
-- EXPRESSION: a living face, not a recital: small nods, natural blinks, slight body shifts, voice rising and falling with the meaning. Never flat, news-reading or frozen.
-- Start speaking within ~0.5 s; end naturally, no cut-off, no silence padding.
+- Stressed words (lightly): “khá vất vả”.
+- Beats: after “Ừ,” a natural beat of roughly 0.28 s; after “đặt lên bếp,” a natural beat of roughly 0.28 s.
+- EXPRESSION: a living face while speaking, natural blinks, natural speed, voice rising and falling with the meaning. Never flat or news-reading.
 
 AUDIO / VOICE: exactly ONE adult Vietnamese male voice (Bách), natural Northern Vietnamese accent, spontaneous and warm, NOT a news-anchor tone. Quiet room tone only. No music, echo or other voice.
 
-NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
+NEGATIVE: speaker swap, second voice, listener lip movement, extra people, extra, repeated or skipped words, any on-screen text, watermark, music, face distortion, camera shake, zoom, flicker, movement after the last word, looking into the lens.
 ```
 
 ## Clip 14 · 9b · EVIDENCE · 5 s
@@ -503,30 +509,30 @@ FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, 
 FRAMING / STUDIO LOCK: the static eye-level two-shot of Image 1, same distance and angle from first to last frame. Change no prop, light or outfit.
 LEFT: Bách: adult Vietnamese man, short neat side-parted black hair, burgundy knit quarter-zip sweater, cream-striped collar.
 RIGHT: Lan: adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket.
-SPEAKER LOCK: Lan is the ONLY person who speaks. Bách is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, thỉnh thoảng gật nhẹ, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Lan's mouth only.
-EYE LINE: Lan looks at Bách, brief natural glances down at sentence breaks; Bách looks at Lan. Nobody looks into the lens.
-CAMERA: locked tripod at eye level; hosts relaxed, angled slightly toward each other; no shake, pan, zoom or reframing.
-OPENING: both turn gently toward each other in the first half second, then the line begins.
+SPEAKER LOCK: Lan is the ONLY person who speaks. Bách is the LISTENER: lips closed and still for the ENTIRE clip, no mouthing along. Accurate Vietnamese lip-sync on Lan's mouth only.
+EYE LINE of Lan (follow exactly): to Bách; a brief glance down on “Mình cứ nghĩ”. Head and eyes turn together, smoothly.
+GESTURE: a small self-correcting smile; hands stay folded. Nothing else; never touch the microphone.
+BÁCH: Bách listens with eyes on Lan, relaxed, one small nod.
+CAMERA: locked tripod at eye level; no shake, pan, zoom or reframing.
+OPENING: START POSE from the very first frame: both hosts face EACH OTHER, heads turned 45 degrees to the partner, eyes on the partner, lips closed, soft smile, hands folded on the table. Head direction follows this line, not Image 1. No blink and no head turn before the first word; the line begins within 0.5 second.
+ENDING (fixed rule): by the last words: the START POSE again. The last word is the end of all action: lips close and everyone holds completely still, like a photo, to the final frame. No nod, gesture, blink, sound or extra word.
 
 SCRIPT LOCK: dialogue verbatim from script entry 10a. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
 “Mình cứ nghĩ đứng bên chảo mật nóng suốt mấy giờ liền là cực nhất.”
 
-CONVERSATION CONTEXT (for acting only. NEVER speak, show or caption these two lines):
+CONVERSATION CONTEXT (NEVER speak or show these lines):
   before: Bách: Mía chặt về phải rửa sạch, chuốt vỏ, rồi mới đem ép.
   after: Lan: Vậy mà khi đọc một bài báo về nghề nấu mật ở Anh Sơn, mình lại …
 
-NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation between colleagues, NOT a recital.
+NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation, not a recital.
 - Communicative purpose: a spontaneous, light reaction: thinking aloud, voice a little lower in energy and softer than an explanation, not a performed "wow".
-- Stressed words (lightly, not shouted): “cực nhất”.
-- Beats (guides, breathe naturally): no special pauses.
-- Pace: vừa. Natural speed for the emotion; do not rush. No required gesture; stillness is fine.
-- EXPRESSION: a living face, not a recital: small nods, natural blinks, slight body shifts, voice rising and falling with the meaning. Never flat, news-reading or frozen.
-- Start speaking within ~0.5 s; end naturally, no cut-off, no silence padding.
+- Stressed words (lightly): “cực nhất”.
+- EXPRESSION: a living face while speaking, natural blinks, natural speed, voice rising and falling with the meaning. Never flat or news-reading.
 
 AUDIO / VOICE: exactly ONE adult Vietnamese female voice (Lan), natural Northern Vietnamese accent, spontaneous and warm, NOT a news-anchor tone. Quiet room tone only. No music, echo or other voice.
 
-NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
+NEGATIVE: speaker swap, second voice, listener lip movement, extra people, extra, repeated or skipped words, any on-screen text, watermark, music, face distortion, camera shake, zoom, flicker, movement after the last word, looking into the lens.
 ```
 
 ## Clip 16 · 10b · PODCAST · 10 s
@@ -541,29 +547,29 @@ FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, 
 FRAMING / STUDIO LOCK: the close-up of Image 1, head and shoulders, same distance and background from first to last frame. Change no prop, light or outfit.
 ONLY PERSON IN FRAME: Lan: adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket, burgundy trim and collar bow, pearl-gold buttons, burgundy skirt, seated on the right. Bách is never visible, not even in reflections.
 SPEAKER LOCK: Lan is the only speaker; accurate Vietnamese lip-sync; no second voice.
-EYE LINE: Lan's eyes are on Bách, just off-camera to the left of the lens, face turned about 15 to 20 degrees to the left; brief glances down are fine. NEVER into the lens.
+EYE LINE of Lan (follow exactly): a recalling glance down on “một bài báo”, back to Bách from “mình lại thấy”. Head and eyes turn together, smoothly.
+GESTURE: eyebrows lift lightly on “ép mía”. Nothing else; never touch the microphone.
 CAMERA: natural interview close-up on a locked tripod at eye level, soft background; no shake, zoom or reframing.
-OPENING: from the pose of Image 1 the eyes move to the partner within the first half second, then the line begins.
+OPENING: START POSE from the very first frame: head and eyes on Bách, off-camera left of the lens, lips closed, soft smile. Head direction follows this line, not Image 1. No blink and no head turn before the first word; the line begins within 0.5 second.
+ENDING (fixed rule): by the last words: the START POSE again. The last word is the end of all action: lips close and everyone holds completely still, like a photo, to the final frame. No nod, gesture, blink, sound or extra word.
 
 SCRIPT LOCK: dialogue verbatim from script entry 10b. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
 “Vậy mà khi đọc một bài báo về nghề nấu mật ở Anh Sơn, mình lại thấy người dân ở đây kể rằng ép mía mới là khâu vất vả nhất.”
 
-CONVERSATION CONTEXT (for acting only. NEVER speak, show or caption these two lines):
+CONVERSATION CONTEXT (NEVER speak or show these lines):
   before: Lan: Mình cứ nghĩ đứng bên chảo mật nóng suốt mấy giờ liền là cực nhất.
   after: Bách: Các gia đình thường tự ép mía hay thuê người ép hả Lan?
 
-NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation between colleagues, NOT a recital.
+NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation, not a recital.
 - Communicative purpose: telling something they read or heard: relaxed storytelling rhythm, gentle emphasis on the surprising detail.
-- Stressed words (lightly, not shouted): “ép mía”, “vất vả nhất”.
-- Beats (guides, breathe naturally): after “ở Anh Sơn,” a natural beat of roughly 0.3 s.
-- Pace: vừa. Natural speed for the emotion; do not rush. No required gesture; stillness is fine.
-- EXPRESSION: a living face, not a recital: small nods, natural blinks, slight body shifts, voice rising and falling with the meaning. Never flat, news-reading or frozen.
-- Start speaking within ~0.5 s; end naturally, no cut-off, no silence padding.
+- Stressed words (lightly): “ép mía”, “vất vả nhất”.
+- Beats: after “ở Anh Sơn,” a natural beat of roughly 0.3 s.
+- EXPRESSION: a living face while speaking, natural blinks, natural speed, voice rising and falling with the meaning. Never flat or news-reading.
 
 AUDIO / VOICE: exactly ONE adult Vietnamese female voice (Lan), natural Northern Vietnamese accent, spontaneous and warm, NOT a news-anchor tone. Quiet room tone only. No music, echo or other voice.
 
-NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
+NEGATIVE: speaker swap, second voice, listener lip movement, extra people, extra, repeated or skipped words, any on-screen text, watermark, music, face distortion, camera shake, zoom, flicker, movement after the last word, looking into the lens.
 ```
 
 ## Clip 17 · 11 · PODCAST · 5 s
@@ -579,30 +585,30 @@ FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, 
 FRAMING / STUDIO LOCK: the static eye-level two-shot of Image 1, same distance and angle from first to last frame. Change no prop, light or outfit.
 LEFT: Bách: adult Vietnamese man, short neat side-parted black hair, burgundy knit quarter-zip sweater, cream-striped collar.
 RIGHT: Lan: adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket.
-SPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, thỉnh thoảng gật nhẹ, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Bách's mouth only.
-EYE LINE: Bách looks at Lan, brief natural glances down at sentence breaks; Lan looks at Bách. Nobody looks into the lens.
-CAMERA: locked tripod at eye level; hosts relaxed, angled slightly toward each other; no shake, pan, zoom or reframing.
-OPENING: both turn gently toward each other in the first half second, then the line begins.
+SPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips closed and still for the ENTIRE clip, no mouthing along. Accurate Vietnamese lip-sync on Bách's mouth only.
+EYE LINE of Bách (follow exactly): to Lan all through, a direct question. Head and eyes turn together, smoothly.
+GESTURE: head tilts slightly on “thuê người ép”. Nothing else; never touch the microphone.
+LAN: Lan listens with eyes on Bách, relaxed, one small nod.
+CAMERA: locked tripod at eye level; no shake, pan, zoom or reframing.
+OPENING: START POSE from the very first frame: both hosts face EACH OTHER, heads turned 45 degrees to the partner, eyes on the partner, lips closed, soft smile, hands folded on the table. Head direction follows this line, not Image 1. No blink and no head turn before the first word; the line begins within 0.5 second.
+ENDING (fixed rule): by the last words: the START POSE again. The last word is the end of all action: lips close and everyone holds completely still, like a photo, to the final frame. No nod, gesture, blink, sound or extra word.
 
 SCRIPT LOCK: dialogue verbatim from script entry 11. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
 “Các gia đình thường tự ép mía hay thuê người ép hả Lan?”
 
-CONVERSATION CONTEXT (for acting only. NEVER speak, show or caption these two lines):
+CONVERSATION CONTEXT (NEVER speak or show these lines):
   before: Lan: … lại thấy người dân ở đây kể rằng ép mía mới là khâu vất vả nhất.
   after: Lan: Ở Đô Lương có người chuyên đi ép mía thuê cho cả xóm đấy Bách. Điều …
 
-NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation between colleagues, NOT a recital.
+NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation, not a recital.
 - Communicative purpose: genuinely curious: asks a real question and truly wants the partner's answer; slight natural rise at the end of the question; eyebrows lightly raised.
-- Stressed words (lightly, not shouted): “tự ép”, “thuê người ép”.
-- Beats (guides, breathe naturally): no special pauses.
-- Pace: vừa. Natural speed for the emotion; do not rush. No required gesture; stillness is fine.
-- EXPRESSION: a living face, not a recital: small nods, natural blinks, slight body shifts, voice rising and falling with the meaning. Never flat, news-reading or frozen.
-- Start speaking within ~0.5 s; end naturally, no cut-off, no silence padding.
+- Stressed words (lightly): “tự ép”, “thuê người ép”.
+- EXPRESSION: a living face while speaking, natural blinks, natural speed, voice rising and falling with the meaning. Never flat or news-reading.
 
 AUDIO / VOICE: exactly ONE adult Vietnamese male voice (Bách), natural Northern Vietnamese accent, spontaneous and warm, NOT a news-anchor tone. Quiet room tone only. No music, echo or other voice.
 
-NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
+NEGATIVE: speaker swap, second voice, listener lip movement, extra people, extra, repeated or skipped words, any on-screen text, watermark, music, face distortion, camera shake, zoom, flicker, movement after the last word, looking into the lens.
 ```
 
 ## Clip 18 · 12 · PODCAST · 10 s
@@ -617,29 +623,29 @@ FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, 
 FRAMING / STUDIO LOCK: the close-up of Image 1, head and shoulders, same distance and background from first to last frame. Change no prop, light or outfit.
 ONLY PERSON IN FRAME: Lan: adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket, burgundy trim and collar bow, pearl-gold buttons, burgundy skirt, seated on the right. Bách is never visible, not even in reflections.
 SPEAKER LOCK: Lan is the only speaker; accurate Vietnamese lip-sync; no second voice.
-EYE LINE: Lan's eyes are on Bách, just off-camera to the left of the lens, face turned about 15 to 20 degrees to the left; brief glances down are fine. NEVER into the lens.
+EYE LINE of Lan (follow exactly): to Bách all through. Head and eyes turn together, smoothly.
+GESTURE: a small nod on “cả xóm”; brighter smile on “thú vị”. Nothing else; never touch the microphone.
 CAMERA: natural interview close-up on a locked tripod at eye level, soft background; no shake, zoom or reframing.
-OPENING: from the pose of Image 1 the eyes move to the partner within the first half second, then the line begins.
+OPENING: START POSE from the very first frame: head and eyes on Bách, off-camera left of the lens, lips closed, soft smile. Head direction follows this line, not Image 1. No blink and no head turn before the first word; the line begins within 0.5 second.
+ENDING (fixed rule): by the last words: the START POSE again. The last word is the end of all action: lips close and everyone holds completely still, like a photo, to the final frame. No nod, gesture, blink, sound or extra word.
 
 SCRIPT LOCK: dialogue verbatim from script entry 12. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
 “Ở Đô Lương có người chuyên đi ép mía thuê cho cả xóm đấy Bách. Điều thú vị là tiền công được tính theo từng nồi nước mía ép ra.”
 
-CONVERSATION CONTEXT (for acting only. NEVER speak, show or caption these two lines):
+CONVERSATION CONTEXT (NEVER speak or show these lines):
   before: Bách: Các gia đình thường tự ép mía hay thuê người ép hả Lan?
   after: Bách: Nước mía vừa ép ra vẫn còn lẫn bã vụn. Có nơi người ta phải lọc …
 
-NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation between colleagues, NOT a recital.
+NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation, not a recital.
 - Communicative purpose: telling something they read or heard: relaxed storytelling rhythm, gentle emphasis on the surprising detail.
-- Stressed words (lightly, not shouted): “ép mía thuê”, “từng nồi nước mía”.
-- Beats (guides, breathe naturally): after “xóm đấy Bách.” a natural beat of roughly 0.42 s.
-- Pace: vừa. Natural speed for the emotion; do not rush. No required gesture; stillness is fine.
-- EXPRESSION: a living face, not a recital: small nods, natural blinks, slight body shifts, voice rising and falling with the meaning. Never flat, news-reading or frozen.
-- Start speaking within ~0.5 s; end naturally, no cut-off, no silence padding.
+- Stressed words (lightly): “ép mía thuê”, “từng nồi nước mía”.
+- Beats: after “xóm đấy Bách.” a natural beat of roughly 0.42 s.
+- EXPRESSION: a living face while speaking, natural blinks, natural speed, voice rising and falling with the meaning. Never flat or news-reading.
 
 AUDIO / VOICE: exactly ONE adult Vietnamese female voice (Lan), natural Northern Vietnamese accent, spontaneous and warm, NOT a news-anchor tone. Quiet room tone only. No music, echo or other voice.
 
-NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
+NEGATIVE: speaker swap, second voice, listener lip movement, extra people, extra, repeated or skipped words, any on-screen text, watermark, music, face distortion, camera shake, zoom, flicker, movement after the last word, looking into the lens.
 ```
 
 ## Clip 19 · 13 · EVIDENCE · 9 s
@@ -675,29 +681,29 @@ FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, 
 FRAMING / STUDIO LOCK: the close-up of Image 1, head and shoulders, same distance and background from first to last frame. Change no prop, light or outfit.
 ONLY PERSON IN FRAME: Lan: adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket, burgundy trim and collar bow, pearl-gold buttons, burgundy skirt, seated on the right. Bách is never visible, not even in reflections.
 SPEAKER LOCK: Lan is the only speaker; accurate Vietnamese lip-sync; no second voice.
-EYE LINE: Lan's eyes are on Bách, just off-camera to the left of the lens, face turned about 15 to 20 degrees to the left; brief glances down are fine. NEVER into the lens.
+EYE LINE of Lan (follow exactly): to Bách all through, a direct question. Head and eyes turn together, smoothly.
+GESTURE: head tilts slightly on “có được không”. Nothing else; never touch the microphone.
 CAMERA: natural interview close-up on a locked tripod at eye level, soft background; no shake, zoom or reframing.
-OPENING: from the pose of Image 1 the eyes move to the partner within the first half second, then the line begins.
+OPENING: START POSE from the very first frame: head and eyes on Bách, off-camera left of the lens, lips closed, soft smile. Head direction follows this line, not Image 1. No blink and no head turn before the first word; the line begins within 0.5 second.
+ENDING (fixed rule): by the last words: the START POSE again. The last word is the end of all action: lips close and everyone holds completely still, like a photo, to the final frame. No nod, gesture, blink, sound or extra word.
 
 SCRIPT LOCK: dialogue verbatim from script entry 14. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
 “Nước mía ép từ hôm trước, để đến hôm sau mới nấu có được không Bách?”
 
-CONVERSATION CONTEXT (for acting only. NEVER speak, show or caption these two lines):
+CONVERSATION CONTEXT (NEVER speak or show these lines):
   before: Bách: … vụn. Có nơi người ta phải lọc qua nhiều lớp rồi mới đổ vào chảo nấu.
   after: Bách: Nước mía để sang hôm sau rất dễ lên men, Lan ạ. Vì vậy, mía ép …
 
-NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation between colleagues, NOT a recital.
+NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation, not a recital.
 - Communicative purpose: genuinely curious: asks a real question and truly wants the partner's answer; slight natural rise at the end of the question; eyebrows lightly raised.
-- Stressed words (lightly, not shouted): “hôm sau”.
-- Beats (guides, breathe naturally): after “từ hôm trước,” a natural beat of roughly 0.22 s.
-- Pace: vừa. Natural speed for the emotion; do not rush. No required gesture; stillness is fine.
-- EXPRESSION: a living face, not a recital: small nods, natural blinks, slight body shifts, voice rising and falling with the meaning. Never flat, news-reading or frozen.
-- Start speaking within ~0.5 s; end naturally, no cut-off, no silence padding.
+- Stressed words (lightly): “hôm sau”.
+- Beats: after “từ hôm trước,” a natural beat of roughly 0.22 s.
+- EXPRESSION: a living face while speaking, natural blinks, natural speed, voice rising and falling with the meaning. Never flat or news-reading.
 
 AUDIO / VOICE: exactly ONE adult Vietnamese female voice (Lan), natural Northern Vietnamese accent, spontaneous and warm, NOT a news-anchor tone. Quiet room tone only. No music, echo or other voice.
 
-NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
+NEGATIVE: speaker swap, second voice, listener lip movement, extra people, extra, repeated or skipped words, any on-screen text, watermark, music, face distortion, camera shake, zoom, flicker, movement after the last word, looking into the lens.
 ```
 
 ## Clip 21 · 15 · EVIDENCE · 10 s
@@ -734,30 +740,30 @@ FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, 
 FRAMING / STUDIO LOCK: the static eye-level two-shot of Image 1, same distance and angle from first to last frame. Change no prop, light or outfit.
 LEFT: Bách: adult Vietnamese man, short neat side-parted black hair, burgundy knit quarter-zip sweater, cream-striped collar.
 RIGHT: Lan: adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket.
-SPEAKER LOCK: Lan is the ONLY person who speaks. Bách is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, thỉnh thoảng gật nhẹ, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Lan's mouth only.
-EYE LINE: Lan looks at Bách, brief natural glances down at sentence breaks; Bách looks at Lan. Nobody looks into the lens.
-CAMERA: locked tripod at eye level; hosts relaxed, angled slightly toward each other; no shake, pan, zoom or reframing.
-OPENING: both turn gently toward each other in the first half second, then the line begins.
+SPEAKER LOCK: Lan is the ONLY person who speaks. Bách is the LISTENER: lips closed and still for the ENTIRE clip, no mouthing along. Accurate Vietnamese lip-sync on Lan's mouth only.
+EYE LINE of Lan (follow exactly): to Bách all through, a direct question. Head and eyes turn together, smoothly.
+GESTURE: none; body calm. Nothing else; never touch the microphone.
+BÁCH: Bách listens with eyes on Lan, relaxed, one small nod.
+CAMERA: locked tripod at eye level; no shake, pan, zoom or reframing.
+OPENING: START POSE from the very first frame: both hosts face EACH OTHER, heads turned 45 degrees to the partner, eyes on the partner, lips closed, soft smile, hands folded on the table. Head direction follows this line, not Image 1. No blink and no head turn before the first word; the line begins within 0.5 second.
+ENDING (fixed rule): by the last words: the START POSE again. The last word is the end of all action: lips close and everyone holds completely still, like a photo, to the final frame. No nod, gesture, blink, sound or extra word.
 
 SCRIPT LOCK: dialogue verbatim from script entry 16. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
 “Vậy một chảo nước mía thường phải nấu bao lâu mới thành mật?”
 
-CONVERSATION CONTEXT (for acting only. NEVER speak, show or caption these two lines):
+CONVERSATION CONTEXT (NEVER speak or show these lines):
   before: Bách: … men, Lan ạ. Vì vậy, mía ép ngày nào thì người ta nấu ngay ngày ấy.
   after: Bách: Thường phải mất nhiều giờ, Lan ạ. Còn cụ thể là bao nhiêu giờ thì khó …
 
-NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation between colleagues, NOT a recital.
+NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation, not a recital.
 - Communicative purpose: genuinely curious: asks a real question and truly wants the partner's answer; slight natural rise at the end of the question; eyebrows lightly raised.
-- Stressed words (lightly, not shouted): “bao lâu”.
-- Beats (guides, breathe naturally): no special pauses.
-- Pace: vừa. Natural speed for the emotion; do not rush. No required gesture; stillness is fine.
-- EXPRESSION: a living face, not a recital: small nods, natural blinks, slight body shifts, voice rising and falling with the meaning. Never flat, news-reading or frozen.
-- Start speaking within ~0.5 s; end naturally, no cut-off, no silence padding.
+- Stressed words (lightly): “bao lâu”.
+- EXPRESSION: a living face while speaking, natural blinks, natural speed, voice rising and falling with the meaning. Never flat or news-reading.
 
 AUDIO / VOICE: exactly ONE adult Vietnamese female voice (Lan), natural Northern Vietnamese accent, spontaneous and warm, NOT a news-anchor tone. Quiet room tone only. No music, echo or other voice.
 
-NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
+NEGATIVE: speaker swap, second voice, listener lip movement, extra people, extra, repeated or skipped words, any on-screen text, watermark, music, face distortion, camera shake, zoom, flicker, movement after the last word, looking into the lens.
 ```
 
 ## Clip 23 · 17a · PODCAST · 7 s
@@ -772,29 +778,29 @@ FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, 
 FRAMING / STUDIO LOCK: the close-up of Image 1, head and shoulders, same distance and background from first to last frame. Change no prop, light or outfit.
 ONLY PERSON IN FRAME: Bách: adult Vietnamese man, short neat side-parted black hair, burgundy knit quarter-zip sweater, cream-striped collar, cream shirt, white 'Ngư Quỳnh Foods' chest logo, seated on the left. Lan is never visible, not even in reflections.
 SPEAKER LOCK: Bách is the only speaker; accurate Vietnamese lip-sync; no second voice.
-EYE LINE: Bách's eyes are on Lan, just off-camera to the right of the lens, face turned about 15 to 20 degrees to the right; brief glances down are fine. NEVER into the lens.
+EYE LINE of Bách (follow exactly): to Lan; a short considering glance aside on “bao nhiêu giờ”, then back. Head and eyes turn together, smoothly.
+GESTURE: a small shake of the head on “khó nói lắm”. Nothing else; never touch the microphone.
 CAMERA: natural interview close-up on a locked tripod at eye level, soft background; no shake, zoom or reframing.
-OPENING: from the pose of Image 1 the eyes move to the partner within the first half second, then the line begins.
+OPENING: START POSE from the very first frame: head and eyes on Lan, off-camera right of the lens, lips closed, soft smile. Head direction follows this line, not Image 1. No blink and no head turn before the first word; the line begins within 0.5 second.
+ENDING (fixed rule): by the last words: the START POSE again. The last word is the end of all action: lips close and everyone holds completely still, like a photo, to the final frame. No nod, gesture, blink, sound or extra word.
 
 SCRIPT LOCK: dialogue verbatim from script entry 17a. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
 “Thường phải mất nhiều giờ, Lan ạ. Còn cụ thể là bao nhiêu giờ thì khó nói lắm.”
 
-CONVERSATION CONTEXT (for acting only. NEVER speak, show or caption these two lines):
+CONVERSATION CONTEXT (NEVER speak or show these lines):
   before: Lan: Vậy một chảo nước mía thường phải nấu bao lâu mới thành mật?
   after: Bách: Mỗi nơi có một cách nấu, mà ngay cả mẻ trước với mẻ sau cũng có …
 
-NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation between colleagues, NOT a recital.
+NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation, not a recital.
 - Communicative purpose: calm, clear and friendly, explaining to a friend across the table rather than lecturing; the key words are gently stressed, the rest relaxed.
-- Stressed words (lightly, not shouted): “nhiều giờ”, “khó nói”.
-- Beats (guides, breathe naturally): after “nhiều giờ,” a natural beat of roughly 0.28 s; after “giờ, Lan ạ.” a natural beat of roughly 0.4 s.
-- Pace: vừa. Natural speed for the emotion; do not rush. No required gesture; stillness is fine.
-- EXPRESSION: a living face, not a recital: small nods, natural blinks, slight body shifts, voice rising and falling with the meaning. Never flat, news-reading or frozen.
-- Start speaking within ~0.5 s; end naturally, no cut-off, no silence padding.
+- Stressed words (lightly): “nhiều giờ”, “khó nói”.
+- Beats: after “nhiều giờ,” a natural beat of roughly 0.28 s; after “giờ, Lan ạ.” a natural beat of roughly 0.4 s.
+- EXPRESSION: a living face while speaking, natural blinks, natural speed, voice rising and falling with the meaning. Never flat or news-reading.
 
 AUDIO / VOICE: exactly ONE adult Vietnamese male voice (Bách), natural Northern Vietnamese accent, spontaneous and warm, NOT a news-anchor tone. Quiet room tone only. No music, echo or other voice.
 
-NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
+NEGATIVE: speaker swap, second voice, listener lip movement, extra people, extra, repeated or skipped words, any on-screen text, watermark, music, face distortion, camera shake, zoom, flicker, movement after the last word, looking into the lens.
 ```
 
 ## Clip 24 · 17b · EVIDENCE · 7 s
@@ -831,30 +837,31 @@ FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, 
 FRAMING / STUDIO LOCK: the static eye-level two-shot of Image 1, same distance and angle from first to last frame. Change no prop, light or outfit.
 LEFT: Bách: adult Vietnamese man, short neat side-parted black hair, burgundy knit quarter-zip sweater, cream-striped collar.
 RIGHT: Lan: adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket.
-SPEAKER LOCK: Lan is the ONLY person who speaks. Bách is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, thỉnh thoảng gật nhẹ, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Lan's mouth only.
-EYE LINE: Lan looks at Bách, brief natural glances down at sentence breaks; Bách looks at Lan. Nobody looks into the lens.
-CAMERA: locked tripod at eye level; hosts relaxed, angled slightly toward each other; no shake, pan, zoom or reframing.
-OPENING: both turn gently toward each other in the first half second, then the line begins.
+SPEAKER LOCK: Lan is the ONLY person who speaks. Bách is the LISTENER: lips closed and still for the ENTIRE clip, no mouthing along. Accurate Vietnamese lip-sync on Lan's mouth only.
+EYE LINE of Lan (follow exactly): a recalling glance down on “Mình nhớ”, then to Bách. Head and eyes turn together, smoothly.
+GESTURE: a small nod toward Bách on “Bách có nói”. Nothing else; never touch the microphone.
+BÁCH: Bách listens with eyes on Lan and nods once at his name.
+CAMERA: locked tripod at eye level; no shake, pan, zoom or reframing.
+OPENING: START POSE from the very first frame: both hosts face EACH OTHER, heads turned 45 degrees to the partner, eyes on the partner, lips closed, soft smile, hands folded on the table. Head direction follows this line, not Image 1. No blink and no head turn before the first word; the line begins within 0.5 second.
+ENDING (fixed rule): by the last words: the START POSE again. The last word is the end of all action: lips close and everyone holds completely still, like a photo, to the final frame. No nod, gesture, blink, sound or extra word.
 
 SCRIPT LOCK: dialogue verbatim from script entry 18a. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
 “Mình nhớ ở tập trước, Bách có nói mật càng sẫm màu, càng đặc thì chưa chắc đã càng ngon.”
 
-CONVERSATION CONTEXT (for acting only. NEVER speak, show or caption these two lines):
+CONVERSATION CONTEXT (NEVER speak or show these lines):
   before: Bách: … một cách nấu, mà ngay cả mẻ trước với mẻ sau cũng có thể khác nhau.
   after: Lan: Vậy khi đứng bên chảo, người thợ dựa vào đâu để biết một mẻ mật đã …
 
-NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation between colleagues, NOT a recital.
+NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation, not a recital.
 - Communicative purpose: telling something they read or heard: relaxed storytelling rhythm, gentle emphasis on the surprising detail.
-- Stressed words (lightly, not shouted): “chưa chắc”.
-- Beats (guides, breathe naturally): after “ở tập trước,” a natural beat of roughly 0.3 s; after “càng sẫm màu,” a natural beat of roughly 0.3 s.
-- Pace: vừa. Natural speed for the emotion; do not rush. No required gesture; stillness is fine.
-- EXPRESSION: a living face, not a recital: small nods, natural blinks, slight body shifts, voice rising and falling with the meaning. Never flat, news-reading or frozen.
-- Start speaking within ~0.5 s; end naturally, no cut-off, no silence padding.
+- Stressed words (lightly): “chưa chắc”.
+- Beats: after “ở tập trước,” a natural beat of roughly 0.3 s; after “càng sẫm màu,” a natural beat of roughly 0.3 s.
+- EXPRESSION: a living face while speaking, natural blinks, natural speed, voice rising and falling with the meaning. Never flat or news-reading.
 
 AUDIO / VOICE: exactly ONE adult Vietnamese female voice (Lan), natural Northern Vietnamese accent, spontaneous and warm, NOT a news-anchor tone. Quiet room tone only. No music, echo or other voice.
 
-NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
+NEGATIVE: speaker swap, second voice, listener lip movement, extra people, extra, repeated or skipped words, any on-screen text, watermark, music, face distortion, camera shake, zoom, flicker, movement after the last word, looking into the lens.
 ```
 
 ## Clip 26 · 18b · PODCAST · 7 s
@@ -869,29 +876,29 @@ FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, 
 FRAMING / STUDIO LOCK: the close-up of Image 1, head and shoulders, same distance and background from first to last frame. Change no prop, light or outfit.
 ONLY PERSON IN FRAME: Lan: adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket, burgundy trim and collar bow, pearl-gold buttons, burgundy skirt, seated on the right. Bách is never visible, not even in reflections.
 SPEAKER LOCK: Lan is the only speaker; accurate Vietnamese lip-sync; no second voice.
-EYE LINE: Lan's eyes are on Bách, just off-camera to the left of the lens, face turned about 15 to 20 degrees to the left; brief glances down are fine. NEVER into the lens.
+EYE LINE of Lan (follow exactly): to Bách all through, a curious question. Head and eyes turn together, smoothly.
+GESTURE: leans in very slightly on “dựa vào đâu”. Nothing else; never touch the microphone.
 CAMERA: natural interview close-up on a locked tripod at eye level, soft background; no shake, zoom or reframing.
-OPENING: from the pose of Image 1 the eyes move to the partner within the first half second, then the line begins.
+OPENING: START POSE from the very first frame: head and eyes on Bách, off-camera left of the lens, lips closed, soft smile. Head direction follows this line, not Image 1. No blink and no head turn before the first word; the line begins within 0.5 second.
+ENDING (fixed rule): by the last words: the START POSE again. The last word is the end of all action: lips close and everyone holds completely still, like a photo, to the final frame. No nod, gesture, blink, sound or extra word.
 
 SCRIPT LOCK: dialogue verbatim from script entry 18b. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
 “Vậy khi đứng bên chảo, người thợ dựa vào đâu để biết một mẻ mật đã đạt độ?”
 
-CONVERSATION CONTEXT (for acting only. NEVER speak, show or caption these two lines):
+CONVERSATION CONTEXT (NEVER speak or show these lines):
   before: Lan: … trước, Bách có nói mật càng sẫm màu, càng đặc thì chưa chắc đã càng ngon.
   after: Bách: Người thợ nhìn màu mật, xem mật đã sánh đến đâu, rồi còn ngửi nữa, Lan …
 
-NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation between colleagues, NOT a recital.
+NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation, not a recital.
 - Communicative purpose: genuinely curious: asks a real question and truly wants the partner's answer; slight natural rise at the end of the question; eyebrows lightly raised.
-- Stressed words (lightly, not shouted): “dựa vào đâu”, “đạt độ”.
-- Beats (guides, breathe naturally): after “bên chảo,” a natural beat of roughly 0.22 s.
-- Pace: vừa. Natural speed for the emotion; do not rush. Optional body language, only if it comes naturally: hơi nghiêng người về phía Bách.
-- EXPRESSION: a living face, not a recital: small nods, natural blinks, slight body shifts, voice rising and falling with the meaning. Never flat, news-reading or frozen.
-- Start speaking within ~0.5 s; end naturally, no cut-off, no silence padding.
+- Stressed words (lightly): “dựa vào đâu”, “đạt độ”.
+- Beats: after “bên chảo,” a natural beat of roughly 0.22 s.
+- EXPRESSION: a living face while speaking, natural blinks, natural speed, voice rising and falling with the meaning. Never flat or news-reading.
 
 AUDIO / VOICE: exactly ONE adult Vietnamese female voice (Lan), natural Northern Vietnamese accent, spontaneous and warm, NOT a news-anchor tone. Quiet room tone only. No music, echo or other voice.
 
-NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
+NEGATIVE: speaker swap, second voice, listener lip movement, extra people, extra, repeated or skipped words, any on-screen text, watermark, music, face distortion, camera shake, zoom, flicker, movement after the last word, looking into the lens.
 ```
 
 ## Clip 27 · 19 · EVIDENCE · 10 s
@@ -927,29 +934,29 @@ FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, 
 FRAMING / STUDIO LOCK: the close-up of Image 1, head and shoulders, same distance and background from first to last frame. Change no prop, light or outfit.
 ONLY PERSON IN FRAME: Lan: adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket, burgundy trim and collar bow, pearl-gold buttons, burgundy skirt, seated on the right. Bách is never visible, not even in reflections.
 SPEAKER LOCK: Lan is the only speaker; accurate Vietnamese lip-sync; no second voice.
-EYE LINE: Lan's eyes are on Bách, just off-camera to the left of the lens, face turned about 15 to 20 degrees to the left; brief glances down are fine. NEVER into the lens.
+EYE LINE of Lan (follow exactly): to Bách; a short reasoning glance down on “càng sánh”, then back for the question. Head and eyes turn together, smoothly.
+GESTURE: eyebrows lift lightly on “to lên”. Nothing else; never touch the microphone.
 CAMERA: natural interview close-up on a locked tripod at eye level, soft background; no shake, zoom or reframing.
-OPENING: from the pose of Image 1 the eyes move to the partner within the first half second, then the line begins.
+OPENING: START POSE from the very first frame: head and eyes on Bách, off-camera left of the lens, lips closed, soft smile. Head direction follows this line, not Image 1. No blink and no head turn before the first word; the line begins within 0.5 second.
+ENDING (fixed rule): by the last words: the START POSE again. The last word is the end of all action: lips close and everyone holds completely still, like a photo, to the final frame. No nod, gesture, blink, sound or extra word.
 
 SCRIPT LOCK: dialogue verbatim from script entry 20. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
 “Nước bốc hơi càng nhiều thì mật càng sánh. Vậy nếu muốn mật nhanh sánh, mình cứ cho lửa to lên có được không Bách?”
 
-CONVERSATION CONTEXT (for acting only. NEVER speak, show or caption these two lines):
+CONVERSATION CONTEXT (NEVER speak or show these lines):
   before: Bách: … Lan ạ. Mật vừa tới thì đặc mịn, có màu nâu vàng và thơm mùi mía.
   after: Bách: Nếu để lửa quá to, mật rất dễ cháy. Lúc ấy, mật chuyển sang màu đen …
 
-NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation between colleagues, NOT a recital.
+NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation, not a recital.
 - Communicative purpose: genuinely curious: asks a real question and truly wants the partner's answer; slight natural rise at the end of the question; eyebrows lightly raised.
-- Stressed words (lightly, not shouted): “lửa to”.
-- Beats (guides, breathe naturally): after “càng sánh.” a natural beat of roughly 0.3 s; after “nhanh sánh,” a natural beat of roughly 0.22 s.
-- Pace: vừa. Natural speed for the emotion; do not rush. No required gesture; stillness is fine.
-- EXPRESSION: a living face, not a recital: small nods, natural blinks, slight body shifts, voice rising and falling with the meaning. Never flat, news-reading or frozen.
-- Start speaking within ~0.5 s; end naturally, no cut-off, no silence padding.
+- Stressed words (lightly): “lửa to”.
+- Beats: after “càng sánh.” a natural beat of roughly 0.3 s; after “nhanh sánh,” a natural beat of roughly 0.22 s.
+- EXPRESSION: a living face while speaking, natural blinks, natural speed, voice rising and falling with the meaning. Never flat or news-reading.
 
 AUDIO / VOICE: exactly ONE adult Vietnamese female voice (Lan), natural Northern Vietnamese accent, spontaneous and warm, NOT a news-anchor tone. Quiet room tone only. No music, echo or other voice.
 
-NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
+NEGATIVE: speaker swap, second voice, listener lip movement, extra people, extra, repeated or skipped words, any on-screen text, watermark, music, face distortion, camera shake, zoom, flicker, movement after the last word, looking into the lens.
 ```
 
 ## Clip 29 · 21 · EVIDENCE · 9 s
@@ -986,30 +993,31 @@ FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, 
 FRAMING / STUDIO LOCK: the static eye-level two-shot of Image 1, same distance and angle from first to last frame. Change no prop, light or outfit.
 LEFT: Bách: adult Vietnamese man, short neat side-parted black hair, burgundy knit quarter-zip sweater, cream-striped collar.
 RIGHT: Lan: adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket.
-SPEAKER LOCK: Lan is the ONLY person who speaks. Bách is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, thỉnh thoảng gật nhẹ, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Lan's mouth only.
-EYE LINE: Lan looks at Bách, brief natural glances down at sentence breaks; Bách looks at Lan. Nobody looks into the lens.
-CAMERA: locked tripod at eye level; hosts relaxed, angled slightly toward each other; no shake, pan, zoom or reframing.
-OPENING: both turn gently toward each other in the first half second, then the line begins.
+SPEAKER LOCK: Lan is the ONLY person who speaks. Bách is the LISTENER: lips closed and still for the ENTIRE clip, no mouthing along. Accurate Vietnamese lip-sync on Lan's mouth only.
+EYE LINE of Lan (follow exactly): to Bách all through. Head and eyes turn together, smoothly.
+GESTURE: head tilts slightly on “thì sao”. Nothing else; never touch the microphone.
+BÁCH: Bách listens with eyes on Lan, relaxed, one small nod.
+CAMERA: locked tripod at eye level; no shake, pan, zoom or reframing.
+OPENING: START POSE from the very first frame: both hosts face EACH OTHER, heads turned 45 degrees to the partner, eyes on the partner, lips closed, soft smile, hands folded on the table. Head direction follows this line, not Image 1. No blink and no head turn before the first word; the line begins within 0.5 second.
+ENDING (fixed rule): by the last words: the START POSE again. The last word is the end of all action: lips close and everyone holds completely still, like a photo, to the final frame. No nod, gesture, blink, sound or extra word.
 
 SCRIPT LOCK: dialogue verbatim from script entry 22. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
 “Thế còn để lửa nhỏ, cho nước mía cô dần lại thì sao?”
 
-CONVERSATION CONTEXT (for acting only. NEVER speak, show or caption these two lines):
+CONVERSATION CONTEXT (NEVER speak or show these lines):
   before: Bách: … dễ cháy. Lúc ấy, mật chuyển sang màu đen và mất đi mùi thơm đặc trưng.
   after: Bách: Lửa nhỏ quá thì nấu rất lâu. Cái khó của việc canh lửa là suốt cả …
 
-NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation between colleagues, NOT a recital.
+NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation, not a recital.
 - Communicative purpose: genuinely curious: asks a real question and truly wants the partner's answer; slight natural rise at the end of the question; eyebrows lightly raised.
-- Stressed words (lightly, not shouted): “lửa nhỏ”.
-- Beats (guides, breathe naturally): after “để lửa nhỏ,” a natural beat of roughly 0.22 s.
-- Pace: vừa. Natural speed for the emotion; do not rush. No required gesture; stillness is fine.
-- EXPRESSION: a living face, not a recital: small nods, natural blinks, slight body shifts, voice rising and falling with the meaning. Never flat, news-reading or frozen.
-- Start speaking within ~0.5 s; end naturally, no cut-off, no silence padding.
+- Stressed words (lightly): “lửa nhỏ”.
+- Beats: after “để lửa nhỏ,” a natural beat of roughly 0.22 s.
+- EXPRESSION: a living face while speaking, natural blinks, natural speed, voice rising and falling with the meaning. Never flat or news-reading.
 
 AUDIO / VOICE: exactly ONE adult Vietnamese female voice (Lan), natural Northern Vietnamese accent, spontaneous and warm, NOT a news-anchor tone. Quiet room tone only. No music, echo or other voice.
 
-NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
+NEGATIVE: speaker swap, second voice, listener lip movement, extra people, extra, repeated or skipped words, any on-screen text, watermark, music, face distortion, camera shake, zoom, flicker, movement after the last word, looking into the lens.
 ```
 
 ## Clip 31 · 23 · EVIDENCE · 10 s
@@ -1067,30 +1075,31 @@ FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, 
 FRAMING / STUDIO LOCK: the static eye-level two-shot of Image 1, same distance and angle from first to last frame. Change no prop, light or outfit.
 LEFT: Bách: adult Vietnamese man, short neat side-parted black hair, burgundy knit quarter-zip sweater, cream-striped collar.
 RIGHT: Lan: adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket.
-SPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, thỉnh thoảng gật nhẹ, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Bách's mouth only.
-EYE LINE: Bách looks at Lan, brief natural glances down at sentence breaks; Lan looks at Bách. Nobody looks into the lens.
-CAMERA: locked tripod at eye level; hosts relaxed, angled slightly toward each other; no shake, pan, zoom or reframing.
-OPENING: both turn gently toward each other in the first half second, then the line begins.
+SPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips closed and still for the ENTIRE clip, no mouthing along. Accurate Vietnamese lip-sync on Bách's mouth only.
+EYE LINE of Bách (follow exactly): to Lan all through. Head and eyes turn together, smoothly.
+GESTURE: a clear nod on “Đúng vậy”; one slow small skimming motion of one hand on “vớt bọt”, then the hand rests. Nothing else; never touch the microphone.
+LAN: Lan listens with eyes on Bách, relaxed, one small nod.
+CAMERA: locked tripod at eye level; no shake, pan, zoom or reframing.
+OPENING: START POSE from the very first frame: both hosts face EACH OTHER, heads turned 45 degrees to the partner, eyes on the partner, lips closed, soft smile, hands folded on the table. Head direction follows this line, not Image 1. No blink and no head turn before the first word; the line begins within 0.5 second.
+ENDING (fixed rule): by the last words: the START POSE again. The last word is the end of all action: lips close and everyone holds completely still, like a photo, to the final frame. No nod, gesture, blink, sound or extra word.
 
 SCRIPT LOCK: dialogue verbatim from script entry 25. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
 “Đúng vậy. Và trong lúc canh lửa, người thợ còn phải liên tục vớt bọt.”
 
-CONVERSATION CONTEXT (for acting only. NEVER speak, show or caption these two lines):
+CONVERSATION CONTEXT (NEVER speak or show these lines):
   before: Lan: … ta có thể điều chỉnh lửa để nấu mật đặc hơn hay loãng hơn tùy ý.
   after: Lan: Thế người ta dùng gì để vớt bọt hả Bách?
 
-NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation between colleagues, NOT a recital.
+NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation, not a recital.
 - Communicative purpose: calm, clear and friendly, explaining to a friend across the table rather than lecturing; the key words are gently stressed, the rest relaxed.
-- Stressed words (lightly, not shouted): “liên tục vớt bọt”.
-- Beats (guides, breathe naturally): after “Đúng vậy.” a natural beat of roughly 0.4 s; after “lúc canh lửa,” a natural beat of roughly 0.28 s.
-- Pace: vừa. Natural speed for the emotion; do not rush. Optional body language, only if it comes naturally: gật nhẹ.
-- EXPRESSION: a living face, not a recital: small nods, natural blinks, slight body shifts, voice rising and falling with the meaning. Never flat, news-reading or frozen.
-- Start speaking within ~0.5 s; end naturally, no cut-off, no silence padding.
+- Stressed words (lightly): “liên tục vớt bọt”.
+- Beats: after “Đúng vậy.” a natural beat of roughly 0.4 s; after “lúc canh lửa,” a natural beat of roughly 0.28 s.
+- EXPRESSION: a living face while speaking, natural blinks, natural speed, voice rising and falling with the meaning. Never flat or news-reading.
 
 AUDIO / VOICE: exactly ONE adult Vietnamese male voice (Bách), natural Northern Vietnamese accent, spontaneous and warm, NOT a news-anchor tone. Quiet room tone only. No music, echo or other voice.
 
-NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
+NEGATIVE: speaker swap, second voice, listener lip movement, extra people, extra, repeated or skipped words, any on-screen text, watermark, music, face distortion, camera shake, zoom, flicker, movement after the last word, looking into the lens.
 ```
 
 ## Clip 34 · 26 · PODCAST · 4 s
@@ -1105,29 +1114,28 @@ FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, 
 FRAMING / STUDIO LOCK: the close-up of Image 1, head and shoulders, same distance and background from first to last frame. Change no prop, light or outfit.
 ONLY PERSON IN FRAME: Lan: adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket, burgundy trim and collar bow, pearl-gold buttons, burgundy skirt, seated on the right. Bách is never visible, not even in reflections.
 SPEAKER LOCK: Lan is the only speaker; accurate Vietnamese lip-sync; no second voice.
-EYE LINE: Lan's eyes are on Bách, just off-camera to the left of the lens, face turned about 15 to 20 degrees to the left; brief glances down are fine. NEVER into the lens.
+EYE LINE of Lan (follow exactly): to Bách all through, a quick curious question. Head and eyes turn together, smoothly.
+GESTURE: none; body calm. Nothing else; never touch the microphone.
 CAMERA: natural interview close-up on a locked tripod at eye level, soft background; no shake, zoom or reframing.
-OPENING: from the pose of Image 1 the eyes move to the partner within the first half second, then the line begins.
+OPENING: START POSE from the very first frame: head and eyes on Bách, off-camera left of the lens, lips closed, soft smile. Head direction follows this line, not Image 1. No blink and no head turn before the first word; the line begins within 0.5 second.
+ENDING (fixed rule): by the last words: the START POSE again. The last word is the end of all action: lips close and everyone holds completely still, like a photo, to the final frame. No nod, gesture, blink, sound or extra word.
 
 SCRIPT LOCK: dialogue verbatim from script entry 26. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
 “Thế người ta dùng gì để vớt bọt hả Bách?”
 
-CONVERSATION CONTEXT (for acting only. NEVER speak, show or caption these two lines):
+CONVERSATION CONTEXT (NEVER speak or show these lines):
   before: Bách: Đúng vậy. Và trong lúc canh lửa, người thợ còn phải liên tục vớt bọt.
   after: Bách: Ở Đô Lương, người dân dùng một chiếc vợt căng bằng vải màn để hớt lớp …
 
-NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation between colleagues, NOT a recital.
+NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation, not a recital.
 - Communicative purpose: genuinely curious: asks a real question and truly wants the partner's answer; slight natural rise at the end of the question; eyebrows lightly raised.
-- Stressed words (lightly, not shouted): “dùng gì”.
-- Beats (guides, breathe naturally): no special pauses.
-- Pace: vừa. Natural speed for the emotion; do not rush. No required gesture; stillness is fine.
-- EXPRESSION: a living face, not a recital: small nods, natural blinks, slight body shifts, voice rising and falling with the meaning. Never flat, news-reading or frozen.
-- Start speaking within ~0.5 s; end naturally, no cut-off, no silence padding.
+- Stressed words (lightly): “dùng gì”.
+- EXPRESSION: a living face while speaking, natural blinks, natural speed, voice rising and falling with the meaning. Never flat or news-reading.
 
 AUDIO / VOICE: exactly ONE adult Vietnamese female voice (Lan), natural Northern Vietnamese accent, spontaneous and warm, NOT a news-anchor tone. Quiet room tone only. No music, echo or other voice.
 
-NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
+NEGATIVE: speaker swap, second voice, listener lip movement, extra people, extra, repeated or skipped words, any on-screen text, watermark, music, face distortion, camera shake, zoom, flicker, movement after the last word, looking into the lens.
 ```
 
 ## Clip 35 · 27 · PODCAST · 10 s
@@ -1143,30 +1151,31 @@ FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, 
 FRAMING / STUDIO LOCK: the static eye-level two-shot of Image 1, same distance and angle from first to last frame. Change no prop, light or outfit.
 LEFT: Bách: adult Vietnamese man, short neat side-parted black hair, burgundy knit quarter-zip sweater, cream-striped collar.
 RIGHT: Lan: adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket.
-SPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, thỉnh thoảng gật nhẹ, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Bách's mouth only.
-EYE LINE: Bách looks at Lan, brief natural glances down at sentence breaks; Lan looks at Bách. Nobody looks into the lens.
-CAMERA: locked tripod at eye level; hosts relaxed, angled slightly toward each other; no shake, pan, zoom or reframing.
-OPENING: both turn gently toward each other in the first half second, then the line begins.
+SPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips closed and still for the ENTIRE clip, no mouthing along. Accurate Vietnamese lip-sync on Bách's mouth only.
+EYE LINE of Bách (follow exactly): to Lan all through. Head and eyes turn together, smoothly.
+GESTURE: one hand shows a small flat round shape on “chiếc vợt”, then rests before “Vớt càng kỹ”. Nothing else; never touch the microphone.
+LAN: Lan listens with eyes on Bách, relaxed, one small nod.
+CAMERA: locked tripod at eye level; no shake, pan, zoom or reframing.
+OPENING: START POSE from the very first frame: both hosts face EACH OTHER, heads turned 45 degrees to the partner, eyes on the partner, lips closed, soft smile, hands folded on the table. Head direction follows this line, not Image 1. No blink and no head turn before the first word; the line begins within 0.5 second.
+ENDING (fixed rule): by the last words: the START POSE again. The last word is the end of all action: lips close and everyone holds completely still, like a photo, to the final frame. No nod, gesture, blink, sound or extra word.
 
 SCRIPT LOCK: dialogue verbatim from script entry 27. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
 “Ở Đô Lương, người dân dùng một chiếc vợt căng bằng vải màn để hớt lớp bọt trên mặt chảo. Vớt càng kỹ, mật càng trong và màu càng đẹp.”
 
-CONVERSATION CONTEXT (for acting only. NEVER speak, show or caption these two lines):
+CONVERSATION CONTEXT (NEVER speak or show these lines):
   before: Lan: Thế người ta dùng gì để vớt bọt hả Bách?
   after: Lan: Nhưng nước mía đã lọc qua mấy lớp rồi, sao đến lúc nấu vẫn còn bọt …
 
-NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation between colleagues, NOT a recital.
+NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation, not a recital.
 - Communicative purpose: calm, clear and friendly, explaining to a friend across the table rather than lecturing; the key words are gently stressed, the rest relaxed.
-- Stressed words (lightly, not shouted): “vải màn”, “càng trong”.
-- Beats (guides, breathe naturally): after “Ở Đô Lương,” a natural beat of roughly 0.28 s; after “mặt chảo.” a natural beat of roughly 0.4 s; after “Vớt càng kỹ,” a natural beat of roughly 0.28 s.
-- Pace: vừa. Natural speed for the emotion; do not rush. Optional body language, only if it comes naturally: tay tả nhẹ chiếc vợt.
-- EXPRESSION: a living face, not a recital: small nods, natural blinks, slight body shifts, voice rising and falling with the meaning. Never flat, news-reading or frozen.
-- Start speaking within ~0.5 s; end naturally, no cut-off, no silence padding.
+- Stressed words (lightly): “vải màn”, “càng trong”.
+- Beats: after “Ở Đô Lương,” a natural beat of roughly 0.28 s; after “mặt chảo.” a natural beat of roughly 0.4 s; after “Vớt càng kỹ,” a natural beat of roughly 0.28 s.
+- EXPRESSION: a living face while speaking, natural blinks, natural speed, voice rising and falling with the meaning. Never flat or news-reading.
 
 AUDIO / VOICE: exactly ONE adult Vietnamese male voice (Bách), natural Northern Vietnamese accent, spontaneous and warm, NOT a news-anchor tone. Quiet room tone only. No music, echo or other voice.
 
-NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
+NEGATIVE: speaker swap, second voice, listener lip movement, extra people, extra, repeated or skipped words, any on-screen text, watermark, music, face distortion, camera shake, zoom, flicker, movement after the last word, looking into the lens.
 ```
 
 ## Clip 36 · 28 · PODCAST · 6 s
@@ -1181,29 +1190,29 @@ FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, 
 FRAMING / STUDIO LOCK: the close-up of Image 1, head and shoulders, same distance and background from first to last frame. Change no prop, light or outfit.
 ONLY PERSON IN FRAME: Lan: adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket, burgundy trim and collar bow, pearl-gold buttons, burgundy skirt, seated on the right. Bách is never visible, not even in reflections.
 SPEAKER LOCK: Lan is the only speaker; accurate Vietnamese lip-sync; no second voice.
-EYE LINE: Lan's eyes are on Bách, just off-camera to the left of the lens, face turned about 15 to 20 degrees to the left; brief glances down are fine. NEVER into the lens.
+EYE LINE of Lan (follow exactly): a short puzzled glance down on “mấy lớp rồi”, then to Bách. Head and eyes turn together, smoothly.
+GESTURE: brows knit lightly on “sao”. Nothing else; never touch the microphone.
 CAMERA: natural interview close-up on a locked tripod at eye level, soft background; no shake, zoom or reframing.
-OPENING: from the pose of Image 1 the eyes move to the partner within the first half second, then the line begins.
+OPENING: START POSE from the very first frame: head and eyes on Bách, off-camera left of the lens, lips closed, soft smile. Head direction follows this line, not Image 1. No blink and no head turn before the first word; the line begins within 0.5 second.
+ENDING (fixed rule): by the last words: the START POSE again. The last word is the end of all action: lips close and everyone holds completely still, like a photo, to the final frame. No nod, gesture, blink, sound or extra word.
 
 SCRIPT LOCK: dialogue verbatim from script entry 28. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
 “Nhưng nước mía đã lọc qua mấy lớp rồi, sao đến lúc nấu vẫn còn bọt nhỉ?”
 
-CONVERSATION CONTEXT (for acting only. NEVER speak, show or caption these two lines):
+CONVERSATION CONTEXT (NEVER speak or show these lines):
   before: Bách: … hớt lớp bọt trên mặt chảo. Vớt càng kỹ, mật càng trong và màu càng đẹp.
   after: Bách: Khi lọc, người ta loại được phần bã vụn. Còn một số tạp chất nhỏ vẫn …
 
-NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation between colleagues, NOT a recital.
+NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation, not a recital.
 - Communicative purpose: genuinely curious: asks a real question and truly wants the partner's answer; slight natural rise at the end of the question; eyebrows lightly raised.
-- Stressed words (lightly, not shouted): “vẫn còn bọt”.
-- Beats (guides, breathe naturally): after “mấy lớp rồi,” a natural beat of roughly 0.22 s.
-- Pace: vừa. Natural speed for the emotion; do not rush. Optional body language, only if it comes naturally: hơi nhíu mày thắc mắc.
-- EXPRESSION: a living face, not a recital: small nods, natural blinks, slight body shifts, voice rising and falling with the meaning. Never flat, news-reading or frozen.
-- Start speaking within ~0.5 s; end naturally, no cut-off, no silence padding.
+- Stressed words (lightly): “vẫn còn bọt”.
+- Beats: after “mấy lớp rồi,” a natural beat of roughly 0.22 s.
+- EXPRESSION: a living face while speaking, natural blinks, natural speed, voice rising and falling with the meaning. Never flat or news-reading.
 
 AUDIO / VOICE: exactly ONE adult Vietnamese female voice (Lan), natural Northern Vietnamese accent, spontaneous and warm, NOT a news-anchor tone. Quiet room tone only. No music, echo or other voice.
 
-NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
+NEGATIVE: speaker swap, second voice, listener lip movement, extra people, extra, repeated or skipped words, any on-screen text, watermark, music, face distortion, camera shake, zoom, flicker, movement after the last word, looking into the lens.
 ```
 
 ## Clip 37 · 29 · EVIDENCE · 10 s
@@ -1239,29 +1248,29 @@ FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, 
 FRAMING / STUDIO LOCK: the close-up of Image 1, head and shoulders, same distance and background from first to last frame. Change no prop, light or outfit.
 ONLY PERSON IN FRAME: Lan: adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket, burgundy trim and collar bow, pearl-gold buttons, burgundy skirt, seated on the right. Bách is never visible, not even in reflections.
 SPEAKER LOCK: Lan is the only speaker; accurate Vietnamese lip-sync; no second voice.
-EYE LINE: Lan's eyes are on Bách, just off-camera to the left of the lens, face turned about 15 to 20 degrees to the left; brief glances down are fine. NEVER into the lens.
+EYE LINE of Lan (follow exactly): to Bách; eyes widen a little on “À, thảo nào”, stay on Bách. Head and eyes turn together, smoothly.
+GESTURE: a nod of understanding on “Vậy là”. Nothing else; never touch the microphone.
 CAMERA: natural interview close-up on a locked tripod at eye level, soft background; no shake, zoom or reframing.
-OPENING: from the pose of Image 1 the eyes move to the partner within the first half second, then the line begins.
+OPENING: START POSE from the very first frame: head and eyes on Bách, off-camera left of the lens, lips closed, soft smile. Head direction follows this line, not Image 1. No blink and no head turn before the first word; the line begins within 0.5 second.
+ENDING (fixed rule): by the last words: the START POSE again. The last word is the end of all action: lips close and everyone holds completely still, like a photo, to the final frame. No nod, gesture, blink, sound or extra word.
 
 SCRIPT LOCK: dialogue verbatim from script entry 30. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
 “À, thảo nào mình đọc thấy mía càng bẩn thì lúc nấu càng nhiều bọt. Vậy là muốn có mật trong, phải cẩn thận ngay từ lúc rửa mía rồi.”
 
-CONVERSATION CONTEXT (for acting only. NEVER speak, show or caption these two lines):
+CONVERSATION CONTEXT (NEVER speak or show these lines):
   before: Bách: … lẫn trong nước mía. Đến khi nước mía sôi, chúng mới nổi lên theo lớp bọt.
   after: Bách: Còn sớm hơn thế nữa, Lan ạ.
 
-NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation between colleagues, NOT a recital.
+NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation, not a recital.
 - Communicative purpose: a spontaneous, light reaction: thinking aloud, voice a little lower in energy and softer than an explanation, not a performed "wow".
-- Stressed words (lightly, not shouted): “thảo nào”, “rửa mía”.
-- Beats (guides, breathe naturally): after “À,” a natural beat of roughly 0.18 s; after “nhiều bọt.” a natural beat of roughly 0.25 s; after “có mật trong,” a natural beat of roughly 0.18 s.
-- Pace: vừa. Natural speed for the emotion; do not rush. Optional body language, only if it comes naturally: gật gù.
-- EXPRESSION: a living face, not a recital: small nods, natural blinks, slight body shifts, voice rising and falling with the meaning. Never flat, news-reading or frozen.
-- Start speaking within ~0.5 s; end naturally, no cut-off, no silence padding.
+- Stressed words (lightly): “thảo nào”, “rửa mía”.
+- Beats: after “À,” a natural beat of roughly 0.18 s; after “nhiều bọt.” a natural beat of roughly 0.25 s; after “có mật trong,” a natural beat of roughly 0.18 s.
+- EXPRESSION: a living face while speaking, natural blinks, natural speed, voice rising and falling with the meaning. Never flat or news-reading.
 
 AUDIO / VOICE: exactly ONE adult Vietnamese female voice (Lan), natural Northern Vietnamese accent, spontaneous and warm, NOT a news-anchor tone. Quiet room tone only. No music, echo or other voice.
 
-NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
+NEGATIVE: speaker swap, second voice, listener lip movement, extra people, extra, repeated or skipped words, any on-screen text, watermark, music, face distortion, camera shake, zoom, flicker, movement after the last word, looking into the lens.
 ```
 
 ## Clip 39 · 31a · PODCAST · 4 s
@@ -1277,30 +1286,31 @@ FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, 
 FRAMING / STUDIO LOCK: the static eye-level two-shot of Image 1, same distance and angle from first to last frame. Change no prop, light or outfit.
 LEFT: Bách: adult Vietnamese man, short neat side-parted black hair, burgundy knit quarter-zip sweater, cream-striped collar.
 RIGHT: Lan: adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket.
-SPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, thỉnh thoảng gật nhẹ, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Bách's mouth only.
-EYE LINE: Bách looks at Lan, brief natural glances down at sentence breaks; Lan looks at Bách. Nobody looks into the lens.
-CAMERA: locked tripod at eye level; hosts relaxed, angled slightly toward each other; no shake, pan, zoom or reframing.
-OPENING: both turn gently toward each other in the first half second, then the line begins.
+SPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips closed and still for the ENTIRE clip, no mouthing along. Accurate Vietnamese lip-sync on Bách's mouth only.
+EYE LINE of Bách (follow exactly): to Lan all through. Head and eyes turn together, smoothly.
+GESTURE: a small knowing smile and one slight shake of the head. Nothing else; never touch the microphone.
+LAN: Lan listens with eyes on Bách, relaxed, one small nod.
+CAMERA: locked tripod at eye level; no shake, pan, zoom or reframing.
+OPENING: START POSE from the very first frame: both hosts face EACH OTHER, heads turned 45 degrees to the partner, eyes on the partner, lips closed, soft smile, hands folded on the table. Head direction follows this line, not Image 1. No blink and no head turn before the first word; the line begins within 0.5 second.
+ENDING (fixed rule): by the last words: the START POSE again. The last word is the end of all action: lips close and everyone holds completely still, like a photo, to the final frame. No nod, gesture, blink, sound or extra word.
 
 SCRIPT LOCK: dialogue verbatim from script entry 31a. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
 “Còn sớm hơn thế nữa, Lan ạ.”
 
-CONVERSATION CONTEXT (for acting only. NEVER speak, show or caption these two lines):
+CONVERSATION CONTEXT (NEVER speak or show these lines):
   before: Lan: … bọt. Vậy là muốn có mật trong, phải cẩn thận ngay từ lúc rửa mía rồi.
   after: Bách: Một bác thợ lâu năm ở làng Găng từng chia sẻ trên báo rằng từ lúc …
 
-NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation between colleagues, NOT a recital.
+NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation, not a recital.
 - Communicative purpose: a spontaneous, light reaction: thinking aloud, voice a little lower in energy and softer than an explanation, not a performed "wow".
-- Stressed words (lightly, not shouted): “sớm hơn”.
-- Beats (guides, breathe naturally): after “hơn thế nữa,” a natural beat of roughly 0.18 s.
-- Pace: vừa. Natural speed for the emotion; do not rush. No required gesture; stillness is fine.
-- EXPRESSION: a living face, not a recital: small nods, natural blinks, slight body shifts, voice rising and falling with the meaning. Never flat, news-reading or frozen.
-- Start speaking within ~0.5 s; end naturally, no cut-off, no silence padding.
+- Stressed words (lightly): “sớm hơn”.
+- Beats: after “hơn thế nữa,” a natural beat of roughly 0.18 s.
+- EXPRESSION: a living face while speaking, natural blinks, natural speed, voice rising and falling with the meaning. Never flat or news-reading.
 
 AUDIO / VOICE: exactly ONE adult Vietnamese male voice (Bách), natural Northern Vietnamese accent, spontaneous and warm, NOT a news-anchor tone. Quiet room tone only. No music, echo or other voice.
 
-NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
+NEGATIVE: speaker swap, second voice, listener lip movement, extra people, extra, repeated or skipped words, any on-screen text, watermark, music, face distortion, camera shake, zoom, flicker, movement after the last word, looking into the lens.
 ```
 
 ## Clip 40 · 31b · PODCAST · 10 s
@@ -1315,29 +1325,29 @@ FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, 
 FRAMING / STUDIO LOCK: the close-up of Image 1, head and shoulders, same distance and background from first to last frame. Change no prop, light or outfit.
 ONLY PERSON IN FRAME: Bách: adult Vietnamese man, short neat side-parted black hair, burgundy knit quarter-zip sweater, cream-striped collar, cream shirt, white 'Ngư Quỳnh Foods' chest logo, seated on the left. Lan is never visible, not even in reflections.
 SPEAKER LOCK: Bách is the only speaker; accurate Vietnamese lip-sync; no second voice.
-EYE LINE: Bách's eyes are on Lan, just off-camera to the right of the lens, face turned about 15 to 20 degrees to the right; brief glances down are fine. NEVER into the lens.
+EYE LINE of Bách (follow exactly): a recalling glance down on “Một bác thợ”, then to Lan. Head and eyes turn together, smoothly.
+GESTURE: a respectful small nod on “thật cẩn thận”. Nothing else; never touch the microphone.
 CAMERA: natural interview close-up on a locked tripod at eye level, soft background; no shake, zoom or reframing.
-OPENING: from the pose of Image 1 the eyes move to the partner within the first half second, then the line begins.
+OPENING: START POSE from the very first frame: head and eyes on Lan, off-camera right of the lens, lips closed, soft smile. Head direction follows this line, not Image 1. No blink and no head turn before the first word; the line begins within 0.5 second.
+ENDING (fixed rule): by the last words: the START POSE again. The last word is the end of all action: lips close and everyone holds completely still, like a photo, to the final frame. No nod, gesture, blink, sound or extra word.
 
 SCRIPT LOCK: dialogue verbatim from script entry 31b. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
 “Một bác thợ lâu năm ở làng Găng từng chia sẻ trên báo rằng từ lúc chọn giống mía cho đến khi nấu mật, khâu nào cũng phải làm thật cẩn thận.”
 
-CONVERSATION CONTEXT (for acting only. NEVER speak, show or caption these two lines):
+CONVERSATION CONTEXT (NEVER speak or show these lines):
   before: Bách: Còn sớm hơn thế nữa, Lan ạ.
   after: Lan: Vậy người ta thường chọn giống mía như thế nào để nấu mật?
 
-NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation between colleagues, NOT a recital.
+NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation, not a recital.
 - Communicative purpose: telling something they read or heard: relaxed storytelling rhythm, gentle emphasis on the surprising detail.
-- Stressed words (lightly, not shouted): “làng Găng”, “thật cẩn thận”.
-- Beats (guides, breathe naturally): after “khi nấu mật,” a natural beat of roughly 0.3 s.
-- Pace: vừa. Natural speed for the emotion; do not rush. No required gesture; stillness is fine.
-- EXPRESSION: a living face, not a recital: small nods, natural blinks, slight body shifts, voice rising and falling with the meaning. Never flat, news-reading or frozen.
-- Start speaking within ~0.5 s; end naturally, no cut-off, no silence padding.
+- Stressed words (lightly): “làng Găng”, “thật cẩn thận”.
+- Beats: after “khi nấu mật,” a natural beat of roughly 0.3 s.
+- EXPRESSION: a living face while speaking, natural blinks, natural speed, voice rising and falling with the meaning. Never flat or news-reading.
 
 AUDIO / VOICE: exactly ONE adult Vietnamese male voice (Bách), natural Northern Vietnamese accent, spontaneous and warm, NOT a news-anchor tone. Quiet room tone only. No music, echo or other voice.
 
-NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
+NEGATIVE: speaker swap, second voice, listener lip movement, extra people, extra, repeated or skipped words, any on-screen text, watermark, music, face distortion, camera shake, zoom, flicker, movement after the last word, looking into the lens.
 ```
 
 ## Clip 41 · 32 · PODCAST · 5 s
@@ -1353,30 +1363,30 @@ FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, 
 FRAMING / STUDIO LOCK: the static eye-level two-shot of Image 1, same distance and angle from first to last frame. Change no prop, light or outfit.
 LEFT: Bách: adult Vietnamese man, short neat side-parted black hair, burgundy knit quarter-zip sweater, cream-striped collar.
 RIGHT: Lan: adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket.
-SPEAKER LOCK: Lan is the ONLY person who speaks. Bách is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, thỉnh thoảng gật nhẹ, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Lan's mouth only.
-EYE LINE: Lan looks at Bách, brief natural glances down at sentence breaks; Bách looks at Lan. Nobody looks into the lens.
-CAMERA: locked tripod at eye level; hosts relaxed, angled slightly toward each other; no shake, pan, zoom or reframing.
-OPENING: both turn gently toward each other in the first half second, then the line begins.
+SPEAKER LOCK: Lan is the ONLY person who speaks. Bách is the LISTENER: lips closed and still for the ENTIRE clip, no mouthing along. Accurate Vietnamese lip-sync on Lan's mouth only.
+EYE LINE of Lan (follow exactly): to Bách all through, a direct question. Head and eyes turn together, smoothly.
+GESTURE: none; body calm. Nothing else; never touch the microphone.
+BÁCH: Bách listens with eyes on Lan, relaxed, one small nod.
+CAMERA: locked tripod at eye level; no shake, pan, zoom or reframing.
+OPENING: START POSE from the very first frame: both hosts face EACH OTHER, heads turned 45 degrees to the partner, eyes on the partner, lips closed, soft smile, hands folded on the table. Head direction follows this line, not Image 1. No blink and no head turn before the first word; the line begins within 0.5 second.
+ENDING (fixed rule): by the last words: the START POSE again. The last word is the end of all action: lips close and everyone holds completely still, like a photo, to the final frame. No nod, gesture, blink, sound or extra word.
 
 SCRIPT LOCK: dialogue verbatim from script entry 32. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
 “Vậy người ta thường chọn giống mía như thế nào để nấu mật?”
 
-CONVERSATION CONTEXT (for acting only. NEVER speak, show or caption these two lines):
+CONVERSATION CONTEXT (NEVER speak or show these lines):
   before: Bách: … chọn giống mía cho đến khi nấu mật, khâu nào cũng phải làm thật cẩn thận.
   after: Bách: Ở Giang Sơn Đông chẳng hạn, bà con chọn những giống mía thân cứng, ít bị …
 
-NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation between colleagues, NOT a recital.
+NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation, not a recital.
 - Communicative purpose: genuinely curious: asks a real question and truly wants the partner's answer; slight natural rise at the end of the question; eyebrows lightly raised.
-- Stressed words (lightly, not shouted): “giống mía”.
-- Beats (guides, breathe naturally): no special pauses.
-- Pace: vừa. Natural speed for the emotion; do not rush. No required gesture; stillness is fine.
-- EXPRESSION: a living face, not a recital: small nods, natural blinks, slight body shifts, voice rising and falling with the meaning. Never flat, news-reading or frozen.
-- Start speaking within ~0.5 s; end naturally, no cut-off, no silence padding.
+- Stressed words (lightly): “giống mía”.
+- EXPRESSION: a living face while speaking, natural blinks, natural speed, voice rising and falling with the meaning. Never flat or news-reading.
 
 AUDIO / VOICE: exactly ONE adult Vietnamese female voice (Lan), natural Northern Vietnamese accent, spontaneous and warm, NOT a news-anchor tone. Quiet room tone only. No music, echo or other voice.
 
-NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
+NEGATIVE: speaker swap, second voice, listener lip movement, extra people, extra, repeated or skipped words, any on-screen text, watermark, music, face distortion, camera shake, zoom, flicker, movement after the last word, looking into the lens.
 ```
 
 ## Clip 42 · 33 · PODCAST · 10 s
@@ -1391,29 +1401,29 @@ FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, 
 FRAMING / STUDIO LOCK: the close-up of Image 1, head and shoulders, same distance and background from first to last frame. Change no prop, light or outfit.
 ONLY PERSON IN FRAME: Bách: adult Vietnamese man, short neat side-parted black hair, burgundy knit quarter-zip sweater, cream-striped collar, cream shirt, white 'Ngư Quỳnh Foods' chest logo, seated on the left. Lan is never visible, not even in reflections.
 SPEAKER LOCK: Bách is the only speaker; accurate Vietnamese lip-sync; no second voice.
-EYE LINE: Bách's eyes are on Lan, just off-camera to the right of the lens, face turned about 15 to 20 degrees to the right; brief glances down are fine. NEVER into the lens.
+EYE LINE of Bách (follow exactly): to Lan all through. Head and eyes turn together, smoothly.
+GESTURE: a small nod at each quality: “thân cứng”, “nhiều nước”. Nothing else; never touch the microphone.
 CAMERA: natural interview close-up on a locked tripod at eye level, soft background; no shake, zoom or reframing.
-OPENING: from the pose of Image 1 the eyes move to the partner within the first half second, then the line begins.
+OPENING: START POSE from the very first frame: head and eyes on Lan, off-camera right of the lens, lips closed, soft smile. Head direction follows this line, not Image 1. No blink and no head turn before the first word; the line begins within 0.5 second.
+ENDING (fixed rule): by the last words: the START POSE again. The last word is the end of all action: lips close and everyone holds completely still, like a photo, to the final frame. No nod, gesture, blink, sound or extra word.
 
 SCRIPT LOCK: dialogue verbatim from script entry 33. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
 “Ở Giang Sơn Đông chẳng hạn, bà con chọn những giống mía thân cứng, ít bị đổ, ép ra được nhiều nước mà nước lại ngọt.”
 
-CONVERSATION CONTEXT (for acting only. NEVER speak, show or caption these two lines):
+CONVERSATION CONTEXT (NEVER speak or show these lines):
   before: Lan: Vậy người ta thường chọn giống mía như thế nào để nấu mật?
   after: Lan: Thú vị thật, Bách nhỉ? Mình hỏi về chảo mật trên bếp, vậy mà câu chuyện …
 
-NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation between colleagues, NOT a recital.
+NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation, not a recital.
 - Communicative purpose: calm, clear and friendly, explaining to a friend across the table rather than lecturing; the key words are gently stressed, the rest relaxed.
-- Stressed words (lightly, not shouted): “thân cứng”, “ít bị đổ”.
-- Beats (guides, breathe naturally): after “chẳng hạn,” a natural beat of roughly 0.28 s; after “thân cứng,” a natural beat of roughly 0.28 s; after “ít bị đổ,” a natural beat of roughly 0.28 s.
-- Pace: vừa. Natural speed for the emotion; do not rush. No required gesture; stillness is fine.
-- EXPRESSION: a living face, not a recital: small nods, natural blinks, slight body shifts, voice rising and falling with the meaning. Never flat, news-reading or frozen.
-- Start speaking within ~0.5 s; end naturally, no cut-off, no silence padding.
+- Stressed words (lightly): “thân cứng”, “ít bị đổ”.
+- Beats: after “chẳng hạn,” a natural beat of roughly 0.28 s; after “thân cứng,” a natural beat of roughly 0.28 s; after “ít bị đổ,” a natural beat of roughly 0.28 s.
+- EXPRESSION: a living face while speaking, natural blinks, natural speed, voice rising and falling with the meaning. Never flat or news-reading.
 
 AUDIO / VOICE: exactly ONE adult Vietnamese male voice (Bách), natural Northern Vietnamese accent, spontaneous and warm, NOT a news-anchor tone. Quiet room tone only. No music, echo or other voice.
 
-NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
+NEGATIVE: speaker swap, second voice, listener lip movement, extra people, extra, repeated or skipped words, any on-screen text, watermark, music, face distortion, camera shake, zoom, flicker, movement after the last word, looking into the lens.
 ```
 
 ## Clip 43 · 34a · EVIDENCE · 10 s
@@ -1449,29 +1459,28 @@ FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, 
 FRAMING / STUDIO LOCK: the close-up of Image 1, head and shoulders, same distance and background from first to last frame. Change no prop, light or outfit.
 ONLY PERSON IN FRAME: Lan: adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket, burgundy trim and collar bow, pearl-gold buttons, burgundy skirt, seated on the right. Bách is never visible, not even in reflections.
 SPEAKER LOCK: Lan is the only speaker; accurate Vietnamese lip-sync; no second voice.
-EYE LINE: Lan's eyes are on Bách, just off-camera to the left of the lens, face turned about 15 to 20 degrees to the left; brief glances down are fine. NEVER into the lens.
+EYE LINE of Lan (follow exactly): to Bách all through, a caring question. Head and eyes turn together, smoothly.
+GESTURE: none; body calm. Nothing else; never touch the microphone.
 CAMERA: natural interview close-up on a locked tripod at eye level, soft background; no shake, zoom or reframing.
-OPENING: from the pose of Image 1 the eyes move to the partner within the first half second, then the line begins.
+OPENING: START POSE from the very first frame: head and eyes on Bách, off-camera left of the lens, lips closed, soft smile. Head direction follows this line, not Image 1. No blink and no head turn before the first word; the line begins within 0.5 second.
+ENDING (fixed rule): by the last words: the START POSE again. The last word is the end of all action: lips close and everyone holds completely still, like a photo, to the final frame. No nod, gesture, blink, sound or extra word.
 
 SCRIPT LOCK: dialogue verbatim from script entry 34b. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
 “Bây giờ ở Nghệ An còn nhiều gia đình nấu mật không?”
 
-CONVERSATION CONTEXT (for acting only. NEVER speak, show or caption these two lines):
+CONVERSATION CONTEXT (NEVER speak or show these lines):
   before: Lan: … mật trên bếp, vậy mà câu chuyện lại đưa chúng ta trở về tận ruộng mía.
   after: Bách: Vẫn còn, Lan ạ. Theo một bài báo mình đọc gần đây, ở xã Nghĩa Hưng …
 
-NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation between colleagues, NOT a recital.
+NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation, not a recital.
 - Communicative purpose: genuinely curious: asks a real question and truly wants the partner's answer; slight natural rise at the end of the question; eyebrows lightly raised.
-- Stressed words (lightly, not shouted): “còn nhiều gia đình”.
-- Beats (guides, breathe naturally): no special pauses.
-- Pace: vừa. Natural speed for the emotion; do not rush. No required gesture; stillness is fine.
-- EXPRESSION: a living face, not a recital: small nods, natural blinks, slight body shifts, voice rising and falling with the meaning. Never flat, news-reading or frozen.
-- Start speaking within ~0.5 s; end naturally, no cut-off, no silence padding.
+- Stressed words (lightly): “còn nhiều gia đình”.
+- EXPRESSION: a living face while speaking, natural blinks, natural speed, voice rising and falling with the meaning. Never flat or news-reading.
 
 AUDIO / VOICE: exactly ONE adult Vietnamese female voice (Lan), natural Northern Vietnamese accent, spontaneous and warm, NOT a news-anchor tone. Quiet room tone only. No music, echo or other voice.
 
-NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
+NEGATIVE: speaker swap, second voice, listener lip movement, extra people, extra, repeated or skipped words, any on-screen text, watermark, music, face distortion, camera shake, zoom, flicker, movement after the last word, looking into the lens.
 ```
 
 ## Clip 45 · 35 · PODCAST · 10 s
@@ -1487,30 +1496,31 @@ FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, 
 FRAMING / STUDIO LOCK: the static eye-level two-shot of Image 1, same distance and angle from first to last frame. Change no prop, light or outfit.
 LEFT: Bách: adult Vietnamese man, short neat side-parted black hair, burgundy knit quarter-zip sweater, cream-striped collar.
 RIGHT: Lan: adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket.
-SPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, thỉnh thoảng gật nhẹ, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Bách's mouth only.
-EYE LINE: Bách looks at Lan, brief natural glances down at sentence breaks; Lan looks at Bách. Nobody looks into the lens.
-CAMERA: locked tripod at eye level; hosts relaxed, angled slightly toward each other; no shake, pan, zoom or reframing.
-OPENING: both turn gently toward each other in the first half second, then the line begins.
+SPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips closed and still for the ENTIRE clip, no mouthing along. Accurate Vietnamese lip-sync on Bách's mouth only.
+EYE LINE of Bách (follow exactly): to Lan; a recalling glance down on “một bài báo”, then back. Head and eyes turn together, smoothly.
+GESTURE: a warm nod on “Vẫn còn”. Nothing else; never touch the microphone.
+LAN: Lan listens with eyes on Bách, relaxed, one small nod.
+CAMERA: locked tripod at eye level; no shake, pan, zoom or reframing.
+OPENING: START POSE from the very first frame: both hosts face EACH OTHER, heads turned 45 degrees to the partner, eyes on the partner, lips closed, soft smile, hands folded on the table. Head direction follows this line, not Image 1. No blink and no head turn before the first word; the line begins within 0.5 second.
+ENDING (fixed rule): by the last words: the START POSE again. The last word is the end of all action: lips close and everyone holds completely still, like a photo, to the final frame. No nod, gesture, blink, sound or extra word.
 
 SCRIPT LOCK: dialogue verbatim from script entry 35. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
 “Vẫn còn, Lan ạ. Theo một bài báo mình đọc gần đây, ở xã Nghĩa Hưng vẫn có nhiều hộ nấu mật mía và làm đường phên.”
 
-CONVERSATION CONTEXT (for acting only. NEVER speak, show or caption these two lines):
+CONVERSATION CONTEXT (NEVER speak or show these lines):
   before: Lan: Bây giờ ở Nghệ An còn nhiều gia đình nấu mật không?
   after: Lan: Các bạn nhỏ ở đấy có phụ bố mẹ nấu mật không Bách?
 
-NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation between colleagues, NOT a recital.
+NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation, not a recital.
 - Communicative purpose: telling something they read or heard: relaxed storytelling rhythm, gentle emphasis on the surprising detail.
-- Stressed words (lightly, not shouted): “Vẫn còn”, “nhiều hộ”.
-- Beats (guides, breathe naturally): after “Vẫn còn,” a natural beat of roughly 0.3 s; after “còn, Lan ạ.” a natural beat of roughly 0.42 s; after “đọc gần đây,” a natural beat of roughly 0.3 s.
-- Pace: vừa. Natural speed for the emotion; do not rush. No required gesture; stillness is fine.
-- EXPRESSION: a living face, not a recital: small nods, natural blinks, slight body shifts, voice rising and falling with the meaning. Never flat, news-reading or frozen.
-- Start speaking within ~0.5 s; end naturally, no cut-off, no silence padding.
+- Stressed words (lightly): “Vẫn còn”, “nhiều hộ”.
+- Beats: after “Vẫn còn,” a natural beat of roughly 0.3 s; after “còn, Lan ạ.” a natural beat of roughly 0.42 s; after “đọc gần đây,” a natural beat of roughly 0.3 s.
+- EXPRESSION: a living face while speaking, natural blinks, natural speed, voice rising and falling with the meaning. Never flat or news-reading.
 
 AUDIO / VOICE: exactly ONE adult Vietnamese male voice (Bách), natural Northern Vietnamese accent, spontaneous and warm, NOT a news-anchor tone. Quiet room tone only. No music, echo or other voice.
 
-NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
+NEGATIVE: speaker swap, second voice, listener lip movement, extra people, extra, repeated or skipped words, any on-screen text, watermark, music, face distortion, camera shake, zoom, flicker, movement after the last word, looking into the lens.
 ```
 
 ## Clip 46 · 36 · PODCAST · 5 s
@@ -1525,29 +1535,28 @@ FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, 
 FRAMING / STUDIO LOCK: the close-up of Image 1, head and shoulders, same distance and background from first to last frame. Change no prop, light or outfit.
 ONLY PERSON IN FRAME: Lan: adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket, burgundy trim and collar bow, pearl-gold buttons, burgundy skirt, seated on the right. Bách is never visible, not even in reflections.
 SPEAKER LOCK: Lan is the only speaker; accurate Vietnamese lip-sync; no second voice.
-EYE LINE: Lan's eyes are on Bách, just off-camera to the left of the lens, face turned about 15 to 20 degrees to the left; brief glances down are fine. NEVER into the lens.
+EYE LINE of Lan (follow exactly): to Bách all through. Head and eyes turn together, smoothly.
+GESTURE: a tender smile on “Các bạn nhỏ”. Nothing else; never touch the microphone.
 CAMERA: natural interview close-up on a locked tripod at eye level, soft background; no shake, zoom or reframing.
-OPENING: from the pose of Image 1 the eyes move to the partner within the first half second, then the line begins.
+OPENING: START POSE from the very first frame: head and eyes on Bách, off-camera left of the lens, lips closed, soft smile. Head direction follows this line, not Image 1. No blink and no head turn before the first word; the line begins within 0.5 second.
+ENDING (fixed rule): by the last words: the START POSE again. The last word is the end of all action: lips close and everyone holds completely still, like a photo, to the final frame. No nod, gesture, blink, sound or extra word.
 
 SCRIPT LOCK: dialogue verbatim from script entry 36. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
 “Các bạn nhỏ ở đấy có phụ bố mẹ nấu mật không Bách?”
 
-CONVERSATION CONTEXT (for acting only. NEVER speak, show or caption these two lines):
+CONVERSATION CONTEXT (NEVER speak or show these lines):
   before: Bách: … đây, ở xã Nghĩa Hưng vẫn có nhiều hộ nấu mật mía và làm đường phên.
   after: Bách: Có đấy! Có bài báo kể về một bạn học sinh, cứ được nghỉ học là …
 
-NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation between colleagues, NOT a recital.
+NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation, not a recital.
 - Communicative purpose: genuinely curious: asks a real question and truly wants the partner's answer; slight natural rise at the end of the question; eyebrows lightly raised.
-- Stressed words (lightly, not shouted): “bạn nhỏ”.
-- Beats (guides, breathe naturally): no special pauses.
-- Pace: vừa. Natural speed for the emotion; do not rush. Optional body language, only if it comes naturally: mỉm cười.
-- EXPRESSION: a living face, not a recital: small nods, natural blinks, slight body shifts, voice rising and falling with the meaning. Never flat, news-reading or frozen.
-- Start speaking within ~0.5 s; end naturally, no cut-off, no silence padding.
+- Stressed words (lightly): “bạn nhỏ”.
+- EXPRESSION: a living face while speaking, natural blinks, natural speed, voice rising and falling with the meaning. Never flat or news-reading.
 
 AUDIO / VOICE: exactly ONE adult Vietnamese female voice (Lan), natural Northern Vietnamese accent, spontaneous and warm, NOT a news-anchor tone. Quiet room tone only. No music, echo or other voice.
 
-NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
+NEGATIVE: speaker swap, second voice, listener lip movement, extra people, extra, repeated or skipped words, any on-screen text, watermark, music, face distortion, camera shake, zoom, flicker, movement after the last word, looking into the lens.
 ```
 
 ## Clip 47 · 37 · PODCAST · 9 s
@@ -1563,30 +1572,31 @@ FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, 
 FRAMING / STUDIO LOCK: the static eye-level two-shot of Image 1, same distance and angle from first to last frame. Change no prop, light or outfit.
 LEFT: Bách: adult Vietnamese man, short neat side-parted black hair, burgundy knit quarter-zip sweater, cream-striped collar.
 RIGHT: Lan: adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket.
-SPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, thỉnh thoảng gật nhẹ, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Bách's mouth only.
-EYE LINE: Bách looks at Lan, brief natural glances down at sentence breaks; Lan looks at Bách. Nobody looks into the lens.
-CAMERA: locked tripod at eye level; hosts relaxed, angled slightly toward each other; no shake, pan, zoom or reframing.
-OPENING: both turn gently toward each other in the first half second, then the line begins.
+SPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips closed and still for the ENTIRE clip, no mouthing along. Accurate Vietnamese lip-sync on Bách's mouth only.
+EYE LINE of Bách (follow exactly): to Lan all through. Head and eyes turn together, smoothly.
+GESTURE: a quick nod on “Có đấy”, a warm smile on “phụ gia đình”. Nothing else; never touch the microphone.
+LAN: Lan listens with eyes on Bách, relaxed, one small nod.
+CAMERA: locked tripod at eye level; no shake, pan, zoom or reframing.
+OPENING: START POSE from the very first frame: both hosts face EACH OTHER, heads turned 45 degrees to the partner, eyes on the partner, lips closed, soft smile, hands folded on the table. Head direction follows this line, not Image 1. No blink and no head turn before the first word; the line begins within 0.5 second.
+ENDING (fixed rule): by the last words: the START POSE again. The last word is the end of all action: lips close and everyone holds completely still, like a photo, to the final frame. No nod, gesture, blink, sound or extra word.
 
 SCRIPT LOCK: dialogue verbatim from script entry 37. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
 “Có đấy! Có bài báo kể về một bạn học sinh, cứ được nghỉ học là lại ở nhà phụ gia đình nấu mật.”
 
-CONVERSATION CONTEXT (for acting only. NEVER speak, show or caption these two lines):
+CONVERSATION CONTEXT (NEVER speak or show these lines):
   before: Lan: Các bạn nhỏ ở đấy có phụ bố mẹ nấu mật không Bách?
   after: Lan: Có lẽ những kinh nghiệm canh lửa, canh mật cũng được truyền lại từ những lần …
 
-NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation between colleagues, NOT a recital.
+NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation, not a recital.
 - Communicative purpose: telling something they read or heard: relaxed storytelling rhythm, gentle emphasis on the surprising detail.
-- Stressed words (lightly, not shouted): “Có đấy”, “nghỉ học”.
-- Beats (guides, breathe naturally): after “Có đấy!” a natural beat of roughly 0.42 s; after “bạn học sinh,” a natural beat of roughly 0.3 s.
-- Pace: vừa. Natural speed for the emotion; do not rush. No required gesture; stillness is fine.
-- EXPRESSION: a living face, not a recital: small nods, natural blinks, slight body shifts, voice rising and falling with the meaning. Never flat, news-reading or frozen.
-- Start speaking within ~0.5 s; end naturally, no cut-off, no silence padding.
+- Stressed words (lightly): “Có đấy”, “nghỉ học”.
+- Beats: after “Có đấy!” a natural beat of roughly 0.42 s; after “bạn học sinh,” a natural beat of roughly 0.3 s.
+- EXPRESSION: a living face while speaking, natural blinks, natural speed, voice rising and falling with the meaning. Never flat or news-reading.
 
 AUDIO / VOICE: exactly ONE adult Vietnamese male voice (Bách), natural Northern Vietnamese accent, spontaneous and warm, NOT a news-anchor tone. Quiet room tone only. No music, echo or other voice.
 
-NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
+NEGATIVE: speaker swap, second voice, listener lip movement, extra people, extra, repeated or skipped words, any on-screen text, watermark, music, face distortion, camera shake, zoom, flicker, movement after the last word, looking into the lens.
 ```
 
 ## Clip 48 · 38 · EVIDENCE · 10 s
@@ -1623,30 +1633,31 @@ FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, 
 FRAMING / STUDIO LOCK: the static eye-level two-shot of Image 1, same distance and angle from first to last frame. Change no prop, light or outfit.
 LEFT: Bách: adult Vietnamese man, short neat side-parted black hair, burgundy knit quarter-zip sweater, cream-striped collar.
 RIGHT: Lan: adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket.
-SPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, thỉnh thoảng gật nhẹ, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Bách's mouth only.
-EYE LINE: Bách looks at Lan, brief natural glances down at sentence breaks; Lan looks at Bách. Nobody looks into the lens.
-CAMERA: locked tripod at eye level; hosts relaxed, angled slightly toward each other; no shake, pan, zoom or reframing.
-OPENING: both turn gently toward each other in the first half second, then the line begins.
+SPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips closed and still for the ENTIRE clip, no mouthing along. Accurate Vietnamese lip-sync on Bách's mouth only.
+EYE LINE of Bách (follow exactly): a short reflective glance down on “thật đáng quý”, otherwise on Lan. Head and eyes turn together, smoothly.
+GESTURE: a slow nod on “Mình cũng nghĩ vậy”. Nothing else; never touch the microphone.
+LAN: Lan listens with eyes on Bách, relaxed, one small nod.
+CAMERA: locked tripod at eye level; no shake, pan, zoom or reframing.
+OPENING: START POSE from the very first frame: both hosts face EACH OTHER, heads turned 45 degrees to the partner, eyes on the partner, lips closed, soft smile, hands folded on the table. Head direction follows this line, not Image 1. No blink and no head turn before the first word; the line begins within 0.5 second.
+ENDING (fixed rule): by the last words: the START POSE again. The last word is the end of all action: lips close and everyone holds completely still, like a photo, to the final frame. No nod, gesture, blink, sound or extra word.
 
 SCRIPT LOCK: dialogue verbatim from script entry 39a. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
 “Mình cũng nghĩ vậy, Lan ạ. Mình thấy thật đáng quý khi cả một xóm cùng giữ nghề suốt mấy chục năm.”
 
-CONVERSATION CONTEXT (for acting only. NEVER speak, show or caption these two lines):
+CONVERSATION CONTEXT (NEVER speak or show these lines):
   before: Lan: … lại từ những lần đứng bên bếp, phụ ông bà, bố mẹ như thế, Bách nhỉ?
   after: Bách: Mà nhắc đến chuyện theo bà vào bếp, mình lại nhớ chiếc hũ sành nhỏ Lan …
 
-NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation between colleagues, NOT a recital.
+NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation, not a recital.
 - Communicative purpose: thoughtful and reflective, unhurried, a slightly lower voice, a short natural beat before the final idea.
-- Stressed words (lightly, not shouted): “đáng quý”, “cả một xóm”.
-- Beats (guides, breathe naturally): after “nghĩ vậy,” a natural beat of roughly 0.3 s; after “vậy, Lan ạ.” a natural beat of roughly 0.5 s.
-- Pace: vừa. Natural speed for the emotion; do not rush. No required gesture; stillness is fine.
-- EXPRESSION: a living face, not a recital: small nods, natural blinks, slight body shifts, voice rising and falling with the meaning. Never flat, news-reading or frozen.
-- Start speaking within ~0.5 s; end naturally, no cut-off, no silence padding.
+- Stressed words (lightly): “đáng quý”, “cả một xóm”.
+- Beats: after “nghĩ vậy,” a natural beat of roughly 0.3 s; after “vậy, Lan ạ.” a natural beat of roughly 0.5 s.
+- EXPRESSION: a living face while speaking, natural blinks, natural speed, voice rising and falling with the meaning. Never flat or news-reading.
 
 AUDIO / VOICE: exactly ONE adult Vietnamese male voice (Bách), natural Northern Vietnamese accent, spontaneous and warm, NOT a news-anchor tone. Quiet room tone only. No music, echo or other voice.
 
-NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
+NEGATIVE: speaker swap, second voice, listener lip movement, extra people, extra, repeated or skipped words, any on-screen text, watermark, music, face distortion, camera shake, zoom, flicker, movement after the last word, looking into the lens.
 ```
 
 ## Clip 50 · 39b · PODCAST · 7 s
@@ -1661,29 +1672,29 @@ FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, 
 FRAMING / STUDIO LOCK: the close-up of Image 1, head and shoulders, same distance and background from first to last frame. Change no prop, light or outfit.
 ONLY PERSON IN FRAME: Bách: adult Vietnamese man, short neat side-parted black hair, burgundy knit quarter-zip sweater, cream-striped collar, cream shirt, white 'Ngư Quỳnh Foods' chest logo, seated on the left. Lan is never visible, not even in reflections.
 SPEAKER LOCK: Bách is the only speaker; accurate Vietnamese lip-sync; no second voice.
-EYE LINE: Bách's eyes are on Lan, just off-camera to the right of the lens, face turned about 15 to 20 degrees to the right; brief glances down are fine. NEVER into the lens.
+EYE LINE of Bách (follow exactly): to Lan; a recalling glance aside on “theo bà vào bếp”, then back on “Lan kể”. Head and eyes turn together, smoothly.
+GESTURE: a warm smile on “chiếc hũ sành nhỏ”. Nothing else; never touch the microphone.
 CAMERA: natural interview close-up on a locked tripod at eye level, soft background; no shake, zoom or reframing.
-OPENING: from the pose of Image 1 the eyes move to the partner within the first half second, then the line begins.
+OPENING: START POSE from the very first frame: head and eyes on Lan, off-camera right of the lens, lips closed, soft smile. Head direction follows this line, not Image 1. No blink and no head turn before the first word; the line begins within 0.5 second.
+ENDING (fixed rule): by the last words: the START POSE again. The last word is the end of all action: lips close and everyone holds completely still, like a photo, to the final frame. No nod, gesture, blink, sound or extra word.
 
 SCRIPT LOCK: dialogue verbatim from script entry 39b. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
 “Mà nhắc đến chuyện theo bà vào bếp, mình lại nhớ chiếc hũ sành nhỏ Lan kể ở tập trước.”
 
-CONVERSATION CONTEXT (for acting only. NEVER speak, show or caption these two lines):
+CONVERSATION CONTEXT (NEVER speak or show these lines):
   before: Bách: … Mình thấy thật đáng quý khi cả một xóm cùng giữ nghề suốt mấy chục năm.
   after: Lan: Ừ, hũ mật mía bà mình vẫn để ở góc bếp đấy! Hồi bé, mình chỉ …
 
-NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation between colleagues, NOT a recital.
+NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation, not a recital.
 - Communicative purpose: telling something they read or heard: relaxed storytelling rhythm, gentle emphasis on the surprising detail.
-- Stressed words (lightly, not shouted): “chiếc hũ sành nhỏ”.
-- Beats (guides, breathe naturally): after “bà vào bếp,” a natural beat of roughly 0.3 s.
-- Pace: vừa. Natural speed for the emotion; do not rush. Optional body language, only if it comes naturally: mỉm cười, hơi nghiêng về phía Lan.
-- EXPRESSION: a living face, not a recital: small nods, natural blinks, slight body shifts, voice rising and falling with the meaning. Never flat, news-reading or frozen.
-- Start speaking within ~0.5 s; end naturally, no cut-off, no silence padding.
+- Stressed words (lightly): “chiếc hũ sành nhỏ”.
+- Beats: after “bà vào bếp,” a natural beat of roughly 0.3 s.
+- EXPRESSION: a living face while speaking, natural blinks, natural speed, voice rising and falling with the meaning. Never flat or news-reading.
 
 AUDIO / VOICE: exactly ONE adult Vietnamese male voice (Bách), natural Northern Vietnamese accent, spontaneous and warm, NOT a news-anchor tone. Quiet room tone only. No music, echo or other voice.
 
-NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
+NEGATIVE: speaker swap, second voice, listener lip movement, extra people, extra, repeated or skipped words, any on-screen text, watermark, music, face distortion, camera shake, zoom, flicker, movement after the last word, looking into the lens.
 ```
 
 ## Clip 51 · 40a · EVIDENCE · 10 s
@@ -1719,29 +1730,29 @@ FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, 
 FRAMING / STUDIO LOCK: the close-up of Image 1, head and shoulders, same distance and background from first to last frame. Change no prop, light or outfit.
 ONLY PERSON IN FRAME: Lan: adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket, burgundy trim and collar bow, pearl-gold buttons, burgundy skirt, seated on the right. Bách is never visible, not even in reflections.
 SPEAKER LOCK: Lan is the only speaker; accurate Vietnamese lip-sync; no second voice.
-EYE LINE: Lan's eyes are on Bách, just off-camera to the left of the lens, face turned about 15 to 20 degrees to the left; brief glances down are fine. NEVER into the lens.
+EYE LINE of Lan (follow exactly): a soft reflective glance down on “một thìa mật”, then to Bách. Head and eyes turn together, smoothly.
+GESTURE: a small slow nod on “kiên nhẫn”. Nothing else; never touch the microphone.
 CAMERA: natural interview close-up on a locked tripod at eye level, soft background; no shake, zoom or reframing.
-OPENING: from the pose of Image 1 the eyes move to the partner within the first half second, then the line begins.
+OPENING: START POSE from the very first frame: head and eyes on Bách, off-camera left of the lens, lips closed, soft smile. Head direction follows this line, not Image 1. No blink and no head turn before the first word; the line begins within 0.5 second.
+ENDING (fixed rule): by the last words: the START POSE again. The last word is the end of all action: lips close and everyone holds completely still, like a photo, to the final frame. No nod, gesture, blink, sound or extra word.
 
 SCRIPT LOCK: dialogue verbatim from script entry 40b. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
 “Bây giờ mình mới hình dung được để có một thìa mật ấy, người nấu đã phải kiên nhẫn đến thế nào.”
 
-CONVERSATION CONTEXT (for acting only. NEVER speak, show or caption these two lines):
+CONVERSATION CONTEXT (NEVER speak or show these lines):
   before: Lan: … đấy! Hồi bé, mình chỉ thấy mỗi lần kho cá, bà lại múc ra một ít.
   after: Bách: Vậy từ một hũ mật mía như thế, người Việt mình có thể làm nên những …
 
-NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation between colleagues, NOT a recital.
+NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation, not a recital.
 - Communicative purpose: thoughtful and reflective, unhurried, a slightly lower voice, a short natural beat before the final idea.
-- Stressed words (lightly, not shouted): “kiên nhẫn”.
-- Beats (guides, breathe naturally): after “thìa mật ấy,” a natural beat of roughly 0.3 s.
-- Pace: vừa. Natural speed for the emotion; do not rush. No required gesture; stillness is fine.
-- EXPRESSION: a living face, not a recital: small nods, natural blinks, slight body shifts, voice rising and falling with the meaning. Never flat, news-reading or frozen.
-- Start speaking within ~0.5 s; end naturally, no cut-off, no silence padding.
+- Stressed words (lightly): “kiên nhẫn”.
+- Beats: after “thìa mật ấy,” a natural beat of roughly 0.3 s.
+- EXPRESSION: a living face while speaking, natural blinks, natural speed, voice rising and falling with the meaning. Never flat or news-reading.
 
 AUDIO / VOICE: exactly ONE adult Vietnamese female voice (Lan), natural Northern Vietnamese accent, spontaneous and warm, NOT a news-anchor tone. Quiet room tone only. No music, echo or other voice.
 
-NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
+NEGATIVE: speaker swap, second voice, listener lip movement, extra people, extra, repeated or skipped words, any on-screen text, watermark, music, face distortion, camera shake, zoom, flicker, movement after the last word, looking into the lens.
 ```
 
 ## Clip 53 · 41a · PODCAST · 7 s
@@ -1757,30 +1768,31 @@ FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, 
 FRAMING / STUDIO LOCK: the static eye-level two-shot of Image 1, same distance and angle from first to last frame. Change no prop, light or outfit.
 LEFT: Bách: adult Vietnamese man, short neat side-parted black hair, burgundy knit quarter-zip sweater, cream-striped collar.
 RIGHT: Lan: adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket.
-SPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, thỉnh thoảng gật nhẹ, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Bách's mouth only.
-EYE LINE: Bách looks at Lan, brief natural glances down at sentence breaks; Lan looks at Bách. Nobody looks into the lens.
-CAMERA: locked tripod at eye level; hosts relaxed, angled slightly toward each other; no shake, pan, zoom or reframing.
-OPENING: both turn gently toward each other in the first half second, then the line begins.
+SPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips closed and still for the ENTIRE clip, no mouthing along. Accurate Vietnamese lip-sync on Bách's mouth only.
+EYE LINE of Bách (follow exactly): the whole question to the lens, leaving it open for the viewers. Head and eyes turn together, smoothly.
+GESTURE: one open palm on “món ăn gì”, then the hand rests. Nothing else; never touch the microphone.
+LAN: Lan also faces the lens with a soft closed-mouth smile.
+CAMERA: locked tripod at eye level; no shake, pan, zoom or reframing.
+OPENING: START POSE from the very first frame: both hosts face the LENS, eyes on the lens, lips closed, soft smile, hands folded on the table. No blink and no head turn before the first word; the line begins within 0.5 second.
+ENDING (fixed rule): by the last words: the START POSE again. The last word is the end of all action: lips close and everyone holds completely still, like a photo, to the final frame. No nod, gesture, blink, sound or extra word.
 
 SCRIPT LOCK: dialogue verbatim from script entry 41a. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
 “Vậy từ một hũ mật mía như thế, người Việt mình có thể làm nên những món ăn gì?”
 
-CONVERSATION CONTEXT (for acting only. NEVER speak, show or caption these two lines):
+CONVERSATION CONTEXT (NEVER speak or show these lines):
   before: Lan: … được để có một thìa mật ấy, người nấu đã phải kiên nhẫn đến thế nào.
   after: Bách: Mời quý vị và các bạn cùng Ngư Quỳnh Foods vào bếp trong tập tiếp theo …
 
-NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation between colleagues, NOT a recital.
+NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation, not a recital.
 - Communicative purpose: genuinely curious: asks a real question and truly wants the partner's answer; slight natural rise at the end of the question; eyebrows lightly raised.
-- Stressed words (lightly, not shouted): “những món ăn gì”.
-- Beats (guides, breathe naturally): after “mía như thế,” a natural beat of roughly 0.22 s.
-- Pace: vừa. Natural speed for the emotion; do not rush. No required gesture; stillness is fine.
-- EXPRESSION: a living face, not a recital: small nods, natural blinks, slight body shifts, voice rising and falling with the meaning. Never flat, news-reading or frozen.
-- Start speaking within ~0.5 s; end naturally, no cut-off, no silence padding.
+- Stressed words (lightly): “những món ăn gì”.
+- Beats: after “mía như thế,” a natural beat of roughly 0.22 s.
+- EXPRESSION: a living face while speaking, natural blinks, natural speed, voice rising and falling with the meaning. Never flat or news-reading.
 
 AUDIO / VOICE: exactly ONE adult Vietnamese male voice (Bách), natural Northern Vietnamese accent, spontaneous and warm, NOT a news-anchor tone. Quiet room tone only. No music, echo or other voice.
 
-NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
+NEGATIVE: speaker swap, second voice, listener lip movement, extra people, extra, repeated or skipped words, any on-screen text, watermark, music, face distortion, camera shake, zoom, flicker, movement after the last word.
 ```
 
 ## Clip 54 · 41b · PODCAST · 6 s
@@ -1796,30 +1808,30 @@ FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, 
 FRAMING / STUDIO LOCK: the static eye-level two-shot of Image 1, same distance and angle from first to last frame. Change no prop, light or outfit.
 LEFT: Bách: adult Vietnamese man, short neat side-parted black hair, burgundy knit quarter-zip sweater, cream-striped collar.
 RIGHT: Lan: adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket.
-SPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, thỉnh thoảng gật nhẹ, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Bách's mouth only.
-EYE LINE: Bách looks at Lan, brief natural glances down at sentence breaks; Lan looks at Bách. Nobody looks into the lens.
-CAMERA: locked tripod at eye level; hosts relaxed, angled slightly toward each other; no shake, pan, zoom or reframing.
-OPENING: both turn gently toward each other in the first half second, then the line begins.
+SPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips closed and still for the ENTIRE clip, no mouthing along. Accurate Vietnamese lip-sync on Bách's mouth only.
+EYE LINE of Bách (follow exactly): the whole line to the lens, inviting the viewers. Head and eyes turn together, smoothly.
+GESTURE: a slight nod on “Mời quý vị”; hands stay folded. Nothing else; never touch the microphone.
+LAN: Lan also faces the lens with a warm closed-mouth smile.
+CAMERA: locked tripod at eye level; no shake, pan, zoom or reframing.
+OPENING: START POSE from the very first frame: both hosts face the LENS, eyes on the lens, lips closed, soft smile, hands folded on the table. No blink and no head turn before the first word; the line begins within 0.5 second.
+ENDING (fixed rule): by the last words: the START POSE again. The last word is the end of all action: lips close and everyone holds completely still, like a photo, to the final frame. No nod, gesture, blink, sound or extra word.
 
 SCRIPT LOCK: dialogue verbatim from script entry 41b. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
 “Mời quý vị và các bạn cùng Ngư Quỳnh Foods vào bếp trong tập tiếp theo nhé!”
 
-CONVERSATION CONTEXT (for acting only. NEVER speak, show or caption these two lines):
+CONVERSATION CONTEXT (NEVER speak or show these lines):
   before: Bách: … hũ mật mía như thế, người Việt mình có thể làm nên những món ăn gì?
   after: Bách: Nếu thấy tập podcast này thú vị, đừng quên đăng ký kênh, nhấn thích và chia …
 
-NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation between colleagues, NOT a recital.
+NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation, not a recital.
 - Communicative purpose: a clear friendly pivot to a new topic, lifted energy, brighter voice.
-- Stressed words (lightly, not shouted): “vào bếp”, “tập tiếp theo”.
-- Beats (guides, breathe naturally): no special pauses.
-- Pace: vừa. Natural speed for the emotion; do not rush. No required gesture; stillness is fine.
-- EXPRESSION: a living face, not a recital: small nods, natural blinks, slight body shifts, voice rising and falling with the meaning. Never flat, news-reading or frozen.
-- Start speaking within ~0.5 s; end naturally, no cut-off, no silence padding.
+- Stressed words (lightly): “vào bếp”, “tập tiếp theo”.
+- EXPRESSION: a living face while speaking, natural blinks, natural speed, voice rising and falling with the meaning. Never flat or news-reading.
 
 AUDIO / VOICE: exactly ONE adult Vietnamese male voice (Bách), natural Northern Vietnamese accent, spontaneous and warm, NOT a news-anchor tone. Quiet room tone only. No music, echo or other voice.
 
-NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
+NEGATIVE: speaker swap, second voice, listener lip movement, extra people, extra, repeated or skipped words, any on-screen text, watermark, music, face distortion, camera shake, zoom, flicker, movement after the last word.
 ```
 
 ## Clip 55 · 41c · PODCAST · 10 s
@@ -1835,29 +1847,30 @@ FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, 
 FRAMING / STUDIO LOCK: the static eye-level two-shot of Image 1, same distance and angle from first to last frame. Change no prop, light or outfit.
 LEFT: Bách: adult Vietnamese man, short neat side-parted black hair, burgundy knit quarter-zip sweater, cream-striped collar.
 RIGHT: Lan: adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket.
-SPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, thỉnh thoảng gật nhẹ, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Bách's mouth only.
-EYE LINE: Bách looks at Lan, brief natural glances down at sentence breaks; Lan looks at Bách. Nobody looks into the lens.
-CAMERA: locked tripod at eye level; hosts relaxed, angled slightly toward each other; no shake, pan, zoom or reframing.
-OPENING: both turn gently toward each other in the first half second, then the line begins.
+SPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips closed and still for the ENTIRE clip, no mouthing along. Accurate Vietnamese lip-sync on Bách's mouth only.
+EYE LINE of Bách (follow exactly): the whole line to the lens, thanking the viewers. Head and eyes turn together, smoothly.
+GESTURE: a small bow of the head on “Cảm ơn các bạn”; hands stay folded. Nothing else; never touch the microphone.
+LAN: Lan also faces the lens, warm closed-mouth smile, bows lightly with him.
+CAMERA: locked tripod at eye level; no shake, pan, zoom or reframing.
+OPENING: START POSE from the very first frame: both hosts face the LENS, eyes on the lens, lips closed, soft smile, hands folded on the table. No blink and no head turn before the first word; the line begins within 0.5 second.
+ENDING (fixed rule): by the last words: the START POSE again. The last word is the end of all action: lips close and everyone holds completely still, like a photo, to the final frame. No nod, gesture, blink, sound or extra word.
 
 SCRIPT LOCK: dialogue verbatim from script entry 41c. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
 “Nếu thấy tập podcast này thú vị, đừng quên đăng ký kênh, nhấn thích và chia sẻ đến những người bạn yêu quý. Cảm ơn các bạn đã lắng nghe, hẹn gặp lại!”
 
-CONVERSATION CONTEXT (for acting only. NEVER speak, show or caption these two lines):
+CONVERSATION CONTEXT (NEVER speak or show these lines):
   before: Bách: … quý vị và các bạn cùng Ngư Quỳnh Foods vào bếp trong tập tiếp theo nhé!
   after: (hết tập)
 
-NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation between colleagues, NOT a recital.
+NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation, not a recital.
 - Communicative purpose: a clear friendly pivot to a new topic, lifted energy, brighter voice.
-- Stressed words (lightly, not shouted): “đăng ký kênh”, “hẹn gặp lại”.
-- Beats (guides, breathe naturally): after “này thú vị,” a natural beat of roughly 0.22 s; after “đăng ký kênh,” a natural beat of roughly 0.22 s; after “bạn yêu quý.” a natural beat of roughly 0.35 s; after “đã lắng nghe,” a natural beat of roughly 0.22 s.
-- Pace: vừa. Natural speed for the emotion; do not rush. Optional body language, only if it comes naturally: gật chào khi nói hẹn gặp lại.
-- EXPRESSION: a living face, not a recital: small nods, natural blinks, slight body shifts, voice rising and falling with the meaning. Never flat, news-reading or frozen.
-- Start speaking within ~0.5 s; end naturally, no cut-off, no silence padding.
+- Stressed words (lightly): “đăng ký kênh”, “hẹn gặp lại”.
+- Beats: after “này thú vị,” a natural beat of roughly 0.22 s; after “đăng ký kênh,” a natural beat of roughly 0.22 s; after “bạn yêu quý.” a natural beat of roughly 0.35 s; after “đã lắng nghe,” a natural beat of roughly 0.22 s.
+- EXPRESSION: a living face while speaking, natural blinks, natural speed, voice rising and falling with the meaning. Never flat or news-reading.
 
 AUDIO / VOICE: exactly ONE adult Vietnamese male voice (Bách), natural Northern Vietnamese accent, spontaneous and warm, NOT a news-anchor tone. Quiet room tone only. No music, echo or other voice.
 
-NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens, staring at the camera or viewer at any time.
+NEGATIVE: speaker swap, second voice, listener lip movement, extra people, extra, repeated or skipped words, any on-screen text, watermark, music, face distortion, camera shake, zoom, flicker, movement after the last word.
 ```
 
