@@ -80,7 +80,7 @@ def best_join(pa, pb, a_said, b_starts, ta, tb, max_pause=1.2):
         r = subprocess.run(['ffmpeg', '-v', 'error', '-ss', f'{ss:.3f}', '-t', f'{t:.3f}', '-i', p, '-vf', f'fps={FPS},scale=320:180', '-f', 'rawvideo', '-pix_fmt', 'gray', '-'], capture_output=True)
         return np.frombuffer(r.stdout, np.uint8).reshape(-1, 180, 320).astype(np.int16)
     a0 = max(0, round((a_said + 0.05) * FPS))
-    A = gray(pa, a0 / FPS, 9)
+    A = gray(pa, a0 / FPS, 0.8)           # khuôn kết: dứt lời là hết cảnh, không lấy cử động phía sau
     B = gray(pb, 0, max(2 / FPS, b_starts - 0.05))
     if not len(A) or not len(B):
         return None

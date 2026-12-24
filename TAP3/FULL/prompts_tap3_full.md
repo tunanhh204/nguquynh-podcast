@@ -7,12 +7,12 @@ Phiên bản kịch bản: V3-KICH-BAN-ANH-SUA. Mỗi clip chờ anh bấm “D�
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
 ATTACHED IMAGES, each with one job:
-- Image 1 is the identity sheet of Bách (left): six views of the same man.
-- Image 2 is the identity sheet of Lan (right): six views of the same woman.
-- Image 3 is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.
-FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in that person's sheet. If Image 3 shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.
+- Image 1 is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.
+- Image 2 is the identity sheet of Bách (left): six views of the same man.
+- Image 3 is the identity sheet of Lan (right): six views of the same woman.
+FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in that person's sheet. If Image 1 shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.
 
-FRAMING / STUDIO LOCK: the static eye-level two-shot of Image 3, same distance and angle from first to last frame. Change no prop, light or outfit.
+FRAMING / STUDIO LOCK: the static eye-level two-shot of Image 1, same distance and angle from first to last frame. Change no prop, light or outfit.
 LEFT: Bách: adult Vietnamese man, short neat side-parted black hair, burgundy knit quarter-zip sweater, cream-striped collar.
 RIGHT: Lan: adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket.
 SPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, thỉnh thoảng gật nhẹ, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Bách's mouth only.
@@ -46,12 +46,12 @@ NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the l
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
 ATTACHED IMAGES, each with one job:
-- Image 1 is the identity sheet of Bách (left): six views of the same man.
-- Image 2 is the identity sheet of Lan (right): six views of the same woman.
-- Image 3 is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.
-FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in that person's sheet. If Image 3 shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.
+- Image 1 is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.
+- Image 2 is the identity sheet of Bách (left): six views of the same man.
+- Image 3 is the identity sheet of Lan (right): six views of the same woman.
+FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in that person's sheet. If Image 1 shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.
 
-FRAMING / STUDIO LOCK: the static eye-level two-shot of Image 3, same distance and angle from first to last frame. Change no prop, light or outfit.
+FRAMING / STUDIO LOCK: the static eye-level two-shot of Image 1, same distance and angle from first to last frame. Change no prop, light or outfit.
 LEFT: Bách: adult Vietnamese man, short neat side-parted black hair, burgundy knit quarter-zip sweater, cream-striped collar.
 RIGHT: Lan: adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket.
 SPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, thỉnh thoảng gật nhẹ, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Bách's mouth only.
@@ -85,12 +85,12 @@ NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the l
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
 ATTACHED IMAGES, each with one job:
-- Image 1 is the identity sheet of Bách (left): six views of the same man.
-- Image 2 is the identity sheet of Lan (right): six views of the same woman.
-- Image 3 is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.
-FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in that person's sheet. If Image 3 shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.
+- Image 1 is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.
+- Image 2 is the identity sheet of Bách (left): six views of the same man.
+- Image 3 is the identity sheet of Lan (right): six views of the same woman.
+FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in that person's sheet. If Image 1 shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.
 
-FRAMING / STUDIO LOCK: the static eye-level two-shot of Image 3, same distance and angle from first to last frame. Change no prop, light or outfit.
+FRAMING / STUDIO LOCK: the static eye-level two-shot of Image 1, same distance and angle from first to last frame. Change no prop, light or outfit.
 LEFT: Bách: adult Vietnamese man, short neat side-parted black hair, burgundy knit quarter-zip sweater, cream-striped collar.
 RIGHT: Lan: adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket.
 SPEAKER LOCK: Lan is the ONLY person who speaks. Bách is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, thỉnh thoảng gật nhẹ, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Lan's mouth only.
@@ -124,12 +124,12 @@ NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the l
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
 ATTACHED IMAGES, each with one job:
-- Image 1 is the identity sheet of Bách (left): six views of the same man.
-- Image 2 is the identity sheet of Lan (right): six views of the same woman.
-- Image 3 is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.
-FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in that person's sheet. If Image 3 shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.
+- Image 1 is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.
+- Image 2 is the identity sheet of Bách (left): six views of the same man.
+- Image 3 is the identity sheet of Lan (right): six views of the same woman.
+FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in that person's sheet. If Image 1 shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.
 
-FRAMING / STUDIO LOCK: the static eye-level two-shot of Image 3, same distance and angle from first to last frame. Change no prop, light or outfit.
+FRAMING / STUDIO LOCK: the static eye-level two-shot of Image 1, same distance and angle from first to last frame. Change no prop, light or outfit.
 LEFT: Bách: adult Vietnamese man, short neat side-parted black hair, burgundy knit quarter-zip sweater, cream-striped collar.
 RIGHT: Lan: adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket.
 SPEAKER LOCK: Lan is the ONLY person who speaks. Bách is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, thỉnh thoảng gật nhẹ, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Lan's mouth only.
@@ -163,12 +163,12 @@ NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the l
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
 ATTACHED IMAGES, each with one job:
-- Image 1 is the identity sheet of Bách (left): six views of the same man.
-- Image 2 is the identity sheet of Lan (right): six views of the same woman.
-- Image 3 is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.
-FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in that person's sheet. If Image 3 shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.
+- Image 1 is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.
+- Image 2 is the identity sheet of Bách (left): six views of the same man.
+- Image 3 is the identity sheet of Lan (right): six views of the same woman.
+FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in that person's sheet. If Image 1 shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.
 
-FRAMING / STUDIO LOCK: the static eye-level two-shot of Image 3, same distance and angle from first to last frame. Change no prop, light or outfit.
+FRAMING / STUDIO LOCK: the static eye-level two-shot of Image 1, same distance and angle from first to last frame. Change no prop, light or outfit.
 LEFT: Bách: adult Vietnamese man, short neat side-parted black hair, burgundy knit quarter-zip sweater, cream-striped collar.
 RIGHT: Lan: adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket.
 SPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, thỉnh thoảng gật nhẹ, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Bách's mouth only.
@@ -202,12 +202,12 @@ NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the l
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
 ATTACHED IMAGES, each with one job:
-- Image 1 is the identity sheet of Bách (left): six views of the same man.
-- Image 2 is the identity sheet of Lan (right): six views of the same woman.
-- Image 3 is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.
-FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in that person's sheet. If Image 3 shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.
+- Image 1 is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.
+- Image 2 is the identity sheet of Bách (left): six views of the same man.
+- Image 3 is the identity sheet of Lan (right): six views of the same woman.
+FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in that person's sheet. If Image 1 shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.
 
-FRAMING / STUDIO LOCK: the static eye-level two-shot of Image 3, same distance and angle from first to last frame. Change no prop, light or outfit.
+FRAMING / STUDIO LOCK: the static eye-level two-shot of Image 1, same distance and angle from first to last frame. Change no prop, light or outfit.
 LEFT: Bách: adult Vietnamese man, short neat side-parted black hair, burgundy knit quarter-zip sweater, cream-striped collar.
 RIGHT: Lan: adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket.
 SPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, thỉnh thoảng gật nhẹ, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Bách's mouth only.
@@ -241,12 +241,12 @@ NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the l
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
 ATTACHED IMAGES, each with one job:
-- Image 1 is the identity sheet of Bách (left): six views of the same man.
-- Image 2 is the identity sheet of Lan (right): six views of the same woman.
-- Image 3 is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.
-FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in that person's sheet. If Image 3 shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.
+- Image 1 is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.
+- Image 2 is the identity sheet of Bách (left): six views of the same man.
+- Image 3 is the identity sheet of Lan (right): six views of the same woman.
+FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in that person's sheet. If Image 1 shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.
 
-FRAMING / STUDIO LOCK: the static eye-level two-shot of Image 3, same distance and angle from first to last frame. Change no prop, light or outfit.
+FRAMING / STUDIO LOCK: the static eye-level two-shot of Image 1, same distance and angle from first to last frame. Change no prop, light or outfit.
 LEFT: Bách: adult Vietnamese man, short neat side-parted black hair, burgundy knit quarter-zip sweater, cream-striped collar.
 RIGHT: Lan: adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket.
 SPEAKER LOCK: Lan is the ONLY person who speaks. Bách is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, thỉnh thoảng gật nhẹ, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Lan's mouth only.
@@ -301,12 +301,12 @@ STRICT NEGATIVES: no visible person speaking, no second voice, no repeated or sk
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
 ATTACHED IMAGES, each with one job:
-- Image 1 is the identity sheet of Bách (left): six views of the same man.
-- Image 2 is the identity sheet of Lan (right): six views of the same woman.
-- Image 3 is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.
-FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in that person's sheet. If Image 3 shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.
+- Image 1 is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.
+- Image 2 is the identity sheet of Bách (left): six views of the same man.
+- Image 3 is the identity sheet of Lan (right): six views of the same woman.
+FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in that person's sheet. If Image 1 shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.
 
-FRAMING / STUDIO LOCK: the static eye-level two-shot of Image 3, same distance and angle from first to last frame. Change no prop, light or outfit.
+FRAMING / STUDIO LOCK: the static eye-level two-shot of Image 1, same distance and angle from first to last frame. Change no prop, light or outfit.
 LEFT: Bách: adult Vietnamese man, short neat side-parted black hair, burgundy knit quarter-zip sweater, cream-striped collar.
 RIGHT: Lan: adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket.
 SPEAKER LOCK: Lan is the ONLY person who speaks. Bách is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, thỉnh thoảng gật nhẹ, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Lan's mouth only.
@@ -340,16 +340,16 @@ NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the l
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
 ATTACHED IMAGES, each with one job:
-- Image 1 is the identity sheet of Bách: six views of the same person.
-- Image 2 is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.
-FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in the sheet. If Image 2 shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.
+- Image 1 is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.
+- Image 2 is the identity sheet of Bách: six views of the same person.
+FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in the sheet. If Image 1 shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.
 
-FRAMING / STUDIO LOCK: the close-up of Image 2, head and shoulders, same distance and background from first to last frame. Change no prop, light or outfit.
+FRAMING / STUDIO LOCK: the close-up of Image 1, head and shoulders, same distance and background from first to last frame. Change no prop, light or outfit.
 ONLY PERSON IN FRAME: Bách: adult Vietnamese man, short neat side-parted black hair, burgundy knit quarter-zip sweater, cream-striped collar, cream shirt, white 'Ngư Quỳnh Foods' chest logo, seated on the left. Lan is never visible, not even in reflections.
 SPEAKER LOCK: Bách is the only speaker; accurate Vietnamese lip-sync; no second voice.
 EYE LINE: Bách's eyes are on Lan, just off-camera to the right of the lens, face turned about 15 to 20 degrees to the right; brief glances down are fine. NEVER into the lens.
 CAMERA: natural interview close-up on a locked tripod at eye level, soft background; no shake, zoom or reframing.
-OPENING: from the pose of Image 2 the eyes move to the partner within the first half second, then the line begins.
+OPENING: from the pose of Image 1 the eyes move to the partner within the first half second, then the line begins.
 
 SCRIPT LOCK: dialogue verbatim from script entry 7a. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
@@ -398,16 +398,16 @@ STRICT NEGATIVES: no visible person speaking, no second voice, no repeated or sk
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
 ATTACHED IMAGES, each with one job:
-- Image 1 is the identity sheet of Lan: six views of the same person.
-- Image 2 is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.
-FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in the sheet. If Image 2 shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.
+- Image 1 is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.
+- Image 2 is the identity sheet of Lan: six views of the same person.
+FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in the sheet. If Image 1 shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.
 
-FRAMING / STUDIO LOCK: the close-up of Image 2, head and shoulders, same distance and background from first to last frame. Change no prop, light or outfit.
+FRAMING / STUDIO LOCK: the close-up of Image 1, head and shoulders, same distance and background from first to last frame. Change no prop, light or outfit.
 ONLY PERSON IN FRAME: Lan: adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket, burgundy trim and collar bow, pearl-gold buttons, burgundy skirt, seated on the right. Bách is never visible, not even in reflections.
 SPEAKER LOCK: Lan is the only speaker; accurate Vietnamese lip-sync; no second voice.
 EYE LINE: Lan's eyes are on Bách, just off-camera to the left of the lens, face turned about 15 to 20 degrees to the left; brief glances down are fine. NEVER into the lens.
 CAMERA: natural interview close-up on a locked tripod at eye level, soft background; no shake, zoom or reframing.
-OPENING: from the pose of Image 2 the eyes move to the partner within the first half second, then the line begins.
+OPENING: from the pose of Image 1 the eyes move to the partner within the first half second, then the line begins.
 
 SCRIPT LOCK: dialogue verbatim from script entry 8. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
@@ -435,12 +435,12 @@ NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the l
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
 ATTACHED IMAGES, each with one job:
-- Image 1 is the identity sheet of Bách (left): six views of the same man.
-- Image 2 is the identity sheet of Lan (right): six views of the same woman.
-- Image 3 is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.
-FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in that person's sheet. If Image 3 shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.
+- Image 1 is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.
+- Image 2 is the identity sheet of Bách (left): six views of the same man.
+- Image 3 is the identity sheet of Lan (right): six views of the same woman.
+FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in that person's sheet. If Image 1 shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.
 
-FRAMING / STUDIO LOCK: the static eye-level two-shot of Image 3, same distance and angle from first to last frame. Change no prop, light or outfit.
+FRAMING / STUDIO LOCK: the static eye-level two-shot of Image 1, same distance and angle from first to last frame. Change no prop, light or outfit.
 LEFT: Bách: adult Vietnamese man, short neat side-parted black hair, burgundy knit quarter-zip sweater, cream-striped collar.
 RIGHT: Lan: adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket.
 SPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, thỉnh thoảng gật nhẹ, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Bách's mouth only.
@@ -495,12 +495,12 @@ STRICT NEGATIVES: no visible person speaking, no second voice, no repeated or sk
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
 ATTACHED IMAGES, each with one job:
-- Image 1 is the identity sheet of Bách (left): six views of the same man.
-- Image 2 is the identity sheet of Lan (right): six views of the same woman.
-- Image 3 is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.
-FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in that person's sheet. If Image 3 shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.
+- Image 1 is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.
+- Image 2 is the identity sheet of Bách (left): six views of the same man.
+- Image 3 is the identity sheet of Lan (right): six views of the same woman.
+FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in that person's sheet. If Image 1 shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.
 
-FRAMING / STUDIO LOCK: the static eye-level two-shot of Image 3, same distance and angle from first to last frame. Change no prop, light or outfit.
+FRAMING / STUDIO LOCK: the static eye-level two-shot of Image 1, same distance and angle from first to last frame. Change no prop, light or outfit.
 LEFT: Bách: adult Vietnamese man, short neat side-parted black hair, burgundy knit quarter-zip sweater, cream-striped collar.
 RIGHT: Lan: adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket.
 SPEAKER LOCK: Lan is the ONLY person who speaks. Bách is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, thỉnh thoảng gật nhẹ, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Lan's mouth only.
@@ -534,16 +534,16 @@ NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the l
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
 ATTACHED IMAGES, each with one job:
-- Image 1 is the identity sheet of Lan: six views of the same person.
-- Image 2 is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.
-FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in the sheet. If Image 2 shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.
+- Image 1 is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.
+- Image 2 is the identity sheet of Lan: six views of the same person.
+FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in the sheet. If Image 1 shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.
 
-FRAMING / STUDIO LOCK: the close-up of Image 2, head and shoulders, same distance and background from first to last frame. Change no prop, light or outfit.
+FRAMING / STUDIO LOCK: the close-up of Image 1, head and shoulders, same distance and background from first to last frame. Change no prop, light or outfit.
 ONLY PERSON IN FRAME: Lan: adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket, burgundy trim and collar bow, pearl-gold buttons, burgundy skirt, seated on the right. Bách is never visible, not even in reflections.
 SPEAKER LOCK: Lan is the only speaker; accurate Vietnamese lip-sync; no second voice.
 EYE LINE: Lan's eyes are on Bách, just off-camera to the left of the lens, face turned about 15 to 20 degrees to the left; brief glances down are fine. NEVER into the lens.
 CAMERA: natural interview close-up on a locked tripod at eye level, soft background; no shake, zoom or reframing.
-OPENING: from the pose of Image 2 the eyes move to the partner within the first half second, then the line begins.
+OPENING: from the pose of Image 1 the eyes move to the partner within the first half second, then the line begins.
 
 SCRIPT LOCK: dialogue verbatim from script entry 10b. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
@@ -571,12 +571,12 @@ NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the l
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
 ATTACHED IMAGES, each with one job:
-- Image 1 is the identity sheet of Bách (left): six views of the same man.
-- Image 2 is the identity sheet of Lan (right): six views of the same woman.
-- Image 3 is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.
-FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in that person's sheet. If Image 3 shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.
+- Image 1 is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.
+- Image 2 is the identity sheet of Bách (left): six views of the same man.
+- Image 3 is the identity sheet of Lan (right): six views of the same woman.
+FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in that person's sheet. If Image 1 shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.
 
-FRAMING / STUDIO LOCK: the static eye-level two-shot of Image 3, same distance and angle from first to last frame. Change no prop, light or outfit.
+FRAMING / STUDIO LOCK: the static eye-level two-shot of Image 1, same distance and angle from first to last frame. Change no prop, light or outfit.
 LEFT: Bách: adult Vietnamese man, short neat side-parted black hair, burgundy knit quarter-zip sweater, cream-striped collar.
 RIGHT: Lan: adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket.
 SPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, thỉnh thoảng gật nhẹ, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Bách's mouth only.
@@ -610,16 +610,16 @@ NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the l
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
 ATTACHED IMAGES, each with one job:
-- Image 1 is the identity sheet of Lan: six views of the same person.
-- Image 2 is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.
-FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in the sheet. If Image 2 shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.
+- Image 1 is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.
+- Image 2 is the identity sheet of Lan: six views of the same person.
+FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in the sheet. If Image 1 shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.
 
-FRAMING / STUDIO LOCK: the close-up of Image 2, head and shoulders, same distance and background from first to last frame. Change no prop, light or outfit.
+FRAMING / STUDIO LOCK: the close-up of Image 1, head and shoulders, same distance and background from first to last frame. Change no prop, light or outfit.
 ONLY PERSON IN FRAME: Lan: adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket, burgundy trim and collar bow, pearl-gold buttons, burgundy skirt, seated on the right. Bách is never visible, not even in reflections.
 SPEAKER LOCK: Lan is the only speaker; accurate Vietnamese lip-sync; no second voice.
 EYE LINE: Lan's eyes are on Bách, just off-camera to the left of the lens, face turned about 15 to 20 degrees to the left; brief glances down are fine. NEVER into the lens.
 CAMERA: natural interview close-up on a locked tripod at eye level, soft background; no shake, zoom or reframing.
-OPENING: from the pose of Image 2 the eyes move to the partner within the first half second, then the line begins.
+OPENING: from the pose of Image 1 the eyes move to the partner within the first half second, then the line begins.
 
 SCRIPT LOCK: dialogue verbatim from script entry 12. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
@@ -668,16 +668,16 @@ STRICT NEGATIVES: no visible person speaking, no second voice, no repeated or sk
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
 ATTACHED IMAGES, each with one job:
-- Image 1 is the identity sheet of Lan: six views of the same person.
-- Image 2 is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.
-FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in the sheet. If Image 2 shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.
+- Image 1 is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.
+- Image 2 is the identity sheet of Lan: six views of the same person.
+FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in the sheet. If Image 1 shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.
 
-FRAMING / STUDIO LOCK: the close-up of Image 2, head and shoulders, same distance and background from first to last frame. Change no prop, light or outfit.
+FRAMING / STUDIO LOCK: the close-up of Image 1, head and shoulders, same distance and background from first to last frame. Change no prop, light or outfit.
 ONLY PERSON IN FRAME: Lan: adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket, burgundy trim and collar bow, pearl-gold buttons, burgundy skirt, seated on the right. Bách is never visible, not even in reflections.
 SPEAKER LOCK: Lan is the only speaker; accurate Vietnamese lip-sync; no second voice.
 EYE LINE: Lan's eyes are on Bách, just off-camera to the left of the lens, face turned about 15 to 20 degrees to the left; brief glances down are fine. NEVER into the lens.
 CAMERA: natural interview close-up on a locked tripod at eye level, soft background; no shake, zoom or reframing.
-OPENING: from the pose of Image 2 the eyes move to the partner within the first half second, then the line begins.
+OPENING: from the pose of Image 1 the eyes move to the partner within the first half second, then the line begins.
 
 SCRIPT LOCK: dialogue verbatim from script entry 14. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
@@ -726,12 +726,12 @@ STRICT NEGATIVES: no visible person speaking, no second voice, no repeated or sk
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
 ATTACHED IMAGES, each with one job:
-- Image 1 is the identity sheet of Bách (left): six views of the same man.
-- Image 2 is the identity sheet of Lan (right): six views of the same woman.
-- Image 3 is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.
-FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in that person's sheet. If Image 3 shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.
+- Image 1 is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.
+- Image 2 is the identity sheet of Bách (left): six views of the same man.
+- Image 3 is the identity sheet of Lan (right): six views of the same woman.
+FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in that person's sheet. If Image 1 shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.
 
-FRAMING / STUDIO LOCK: the static eye-level two-shot of Image 3, same distance and angle from first to last frame. Change no prop, light or outfit.
+FRAMING / STUDIO LOCK: the static eye-level two-shot of Image 1, same distance and angle from first to last frame. Change no prop, light or outfit.
 LEFT: Bách: adult Vietnamese man, short neat side-parted black hair, burgundy knit quarter-zip sweater, cream-striped collar.
 RIGHT: Lan: adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket.
 SPEAKER LOCK: Lan is the ONLY person who speaks. Bách is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, thỉnh thoảng gật nhẹ, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Lan's mouth only.
@@ -765,16 +765,16 @@ NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the l
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
 ATTACHED IMAGES, each with one job:
-- Image 1 is the identity sheet of Bách: six views of the same person.
-- Image 2 is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.
-FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in the sheet. If Image 2 shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.
+- Image 1 is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.
+- Image 2 is the identity sheet of Bách: six views of the same person.
+FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in the sheet. If Image 1 shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.
 
-FRAMING / STUDIO LOCK: the close-up of Image 2, head and shoulders, same distance and background from first to last frame. Change no prop, light or outfit.
+FRAMING / STUDIO LOCK: the close-up of Image 1, head and shoulders, same distance and background from first to last frame. Change no prop, light or outfit.
 ONLY PERSON IN FRAME: Bách: adult Vietnamese man, short neat side-parted black hair, burgundy knit quarter-zip sweater, cream-striped collar, cream shirt, white 'Ngư Quỳnh Foods' chest logo, seated on the left. Lan is never visible, not even in reflections.
 SPEAKER LOCK: Bách is the only speaker; accurate Vietnamese lip-sync; no second voice.
 EYE LINE: Bách's eyes are on Lan, just off-camera to the right of the lens, face turned about 15 to 20 degrees to the right; brief glances down are fine. NEVER into the lens.
 CAMERA: natural interview close-up on a locked tripod at eye level, soft background; no shake, zoom or reframing.
-OPENING: from the pose of Image 2 the eyes move to the partner within the first half second, then the line begins.
+OPENING: from the pose of Image 1 the eyes move to the partner within the first half second, then the line begins.
 
 SCRIPT LOCK: dialogue verbatim from script entry 17a. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
@@ -823,12 +823,12 @@ STRICT NEGATIVES: no visible person speaking, no second voice, no repeated or sk
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
 ATTACHED IMAGES, each with one job:
-- Image 1 is the identity sheet of Bách (left): six views of the same man.
-- Image 2 is the identity sheet of Lan (right): six views of the same woman.
-- Image 3 is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.
-FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in that person's sheet. If Image 3 shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.
+- Image 1 is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.
+- Image 2 is the identity sheet of Bách (left): six views of the same man.
+- Image 3 is the identity sheet of Lan (right): six views of the same woman.
+FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in that person's sheet. If Image 1 shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.
 
-FRAMING / STUDIO LOCK: the static eye-level two-shot of Image 3, same distance and angle from first to last frame. Change no prop, light or outfit.
+FRAMING / STUDIO LOCK: the static eye-level two-shot of Image 1, same distance and angle from first to last frame. Change no prop, light or outfit.
 LEFT: Bách: adult Vietnamese man, short neat side-parted black hair, burgundy knit quarter-zip sweater, cream-striped collar.
 RIGHT: Lan: adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket.
 SPEAKER LOCK: Lan is the ONLY person who speaks. Bách is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, thỉnh thoảng gật nhẹ, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Lan's mouth only.
@@ -862,16 +862,16 @@ NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the l
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
 ATTACHED IMAGES, each with one job:
-- Image 1 is the identity sheet of Lan: six views of the same person.
-- Image 2 is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.
-FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in the sheet. If Image 2 shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.
+- Image 1 is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.
+- Image 2 is the identity sheet of Lan: six views of the same person.
+FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in the sheet. If Image 1 shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.
 
-FRAMING / STUDIO LOCK: the close-up of Image 2, head and shoulders, same distance and background from first to last frame. Change no prop, light or outfit.
+FRAMING / STUDIO LOCK: the close-up of Image 1, head and shoulders, same distance and background from first to last frame. Change no prop, light or outfit.
 ONLY PERSON IN FRAME: Lan: adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket, burgundy trim and collar bow, pearl-gold buttons, burgundy skirt, seated on the right. Bách is never visible, not even in reflections.
 SPEAKER LOCK: Lan is the only speaker; accurate Vietnamese lip-sync; no second voice.
 EYE LINE: Lan's eyes are on Bách, just off-camera to the left of the lens, face turned about 15 to 20 degrees to the left; brief glances down are fine. NEVER into the lens.
 CAMERA: natural interview close-up on a locked tripod at eye level, soft background; no shake, zoom or reframing.
-OPENING: from the pose of Image 2 the eyes move to the partner within the first half second, then the line begins.
+OPENING: from the pose of Image 1 the eyes move to the partner within the first half second, then the line begins.
 
 SCRIPT LOCK: dialogue verbatim from script entry 18b. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
@@ -920,16 +920,16 @@ STRICT NEGATIVES: no visible person speaking, no second voice, no repeated or sk
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
 ATTACHED IMAGES, each with one job:
-- Image 1 is the identity sheet of Lan: six views of the same person.
-- Image 2 is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.
-FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in the sheet. If Image 2 shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.
+- Image 1 is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.
+- Image 2 is the identity sheet of Lan: six views of the same person.
+FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in the sheet. If Image 1 shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.
 
-FRAMING / STUDIO LOCK: the close-up of Image 2, head and shoulders, same distance and background from first to last frame. Change no prop, light or outfit.
+FRAMING / STUDIO LOCK: the close-up of Image 1, head and shoulders, same distance and background from first to last frame. Change no prop, light or outfit.
 ONLY PERSON IN FRAME: Lan: adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket, burgundy trim and collar bow, pearl-gold buttons, burgundy skirt, seated on the right. Bách is never visible, not even in reflections.
 SPEAKER LOCK: Lan is the only speaker; accurate Vietnamese lip-sync; no second voice.
 EYE LINE: Lan's eyes are on Bách, just off-camera to the left of the lens, face turned about 15 to 20 degrees to the left; brief glances down are fine. NEVER into the lens.
 CAMERA: natural interview close-up on a locked tripod at eye level, soft background; no shake, zoom or reframing.
-OPENING: from the pose of Image 2 the eyes move to the partner within the first half second, then the line begins.
+OPENING: from the pose of Image 1 the eyes move to the partner within the first half second, then the line begins.
 
 SCRIPT LOCK: dialogue verbatim from script entry 20. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
@@ -978,12 +978,12 @@ STRICT NEGATIVES: no visible person speaking, no second voice, no repeated or sk
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
 ATTACHED IMAGES, each with one job:
-- Image 1 is the identity sheet of Bách (left): six views of the same man.
-- Image 2 is the identity sheet of Lan (right): six views of the same woman.
-- Image 3 is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.
-FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in that person's sheet. If Image 3 shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.
+- Image 1 is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.
+- Image 2 is the identity sheet of Bách (left): six views of the same man.
+- Image 3 is the identity sheet of Lan (right): six views of the same woman.
+FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in that person's sheet. If Image 1 shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.
 
-FRAMING / STUDIO LOCK: the static eye-level two-shot of Image 3, same distance and angle from first to last frame. Change no prop, light or outfit.
+FRAMING / STUDIO LOCK: the static eye-level two-shot of Image 1, same distance and angle from first to last frame. Change no prop, light or outfit.
 LEFT: Bách: adult Vietnamese man, short neat side-parted black hair, burgundy knit quarter-zip sweater, cream-striped collar.
 RIGHT: Lan: adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket.
 SPEAKER LOCK: Lan is the ONLY person who speaks. Bách is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, thỉnh thoảng gật nhẹ, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Lan's mouth only.
@@ -1059,12 +1059,12 @@ STRICT NEGATIVES: no visible person speaking, no second voice, no repeated or sk
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
 ATTACHED IMAGES, each with one job:
-- Image 1 is the identity sheet of Bách (left): six views of the same man.
-- Image 2 is the identity sheet of Lan (right): six views of the same woman.
-- Image 3 is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.
-FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in that person's sheet. If Image 3 shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.
+- Image 1 is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.
+- Image 2 is the identity sheet of Bách (left): six views of the same man.
+- Image 3 is the identity sheet of Lan (right): six views of the same woman.
+FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in that person's sheet. If Image 1 shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.
 
-FRAMING / STUDIO LOCK: the static eye-level two-shot of Image 3, same distance and angle from first to last frame. Change no prop, light or outfit.
+FRAMING / STUDIO LOCK: the static eye-level two-shot of Image 1, same distance and angle from first to last frame. Change no prop, light or outfit.
 LEFT: Bách: adult Vietnamese man, short neat side-parted black hair, burgundy knit quarter-zip sweater, cream-striped collar.
 RIGHT: Lan: adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket.
 SPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, thỉnh thoảng gật nhẹ, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Bách's mouth only.
@@ -1098,16 +1098,16 @@ NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the l
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
 ATTACHED IMAGES, each with one job:
-- Image 1 is the identity sheet of Lan: six views of the same person.
-- Image 2 is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.
-FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in the sheet. If Image 2 shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.
+- Image 1 is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.
+- Image 2 is the identity sheet of Lan: six views of the same person.
+FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in the sheet. If Image 1 shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.
 
-FRAMING / STUDIO LOCK: the close-up of Image 2, head and shoulders, same distance and background from first to last frame. Change no prop, light or outfit.
+FRAMING / STUDIO LOCK: the close-up of Image 1, head and shoulders, same distance and background from first to last frame. Change no prop, light or outfit.
 ONLY PERSON IN FRAME: Lan: adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket, burgundy trim and collar bow, pearl-gold buttons, burgundy skirt, seated on the right. Bách is never visible, not even in reflections.
 SPEAKER LOCK: Lan is the only speaker; accurate Vietnamese lip-sync; no second voice.
 EYE LINE: Lan's eyes are on Bách, just off-camera to the left of the lens, face turned about 15 to 20 degrees to the left; brief glances down are fine. NEVER into the lens.
 CAMERA: natural interview close-up on a locked tripod at eye level, soft background; no shake, zoom or reframing.
-OPENING: from the pose of Image 2 the eyes move to the partner within the first half second, then the line begins.
+OPENING: from the pose of Image 1 the eyes move to the partner within the first half second, then the line begins.
 
 SCRIPT LOCK: dialogue verbatim from script entry 26. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
@@ -1135,12 +1135,12 @@ NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the l
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
 ATTACHED IMAGES, each with one job:
-- Image 1 is the identity sheet of Bách (left): six views of the same man.
-- Image 2 is the identity sheet of Lan (right): six views of the same woman.
-- Image 3 is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.
-FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in that person's sheet. If Image 3 shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.
+- Image 1 is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.
+- Image 2 is the identity sheet of Bách (left): six views of the same man.
+- Image 3 is the identity sheet of Lan (right): six views of the same woman.
+FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in that person's sheet. If Image 1 shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.
 
-FRAMING / STUDIO LOCK: the static eye-level two-shot of Image 3, same distance and angle from first to last frame. Change no prop, light or outfit.
+FRAMING / STUDIO LOCK: the static eye-level two-shot of Image 1, same distance and angle from first to last frame. Change no prop, light or outfit.
 LEFT: Bách: adult Vietnamese man, short neat side-parted black hair, burgundy knit quarter-zip sweater, cream-striped collar.
 RIGHT: Lan: adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket.
 SPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, thỉnh thoảng gật nhẹ, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Bách's mouth only.
@@ -1174,16 +1174,16 @@ NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the l
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
 ATTACHED IMAGES, each with one job:
-- Image 1 is the identity sheet of Lan: six views of the same person.
-- Image 2 is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.
-FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in the sheet. If Image 2 shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.
+- Image 1 is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.
+- Image 2 is the identity sheet of Lan: six views of the same person.
+FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in the sheet. If Image 1 shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.
 
-FRAMING / STUDIO LOCK: the close-up of Image 2, head and shoulders, same distance and background from first to last frame. Change no prop, light or outfit.
+FRAMING / STUDIO LOCK: the close-up of Image 1, head and shoulders, same distance and background from first to last frame. Change no prop, light or outfit.
 ONLY PERSON IN FRAME: Lan: adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket, burgundy trim and collar bow, pearl-gold buttons, burgundy skirt, seated on the right. Bách is never visible, not even in reflections.
 SPEAKER LOCK: Lan is the only speaker; accurate Vietnamese lip-sync; no second voice.
 EYE LINE: Lan's eyes are on Bách, just off-camera to the left of the lens, face turned about 15 to 20 degrees to the left; brief glances down are fine. NEVER into the lens.
 CAMERA: natural interview close-up on a locked tripod at eye level, soft background; no shake, zoom or reframing.
-OPENING: from the pose of Image 2 the eyes move to the partner within the first half second, then the line begins.
+OPENING: from the pose of Image 1 the eyes move to the partner within the first half second, then the line begins.
 
 SCRIPT LOCK: dialogue verbatim from script entry 28. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
@@ -1232,16 +1232,16 @@ STRICT NEGATIVES: no visible person speaking, no second voice, no repeated or sk
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
 ATTACHED IMAGES, each with one job:
-- Image 1 is the identity sheet of Lan: six views of the same person.
-- Image 2 is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.
-FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in the sheet. If Image 2 shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.
+- Image 1 is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.
+- Image 2 is the identity sheet of Lan: six views of the same person.
+FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in the sheet. If Image 1 shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.
 
-FRAMING / STUDIO LOCK: the close-up of Image 2, head and shoulders, same distance and background from first to last frame. Change no prop, light or outfit.
+FRAMING / STUDIO LOCK: the close-up of Image 1, head and shoulders, same distance and background from first to last frame. Change no prop, light or outfit.
 ONLY PERSON IN FRAME: Lan: adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket, burgundy trim and collar bow, pearl-gold buttons, burgundy skirt, seated on the right. Bách is never visible, not even in reflections.
 SPEAKER LOCK: Lan is the only speaker; accurate Vietnamese lip-sync; no second voice.
 EYE LINE: Lan's eyes are on Bách, just off-camera to the left of the lens, face turned about 15 to 20 degrees to the left; brief glances down are fine. NEVER into the lens.
 CAMERA: natural interview close-up on a locked tripod at eye level, soft background; no shake, zoom or reframing.
-OPENING: from the pose of Image 2 the eyes move to the partner within the first half second, then the line begins.
+OPENING: from the pose of Image 1 the eyes move to the partner within the first half second, then the line begins.
 
 SCRIPT LOCK: dialogue verbatim from script entry 30. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
@@ -1269,12 +1269,12 @@ NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the l
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
 ATTACHED IMAGES, each with one job:
-- Image 1 is the identity sheet of Bách (left): six views of the same man.
-- Image 2 is the identity sheet of Lan (right): six views of the same woman.
-- Image 3 is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.
-FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in that person's sheet. If Image 3 shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.
+- Image 1 is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.
+- Image 2 is the identity sheet of Bách (left): six views of the same man.
+- Image 3 is the identity sheet of Lan (right): six views of the same woman.
+FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in that person's sheet. If Image 1 shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.
 
-FRAMING / STUDIO LOCK: the static eye-level two-shot of Image 3, same distance and angle from first to last frame. Change no prop, light or outfit.
+FRAMING / STUDIO LOCK: the static eye-level two-shot of Image 1, same distance and angle from first to last frame. Change no prop, light or outfit.
 LEFT: Bách: adult Vietnamese man, short neat side-parted black hair, burgundy knit quarter-zip sweater, cream-striped collar.
 RIGHT: Lan: adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket.
 SPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, thỉnh thoảng gật nhẹ, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Bách's mouth only.
@@ -1308,16 +1308,16 @@ NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the l
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
 ATTACHED IMAGES, each with one job:
-- Image 1 is the identity sheet of Bách: six views of the same person.
-- Image 2 is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.
-FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in the sheet. If Image 2 shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.
+- Image 1 is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.
+- Image 2 is the identity sheet of Bách: six views of the same person.
+FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in the sheet. If Image 1 shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.
 
-FRAMING / STUDIO LOCK: the close-up of Image 2, head and shoulders, same distance and background from first to last frame. Change no prop, light or outfit.
+FRAMING / STUDIO LOCK: the close-up of Image 1, head and shoulders, same distance and background from first to last frame. Change no prop, light or outfit.
 ONLY PERSON IN FRAME: Bách: adult Vietnamese man, short neat side-parted black hair, burgundy knit quarter-zip sweater, cream-striped collar, cream shirt, white 'Ngư Quỳnh Foods' chest logo, seated on the left. Lan is never visible, not even in reflections.
 SPEAKER LOCK: Bách is the only speaker; accurate Vietnamese lip-sync; no second voice.
 EYE LINE: Bách's eyes are on Lan, just off-camera to the right of the lens, face turned about 15 to 20 degrees to the right; brief glances down are fine. NEVER into the lens.
 CAMERA: natural interview close-up on a locked tripod at eye level, soft background; no shake, zoom or reframing.
-OPENING: from the pose of Image 2 the eyes move to the partner within the first half second, then the line begins.
+OPENING: from the pose of Image 1 the eyes move to the partner within the first half second, then the line begins.
 
 SCRIPT LOCK: dialogue verbatim from script entry 31b. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
@@ -1345,12 +1345,12 @@ NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the l
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
 ATTACHED IMAGES, each with one job:
-- Image 1 is the identity sheet of Bách (left): six views of the same man.
-- Image 2 is the identity sheet of Lan (right): six views of the same woman.
-- Image 3 is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.
-FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in that person's sheet. If Image 3 shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.
+- Image 1 is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.
+- Image 2 is the identity sheet of Bách (left): six views of the same man.
+- Image 3 is the identity sheet of Lan (right): six views of the same woman.
+FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in that person's sheet. If Image 1 shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.
 
-FRAMING / STUDIO LOCK: the static eye-level two-shot of Image 3, same distance and angle from first to last frame. Change no prop, light or outfit.
+FRAMING / STUDIO LOCK: the static eye-level two-shot of Image 1, same distance and angle from first to last frame. Change no prop, light or outfit.
 LEFT: Bách: adult Vietnamese man, short neat side-parted black hair, burgundy knit quarter-zip sweater, cream-striped collar.
 RIGHT: Lan: adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket.
 SPEAKER LOCK: Lan is the ONLY person who speaks. Bách is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, thỉnh thoảng gật nhẹ, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Lan's mouth only.
@@ -1384,16 +1384,16 @@ NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the l
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
 ATTACHED IMAGES, each with one job:
-- Image 1 is the identity sheet of Bách: six views of the same person.
-- Image 2 is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.
-FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in the sheet. If Image 2 shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.
+- Image 1 is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.
+- Image 2 is the identity sheet of Bách: six views of the same person.
+FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in the sheet. If Image 1 shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.
 
-FRAMING / STUDIO LOCK: the close-up of Image 2, head and shoulders, same distance and background from first to last frame. Change no prop, light or outfit.
+FRAMING / STUDIO LOCK: the close-up of Image 1, head and shoulders, same distance and background from first to last frame. Change no prop, light or outfit.
 ONLY PERSON IN FRAME: Bách: adult Vietnamese man, short neat side-parted black hair, burgundy knit quarter-zip sweater, cream-striped collar, cream shirt, white 'Ngư Quỳnh Foods' chest logo, seated on the left. Lan is never visible, not even in reflections.
 SPEAKER LOCK: Bách is the only speaker; accurate Vietnamese lip-sync; no second voice.
 EYE LINE: Bách's eyes are on Lan, just off-camera to the right of the lens, face turned about 15 to 20 degrees to the right; brief glances down are fine. NEVER into the lens.
 CAMERA: natural interview close-up on a locked tripod at eye level, soft background; no shake, zoom or reframing.
-OPENING: from the pose of Image 2 the eyes move to the partner within the first half second, then the line begins.
+OPENING: from the pose of Image 1 the eyes move to the partner within the first half second, then the line begins.
 
 SCRIPT LOCK: dialogue verbatim from script entry 33. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
@@ -1442,16 +1442,16 @@ STRICT NEGATIVES: no visible person speaking, no second voice, no repeated or sk
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
 ATTACHED IMAGES, each with one job:
-- Image 1 is the identity sheet of Lan: six views of the same person.
-- Image 2 is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.
-FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in the sheet. If Image 2 shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.
+- Image 1 is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.
+- Image 2 is the identity sheet of Lan: six views of the same person.
+FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in the sheet. If Image 1 shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.
 
-FRAMING / STUDIO LOCK: the close-up of Image 2, head and shoulders, same distance and background from first to last frame. Change no prop, light or outfit.
+FRAMING / STUDIO LOCK: the close-up of Image 1, head and shoulders, same distance and background from first to last frame. Change no prop, light or outfit.
 ONLY PERSON IN FRAME: Lan: adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket, burgundy trim and collar bow, pearl-gold buttons, burgundy skirt, seated on the right. Bách is never visible, not even in reflections.
 SPEAKER LOCK: Lan is the only speaker; accurate Vietnamese lip-sync; no second voice.
 EYE LINE: Lan's eyes are on Bách, just off-camera to the left of the lens, face turned about 15 to 20 degrees to the left; brief glances down are fine. NEVER into the lens.
 CAMERA: natural interview close-up on a locked tripod at eye level, soft background; no shake, zoom or reframing.
-OPENING: from the pose of Image 2 the eyes move to the partner within the first half second, then the line begins.
+OPENING: from the pose of Image 1 the eyes move to the partner within the first half second, then the line begins.
 
 SCRIPT LOCK: dialogue verbatim from script entry 34b. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
@@ -1479,12 +1479,12 @@ NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the l
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
 ATTACHED IMAGES, each with one job:
-- Image 1 is the identity sheet of Bách (left): six views of the same man.
-- Image 2 is the identity sheet of Lan (right): six views of the same woman.
-- Image 3 is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.
-FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in that person's sheet. If Image 3 shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.
+- Image 1 is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.
+- Image 2 is the identity sheet of Bách (left): six views of the same man.
+- Image 3 is the identity sheet of Lan (right): six views of the same woman.
+FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in that person's sheet. If Image 1 shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.
 
-FRAMING / STUDIO LOCK: the static eye-level two-shot of Image 3, same distance and angle from first to last frame. Change no prop, light or outfit.
+FRAMING / STUDIO LOCK: the static eye-level two-shot of Image 1, same distance and angle from first to last frame. Change no prop, light or outfit.
 LEFT: Bách: adult Vietnamese man, short neat side-parted black hair, burgundy knit quarter-zip sweater, cream-striped collar.
 RIGHT: Lan: adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket.
 SPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, thỉnh thoảng gật nhẹ, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Bách's mouth only.
@@ -1518,16 +1518,16 @@ NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the l
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
 ATTACHED IMAGES, each with one job:
-- Image 1 is the identity sheet of Lan: six views of the same person.
-- Image 2 is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.
-FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in the sheet. If Image 2 shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.
+- Image 1 is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.
+- Image 2 is the identity sheet of Lan: six views of the same person.
+FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in the sheet. If Image 1 shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.
 
-FRAMING / STUDIO LOCK: the close-up of Image 2, head and shoulders, same distance and background from first to last frame. Change no prop, light or outfit.
+FRAMING / STUDIO LOCK: the close-up of Image 1, head and shoulders, same distance and background from first to last frame. Change no prop, light or outfit.
 ONLY PERSON IN FRAME: Lan: adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket, burgundy trim and collar bow, pearl-gold buttons, burgundy skirt, seated on the right. Bách is never visible, not even in reflections.
 SPEAKER LOCK: Lan is the only speaker; accurate Vietnamese lip-sync; no second voice.
 EYE LINE: Lan's eyes are on Bách, just off-camera to the left of the lens, face turned about 15 to 20 degrees to the left; brief glances down are fine. NEVER into the lens.
 CAMERA: natural interview close-up on a locked tripod at eye level, soft background; no shake, zoom or reframing.
-OPENING: from the pose of Image 2 the eyes move to the partner within the first half second, then the line begins.
+OPENING: from the pose of Image 1 the eyes move to the partner within the first half second, then the line begins.
 
 SCRIPT LOCK: dialogue verbatim from script entry 36. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
@@ -1555,12 +1555,12 @@ NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the l
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
 ATTACHED IMAGES, each with one job:
-- Image 1 is the identity sheet of Bách (left): six views of the same man.
-- Image 2 is the identity sheet of Lan (right): six views of the same woman.
-- Image 3 is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.
-FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in that person's sheet. If Image 3 shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.
+- Image 1 is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.
+- Image 2 is the identity sheet of Bách (left): six views of the same man.
+- Image 3 is the identity sheet of Lan (right): six views of the same woman.
+FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in that person's sheet. If Image 1 shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.
 
-FRAMING / STUDIO LOCK: the static eye-level two-shot of Image 3, same distance and angle from first to last frame. Change no prop, light or outfit.
+FRAMING / STUDIO LOCK: the static eye-level two-shot of Image 1, same distance and angle from first to last frame. Change no prop, light or outfit.
 LEFT: Bách: adult Vietnamese man, short neat side-parted black hair, burgundy knit quarter-zip sweater, cream-striped collar.
 RIGHT: Lan: adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket.
 SPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, thỉnh thoảng gật nhẹ, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Bách's mouth only.
@@ -1615,12 +1615,12 @@ STRICT NEGATIVES: no visible person speaking, no second voice, no repeated or sk
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
 ATTACHED IMAGES, each with one job:
-- Image 1 is the identity sheet of Bách (left): six views of the same man.
-- Image 2 is the identity sheet of Lan (right): six views of the same woman.
-- Image 3 is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.
-FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in that person's sheet. If Image 3 shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.
+- Image 1 is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.
+- Image 2 is the identity sheet of Bách (left): six views of the same man.
+- Image 3 is the identity sheet of Lan (right): six views of the same woman.
+FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in that person's sheet. If Image 1 shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.
 
-FRAMING / STUDIO LOCK: the static eye-level two-shot of Image 3, same distance and angle from first to last frame. Change no prop, light or outfit.
+FRAMING / STUDIO LOCK: the static eye-level two-shot of Image 1, same distance and angle from first to last frame. Change no prop, light or outfit.
 LEFT: Bách: adult Vietnamese man, short neat side-parted black hair, burgundy knit quarter-zip sweater, cream-striped collar.
 RIGHT: Lan: adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket.
 SPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, thỉnh thoảng gật nhẹ, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Bách's mouth only.
@@ -1654,16 +1654,16 @@ NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the l
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
 ATTACHED IMAGES, each with one job:
-- Image 1 is the identity sheet of Bách: six views of the same person.
-- Image 2 is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.
-FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in the sheet. If Image 2 shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.
+- Image 1 is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.
+- Image 2 is the identity sheet of Bách: six views of the same person.
+FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in the sheet. If Image 1 shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.
 
-FRAMING / STUDIO LOCK: the close-up of Image 2, head and shoulders, same distance and background from first to last frame. Change no prop, light or outfit.
+FRAMING / STUDIO LOCK: the close-up of Image 1, head and shoulders, same distance and background from first to last frame. Change no prop, light or outfit.
 ONLY PERSON IN FRAME: Bách: adult Vietnamese man, short neat side-parted black hair, burgundy knit quarter-zip sweater, cream-striped collar, cream shirt, white 'Ngư Quỳnh Foods' chest logo, seated on the left. Lan is never visible, not even in reflections.
 SPEAKER LOCK: Bách is the only speaker; accurate Vietnamese lip-sync; no second voice.
 EYE LINE: Bách's eyes are on Lan, just off-camera to the right of the lens, face turned about 15 to 20 degrees to the right; brief glances down are fine. NEVER into the lens.
 CAMERA: natural interview close-up on a locked tripod at eye level, soft background; no shake, zoom or reframing.
-OPENING: from the pose of Image 2 the eyes move to the partner within the first half second, then the line begins.
+OPENING: from the pose of Image 1 the eyes move to the partner within the first half second, then the line begins.
 
 SCRIPT LOCK: dialogue verbatim from script entry 39b. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
@@ -1712,16 +1712,16 @@ STRICT NEGATIVES: no visible person speaking, no second voice, no repeated or sk
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
 ATTACHED IMAGES, each with one job:
-- Image 1 is the identity sheet of Lan: six views of the same person.
-- Image 2 is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.
-FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in the sheet. If Image 2 shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.
+- Image 1 is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.
+- Image 2 is the identity sheet of Lan: six views of the same person.
+FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in the sheet. If Image 1 shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.
 
-FRAMING / STUDIO LOCK: the close-up of Image 2, head and shoulders, same distance and background from first to last frame. Change no prop, light or outfit.
+FRAMING / STUDIO LOCK: the close-up of Image 1, head and shoulders, same distance and background from first to last frame. Change no prop, light or outfit.
 ONLY PERSON IN FRAME: Lan: adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket, burgundy trim and collar bow, pearl-gold buttons, burgundy skirt, seated on the right. Bách is never visible, not even in reflections.
 SPEAKER LOCK: Lan is the only speaker; accurate Vietnamese lip-sync; no second voice.
 EYE LINE: Lan's eyes are on Bách, just off-camera to the left of the lens, face turned about 15 to 20 degrees to the left; brief glances down are fine. NEVER into the lens.
 CAMERA: natural interview close-up on a locked tripod at eye level, soft background; no shake, zoom or reframing.
-OPENING: from the pose of Image 2 the eyes move to the partner within the first half second, then the line begins.
+OPENING: from the pose of Image 1 the eyes move to the partner within the first half second, then the line begins.
 
 SCRIPT LOCK: dialogue verbatim from script entry 40b. Speak exactly once, in full, no paraphrase, no omitted, added, repeated or reordered word.
 VERBATIM LINE:
@@ -1749,12 +1749,12 @@ NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the l
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
 ATTACHED IMAGES, each with one job:
-- Image 1 is the identity sheet of Bách (left): six views of the same man.
-- Image 2 is the identity sheet of Lan (right): six views of the same woman.
-- Image 3 is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.
-FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in that person's sheet. If Image 3 shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.
+- Image 1 is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.
+- Image 2 is the identity sheet of Bách (left): six views of the same man.
+- Image 3 is the identity sheet of Lan (right): six views of the same woman.
+FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in that person's sheet. If Image 1 shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.
 
-FRAMING / STUDIO LOCK: the static eye-level two-shot of Image 3, same distance and angle from first to last frame. Change no prop, light or outfit.
+FRAMING / STUDIO LOCK: the static eye-level two-shot of Image 1, same distance and angle from first to last frame. Change no prop, light or outfit.
 LEFT: Bách: adult Vietnamese man, short neat side-parted black hair, burgundy knit quarter-zip sweater, cream-striped collar.
 RIGHT: Lan: adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket.
 SPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, thỉnh thoảng gật nhẹ, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Bách's mouth only.
@@ -1788,12 +1788,12 @@ NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the l
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
 ATTACHED IMAGES, each with one job:
-- Image 1 is the identity sheet of Bách (left): six views of the same man.
-- Image 2 is the identity sheet of Lan (right): six views of the same woman.
-- Image 3 is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.
-FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in that person's sheet. If Image 3 shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.
+- Image 1 is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.
+- Image 2 is the identity sheet of Bách (left): six views of the same man.
+- Image 3 is the identity sheet of Lan (right): six views of the same woman.
+FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in that person's sheet. If Image 1 shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.
 
-FRAMING / STUDIO LOCK: the static eye-level two-shot of Image 3, same distance and angle from first to last frame. Change no prop, light or outfit.
+FRAMING / STUDIO LOCK: the static eye-level two-shot of Image 1, same distance and angle from first to last frame. Change no prop, light or outfit.
 LEFT: Bách: adult Vietnamese man, short neat side-parted black hair, burgundy knit quarter-zip sweater, cream-striped collar.
 RIGHT: Lan: adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket.
 SPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, thỉnh thoảng gật nhẹ, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Bách's mouth only.
@@ -1827,12 +1827,12 @@ NEGATIVE: wrong speaker, speaker swap, wrong gender voice, lip movement on the l
 ```
 OUTPUT CONTRACT: ONE continuous take, landscape 16:9, 1920×1080, 24 fps, full-bleed, no cut, no title, no subtitle.
 ATTACHED IMAGES, each with one job:
-- Image 1 is the identity sheet of Bách (left): six views of the same man.
-- Image 2 is the identity sheet of Lan (right): six views of the same woman.
-- Image 3 is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.
-FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in that person's sheet. If Image 3 shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.
+- Image 1 is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.
+- Image 2 is the identity sheet of Bách (left): six views of the same man.
+- Image 3 is the identity sheet of Lan (right): six views of the same woman.
+FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in that person's sheet. If Image 1 shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.
 
-FRAMING / STUDIO LOCK: the static eye-level two-shot of Image 3, same distance and angle from first to last frame. Change no prop, light or outfit.
+FRAMING / STUDIO LOCK: the static eye-level two-shot of Image 1, same distance and angle from first to last frame. Change no prop, light or outfit.
 LEFT: Bách: adult Vietnamese man, short neat side-parted black hair, burgundy knit quarter-zip sweater, cream-striped collar.
 RIGHT: Lan: adult Vietnamese woman, half-up long dark hair, pearl drop earrings, cream tweed jacket.
 SPEAKER LOCK: Bách is the ONLY person who speaks. Lan is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; nghe chăm chú, thỉnh thoảng gật nhẹ, khóe môi hơi cười, miệng KHÉP. Accurate Vietnamese lip-sync on Bách's mouth only.
