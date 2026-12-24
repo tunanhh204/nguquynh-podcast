@@ -51,7 +51,9 @@ PURPOSE = {
 MOVE = {'tĩnh': 'locked-off static frame', 'dolly vào chậm': 'gentle push-in', 'pan chậm': 'slow smooth pan', 'tilt xuống': 'slow tilt down', 'máy cầm tay': 'very gentle, stable handheld feel'}
 
 def imgs():
-    return dict(wide=BE.img(CFG['refs']['wide'], 'toan_canh.png'), closeA=BE.img(CFG['refs']['A'], 'bach_can_canh.png'), closeB=BE.img(CFG['refs']['B'], 'lan_can_canh.png'),
+    # Khung chuẩn "nhìn nhau" (extension v2.20): nhúng khi ảnh đã có trong series/refs
+    face = {k: BE.img(CFG['refs'][k], os.path.basename(CFG['refs'][k])) for k in ('wideF', 'closeAF', 'closeBF') if os.path.exists(os.path.join(BE.ROOT, CFG['refs'].get(k, '-')))}
+    return dict(face, wide=BE.img(CFG['refs']['wide'], 'toan_canh.png'), closeA=BE.img(CFG['refs']['A'], 'bach_can_canh.png'), closeB=BE.img(CFG['refs']['B'], 'lan_can_canh.png'),
                 sheetA=BE.img(CFG['refs']['sheetA'], 'bach_nhieu_goc.png'), sheetB=BE.img(CFG['refs']['sheetB'], 'lan_nhieu_goc.png'))
 
 def perf_block(l):

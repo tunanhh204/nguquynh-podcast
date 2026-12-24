@@ -63,3 +63,7 @@ Khi tập hoàn thành, bổ sung lỗi mới vào `series/bai_hoc.md` và đán
 - Khung đầu đã ở đúng tư thế, không quay đầu hay chớp mắt trước khi nói. Hai câu nối khung: tư thế cuối câu trước = tư thế đầu câu sau.
 - Ghi từng câu trong `TAPn/dien_xuat_tapN.json`; `tools/prompt_v2.py` tự đọc file này, thiếu câu nào thì dừng.
 - Quy tắc này thay cho quy tắc "không nhìn ống kính" trước đây.
+
+## Bộ khung chuẩn (extension từ v2.20.0)
+- Cảnh thoại tạo ở "Tạo ảnh động", mỗi cảnh mở bằng một ảnh gốc nét đúng tư thế: nhìn ống kính (`wide/A/B`) hoặc nhìn nhau (`wideF/closeAF/closeBF` trong `series/config.json`). Không cắt khung từ clip trước, vì clip nối sau mất nét dần.
+- Tư thế đầu/cuối lấy từ `dien_xuat_tapN.json`; khung cuối cảnh trước phải cùng tư thế với ảnh mở cảnh sau.

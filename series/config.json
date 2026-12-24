@@ -28,6 +28,9 @@
   "refs": {
     "sheetA": "series/refs/bach_nhieu_goc.png",
     "sheetB": "series/refs/lan_nhieu_goc.png",
+    "wideF": "series/refs/toan_canh_nhin_nhau.png",
+    "closeAF": "series/refs/bach_can_canh_nhin_lan.png",
+    "closeBF": "series/refs/lan_can_canh_nhin_bach.png",
     "wide": "series/refs/toan_canh.png",
     "A": "series/refs/bach_can_canh.png",
     "B": "series/refs/lan_can_canh.png"
