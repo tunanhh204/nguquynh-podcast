@@ -26,6 +26,8 @@
     "min_particle_ratio": 0.3
   },
   "refs": {
+    "sheetA": "series/refs/bach_nhieu_goc.png",
+    "sheetB": "series/refs/lan_nhieu_goc.png",
     "wide": "series/refs/toan_canh.png",
     "A": "series/refs/bach_can_canh.png",
     "B": "series/refs/lan_can_canh.png"

@@ -6,17 +6,14 @@ Chỉ sinh khi `script_v2.py check` không còn lỗi. Giữ schema của extens
 dữ liệu diễn xuất (từ nhấn, ngắt nghỉ, ngữ cảnh) nằm TRONG prompt và trong khóa `performance` (extension bỏ qua khóa lạ).
 KHÔNG ép tốc độ nói, KHÔNG yêu cầu "xong trong N giây": `seconds` chỉ là độ dài clip nguồn (lời nói ước tính + đệm kỹ thuật).
 """
-import argparse, base64, csv, io, json, math, os, sys
+import argparse, base64, csv, io, json, math, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import script_v2 as S2
 import build_episode as BE
 
 CFG = BE.CFG
-STUDIO = ("Same studio as the reference image (white glossy table, two black mics, warm shelves with red-and-white wall logo, bonsai left). Change no prop, outfit or face.")
-CLEAN = ("FACE LOCK (highest priority): every face, hairline and hairstyle stays exactly as in the start image in every frame. "
-         "Heads turn at most about 30 degrees, both eyes stay visible, never a side profile; eyes open except quick blinks.")
 OPEN = {'wide': "OPENING: both turn gently toward each other in the first half second, then the line begins.",
-        'close': "OPENING: from the start-image pose the eyes move to the partner within the first half second, then the line begins."}
+        'close': "OPENING: from the pose of Image 2 the eyes move to the partner within the first half second, then the line begins."}
 PURPOSE = {
  'tò mò': 'genuinely curious: asks a real question and truly wants the partner\'s answer; slight natural rise at the end of the question; eyebrows lightly raised',
  'phản ứng': 'a spontaneous, light reaction: thinking aloud, voice a little lower in energy and softer than an explanation, not a performed "wow"',
@@ -30,7 +27,8 @@ PURPOSE = {
 MOVE = {'tĩnh': 'locked-off static frame', 'dolly vào chậm': 'gentle push-in', 'pan chậm': 'slow smooth pan', 'tilt xuống': 'slow tilt down', 'máy cầm tay': 'very gentle, stable handheld feel'}
 
 def imgs():
-    return dict(wide=BE.img(CFG['refs']['wide'], 'toan_canh.png'), closeA=BE.img(CFG['refs']['A'], 'bach_can_canh.png'), closeB=BE.img(CFG['refs']['B'], 'lan_can_canh.png'))
+    return dict(wide=BE.img(CFG['refs']['wide'], 'toan_canh.png'), closeA=BE.img(CFG['refs']['A'], 'bach_can_canh.png'), closeB=BE.img(CFG['refs']['B'], 'lan_can_canh.png'),
+                sheetA=BE.img(CFG['refs']['sheetA'], 'bach_nhieu_goc.png'), sheetB=BE.img(CFG['refs']['sheetB'], 'lan_nhieu_goc.png'))
 
 def perf_block(l):
     pur = PURPOSE[l['purpose']]
@@ -40,8 +38,7 @@ def perf_block(l):
         return a.split(' ', 1)[1] if i > 0 and l['text'][i - 1] != ' ' and ' ' in a else a
     pz = '; '.join(f"after “{clean(p['after'])}” a natural beat of roughly {p['sec']} s" for p in l['pauses']) or 'no special pauses'
     g = f" Optional body language, only if it comes naturally: {l['gesture']}." if l.get('gesture') else ' No required gesture; stillness is fine.'
-    expr = ("EXPRESSION: a living face, not a recital: micro-expressions that follow the meaning, small nods and head movements, natural blinks, slight body shifts, "
-            "voice rising and falling with emotion. Never flat, monotone, news-reading or frozen.")
+    expr = ("EXPRESSION: a living face, not a recital: small nods, natural blinks, slight body shifts, voice rising and falling with the meaning. Never flat, news-reading or frozen.")
     return (f"NATURAL CONVERSATION & EMOTIONAL DELIVERY: a real conversation between colleagues, NOT a recital.\n"
             f"- Communicative purpose: {pur}.\n"
             f"- Stressed words (lightly, not shouted): {st}.\n- Beats (guides, breathe naturally): {pz}.\n"
@@ -70,30 +67,51 @@ def listener_line(l, other):
     return (f"{other['name']} is the LISTENER: lips stay naturally closed and still for the ENTIRE clip including the last second, no mouthing along, no open-mouth laugh; "
             f"{r}.")
 
+def images_block(l, sp):
+    """Ảnh gắn trong Vids (Tạo › Thành phần, tối đa 3): toàn cảnh = 2 ảnh nhiều góc + khung đầu; cận cảnh = ảnh nhiều góc của người đang quay + khung đầu."""
+    A, B = CFG['speakers']['A'], CFG['speakers']['B']
+    first = "- Image {} is the exact FIRST FRAME: same framing, set, light, seat and pose. The video starts on it, no cut, no jump.\n"
+    t = "ATTACHED IMAGES, each with one job:\n"
+    if l['shot'] == 'wide':
+        k, who = 3, "that person's sheet"
+        t += (f"- Image 1 is the identity sheet of {A['name']} (left): six views of the same man.\n"
+              f"- Image 2 is the identity sheet of {B['name']} (right): six views of the same woman.\n")
+    else:
+        k, who = 2, "the sheet"
+        t += f"- Image 1 is the identity sheet of {sp['name']}: six views of the same person.\n"
+    t += first.format(k)
+    return t + (f"FACE LOCK (highest priority): at every head angle copy face shape, jaw, cheeks, eyes, nose, mouth, hairline and hairstyle from the matching view in {who}. "
+                f"If Image {k} shows a face turned away, unclear or different, the sheet wins. Never invent, widen, slim, age or beautify a face. "
+                "Heads turn at most 45 degrees; eyes open except quick blinks. Sheets are for identity only: never show their panels, grey background or a second copy of a person.\n\n")
+
+def ident(sp):
+    return re.sub(r' \([^)]*\.png\)', '', sp['identity'])
+
+def short_ident(sp):
+    """Toàn cảnh đã có ảnh nhiều góc của từng người nên chỉ nhắc đặc điểm chính."""
+    head, _, desc = ident(sp).partition(': ')
+    return f"{head}: " + ', '.join(desc.split(', ')[:4]) + '.'
+
 def podcast(l):
     sp = CFG['speakers'][l['spk']]; other = CFG['speakers']['B' if l['spk'] == 'A' else 'A']; V = CFG['video']
     cam = l.get('gaze') == 'camera'
     neg = CFG['negative_podcast_cam'] if cam else CFG['negative_podcast']
-    out = (f"OUTPUT CONTRACT: ONE continuous take, landscape 16:9, {V['width']}×{V['height']}, {V['fps']} fps, full-bleed, no cut, no title, no subtitle.\n" + CLEAN + "\n\n")
+    out = (f"OUTPUT CONTRACT: ONE continuous take, landscape 16:9, {V['width']}×{V['height']}, {V['fps']} fps, full-bleed, no cut, no title, no subtitle.\n" + images_block(l, sp))
     if l['shot'] == 'wide':
-        out += ("REFERENCE LOCK: use toan_canh.png as the only framing reference: same static eye-level two-shot, same distance and angle.\n"
-                f"STUDIO / WARDROBE LOCK: {STUDIO}\nLEFT: {CFG['speakers']['A']['identity']}\nRIGHT: {CFG['speakers']['B']['identity']}\n"
+        out += ("FRAMING / STUDIO LOCK: the static eye-level two-shot of Image 3, same distance and angle from first to last frame. Change no prop, light or outfit.\n"
+                f"LEFT: {short_ident(CFG['speakers']['A'])}\nRIGHT: {short_ident(CFG['speakers']['B'])}\n"
                 f"SPEAKER LOCK: {sp['name']} is the ONLY person who speaks. {listener_line(l, other)} Accurate Vietnamese lip-sync on {sp['name']}'s mouth only.\n"
-                f"EYE LINE: {sp['name']} looks at {other['name']}, with brief natural glances down at sentence breaks; {other['name']} looks at {sp['name']}. Nobody looks into the lens.\n")
+                f"EYE LINE: {sp['name']} looks at {other['name']}, brief natural glances down at sentence breaks; {other['name']} looks at {sp['name']}. Nobody looks into the lens.\n"
+                "CAMERA: locked tripod at eye level; hosts relaxed, angled slightly toward each other; no shake, pan, zoom or reframing.\n")
     else:
         side = 'right' if sp['seat'] == 'left' else 'left'
-        out += (f"REFERENCE LOCK / IDENTITY LOCK (highest priority): the only visible person and only speaker is {sp['identity']} Use {sp['ref']} as the sole identity and framing reference. Never exchange identities, faces, hairstyles, seats or clothing.\n"
-                f"STUDIO / WARDROBE LOCK: tight close-up, head and shoulders, matching {sp['ref']}, seated at the glossy white table with only {sp['name']}'s own black desktop microphone. {STUDIO} The other host is completely absent from every frame, including reflections.\n"
-                f"SPEAKER LOCK: {sp['name']} is the only speaker; accurate Vietnamese lip-sync. (The off-screen listener {other['name']} keeps lips closed, so there is no second voice.)\n"
+        out += ("FRAMING / STUDIO LOCK: the close-up of Image 2, head and shoulders, same distance and background from first to last frame. Change no prop, light or outfit.\n"
+                f"ONLY PERSON IN FRAME: {ident(sp)} {other['name']} is never visible, not even in reflections.\n"
+                f"SPEAKER LOCK: {sp['name']} is the only speaker; accurate Vietnamese lip-sync; no second voice.\n"
                 + (f"EYE LINE: for this line ONLY, {sp['name']} speaks warmly to the camera lens, as to one viewer; relaxed, soft blinks, no stare.\n" if cam else
-                   f"EYE LINE: {sp['name']}'s eyes are on {other['name']} just off-camera to the {side} of the lens, face turned about 15 to 20 degrees toward the {side}; brief glances down are fine. NEVER into the lens.\n"))
-    cam_txt = ("CAMERA: natural documentary two-shot at eye level on a locked tripod; hosts relaxed, angled slightly toward each other; no shake, pan, zoom or reframing."
-               if l['shot'] == 'wide' else
-               "CAMERA: intimate but natural interview-style close-up at eye level, slightly off-axis 3/4 angle (as filmed from beside the partner's seat), shallow depth of field, soft background, locked framing; shoulders turned a little, not a passport-style front-on pose; no shake, zoom or reframing.")
-    out += (cam_txt + "\n"
-            + OPEN[l['shot']] + "\n\n"
-            + lock_blocks(l, sp, other) + "\n\n" + ctx_block(l) + "\n\n" + perf_block(l) + "\n\n" + voice(sp) + "\n\n" + neg)
-    return out
+                   f"EYE LINE: {sp['name']}'s eyes are on {other['name']}, just off-camera to the {side} of the lens, face turned about 15 to 20 degrees to the {side}; brief glances down are fine. NEVER into the lens.\n")
+                + "CAMERA: natural interview close-up on a locked tripod at eye level, soft background; no shake, zoom or reframing.\n")
+    return (out + OPEN[l['shot']] + "\n\n" + lock_blocks(l, sp, other) + "\n\n" + ctx_block(l) + "\n\n" + perf_block(l) + "\n\n" + voice(sp) + "\n\n" + neg)
 
 def broll(b, l):
     V = CFG['video']

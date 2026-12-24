@@ -294,9 +294,9 @@ def build_items(S):
 def img(path, name):
     from PIL import Image
     im = Image.open(os.path.join(ROOT, path)).convert('RGB')
-    im.thumbnail((1280, 1280))
+    im.thumbnail((1920, 1920))
     b = io.BytesIO()
-    im.save(b, 'JPEG', quality=88)
+    im.save(b, 'JPEG', quality=95, subsampling=0)
     return dict(name=name, url='data:image/jpeg;base64,' + base64.b64encode(b.getvalue()).decode())
 
 
