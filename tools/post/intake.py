@@ -121,7 +121,7 @@ def main():
         rec['mtime'] = os.path.getmtime(ep.clip(it))
         if it['n'] in man:
             m = man[it['n']]
-            rec['take'] = {k: m.get(k) for k in ('version', 'attempt', 'takes', 'variant', 'chain_from', 'seconds', 'prompt_sent')}
+            rec['take'] = {k: m.get(k) for k in ('version', 'attempt', 'takes', 'variant', 'chain_from', 'chain_cut', 'chain_version', 'seconds', 'prompt_sent')}
             if m.get('text') and m['text'].strip() != it['text'].strip():
                 rec['issues'].append('extension đã tạo clip theo lời khác với kịch bản hiện tại (kịch bản đã sửa sau khi tạo?)')
                 rec['pass'] = False

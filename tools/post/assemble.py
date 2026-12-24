@@ -93,6 +93,16 @@ def plan(ep, allow_missing):
         if first - POST['pad_in'] >= POST['head_skip']:
             a = max(a, POST['head_skip'])
         b = min(vdur - 1 / FPS, last + POST['pad_out'])
+        # cảnh nối khung (extension v2.19.10+): cắt câu trước đúng khung đã nối, câu này chạy từ khung kế tiếp
+        tk = rec.get('take') or {}
+        prev = segs[-1] if segs else None
+        if tk.get('chain_from') and tk.get('chain_cut') and prev and prev['item']['n'] == tk['chain_from']:
+            pt = (ep.intake(prev['item']).get('take') or {}).get('version')
+            if pt == tk.get('chain_version'):
+                prev['b'] = round(min(tk['chain_cut'] + 1 / FPS, ep.intake(prev['item'])['probe']['vdur']), 3)
+                a = 1 / FPS
+            else:
+                notes.append(f"Câu {it['entry']} nối từ bản cũ của câu {prev['item']['entry']}: khung hình có thể không khớp, nên tạo lại.")
         seg = dict(item=it, words=words, a=round(a, 3), b=round(b, 3), first=first, last=last, broll=[])
         cand = []
         for ev in ep.items:

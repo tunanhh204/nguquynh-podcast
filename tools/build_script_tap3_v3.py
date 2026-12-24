@@ -24,11 +24,11 @@ HOI, PU, GT, KE, DC, SN, CD = 'tò mò', 'phản ứng', 'giải thích', 'kể 
 # mã: (cỡ cảnh, mục đích, từ nhấn, vì sao nói câu này, nguồn, nêu địa danh/người cụ thể, cử chỉ)
 M = {
  '1a': ('wide', CD, ['quay trở lại'], 'Bách chào người xem quen, ấm áp', [], 0, 'gật nhẹ khi chào'),
- '1b': ('close', CD, ['Bách', 'Lan'], 'Bách giới thiệu mình rồi quay sang Lan, vui thật', [], 0, 'quay sang Lan, mỉm cười'),
+ '1b': ('wide', CD, ['Bách', 'Lan'], 'Bách giới thiệu mình rồi quay sang Lan, vui thật', [], 0, 'quay sang Lan, mỉm cười'),
  '2a': ('wide', CD, ['ở tập trước', 'càng sánh'], 'Lan chào lại rồi nhắc điều đã biết ở Tập 2', [], 0, 'mỉm cười chào'),
- '2b': ('close', HOI, ['thắc mắc', 'vừa tới'], 'Lan nêu điều còn thắc mắc từ cuối Tập 2', [], 0, 'hơi nghiêng đầu khi hỏi'),
+ '2b': ('wide', HOI, ['thắc mắc', 'vừa tới'], 'Lan nêu điều còn thắc mắc từ cuối Tập 2', [], 0, 'hơi nghiêng đầu khi hỏi'),
  '3a': ('wide', CD, ['xứ Nghệ', 'canh lửa'], 'Bách nhận câu hỏi và rủ Lan đi tìm câu trả lời', [], 0, None),
- '3b': ('close', CD, ['Nghề nấu mật và bí quyết xưa'], 'Bách giới thiệu tên tập', [], 0, None),
+ '3b': ('wide', CD, ['Nghề nấu mật và bí quyết xưa'], 'Bách giới thiệu tên tập', [], 0, None),
  '4': ('wide', HOI, ['mùa nào'], 'Lan muốn biết nên về Nghệ An lúc nào', [], 0, None),
  '5': ('wide', GT, ['giáp Tết', 'giữa tháng Chạp'], 'Bách kể lịch mùa mật', [2, 9, 10], 0, None),
  '6': ('wide', KE, ['cả trăm hộ'], 'Lan kể điều vừa đọc, còn ngạc nhiên', [3, 10], 1, None),
@@ -76,7 +76,7 @@ M = {
  '40a': ('close', KE, ['góc bếp', 'kho cá'], 'Lan nhớ bà, giọng mềm lại', [], 0, None),
  '40b': ('close', SN, ['kiên nhẫn'], 'Lan nói điều mình thấm thía sau cả tập', [], 0, None),
  '41a': ('wide', HOI, ['những món ăn gì'], 'Bách mở câu hỏi dẫn sang Tập 4', [], 0, None),
- '41b': ('close', CD, ['vào bếp', 'tập tiếp theo'], 'Bách mời khán giả sang Tập 4', [], 0, None),
+ '41b': ('wide', CD, ['vào bếp', 'tập tiếp theo'], 'Bách mời khán giả sang Tập 4', [], 0, None),
  '41c': ('wide', CD, ['đăng ký kênh', 'hẹn gặp lại'], 'Bách cảm ơn và chào tạm biệt, thân tình', [], 0, 'gật chào khi nói hẹn gặp lại'),
 }
 # cảnh dẫn chứng đi kèm giọng nhân vật; không dùng cho câu nêu địa danh/người cụ thể
