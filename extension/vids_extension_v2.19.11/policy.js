@@ -360,8 +360,9 @@
       ["wrong speaker, speaker swap, wrong gender voice, lip movement on the listener, extra people, extra dialogue, repeated words, skipped words, subtitles, captions, generated text, watermark, music, face distortion, altered set, altered clothing, camera shake, abrupt zoom, flicker, frozen-person effect, eye contact with the lens", "speaker swap, second voice, listener lip movement, extra people, repeated or skipped words, any on-screen text, watermark, music, face distortion, camera shake, flicker, looking into the lens"],
     ];
     for (const [a, b] of cuts) { if (p.length <= max) break; p = p.replace(a, () => b); }
+    if (p.length > max) p = p.replace("PRIORITY FIXES (earlier takes failed on exactly these points; they override anything below):", "PRIORITY FIXES (override anything below):");
     // phương án cuối: bỏ phần phụ, không bao giờ bỏ lời thoại hay các dòng LOCK
-    for (const re of [/^CONVERSATION CONTEXT[^\n]*\n(?:[ \t]+[^\n]*\n?)*\n?/m, /^- Why:[^\n]*\n/m, /^- Stressed words[^\n]*\n/m]) { if (p.length <= max) break; p = p.replace(re, ""); }
+    for (const re of [/^CONVERSATION CONTEXT[^\n]*\n(?:[ \t]+[^\n]*\n?)*\n?/m, /^- Why:[^\n]*\n/m, /^- Stressed words[^\n]*\n/m, /^- Communicative purpose:[^\n]*\n/m, /^NATURAL CONVERSATION[^\n]*\n(?=\n|$)/m, /^REFERENCE LOCK: use[^\n]*\n/m, /^- Pace:[^\n]*\n/m]) { if (p.length <= max) break; p = p.replace(re, ""); }
     return p;
   };
   P.insertPrompt=(x,items,cast)=>{
