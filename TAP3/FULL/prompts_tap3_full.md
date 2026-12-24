@@ -292,7 +292,7 @@ EXACT LINE:
 DELIVERY: a real conversation with a colleague across the table, warm and spontaneous, NOT a narrator or news-reader. Purpose: calm, clear and friendly, explaining to a friend across the table rather than lecturing; the key words are gently stressed, the rest relaxed. Lightly stressed: “giáp Tết”, “giữa tháng Chạp”. Natural pauses at commas and full stops, voice rising and falling with the meaning; do not rush.
 
 VISUAL (must match the spoken line):
-Harvest in a sugarcane field: a farmer seen from behind, face not visible, cuts ripe purple-green cane stalks at the base with a machete; stalks tip over one by one onto a growing pile.
+One farmer harvests one ripe sugarcane stalk, low three-quarter back view, face hidden by a conical hat; both hands, the blade and the foot of the stalk stay clearly in frame. Action in this order: (1) bending low, the left hand grips the stalk at knee height; the right hand holds a short, heavy, razor-sharp cane knife with a straight broad blade, not a sickle. (2) ONE fast decisive chop, slightly slanted, right at the foot of the stalk just above the soil: the blade passes fully through, leaving a clean slanted cut and a very low stump; no second hit, no sawing, no bent or torn cane. (3) The farmer straightens, holds the cut stalk across the body, and with one clean chop removes the leafy top exactly where the hard purple joints turn into soft pale-green ones. (4) The bare purple stalk is laid on the pile of clean stalks; the green top drops aside. The blade always moves away from the hands and body.
 Natural real-world motion; one slow, restrained camera move. Not a still image.
 
 AUDIO: the voice is clear and in front, as recorded in a quiet studio; very quiet natural ambience under it. No music, no echo.
@@ -1053,7 +1053,7 @@ EXACT LINE:
 DELIVERY: a real conversation with a colleague across the table, warm and spontaneous, NOT a narrator or news-reader. Purpose: telling something they read or heard: relaxed storytelling rhythm, gentle emphasis on the surprising detail. Lightly stressed: “đặc hơn”, “loãng hơn”. Natural pauses at commas and full stops, voice rising and falling with the meaning; do not rush.
 
 VISUAL (must match the spoken line):
-Two wooden ladles held side by side above a steaming pan: thin golden syrup runs quickly off one, thick dark amber syrup falls slowly in a heavy ribbon off the other; hands only, no face.
+One craftsman beside one wide cast-iron pan of cane syrup on a brick wood-fired stove, seen from the side, face out of frame. The camera starts on the stove mouth, where a low steady wood fire glows under the pan, then tilts up slowly to the syrup. There, ONE right hand holding ONE long-handled wooden ladle dips into the amber syrup, lifts it once, and tilts it so the syrup runs back into the pan in a single smooth glossy ribbon, checking how thick it has become. Only one hand, one arm and one ladle in the whole shot; no second ladle, no hand entering from the other side. Gentle small bubbles, light steam.
 Natural real-world motion; one slow, restrained camera move. Not a still image.
 
 AUDIO: the voice is clear and in front, as recorded in a quiet studio; very quiet natural ambience under it. No music, no echo.
