@@ -96,6 +96,18 @@ VO = {
  '38': 'Beside a wide steaming pan of cane syrup, an elderly pair of hands gently guides a younger pair of hands holding a long wooden ladle, stirring slowly together; no faces visible.',
  '40a': 'A small old brown earthenware jar of cane syrup in the corner of a rustic Vietnamese countryside kitchen; elderly hands, face not visible, scoop a little dark syrup toward a clay pot of braised fish on a wood fire.',
 }
+# prompt "Tạo ảnh động" khi cảnh dẫn chứng có ảnh khung đầu riêng (extension v2.21+; ảnh ở TAP3/refs/<shot_id>.png)
+VO_ANH = {
+ '5': """The attached image is the exact first frame. One continuous shot, locked camera, no cut. Same farmer, clothes, knife, light and field throughout. Everything stays sharp.
+
+ONLY THREE ACTIONS, in this order:
+0 to 2 s: CUT THE ROOT END. One fast, strong, slightly slanted chop at the foot of the sugarcane stalk, close to the soil. The stalk comes free in one hit.
+2 to 6 s: FLIP THE STALK. He lifts the stalk and turns it upside down, 180 degrees, in one smooth movement. The cut root end is now up in his left hand. The leafy top now points down toward the ground, far from his hand. The knife waits still at his right side.
+6 to 8 s: CUT THE LEAFY TOP. One fast, strong downward chop near the lower end removes the leafy top, where the hard purple cane turns pale green. The leafy top drops to the ground.
+8 to 10 s: he holds the clean purple stalk and stays still.
+
+The stalk stays one solid, straight, rigid cane with the same length and thickness while it turns. The left hand holds only the root end and is always far from the blade. One person, two hands, one knife, one stalk. His face stays hidden by the hat and he does not speak.""",
+}
 NUM = {'6': [dict(value='cả trăm hộ', sources=[3, 10])], '39a': [dict(value='mấy chục năm', sources=[3, 9])],
        '7a': [dict(value='mấy chục năm', sources=[3], exception_requested=True)]}
 lines = []
@@ -111,6 +123,7 @@ for n, spk, text in turns:
                  claim=bool(src), src=src, numbers=NUM.get(e, []), named=bool(named), pace='vừa', gesture=ges, caption=None, conditional=False, broll=[], cover=0,
                  listener='nghe chăm chú, thỉnh thoảng gật nhẹ, khóe môi hơi cười, miệng KHÉP')
         if e in VO: assert not named, e; l['voiceover'] = dict(shot_id='V' + e, subject_en=VO[e])
+        if e in VO_ANH: l['voiceover']['image_en'] = VO_ANH[e]
         lines.append(l)
 assert not M, M
 lines[-1]['outro'] = True

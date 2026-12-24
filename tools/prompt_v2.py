@@ -56,6 +56,16 @@ def imgs():
     return dict(face, wide=BE.img(CFG['refs']['wide'], 'toan_canh.png'), closeA=BE.img(CFG['refs']['A'], 'bach_can_canh.png'), closeB=BE.img(CFG['refs']['B'], 'lan_can_canh.png'),
                 sheetA=BE.img(CFG['refs']['sheetA'], 'bach_nhieu_goc.png'), sheetB=BE.img(CFG['refs']['sheetB'], 'lan_nhieu_goc.png'))
 
+def ev_imgs(items, folder):
+    """Ảnh khung đầu riêng của cảnh dẫn chứng: TAPn/refs/<shot_id>.png|jpg -> images["ev:<shot_id>"]."""
+    out = {}
+    for it in items:
+        for ext in ('png', 'jpg', 'jpeg'):
+            p = os.path.join(folder, f"{it['shot_id']}.{ext}")
+            if it['kind'] == 'EVIDENCE' and os.path.exists(p):
+                out['ev:' + it['shot_id']] = BE.img(os.path.relpath(os.path.abspath(p), BE.ROOT), os.path.basename(p)); break
+    return out
+
 def perf_block(l):
     pur = PURPOSE[l['purpose']]
     st = ', '.join(f'“{s}”' for s in l['stress'])
@@ -197,6 +207,9 @@ def main():
                           filename=f'line_{n:03d}.mp4', prompt=podcast(l)))
         if a.voiceover and l.get('voiceover'):
             items[-1].update(kind='EVIDENCE', shot='', shot_label=f"DẪN CHỨNG + giọng {sp['name']}", voiceover=True, evidence_subject=l['voiceover']['subject_en'], caption='Hình ảnh minh họa', prompt=voiceover(l))
+            if l['voiceover'].get('image_en'):
+                items[-1]['prompt_image'] = (l['voiceover']['image_en'] + f"\n\nVOICE-OVER LOCK: exactly ONE adult Vietnamese {sp['gender']} voice ({sp['name']}), off-screen, natural Northern Vietnamese accent, warm and conversational, NOT a news-reader. Start within 0.5 s. Speak the line exactly once, word for word.\n"
+                                             f"EXACT LINE:\n“{l['text']}”\n\nAUDIO: the voice is clear and in front; very quiet natural ambience and action sounds. No music, no subtitles, no text, no logo.")
         for k, b in enumerate(l.get('broll', []), 1):
             if b['shot_id'] not in a.broll: continue
             n += 1
@@ -206,7 +219,7 @@ def main():
                               rights_class=b['classes'], caption='Hình ảnh minh họa', real_first=True, sourcing=b.get('sourcing', ''), filename=f'line_{n:03d}.mp4', prompt=broll(b, l)))
     meta = dict(schema_version='1.0', title=f"Ngư Quỳnh Foods – Tập {N} – {'FULL' if a.all else 'PROMPT THỬ NGHIỆM ' + '/'.join(a.lines)}", project_title=(f"Ngư Quỳnh Foods – Tập {N}: {d['title']}" if a.all else f"Ngư Quỳnh Foods – Tập {N}: THỬ cụm {a.lines[0]}–{a.lines[-1]}"),
                 episode=N, episode_title=d['title'], next_episode=None, note=(f"Prompt cả tập Standard V2 từ {os.path.basename(a.script)} ({d['version']}). Màn kết 10 s riêng và logo/nhạc series làm ở hậu kỳ, không phải clip Vids." if a.all else f"Prompt thử nghiệm Standard V2 từ {os.path.basename(a.script)} ({d['version']}). KHÔNG sản xuất cả tập."),
-                speaker_map={k: v['identity'] for k, v in CFG['speakers'].items()}, images=imgs(), items=items)
+                speaker_map={k: v['identity'] for k, v in CFG['speakers'].items()}, images=dict(imgs(), **ev_imgs(items, os.path.join(os.path.dirname(a.script), 'refs'))), items=items)
     json.dump(meta, open(os.path.join(a.out, f'prompts_tap{N}_thu.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     with open(os.path.join(a.out, f'prompts_tap{N}_thu.md'), 'w', encoding='utf-8') as f:
         f.write(f"# {'Prompt cả tập' if a.all else 'Prompt thử nghiệm'} Tập {N}: {', '.join(a.lines)}\n\nPhiên bản kịch bản: {d['version']}. Mỗi clip chờ anh bấm “Dùng”.\n\n")
